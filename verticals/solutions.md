@@ -1,8 +1,68 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🆕 Pass 2026-11-28 (cycle 26) — plataformas reales del **plano del expediente**, y la primera capa de esta página donde el líder es adoptable pero el procedimiento no se compra
+
+### Plataformas open source customizables (el equivalente a Odoo en esta capa)
+
+El "Odoo" de esta capa **es la mesa de soporte**: es lo que se despliega
+completo, se customiza con campos y colas propias, y se integra con el juego por
+API. Medido en bytes, el ranking de **adoptabilidad** no coincide con el de ★.
+
+| Plataforma | Dirección | Licencia (archivo, bytes, sha256₁₂) | ★ | ¿Base para un entregable de Globant? |
+|---|---|---|---|---|
+| **Chatwoot** | https://github.com/chatwoot/chatwoot | 🟡 **MIT Expat + carve-out `enterprise/`** (1.580 B, `76cc36e3670b`), rama **`develop`** | 40.725 | ✅ **Sí, con disciplina.** Todo fuera de `enterprise/` es MIT Expat. El carve-out es **condicional**: *"if that directory exists"*. ⇒ no vendorizar ese directorio |
+| **Trudesk** | https://github.com/polonel/trudesk | ✅ **Apache-2.0** por **apéndice prescrito** (555 B, `60eb4da01bb2`), rama `master` | 1.495 | ✅ **Sí.** `NOASSERTION` era **falso negativo**: 555 B son el apéndice oficial de Apache, no un puntero roto |
+| **Django-CRM** | https://github.com/Django-CRM/Django-CRM | ✅ **MIT** (1.100 B, `56d61fe622b9`), rama `master` | 2.476 | ✅ Sí. CRM + tickets + facturación en una app |
+| **agent-desk** | https://github.com/huabeitech/agent-desk | ✅ **Apache-2.0** (11.356 B, `43070e2d4e53`) | 314 | 🟡 Licencia limpia y 91 forks (razón 3,4:1), pero **creado 2026-03-25**: joven para una base de producción |
+| **feedlog** | https://github.com/linkcraftstudio/feedlog | ✅ **MIT** (1.072 B, `d03485f9d970`) | 213 | 🟡 Igual: grant limpio, 49 forks, **creado 2026-04-27** |
+| **nexusdesk** | https://github.com/GroundedCoreAI/nexusdesk | ✅ **Apache-2.0** (11.341 B, `f5309d0f5334`), rama **`integration`** | 199 | 🔴 **No como base.** 199 ★ con **3 forks** a dos meses de creado (razón **66:1**): ★ sin adopción que las respalde |
+| **Typebot** | https://github.com/baptisteArno/typebot.io | 🟡 **FSL-1.1-Apache-2.0** (3.755 B, `d5e235239f98`) | 10.655 | 🟡 **Sólo como servicio profesional.** Prohíbe el *Competing Use*; **permite** el uso *"in connection with professional services that you provide to a licensee"*; **convierte a Apache-2.0 al 2º aniversario** de cada versión |
+| **Zammad** | https://github.com/zammad/zammad | 🔴 **AGPL-3.0** (34.522 B, `20b067f86de3`), rama `develop` | 6.157 | ⛔ No para un entregable hospedado sin liberar: copyleft de red |
+| **frappe/helpdesk** | https://github.com/frappe/helpdesk | 🔴 **AGPL-3.0** (34.522 B, **mismo hash**), rama `develop` | 3.523 | ⛔ Igual que Zammad |
+| **UVdesk** | https://github.com/uvdesk/community-skeleton | 🔴 **OSL-3.0** (`LICENSE.txt`, 10.360 B) | 19.661 | ⛔ Recíproca con cláusula de uso externo: el 2º repo más estrellado de la capa **no es adoptable** |
+
+> 🔴 **El dato de posicionamiento de esta tabla:** los **dos** repos más
+> estrellados de la capa van por regímenes opuestos — **Chatwoot 40.725 ★ es
+> adoptable** (MIT con carve-out acotado) y **UVdesk 19.661 ★ no lo es**
+> (OSL-3.0). **Ordenar por ★ elige mal en esta capa.** Y Zammad + frappe sirven
+> **el mismo archivo AGPL byte a byte** (`20b067f86de3`), lo que confirma el peso
+> canónico AGPL-3.0 = 34.522 B que midió el pass automotriz.
+
+### 🔴 La familia de licencia nueva de esta página: la permisiva DIFERIDA
+
+`FSL-1.1-Apache-2.0` entra al catálogo de esta KB y **no se parece a ninguno de
+los regímenes restrictivos que esta página ya tenía**:
+
+| Régimen | Entrega hospedada a terceros | Servicios profesionales a un cliente | ¿Vence? |
+|---|---|---|---|
+| **Elastic License 2.0** (`sovity/edc-ce`, pass automotriz) | ⛔ prohibida explícitamente | 🟡 no exceptuada | **nunca** |
+| **FSL-1.1-Apache-2.0** (`typebot.io`, este pass) | ⛔ prohibida como *Competing Use* | ✅ **exceptuada por escrito** | ✅ **a los 2 años, a Apache-2.0** |
+| **AGPL-3.0** (`zammad`, `frappe/helpdesk`) | 🟡 permitida **si se libera** el servicio | ✅ permitida | n/a |
+| **OSL-3.0** (`uvdesk`) | 🟡 recíproca, el uso externo dispara la obligación | ✅ permitida | n/a |
+
+> **La pregunta correcta ante un *source-available* deja de ser "¿es OSI?" y pasa
+> a ser dos:** *¿hay carve-out de servicios profesionales?* y *¿convierte, y
+> cuándo?* Con esas dos, Typebot pasa de "descartado" a **"usable en modo
+> consultoría, y Apache completo en 2027 para las versiones de 2025"**.
+
+### El mapa propietario contra el que compiten
+
+| Vendor | Qué cubre del expediente | Por qué aparece aquí |
+|---|---|---|
+| **GGWP** | clasificación + cola + acción, **nativo de juegos** | Es el vendor que ocupa exactamente el hueco de los eslabones 2-4. Su propia documentación de COPPA para estudios es material de referencia público |
+| **Helpshift** | mesa de soporte **nativa de juegos** | Reporta *"94 % de los estudios usan IA de alguna forma"* sobre **>50 líderes senior** — cifra **de vendor**, se cita como tal |
+| **Stream** (`GetStream/stream-chat-unity`, NOASSERTION, 96 ★) | chat in-game como servicio | El SDK es público pero el servicio es pago: **no es una base open source**, es un cliente de API |
+| **Zendesk / Intercom** | mesa genérica SaaS | Son el *benchmark* explícito de Chatwoot (*"An alternative to Intercom, Zendesk"*) |
+
+> 🔴 **Lo que esta capa NO tiene, y es lo que se vende:** ninguno de los cuatro
+> publica un **expediente auditable conforme al DSA Art. 17** como artefacto
+> exportable. La cola y la acción se compran; **la trazabilidad de la decisión
+> —qué política, qué evidencia, qué span de texto, qué revisor, qué apelación—
+> se construye**, y es el entregable.
 
 ## 🆕 Pass 2026-11-25 (cycle 25) — plataformas reales del **plano del cuerpo**, y el mapa propietario contra el que compiten
 

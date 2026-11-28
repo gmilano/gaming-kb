@@ -1,8 +1,155 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🆕 Recetas del pass cycle 26 (2026-11-28) — el plano del expediente
+
+### 🧩 Receta 76: **El expediente de moderación conforme al DSA** — el entregable que no se puede comprar
+
+**Problema.** El cliente ya tiene un clasificador (cycle 13: Detoxify, NeMo
+Guardrails) y ya tiene una puerta (cycle 22). Lo que no tiene es lo que el **DSA
+Art. 17** exige: que cada silenciamiento, suspensión o expulsión llegue al
+jugador con **motivos**, y que el **Art. 20** le dé un **reclamo interno**.
+Medido este pass: **0 repos** en todo GitHub producen ese artefacto.
+
+**Cableado concreto.**
+
+1. **Ingesta del reporte** → `RykoTheDev/PlayerConnect` (**CC0-1.0**, 60 ★) si
+   el cliente está en Godot, o `therealPaulPlay/OpenReport` (**MIT**, 2 ★) como
+   formulario agnóstico. Ambos son diminutos: se adoptan como **esquema de
+   datos**, no como producto.
+2. **Señal automatizada en paralelo** → `Stream-AD/MIDAS` (**Apache-2.0**,
+   10.172 B) sobre el grafo cuenta↔dispositivo↔IP para multi-cuenta y *bot
+   farms*. `safe-graph/DGFraud` (**Apache-2.0**) sólo como referencia de
+   algoritmos: **está dormido desde 2022-04-20**, no se adopta como dependencia.
+3. **Clasificación con SPAN, no con etiqueta** → `yuanzhe-jia/toxic-language-detection`
+   (**MIT**, 1.062 B). 🔴 **Esta elección es la que hace posible la receta:** el
+   Art. 17 pide motivos específicos, y un *score* de 0,87 no es un motivo. **Un
+   span citable sí.**
+4. **Redacción antes del humano** → `data-privacy-stack/presidio` (**MIT**,
+   12.102 ★) sobre el paquete de evidencia. ⚠️ **Fijar la dirección nueva**: ya
+   **no** es `microsoft/presidio`.
+5. **Cola y decisión** → `chatwoot/chatwoot` (**MIT Expat**, 40.725 ★) como mesa,
+   con colas y campos propios. ⛔ **No vendorizar `enterprise/`.** Rama default
+   **`develop`**.
+6. **El artefacto** — lo que se construye, y es el 70 % del esfuerzo: por cada
+   decisión, un registro inmutable con **política aplicada**, **span de
+   evidencia**, **clasificador + versión**, **revisor** (humano o automático,
+   declarado), **timestamp**, **texto de motivos enviado**, y **estado de
+   apelación**.
+7. **Apelación** → cola separada en la misma mesa, con **SLA distinto** y
+   **revisor distinto del que decidió**.
+
+**Las dos negativas que la receta se impone.**
+- ⛔ **Nunca** se declara "revisado por un humano" si lo decidió un clasificador.
+  Es la única afirmación del expediente que, si es falsa, convierte un problema
+  de compliance en un problema de fraude.
+- ⛔ **No** se promete "conformidad DSA": se entrega **el expediente y su
+  trazabilidad**. La calificación jurídica es del cliente y de su asesor.
+
+**Dónde aplica.** La **exención del Art. 19(1)** saca a micro y pequeñas empresas
+del Art. 20 — **preguntarlo antes de dimensionar**: para un cliente indie la
+receta se reduce a los pasos 1-4 y 6.
+
+---
+
+### 🧩 Receta 77: **La mesa de soporte de juego sobre base genérica** — cerrando el "cero" del cycle 15
+
+**Problema.** El cycle 15 declaró *"soporte al jugador: oferta cero"*. Es cierto
+para una mesa **nativa de juegos** y falso como enunciado sobre la oferta: hay
+40.725 ★ de mesa genérica adoptable. La receta es el *binding*.
+
+**Cableado.**
+
+1. **Base** → `chatwoot/chatwoot` (MIT Expat + carve-out condicional). Alternativa
+   si se requiere Apache: `polonel/trudesk` (**Apache-2.0 por apéndice**, 555 B —
+   `NOASSERTION` era falso negativo).
+2. **Lo que hay que construir, porque es lo que la mesa genérica no sabe:**
+   identidad de jugador ↔ cuenta de plataforma (Steam/PSN/Xbox/Nintendo), estado
+   de *entitlement* (atar con el camino del dinero del cycle 20), historial de
+   sanciones, y **el estado del dispositivo/build**.
+3. **Tier 1** → `RasaHQ/rasa` (**Apache-2.0**). ⚠️ **Rama default `3.6.x`**: un
+   *ladder* `{main,master}` lo reporta sin grant.
+4. **Señal de reviews hacia el backlog** → `Matrix030/SteamLensAI` (MIT, 6 ★) y
+   `hawkmill/app-pain-skill` (MIT, 3 ★). Se adoptan como **ejemplo de pipeline**,
+   no como producto: 6 y 3 ★ no sostienen producción.
+5. ⚠️ **Si se evalúa Typebot** para el flujo conversacional: **FSL-1.1-Apache-2.0**.
+   Permitido *"in connection with professional services that you provide to a
+   licensee"* — es decir, **Globant puede construir con él para un cliente
+   licenciatario**, y **no** puede ofrecerlo como servicio propio. Convierte a
+   **Apache-2.0 a los 2 años** por versión.
+
+⛔ **Descartados con motivo, no por gusto:** `uvdesk/community-skeleton`
+(19.661 ★, **OSL-3.0** recíproca), `zammad` y `frappe/helpdesk` (**AGPL-3.0**,
+34.522 B, mismo hash), `GroundedCoreAI/nexusdesk` (199 ★ con **3 forks** a dos
+meses: ★ sin adopción).
+
+---
+
+### 🧩 Receta 78: **El gate de nombre canónico (canal 14)** — 5 minutos antes de escribir una URL en un SOW
+
+**Problema.** Dos proyectos de este pass cambiaron de owner sin aviso:
+`microsoft/presidio` → `data-privacy-stack/presidio` y `web-mech/badwords` →
+`nyvorin/badwords`. `git ls-remote` sirve **los dos** nombres con el **mismo
+HEAD**, así que una verificación de liveness **no detecta la mudanza**. Y lo que
+cambia no es la URL: es **quién mantiene el proyecto**.
+
+**Procedimiento, por dirección que entre a un SOW.**
+
+1. `git ls-remote --symref https://github.com/<owner>/<repo> HEAD` → vivo, rama
+   default, y HEAD.
+2. `gh api -X GET search/repositories -f q='repo:<owner>/<repo>'`:
+   - `total=1` → **ése es el nombre canónico**.
+   - **HTTP 422 "Validation Failed"** → **el repo se movió**. La búsqueda no
+     sigue renames; git sí.
+3. Si hubo 422: `WebFetch` de `https://github.com/<owner>/<repo>` → la página
+   sirve el **owner nuevo**. Leer el README: Presidio dice *"has moved to a new
+   home!"*.
+4. Confirmar identidad comparando **HEAD** y **sha256 de la licencia** por los
+   dos nombres. Iguales ⇒ es el mismo repo, no un fork.
+5. 🔴 **Escribir en el SOW el owner nuevo y el hecho de la mudanza.** *"Mantenido
+   por Microsoft"* dejó de ser cierto para Presidio: pasó a una org comunitaria.
+
+⚠️ **Límite del instrumento en este harness, medido este pass:** `gh api
+repos/<owner>/<repo>` devuelve **403 "not enabled for this session"** fuera del
+set de repos adjuntos, mientras `search/repositories` responde de todo GitHub.
+**Por eso el paso 2 usa `repo:` en search y no el endpoint por repo.**
+
+---
+
+### 🧩 Receta 79: **El triaje de licencia *source-available*** — dos preguntas que reemplazan a "¿es OSI?"
+
+**Problema.** Este pass encontró la **7ª forma** del defecto de licencia: un
+archivo que **nombra Apache** y **concede** algo más estrecho (`typebot.io`,
+FSL-1.1). El pass automotriz encontró la misma forma con un veredicto **opuesto**
+(`sovity/edc-ce`, Elastic License 2.0). Un detector de SPDX devuelve
+`NOASSERTION` en los dos casos y un grep por `Apache License` acierta en los dos
+y **se equivoca en los dos**.
+
+**Procedimiento.**
+
+1. **Comparar bytes contra la longitud canónica de la licencia que NOMBRA**, no
+   contra un umbral fijo. Apache-2.0 canónico medido en esta KB: **10.141–11.559 B**.
+   Typebot = 3.755 B = **un tercio** ⇒ no es Apache, es otra cosa que lo menciona.
+   *(La regla automotriz decía "bajo ~2 KB"; Typebot está encima y aun así es un
+   puntero-con-condiciones: el umbral fijo era la parte débil de la regla.)*
+2. **Leer el archivo entero si es corto.** Corto **no** significa inválido:
+   `polonel/trudesk` (555 B) y `samvera/hyku` (682 B) son **grants válidos** por
+   apéndice prescrito.
+3. **Las dos preguntas que deciden:**
+   - ¿Hay **carve-out de servicios profesionales**? FSL-1.1: **sí, por escrito**.
+     Elastic 2.0: **no**.
+   - ¿**Convierte**, y cuándo? FSL-1.1: **Apache-2.0 al 2º aniversario** de cada
+     versión. Elastic 2.0: **nunca**.
+4. **Carve-out por directorio:** si el archivo nombra un directorio (`enterprise/`,
+   `ee/`, `Extras`), el grant está **partido**. Verificar si la cláusula es
+   **condicional** (*"if that directory exists"*, Chatwoot) y excluir ese
+   directorio del *vendoring* y del build.
+5. 🟡 **Un hash de Apache que coincide no acredita nada.** `43070e2d4e53` /
+   11.356 B apareció en **4 owners inconexos** este pass: identifica la
+   **plantilla de GitHub**, no al publicador ni al mantenedor.
 
 ## 🆕 Recetas del pass cycle 25 (2026-11-25) — el plano del cuerpo
 

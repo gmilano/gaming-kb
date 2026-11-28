@@ -1,8 +1,82 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🆕 2026-11-28 — pass cycle 26
+
+Canal de ★: **`gh api search/repositories`**; licencias **leídas en bytes** por
+`raw.githubusercontent.com` en la **rama default**; liveness + rama + rename por
+**`git ls-remote --symref`**; canal nuevo **14 = test de nombre canónico**
+(`repo:` en search + `WebFetch` de la página del owner viejo). Tema: **el plano
+del expediente** (reporte → cola → decisión → motivos → apelación).
+
+**Límite nuevo del instrumento, medido:** `gh api repos/<owner>/<repo>` devuelve
+**403 "not enabled for this session"** para todo repo fuera del set adjunto,
+mientras `search/repositories` responde de todo GitHub. **Se puede BUSCAR todo y
+LEER por repo casi nada.**
+
+### Fundaciones genéricas que este plano adopta (12 de 12 vivas y con grant)
+
+| Repo | ★ | Licencia (bytes, sha256₁₂) | Rama default | Rol |
+|---|---|---|---|---|
+| [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | 15.837 | MIT (1.069 B, `b0d4afcd015e`) | `master` | IDS/IPS/WAF + bots, señal colaborativa |
+| [RasaHQ/rasa](https://github.com/RasaHQ/rasa) | 21.401 | Apache-2.0 (11.351 B, `3d0f34156eed`) | ⚠️ **`3.6.x`** | NLU/diálogo del *tier 1* |
+| [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | 12.102 | MIT (1.083 B, `ffe37ea6fa0b`) | `main` | PII antes del revisor humano. ⚠️ movido de `microsoft/` |
+| [t-davidson/hate-speech-and-offensive-language](https://github.com/t-davidson/hate-speech-and-offensive-language) | 848 | MIT (1.068 B, `38ff8100cd58`) | `master` | dataset + paper canónico |
+| [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) | 779 | Apache-2.0 (10.172 B, `59899c6091b5`) | `master` | anomalías en grafos *streaming* |
+| [safe-graph/DGFraud](https://github.com/safe-graph/DGFraud) | 766 | Apache-2.0 (11.356 B, `43070e2d4e53`) | `master` | 🟡 dormido, push 2022-04-20 (~44 meses) |
+| [nyvorin/badwords](https://github.com/nyvorin/badwords) | 699 | MIT (1.079 B, `c6a58b175b0a`) | `main` | ⚠️ movido de `web-mech/` |
+| [fcakyon/content-moderation-deep-learning](https://github.com/fcakyon/content-moderation-deep-learning) | 406 | MIT (1.061 B, `1fe59ff3f655`) | `main` | multimodal |
+| [Hironsan/HateSonar](https://github.com/Hironsan/HateSonar) | 194 | MIT (1.071 B, `f34d20c1a245`) | `master` | librería Python |
+| [jo3-l/obscenity](https://github.com/jo3-l/obscenity) | 193 | MIT (1.086 B, `fdcc62cb7d41`) | `main` | anti-*leetspeak* Node.js |
+| [2Toad/Profanity](https://github.com/2Toad/Profanity) | 153 | MIT (1.061 B, `e86b77c5ef08`) | `main` | multi-idioma, TS |
+| [glincker/glin-profanity](https://github.com/glincker/glin-profanity) | 70 | MIT (1.087 B, `cf9b17822d1f`) | ⚠️ **`release`** | TensorFlow.js |
+
+### 🔴 El mismo sha256 de Apache-2.0 en cuatro owners sin relación — y qué significa
+
+`43070e2d4e53` / **11.356 B** apareció en `safe-graph/DGFraud`,
+`ajanitshimanga/toxicity-moderation`, `enclavid/enclavid` y
+`huabeitech/agent-desk`: **cuatro publicadores sin ninguna relación entre sí**.
+
+> **Refinamiento de T89 (education decía "la longitud es una huella débil del
+> PUBLICADOR"):** cuando coinciden **longitud Y digest** en owners inconexos, lo
+> que el hash identifica es **la plantilla de origen** — el botón *"Add license"*
+> de GitHub — **y nada más**. Un hash de Apache que coincide **no dice nada sobre
+> quién mantiene el repo**. Sigue siendo: para Apache el checksum **marca, nunca
+> decide** (4ª confirmación).
+
+**Pesos de licencia medidos este pass:** Apache-2.0 en **10.172 / 11.341 /
+11.351 / 11.356 B** (4 longitudes en un pass, 3 hashes distintos); AGPL-3.0 en
+**34.522 B** con hash **idéntico** `20b067f86de3` en `zammad` y
+`frappe/helpdesk` (confirma el peso canónico del pass automotriz); MIT en
+**1.061–1.100 B** sobre 16 archivos, dentro de la banda 1.052–1.183; **CC0-1.0 =
+7.047 B**; **OSL-3.0 = 10.360 B**; **FSL-1.1-Apache-2.0 = 3.755 B** (entrada
+nueva al catálogo de pesos).
+
+### Ramas default: 6 de 33 no son `main` ni `master`
+
+`RasaHQ/rasa` → **`3.6.x`** (2º default con nombre de versión sin slash del
+censo, tras `DSpace/xoai@3.x`), `GroundedCoreAI/nexusdesk` → **`integration`**,
+`glincker/glin-profanity` → **`release`**, y `chatwoot` / `zammad` /
+`frappe/helpdesk` → **`develop`**. Un *ladder* `{main,master}` reportaría
+**72.000 ★ combinadas sin grant**.
+
+### Vivos y SIN GRANT (nombrados, no inferidos)
+
+- [dungnotnull/anti-toxicity-chat-moderation-agent-skill](https://github.com/dungnotnull/anti-toxicity-chat-moderation-agent-skill)
+  (5 ★): 7 nombres de archivo probados en la rama default, 7 × 404.
+- [joaoaleite/ToLD-Br](https://github.com/joaoaleite/ToLD-Br) (53 ★): el dataset
+  de toxicidad PT-BR más citado del campo, **sin archivo de licencia**.
+
+### Razón ★/forks como corroborador (uso nuevo de un canal viejo)
+
+`huabeitech/agent-desk` 314 ★ / 91 forks = **3,4:1** (creado 2026-03-25);
+`linkcraftstudio/feedlog` 213 ★ / 49 = **4,3:1** (2026-04-27);
+`GroundedCoreAI/nexusdesk` 199 ★ / **3** = **66:1** (2026-09-23, dos meses).
+El cycle 25 leyó la razón baja como *"pieza que se copia"*; **la razón alta en un
+repo joven es ★ sin adopción**. No descalifica el repo: **descalifica la ★**.
 
 ## 🆕 2026-11-25 — pass cycle 25
 

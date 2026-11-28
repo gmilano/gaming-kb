@@ -1,8 +1,98 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🆕 2026-11-28 — pass cycle 26
+
+**Tema del pass:** el **plano del expediente** — el reporte, la cola, la decisión,
+los motivos y la apelación. Antes de este pass, en las 9 páginas de esta KB había
+**cero** ocurrencias de `notice-and-action`, `statement of reasons`,
+`declaración de motivos`, `appeal`, `complaint`, `moderation queue`, `cola de
+moderación`, `human review`, `revisor humano`, `auditoría de decisiones`,
+`out-of-court`, `player support`, `helpdesk`, `customer service`, `review mining`
+y `sentiment`. Los 6 matches de `DSA` eran Art. 28 (menores) o el falso positivo
+`EC·DSA·`.
+
+**Novedad de la semana, y es una corrección a esta KB:** el cycle 15 registró
+*"soporte al jugador: oferta cero"*. Medido con un query mejor, el cero es **de
+la forma del producto, no de la oferta**: no hay mesa nativa de juegos, pero la
+mesa genérica es una de las capas permisivas más grandes de esta KB
+(`chatwoot` 40.725 ★). Lo que de verdad no existe —ni genérico ni de juego— es
+**el expediente**: cola → revisor → motivos → apelación → rastro.
+
+### Agentes nuevos del plano (verificados: `ls-remote` + licencia en bytes)
+
+| Agente | ★ | Licencia (bytes, sha256₁₂) | Qué aporta |
+|---|---|---|---|
+| [yuanzhe-jia/toxic-language-detection](https://github.com/yuanzhe-jia/toxic-language-detection) | 101 | MIT (1.062 B, `d5fb6f7966bd`) | *token tagging* de toxicidad **para chat in-game**: marca el span, no el mensaje |
+| [RykoTheDev/PlayerConnect](https://github.com/RykoTheDev/PlayerConnect) | 60 | **CC0-1.0** (7.047 B, `6d489af62926`) | sistema de reportes para juegos **Godot**, dominio público |
+| [AgungHari/TinyBERT-...-Mobile-Legends](https://github.com/AgungHari/TinyBERT-Enhanced-Chat-System-for-Mobile-Legends) | 9 | MIT (1.096 B, `bf8b6666a40f`) | clasificador de chat de un MOBA real; **único origen APAC del plano** |
+| [Matrix030/SteamLensAI](https://github.com/Matrix030/SteamLensAI) | 6 | MIT (1.072 B, `f84053bcc76c`) | reviews de Steam → backlog de desarrollo |
+| [hawkmill/app-pain-skill](https://github.com/hawkmill/app-pain-skill) | 3 | MIT (1.077 B, `248f0d9e4e90`) | *agent skill* de minería de reviews de store |
+| [therealPaulPlay/OpenReport](https://github.com/therealPaulPlay/OpenReport) | 2 | MIT (1.069 B, `70aea6ff4204`) | formularios de reporte + anti-spam para juegos y chat |
+| [ajanitshimanga/toxicity-moderation](https://github.com/ajanitshimanga/toxicity-moderation) | 2 | Apache-2.0 (11.356 B, `43070e2d4e53`) | moderación por LLM para **audio y texto** de juego |
+| [dungnotnull/anti-toxicity-chat-moderation-agent-skill](https://github.com/dungnotnull/anti-toxicity-chat-moderation-agent-skill) | 5 | 🔴 **SIN LICENCIA** (7 nombres, 7 × 404) | **vivo y sin grant — nombrado, no inferido** |
+
+**Mediana del plano específico de juego: 6 ★.** La capa genérica debajo tiene
+12.102 / 15.837 / 40.725 ★. Tercera capa consecutiva de esta KB con la firma
+"agentes de 1 dígito sobre plataformas de 5 dígitos".
+
+### 🔴 Dos proyectos conocidos que se mudaron de owner, y el test para detectarlo
+
+- `microsoft/presidio` → **`data-privacy-stack/presidio`** (12.102 ★, MIT): HEAD
+  idéntico `ab2dd2af2efc`, licencia idéntica `ffe37ea6fa0b`. El README dice
+  *"Presidio has moved to a new home!"*.
+- `web-mech/badwords` → **`nyvorin/badwords`** (699 ★, MIT): HEAD idéntico
+  `9e97da7a5dd5`, licencia idéntica `c6a58b175b0a`.
+
+**Canal 14 — el test de nombre canónico:** `repo:<viejo>` en
+`search/repositories` devuelve **HTTP 422**, `repo:<nuevo>` devuelve `total=1`,
+y `git ls-remote` sirve los dos. 3ª y 4ª observación del modo LOUD de Gap 546
+tras `grobid`. Para procurement: Presidio **ya no lo mantiene Microsoft**.
+
+### Licencias: 7ª forma del defecto y una familia nueva
+
+- 🟡 **`baptisteArno/typebot.io`** (10.655 ★) = **FSL-1.1-Apache-2.0**, 3.755 B
+  (`d5e235239f98`). Nombra Apache, **prohíbe el *Competing Use***, **permite los
+  *professional services* a un licenciatario** y **convierte a Apache-2.0 al 2º
+  aniversario de cada versión**. Familia nueva: **permisiva DIFERIDA** — y
+  veredicto **opuesto** al de Elastic License 2.0 del pass automotriz.
+- ✅ **`polonel/trudesk`** (1.495 ★) = 555 B que son el **apéndice prescrito de
+  Apache-2.0**. `NOASSERTION` fue **falso negativo**, como `samvera/hyku`.
+- 🟡 **`chatwoot/chatwoot`** (40.725 ★) = MIT Expat + carve-out `enterprise/`,
+  **condicional** (*"if that directory exists"*). 3ª aparición del carve-out por
+  directorio, 1ª condicional.
+
+### Recursos de lengua: LATAM tiene el corpus, y el más citado está sin licenciar
+
+| Recurso | Lengua | ★ | Licencia | Nota |
+|---|---|---|---|---|
+| [joaoaleite/ToLD-Br](https://github.com/joaoaleite/ToLD-Br) | PT-BR | 53 | 🔴 **SIN LICENCIA** | el dataset PT-BR **más citado** (AACL 2020) — **vivo y sin grant** |
+| [luizhenriqueds/reddit-br-toxicity-dataset](https://github.com/luizhenriqueds/reddit-br-toxicity-dataset) | PT-BR | 5 | MIT (1.069 B, `bd05bc67ee4a`) | usable |
+| [Silly-Machine/TuPy-Brazilian-Hate-Speech-Dataset](https://github.com/Silly-Machine/TuPy-Brazilian-Hate-Speech-Dataset) | PT-BR | 0 | MIT (1.069 B, `d1f7ac3a82f0`) | usable |
+| [silvagal/hatebr_multitask_transformer](https://github.com/silvagal/hatebr_multitask_transformer) | PT-BR | 0 | MIT (1.064 B, `779a8dee7b12`) | push 2026-11-25, fresco |
+| [2forts/hateval-trainer](https://github.com/2forts/hateval-trainer) | ES | 1 | MIT (1.083 B, `7a2cac32da94`) | HatEval/HaterNet |
+| [IkhyunKwon-00/korean-toxic-comment-detector](https://github.com/IkhyunKwon-00/korean-toxic-comment-detector) | KO | 0 | MIT (1.069 B, `6a813bcbb9a9`) | usable |
+
+> 🔴 **La inversión que importa:** el recurso **famoso** del plano es el
+> inutilizable y los **usables** son los oscuros. Lo contrario del consejo
+> habitual. Y `chat moderation japanese` devolvió **0 repos, total** — un cero
+> medido, no una ausencia de búsqueda.
+
+### Gaps declarados como gaps este pass
+
+- **Age assurance NO se re-abre:** el cycle 22 ya lo tiene medido a fondo
+  (Longfellow ZK, k-ID, Roblox, Decreto 12.880/2026). Este pass **no lo reclama
+  como nuevo**; sólo corrobora la fecha brasileña (en vigor **2026-03-17**).
+- `chat moderation japanese` = **0**. `player behavior toxicity game` = **3
+  repos, los 3 con 0 ★**. `ban appeal moderation` = **11 repos, el mayor 2 ★**.
+- **`bot detection` está dominado por la EVASIÓN, no por la defensa:** los
+  primeros puestos son `CloakBrowser` (33.130 ★), `camofox-browser` (12.538 ★) y
+  `oss-invisible/playwright` — herramientas para **no ser detectado**. El único
+  defensivo grande es `crowdsec` (15.837 ★). **La energía open source de esta
+  sub-capa está del lado del atacante.**
 
 ## 🆕 2026-11-25 — pass cycle 25
 

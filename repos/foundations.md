@@ -1,8 +1,91 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🆕 Pass 2026-11-28 (cycle 26) — fundaciones del **plano del expediente**: reporte → cola → clasificación → decisión → motivos → apelación
+
+La cadena de esta capa tiene **seis eslabones** y es la primera de esta KB donde
+**los extremos están resueltos y el centro está vacío**. El eslabón 1 (reporte)
+y el 3 (clasificación) tienen oferta permisiva; el 2, 4, 5 y 6 — la cola, la
+decisión, los motivos y la apelación — **no tienen un solo repo**, ni genérico ni
+de juego.
+
+| Eslabón | Qué hace | Oferta permisiva medida | Veredicto |
+|---|---|---|---|
+| 1. **Reporte** | el jugador denuncia | `PlayerConnect` (CC0, 60 ★, Godot), `OpenReport` (MIT, 2 ★) | 🟡 existe, diminuta |
+| 2. **Cola** | el reporte espera a un revisor | **0 repos** (`moderation queue` = 0 en GitHub y 0 en esta KB) | 🔴 **vacío** |
+| 3. **Clasificación** | se marca el contenido | `obscenity` 193 ★, `Profanity` 153 ★, `badwords` 699 ★, `HateSonar` 194 ★, `content-moderation-deep-learning` 406 ★, `toxic-language-detection` 101 ★ | ✅ **resuelto** |
+| 4. **Decisión** | humano + política, con PII redactada | `presidio` 12.102 ★ cubre **sólo** la redacción | 🔴 **vacío** salvo el pre-proceso |
+| 5. **Motivos** | la *statement of reasons* que recibe el jugador | **0 repos** | 🔴 **vacío, y es obligación legal en la UE** |
+| 6. **Apelación** | el jugador recurre y alguien resuelve | `ban appeal moderation` = **11 repos, el mayor 2 ★** | 🔴 **vacío** |
+
+> 🔴 **La forma de esta capa, en una línea:** *se puede comprar el detector y el
+> botón de denuncia; no se puede comprar el procedimiento*. Y el procedimiento es
+> exactamente lo que el **DSA Art. 16/17/20** y los deberes de reclamos de la
+> **UK OSA** obligan a tener. ⇒ **Adoptar la mesa, construir el expediente.**
+
+### La fundación de cada eslabón (todas verificadas: `ls-remote` + licencia en bytes)
+
+| Fundación | Dirección | Licencia (archivo, bytes, sha256₁₂) | ★ | Eslabón |
+|---|---|---|---|---|
+| **crowdsec** | https://github.com/crowdsecurity/crowdsec | **MIT** (`LICENSE`, 1.069 B, `b0d4afcd015e`) | 15.837 | 1 — señal de abuso automatizado, colaborativa |
+| **presidio** | https://github.com/data-privacy-stack/presidio | **MIT** (1.083 B, `ffe37ea6fa0b`) | 12.102 | 4 — redacción de PII antes del revisor humano |
+| **rasa** | https://github.com/RasaHQ/rasa | **Apache-2.0** (`LICENSE.txt`, 11.351 B, `3d0f34156eed`) | 21.401 | 1 — *tier 1* de soporte. ⚠️ rama default **`3.6.x`** |
+| **hate-speech-and-offensive-language** | https://github.com/t-davidson/hate-speech-and-offensive-language | **MIT** (1.068 B, `38ff8100cd58`) | 848 | 3 — el *ground truth* contra el que se calibra |
+| **MIDAS** | https://github.com/Stream-AD/MIDAS | **Apache-2.0** (10.172 B, `59899c6091b5`) | 779 | 1 — grafos dinámicos: multi-cuenta y *bot farms* |
+| **DGFraud** | https://github.com/safe-graph/DGFraud | **Apache-2.0** (11.356 B, `43070e2d4e53`) | 766 | 1 — fraude sobre grafos. 🟡 **dormido ~44 meses** |
+| **badwords** | https://github.com/nyvorin/badwords | **MIT** (1.079 B, `c6a58b175b0a`) | 699 | 3 — filtro JS. ⚠️ movido de `web-mech/` |
+| **content-moderation-deep-learning** | https://github.com/fcakyon/content-moderation-deep-learning | **MIT** (1.061 B, `1fe59ff3f655`) | 406 | 3 — texto + audio + video + imagen |
+| **HateSonar** | https://github.com/Hironsan/HateSonar | **MIT** (1.071 B, `f34d20c1a245`) | 194 | 3 — librería lista para importar |
+| **obscenity** | https://github.com/jo3-l/obscenity | **MIT** (`LICENSE.md`, 1.086 B, `fdcc62cb7d41`) | 193 | 3 — resistente a *leetspeak* |
+| **Profanity** | https://github.com/2Toad/Profanity | **MIT** (1.061 B, `e86b77c5ef08`) | 153 | 3 — multi-idioma, TypeScript |
+| **toxic-language-detection** | https://github.com/yuanzhe-jia/toxic-language-detection | **MIT** (`LICENSE.txt`, 1.062 B, `d5fb6f7966bd`) | 101 | 3 + 5 — marca el **span**, que es lo que una declaración de motivos tiene que citar |
+| **glin-profanity** | https://github.com/glincker/glin-profanity | **MIT** (1.087 B, `cf9b17822d1f`) | 70 | 3 — TF.js. ⚠️ rama default **`release`** |
+| **PlayerConnect** | https://github.com/RykoTheDev/PlayerConnect | **CC0-1.0** (7.047 B, `6d489af62926`) | 60 | 1 — reportes embebidos en juegos Godot, dominio público |
+
+**14 fundaciones, 14 vivas, 14 con grant leído en bytes. 13 son MIT/Apache/CC0**
+— esta capa es, como el plano del cuerpo, **permisiva por norma**. El régimen
+restrictivo no está en las fundaciones: está en las **plataformas** (ver
+`verticals/solutions.md`: AGPL, OSL-3.0, FSL-1.1).
+
+### 🔴 El eslabón 5 merece su propio párrafo, porque es el único con obligación legal y cero oferta
+
+El **DSA Art. 17** exige una *statement of reasons* clara cada vez que se
+restringe contenido o una cuenta — y una **expulsión o un silenciamiento de chat
+es una restricción**. El **Art. 20** obliga a un sistema interno de reclamos
+(con exención para micro y pequeñas empresas vía **Art. 19(1)**). El **Art. 16**
+exige el mecanismo de denuncia.
+
+Probado en GitHub este pass: `statement of reasons` **no es vocabulario de
+repositorio**. Lo que existe son filtros (eslabón 3) y *bots* de Discord con
+comandos de `ban`/`mute` (`saiteja-madha/discord-js-bot` MIT 812 ★,
+`zekroTJA/shinpuru` MIT 201 ★, `IgorKowalczyk/majo.exe` MIT 284 ★) — **todos
+ejecutan la sanción, ninguno produce el expediente que la justifica**.
+
+> 🔴 **4ª observación independiente de la tesis "mandato sin oferta licenciada"**
+> de esta KB (tras OCPI, el pasaporte de baterías y DMS en automotriz). Y es la
+> más fuerte de las cuatro, porque **la obligación existe en la UE desde 2024 y
+> el vacío de oferta es total, no parcial**. Por N18 eso es una **posición de
+> venta más fuerte**, no más débil: el cliente **no puede adoptar su salida** de
+> un deber que ya tiene.
+
+### Recursos de lengua: la fundación que LATAM sí tiene, y la trampa de citar la famosa
+
+| Recurso | Dirección | Licencia | ★ | Nota |
+|---|---|---|---|---|
+| **reddit-br-toxicity-dataset** | https://github.com/luizhenriqueds/reddit-br-toxicity-dataset | **MIT** (1.069 B, `bd05bc67ee4a`) | 5 | PT-BR, usable |
+| **TuPy-Brazilian-Hate-Speech-Dataset** | https://github.com/Silly-Machine/TuPy-Brazilian-Hate-Speech-Dataset | **MIT** (1.069 B, `d1f7ac3a82f0`) | 0 | PT-BR, usable |
+| **hatebr_multitask_transformer** | https://github.com/silvagal/hatebr_multitask_transformer | **MIT** (1.064 B, `779a8dee7b12`) | 0 | PT-BR, push 2026-11-25 |
+| **hateval-trainer** | https://github.com/2forts/hateval-trainer | **MIT** (1.083 B, `7a2cac32da94`) | 1 | ES (HatEval/HaterNet) |
+| **korean-toxic-comment-detector** | https://github.com/IkhyunKwon-00/korean-toxic-comment-detector | **MIT** (1.069 B, `6a813bcbb9a9`) | 0 | KO, usable |
+| **ToLD-Br** | https://github.com/joaoaleite/ToLD-Br | 🔴 **SIN LICENCIA** | 53 | el PT-BR **más citado** (AACL 2020). **Vivo y sin grant** |
+
+> **Asimetría medida, y es contraintuitiva para un portfolio LATAM:** el
+> **portugués está mejor servido que el español**. PT-BR tiene 4 corpus (3 MIT);
+> ES tiene un *trainer* de 1 ★ y léxicos sin licencia. Un cliente de México,
+> Colombia o Argentina **no hereda la suerte de Brasil**.
 
 ## 🆕 Pass 2026-11-25 (cycle 25) — fundaciones del **plano del cuerpo**: punto fijo → física → navegación → animación → simulador
 

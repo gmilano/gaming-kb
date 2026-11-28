@@ -1,8 +1,132 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🆕 Tendencias — pass cycle 26 (2026-11-28)
+
+### 1. 🔴 La tendencia de fondo: **la IA agéntica en gaming no se frena por capacidad, se frena por el expediente**
+
+El dato viene del **primer benchmark sectorial** que existe sobre esto: *State of
+AI in Gaming 2026* (**UNLV + KPMG**, inaugural, **83 compañías** encuestadas).
+
+- **Índice de madurez de IA: 45 sobre 100 de promedio**, y el sector queda
+  **mal posicionado frente al resto de la economía**.
+- **Más del 80 %** usa IA **generativa** para contenido e *insights*.
+- **Sólo 1 de cada 5** reporta retornos significativos; el motor sigue siendo la
+  **reducción de costos**.
+- 🔴 **Y la frase que ordena este pass: la IA *agéntica* va rezagada, y el
+  informe atribuye ese rezago a preocupaciones de *compliance* y de seguridad del
+  jugador.**
+
+> 🔴 **Lectura:** el cuello de botella de la IA agéntica en esta industria **no
+> es el modelo, es la imposibilidad de justificar una decisión automatizada ante
+> un jugador y ante un regulador**. Eso es exactamente el eslabón vacío del plano
+> del expediente (`repos/foundations.md`, eslabones 2/4/5/6). ⇒ **El expediente
+> no es un requisito de compliance que frena el proyecto de IA: es el
+> desbloqueador del proyecto de IA.** Misma forma que el pass automotriz
+> encontró en Catena-X ("no son proyectos de compliance, son proyectos de
+> habilitación cuyo business case es el programa de IA que el cliente ya
+> financió").
+
+**Reserva honesta:** el informe es predominantemente de **gambling**, no de
+videojuegos (ver tendencia 2). El dato de madurez y el de agéntico se citan como
+lo que son: **el mejor benchmark disponible del sector "gaming" en sentido
+amplio**, no una medición de estudios de videojuego.
+
+### 2. 🔴 Tendencia de método que afecta a todo este archivo: **"gaming" colapsó en "gambling" en la prensa sectorial**
+
+Las **4 patas regionales obligatorias** de este pass (`AI gaming {NA|EMEA|APAC|
+LATAM} 2026 adoption regulation players`) devolvieron, en las cuatro,
+**predominantemente apuestas**: KPMG/UNLV, SIGMA, iGamingBusiness, SBC News,
+Yogonet, Vixio, AsGam. Los videojuegos aparecieron sólo de rebote.
+
+> **Es la misma clase de error que esta KB ya nombró dos veces** ("buscar la
+> categoría en vez del artefacto", cycle 25 con Lanelet2; el *substring trap* de
+> p964/p965). Aquí la palabra **"gaming" es un homónimo de industria**: una pata
+> regional escrita en inglés sobre "gaming" **mide la industria equivocada**.
+> ⇒ **Regla para los próximos passes de esta KB: en las patas regionales usar
+> `video game` / `game studio` / `player`, y reservar `gaming` para cuando se
+> quiera deliberadamente el corpus de apuestas.** Las patas se corrieron igual y
+> su resultado se publica, pero **marcado**.
+
+### 3. La energía open source de la detección de bots se mudó al lado del atacante
+
+Medido en la API, ordenado por ★, consulta `bot detection license:mit`:
+
+| Repo | ★ | De qué lado está |
+|---|---|---|
+| `CloakHQ/CloakBrowser` | 33.130 | 🔴 **evasión** — *"passes every bot detection test"* |
+| `crowdsecurity/crowdsec` | 15.837 | ✅ **defensa** — IDS/IPS/WAF colaborativo |
+| `jo-inc/camofox-browser` | 12.538 | 🔴 **evasión** — *"bypass Cloudflare, bot detection"* |
+| `oss-invisible/playwright` | 2.590 | 🔴 **evasión** — *"anti-bots cannot see"* |
+
+> **Tres de los cuatro primeros son herramientas para NO ser detectado.** Para un
+> estudio con *bot farms*, *smurfing* o *gold farming*, esto significa que la
+> oferta permisiva que su adversario usa está **mejor financiada en ★ que la que
+> él puede adoptar**. El único anclaje defensivo grande es `crowdsec` (MIT), y es
+> genérico de infraestructura, no de juego.
+
+### 4. Las cifras de adopción de 2026, con sus conflictos sin reconciliar
+
+| Cifra | Fuente | Estado |
+|---|---|---|
+| ~**90 %** de los desarrolladores usa IA en algún punto del pipeline | Google Cloud, citada por GamesBeat | secundaria |
+| **94 %** de los estudios usa IA "de alguna forma" | Helpshift, **>50 líderes senior** | 🟡 **cifra de vendor** |
+| Madurez de IA **45/100**; **1 de 5** con retorno | UNLV + KPMG, 83 compañías | benchmark, sesgo gambling |
+| **>10.000** despidos globales en el **1er semestre de 2026** | revisión de mitad de año | secundaria |
+| Múltiplos **2–3×** para quien integre IA sobre IP fuerte | AlixPartners | proyección |
+
+> **Esta KB no elige entre 90 % y 94 %:** son metodologías distintas (pipeline de
+> desarrollo vs. "de alguna forma") y una es de vendor. **Lo robusto es la forma:
+> uso casi universal, retorno en 1 de 5.** Es la misma disciplina que el pass
+> automotriz aplicó al conflicto 52-vs-43 de dealerships.
+
+### 5. El *backlash* dejó de ser sentimiento y pasó a ser política de producto
+
+- **Omdia** nombra el *"AI backlash"* como tendencia clave de su *outlook* 2026 y
+  registra la aparición de **herramientas de creación de juegos para consumidores**.
+- **KPMG** espera que la integración más profunda ocurra **tras bambalinas**, no
+  en contenido generado de cara al jugador.
+- **Reed Smith** documenta *review-bombing* de títulos por **assets generados con
+  IA**, y que el arte con IA **no declarado** se volvió repetidamente un problema
+  comercial y reputacional.
+- **Games Workshop** prohibió a sus empleados el contenido generado con IA en sus
+  juegos.
+- **BCG** espera que la IA generativa provoque **una inundación de juegos nuevos**.
+
+> 🔴 **Por qué esto pertenece al plano del expediente:** si la integración se va
+> *tras bambalinas*, entonces **el soporte, la moderación y la detección de
+> fraude son justamente donde la IA sí se puede desplegar sin disparar el
+> backlash del jugador** — ninguna de las tres produce contenido que el jugador
+> lea como "arte hecho por IA". El cycle 25 vendió su capa como *"la única sin
+> carga de conformidad"*; **esta capa se vende como la única sin carga
+> reputacional** — con una excepción que hay que decir: el jugador **sí** reacciona
+> cuando descubre que **un humano no revisó su sanción**.
+
+### 6. EMEA: la obligación de marcado del Art. 50(2) cae el **2026-12-02**, y esta capa SÍ está en alcance
+
+El cycle 25 cerró diciendo que el plano del cuerpo era *"la única de las 7 capas
+inventariadas donde la respuesta es «no aplica»"* al Art. 50, porque no genera
+contenido sintético. **El plano del expediente es el caso contrario:** un bot de
+soporte de *tier 1* y un NPC conversacional **generan texto sintético**, y una
+respuesta automática a un reclamo es contenido dirigido a una persona.
+
+- **Art. 50** aplicable desde **2026-08-02** (y **no fue diferido**).
+- Los sistemas **ya en el mercado antes** de esa fecha tienen hasta el
+  **2026-12-02** para el **marcado legible por máquina** del Art. 50(2) — **4 días
+  desde la fecha de este pass**. Fecha **corroborada de forma independiente** por
+  el cycle 25 (que la registró a "7 días") y por el leg EMEA de este pass.
+- Un personaje conversacional **debe decir que es artificial**, y la excepción de
+  *"obvio por contexto"* se lee **de forma estrecha**.
+
+> **Lo vendible esta semana no es el marcado:** es el **inventario de qué
+> superficies del juego generan texto sintético**, que es lo que permite decidir
+> dónde el marcado aplica. Y por la Guía del Art. 50 del 5-nov-2026 que esta KB
+> ya tiene (cycle 11), el contenido generado **en tiempo real dentro del juego**
+> tiene excepción escrita — **el bot de soporte, que no está dentro del juego, no
+> la tiene**.
 
 ## 🆕 Tendencias — pass cycle 25 (2026-11-25)
 

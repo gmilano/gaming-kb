@@ -1,8 +1,88 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🔴 Lo que cambió — pass cycle 26 (2026-11-28): **la primera capa de esta KB donde la obligación legal existe desde 2024 y la oferta open source es CERO ABSOLUTO — y donde el benchmark del sector dice, con números, que es eso lo que frena la IA agéntica**
+
+Los passes 19-25 midieron capas donde había oferta y había norma, y el trabajo
+era elegir. **Esta capa es distinta: la norma está vigente, es detallada, y no
+hay nada que elegir.**
+
+El plano del expediente —reporte → cola → clasificación → decisión → **motivos**
+→ **apelación**— tiene los extremos resueltos y **el centro vacío**:
+
+| Eslabón | Oferta permisiva | Obligación legal que lo toca |
+|---|---|---|
+| Reporte | 🟡 `PlayerConnect` (CC0, 60 ★), `OpenReport` (MIT, 2 ★) | **DSA Art. 16** (mecanismo de denuncia) |
+| Cola | 🔴 **0 repos** | — |
+| Clasificación | ✅ 6 repos MIT, 70-699 ★ | — |
+| Decisión | 🔴 **0 repos** (sólo `presidio` para redactar PII antes) | — |
+| **Motivos** | 🔴 **0 repos** | **DSA Art. 17** (*statement of reasons*) |
+| **Apelación** | 🔴 **0 repos** (`ban appeal moderation` = 11 repos, mayor 2 ★) | **DSA Art. 20** / **Art. 21**, con exención **Art. 19(1)** |
+
+### 🔴 El dato que convierte esto de compliance en habilitación
+
+*State of AI in Gaming 2026* (**UNLV + KPMG**, benchmark inaugural, **83
+compañías**):
+
+- Madurez de IA: **45 / 100** de promedio; el sector queda **mal posicionado
+  frente al resto de la economía**.
+- **>80 %** usa IA **generativa** para contenido e *insights*.
+- **Sólo 1 de cada 5** reporta retornos significativos; el motor sigue siendo
+  **reducción de costos**.
+- 🔴 **La IA *agéntica* va rezagada, y el informe lo atribuye a preocupaciones de
+  *compliance* y de seguridad del jugador.**
+- La actividad regulatoria está **concentrada en NA y Europa occidental**, con
+  foco en **protección y seguridad del jugador**, y poco movimiento en Europa
+  central/del este, Medio Oriente y África.
+
+> 🔴 **La tesis comercial del pass, en una línea:** el cliente **no compra el
+> expediente para cumplir; lo compra para poder desplegar los agentes que ya
+> quiere desplegar**. Es la misma forma que el pass automotriz encontró en
+> Catena-X ("no son proyectos de compliance, son proyectos de habilitación cuyo
+> business case es el programa de IA que el cliente ya financió"), ahora con un
+> benchmark sectorial que nombra la causa.
+
+🟡 **Reserva de la fuente, dicha por adelantado:** el informe es
+**predominantemente de apuestas**, no de videojuegos. Se cita como **el mejor
+benchmark disponible del sector "gaming" en sentido amplio**, nunca como medición
+de estudios de videojuego.
+
+### 🔴 Advertencia de método que afecta a las cuatro patas regionales de este pass
+
+Las 4 patas obligatorias (`AI gaming {NA|EMEA|APAC|LATAM} 2026 adoption
+regulation players`) devolvieron, **en las cuatro**, corpus de **apuestas**
+(KPMG/UNLV, SIGMA, iGamingBusiness, SBC News, Yogonet, Vixio, AsGam). Los
+videojuegos aparecieron sólo de rebote.
+
+> **"Gaming" es un homónimo de industria.** Una pata regional en inglés sobre
+> *"gaming"* **mide la industria equivocada**. Las patas se corrieron, su
+> resultado se publica **y queda marcado**; los próximos passes deben usar
+> `video game` / `game studio` / `player`. Es la misma clase de error que el
+> cycle 25 nombró con Lanelet2 (*"buscar la categoría, no el artefacto"*).
+
+### Lo que este pass NO reclama como nuevo
+
+- **Age assurance**: el cycle 22 ya la midió a fondo (Longfellow ZK, k-ID,
+  Roblox, Decreto 12.880/2026). Este pass **sólo corrobora** la fecha de vigencia
+  brasileña (**2026-03-17**) y **no la vuelve a vender como hallazgo**.
+- **El clasificador de toxicidad**: el cycle 13 ya lo tiene (Detoxify, NeMo
+  Guardrails, LlamaFirewall). Este pass agrega **el span**, no el clasificador.
+- **La mesa de soporte como "oferta cero"**: el cycle 15 lo declaró y **este pass
+  lo corrige** — ver `agents/top.md` §1.
+
+### 🟡 Nota de consistencia de este archivo (pre-existente, no introducida aquí)
+
+Este archivo tiene **dos** encabezados de oportunidades regionales: un `###
+Opportunities by region` anidado dentro de la sección del cycle 25 (con sólo 3 de
+las 5 regiones) y el canónico `## Opportunities by region`. **Este pass escribió
+únicamente en el canónico**, y le **añadió la subsección `### Global`** que
+faltaba para completar el vocabulario cerrado (ahora: North America, EMEA, APAC,
+LATAM, Global). El `###` anidado del cycle 25 **se deja intacto** y se señala
+para que un pass futuro lo consolide: reestructurar 5.000 líneas no es trabajo de
+este pass.
 
 ## 🔴 Lo que cambió — pass cycle 25 (2026-11-25): **el plano del cuerpo es la primera capa de esta KB que NO dispara ninguna obligación de transparencia de IA — y eso es su argumento comercial**
 
@@ -2127,6 +2207,36 @@ propia oferta local**. No se reutiliza el argumento de LATAM en EMEA.
 
 ### North America
 
+#### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
+
+- **Oportunidad 1 — La auditoría de señal de edad de tienda, que es un deber de
+  BORRADO y por eso es trabajo de ingeniería.** La **Texas App Store
+  Accountability Act (SB 2420)** apunta a las tiendas, **pero alcanza al
+  developer**: hay que asignar categoría de edad **a la app y a las compras
+  in-app**, **consumir la señal de edad que provee la tienda** y **borrar el dato
+  recibido una vez verificado**. Apple comenzó a aplicarla a cuentas nuevas de
+  Texas el **2026-06-04**. Un inyuntivo de dic-2025 fue **suspendido por el
+  Quinto Circuito**, y Texas es **el único de cuatro estados en vigor hoy**
+  (Louisiana reportada diferida a 2027; California por señal del SO desde
+  **2027-01-01**). ⇒ El entregable es **el flujo del dato de edad y su
+  destrucción**, no una política.
+- **Oportunidad 2 — COPPA, con la fecha ya pasada.** La regla enmendada rige
+  desde **2025-06-23** y su fecha general de cumplimiento fue el **2026-04-22**
+  (con algunas disposiciones antes: 16 CFR 312.11(d)(1), (d)(4) y (g)). Para un
+  estudio: **consentimiento parental separado** antes de mandar datos de un
+  menor a terceros (p. ej. publicidad dirigida), y **políticas escritas de
+  retención y seguridad**. Varias fuentes secundarias afirman que los
+  identificadores **biométricos** pasaron a ser datos personales — 🟡 **no
+  verificado contra el Federal Register**, se declara como atribuido.
+- 🔴 **Y una corrección al patrón "NA retrocede" que esta KB venía registrando.**
+  Tras retail (FSMA 204), technology (ADA Título II) y education (memo NELSON),
+  el patrón T86 predecía otro aplazamiento. **Este pass lo REFUTA en parte: NA se
+  PARTIÓ.** Texas **avanzó** (el inyuntivo fue suspendido y la ley rige), y
+  Louisiana **retrocedió** a 2027. ⇒ **T86 no se extiende a una 4ª industria como
+  retroceso uniforme**; el enunciado correcto es *"en NA la fecha es litigiosa,
+  no monótona"*. **Regla de venta sin cambios y ahora mejor fundada: no vender la
+  fecha, vender el deber y la evidencia.**
+
 #### 🆕 Pass cycle 24 (2026-11-25) — plano del cable
 
 
@@ -2735,6 +2845,55 @@ ese requisito, porque el requisito es posterior al patrón.
 - **Composición:** Receta 26 (`compose/patterns.md`).
 
 ### EMEA
+
+#### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
+
+- 🔴 **Oportunidad 1 — El expediente del DSA: la obligación con CERO oferta open
+  source, y la más vendible del pass.** El **Art. 16** exige mecanismo de
+  denuncia; el **Art. 17**, una *statement of reasons* clara cada vez que se
+  restringe contenido o cuenta — **un silenciamiento de chat o una expulsión ES
+  una restricción**; el **Art. 20**, un sistema interno de reclamos, **con
+  exención para micro y pequeñas empresas por el Art. 19(1)**; el **Art. 21**,
+  resolución extrajudicial. Medido este pass: `statement of reasons` **no es
+  vocabulario de repositorio** y la cola/decisión/motivos/apelación suman **0
+  repos**. ⇒ **Receta 76.**
+  🟡 **Reserva que hay que decir al cliente:** si el chat **privado y efímero**
+  in-game cuenta como contenido *alojado* **no está resuelto** por las fuentes
+  consultadas, y las fuentes difieren sobre si el Art. 17 alcanza a todo *online
+  platform* o sólo a servicios de *hosting*. ⇒ **El primer entregable es el
+  inventario de superficies** (foro, chat público, clan, mensaje 1:1, UGC), no el
+  procedimiento: el alcance **se decide por superficie**.
+- **Oportunidad 2 — El marcado del Art. 50(2) vence el 2026-12-02, a 4 días.**
+  Art. 50 aplicable desde **2026-08-02** y **no diferido**; los sistemas ya en
+  mercado antes tienen hasta el **2026-12-02** para el marcado legible por
+  máquina. Un personaje conversacional **debe declarar que es artificial** y la
+  excepción de *"obvio por contexto"* se lee **estrecha**. Fecha **corroborada
+  por dos passes independientes** (cycle 25 y este). A diferencia del plano del
+  cuerpo (cycle 25, fuera de alcance), **esta capa sí genera texto sintético**:
+  el bot de soporte y la respuesta automática a un reclamo.
+- **Oportunidad 3 — UK OSA, donde el regulador ya dijo que el método blando no
+  alcanza.** Ofcom publicó en 2026 su **informe estatutario sobre age
+  assurance**: el despliegue creció en pornografía, redes, *dating* **y gaming**,
+  pero quedan huecos; **los *age checks* "ya no son opcionales"** y la
+  **inferencia conductual por sí sola es cada vez más difícil de justificar**.
+  Deberes de protección infantil donde haya menores *"likely users"*: verificación
+  o estimación de edad **+ evaluaciones de riesgo**. Ejemplos de producto ya
+  visibles: **Xbox** exige verificación para conservar acceso a funciones sociales
+  (chat de voz y texto, invitaciones) desde principios de 2026; **Steam** exige
+  verificación para contenido *mature* y **la tarjeta de crédito califica como
+  método altamente efectivo mientras la de débito NO**. 🟡 Dos afirmaciones
+  **atribuidas-no-verificadas**: que la guía de Ofcom de principios de 2026 ponga
+  explícitamente en alcance a los *"games with online social features"*, y un
+  mínimo **PEGI 16** para juegos con *loot boxes* desde jun-2026 (fuente: blog de
+  consumo). El plan de gobierno para restringir *livestreaming* y contacto con
+  extraños a menores de 16 en servicios de gaming está **propuesto**, no vigente.
+- **Oportunidad 4 — La agenda que la propia industria europea pide.** La **EGDF**
+  fijó tres prioridades para 2026: **IA liderada por humanos**, mercados justos y
+  soberanía europea. *"IA liderada por humanos"* es, literalmente, el argumento de
+  venta del revisor humano del eslabón 4. Y la **UNLV/KPMG** sitúa la actividad
+  regulatoria concentrada en **NA y Europa occidental**, enfocada en **protección
+  y seguridad del jugador**, con poco movimiento en Europa central y del este,
+  Medio Oriente y África.
 
 #### 🆕 Pass cycle 24 (2026-11-25) — plano del cable
 
@@ -3470,6 +3629,43 @@ incómoda, es ninguna licencia.
 
 ### APAC
 
+#### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
+
+- 🔴 **Oportunidad 1 — El instrumento más famoso de APAC EXCLUYE a los juegos, y
+  eso es lo primero que hay que decirle al cliente.** La prohibición australiana
+  de redes sociales para menores de 16 rige desde el **2025-12-10** y **excluye
+  explícitamente el *online gaming*** (junto con mensajería y llamadas de voz/
+  video), según las reglas anunciadas el **2025-08-06**; Discord, Roblox y Steam
+  quedan fuera. ⇒ **Un cliente APAC que esté dimensionando contra esta ley está
+  dimensionando contra el instrumento equivocado.** Decirlo **ahorra presupuesto
+  del cliente y es la mejor credencial de la primera reunión.**
+- **Oportunidad 2 — Y el entregable es la exposición al RE-ENCUADRE, no el
+  cumplimiento.** La exclusión se apoya en que el propósito principal del
+  servicio **no es la red social**, y la eSafety Commissioner **conserva
+  discreción para actualizar la lista**; sus poderes de códigos y estándares
+  pueden alcanzar plataformas no cubiertas por la prohibición. El comentario
+  especializado señala que si los juegos adoptan rasgos de red social
+  (**redes de amigos persistentes, UGC abierto**), podrían ser reevaluados. ⇒
+  **El artefacto billable es una evaluación de exposición por FEATURE**: qué
+  funciones mueven al título de *excluido* a *en alcance*. Es una revisión de
+  roadmap de producto, no un proyecto de compliance.
+- **Oportunidad 3 — La oferta local existe y es de un MOBA real.** El único
+  artefacto de origen **APAC** del plano es
+  `AgungHari/TinyBERT-Enhanced-Chat-System-for-Mobile-Legends` (**MIT**, 1.096 B,
+  9 ★): un clasificador de chat in-game de Mobile Legends. Y
+  `IkhyunKwon-00/korean-toxic-comment-detector` (**MIT**, 0 ★) para coreano.
+  **`chat moderation japanese` devolvió 0 repos, total** — un cero **medido**,
+  que para japonés obliga a presupuestar el corpus como trabajo, no como insumo.
+- **Contexto medido, con sus conflictos.** El freno de APAC es la **regulación en
+  parches**: aprobaciones de juegos, límites de monetización y reglas de juego
+  juvenil, más privacidad que complica la integración de IA. En sentido
+  contrario, China aprobó **173 juegos nuevos en agosto de 2025**, el lote más
+  grande desde 2020, y el comentario lo describe como paso *"de la restricción a
+  la regulación"*. Un estudio de eSafety de **ago-2026** reporta que **más de 8 de
+  cada 10** menores de 16 siguen usando redes sociales pese a la prohibición —
+  dato que conviene tener a mano porque **predice presión regulatoria futura**,
+  no éxito del instrumento.
+
 #### 🆕 Pass cycle 24 (2026-11-25) — plano del cable
 
 
@@ -4168,6 +4364,58 @@ IA en gaming a **facturación**, no a eficiencia de producción.
   coreano**, igual que en EMEA.
 
 ### LATAM
+
+#### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
+
+- 🔴 **Oportunidad 1 — LATAM es, en este plano, el LADO DE LA OFERTA: tiene el
+  corpus de lengua que nadie puede comprar.** Para moderar chat en portugués
+  brasileño existen cuatro corpus medidos, **tres MIT**:
+  `luizhenriqueds/reddit-br-toxicity-dataset` (MIT, 1.069 B, 5 ★),
+  `Silly-Machine/TuPy-Brazilian-Hate-Speech-Dataset` (MIT, 1.069 B, 0 ★) y
+  `silvagal/hatebr_multitask_transformer` (MIT, 1.064 B, push 2026-11-25). ⇒ Es
+  la **segunda confirmación** del giro T87 que abrió el pass de education
+  (*"donde el sector de una región nunca tuvo una renta que defender, su
+  infraestructura es permisiva por defecto"*): aquí el insumo escaso —**datos
+  anotados en la lengua del jugador**— es local y permisivo.
+- 🔴 **Y hay que decirlo contra sí mismo, porque es la trampa de la capa:** el
+  recurso **más citado** del campo, `joaoaleite/ToLD-Br` (**53 ★**, paper AACL
+  2020), **está vivo y SIN archivo de licencia**. El famoso es el inutilizable y
+  los usables tienen 0-5 ★. **Citar ToLD-Br en un SOW es el error por defecto de
+  esta capa.**
+- **Oportunidad 2 — La asimetría portugués/español, que un portfolio LATAM no
+  puede asumir uniforme.** PT-BR tiene 4 corpus (3 MIT). El **español está peor
+  servido**: `2forts/hateval-trainer` (MIT, 1 ★) y léxicos **sin licencia**
+  (`fmplaza/hate-speech-spanish-lexicons`). ⇒ Un cliente de México, Colombia o
+  Argentina **no hereda la suerte de Brasil**: para español, el corpus se
+  presupuesta como construcción.
+- **Oportunidad 3 — ECA Digital, con la fecha confirmada y sin reclamar lo que ya
+  teníamos.** La **Lei 15.211/2025** está **en vigor desde el 2026-03-17**. Para
+  juegos: quien provea juegos con ***loot boxes*** debe verificar edad
+  efectivamente y mantener a los menores fuera, **o** ofrecer una versión sin
+  *loot boxes*; y el decreto **dispensa la verificación de edad si el juego
+  restringe el acceso a *loot boxes* por defecto**. El **art. 9** prohíbe la
+  **autodeclaración**. El **Decreto 12.880/2026** prohíbe diseño manipulador
+  (*scroll* infinito, *autoplay*) para menores, y el perfilado de menores para
+  publicidad está prohibido. La **ANPD** fijará los estándares de verificación y
+  la distinción entre *age assessment* y *age verification*.
+  ⚠️ **Esta KB ya tenía la dispensa por defecto** (cycle 22, `compose/patterns.md`
+  línea ~1341): **este pass la CORROBORA y le agrega la fecha de vigencia, no la
+  reclama como hallazgo nuevo.**
+  🟡 **Conflicto registrado sin reconciliar:** una fuente sitúa la actualización
+  de sanciones desde **nov-2026** y la aplicación plena en **ene-2027**; otras
+  describen la ley como **ya exigible**. Y la cifra de multas de ~**R$ 50 M o 10 %
+  de ingresos** es **atribuida-no-verificada** contra el texto legal.
+- **Contexto de mercado.** **335 M+** jugadores en la región (Xsolla/GamesBeat
+  2026) — cifra que esta KB ya contrastaba con los 372,3 M de Newzoo: **dos
+  metodologías, la KB no elige**. El estudio **PGB Latam 2026** (gamescom latam)
+  encontró que buena parte de los jugadores latinoamericanos **está dispuesta a
+  jugar títulos hechos con herramientas de IA**, con preocupación persistente por
+  despidos y pérdida de creatividad. **Bain** describe el futuro del gaming
+  regional definido por **adolescentes, compra directa y personalización con IA**.
+  En contrapeso, el **PNUD** advierte que América Latina y el Caribe **van
+  rezagados** en adopción de IA. ⇒ La disposición del jugador **no es el cuello
+  de botella; la capacidad de operación sí** — que es justamente lo que esta capa
+  entrega.
 
 #### 🆕 Pass cycle 24 (2026-11-25) — plano del cable
 
@@ -5034,6 +5282,43 @@ en la Cámara, y el relator anunció el **24-ago-2026** que la votación quedaba
   — de toda la economía, no del sector. **Si un pitch necesita ese número, hay
   que generarlo, no citarlo**: ahí hay un entregable de investigación vendible.
 
+
+### Global
+
+#### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
+
+*(Subsección añadida en este pass: el bloque tenía North America, EMEA, APAC y
+LATAM, y le faltaba el 5º valor del vocabulario cerrado.)*
+
+- 🔴 **La oportunidad global, y es una sola frase:** *se puede comprar el
+  detector y el botón de denuncia; no se puede comprar el procedimiento*. Los
+  eslabones 1 y 3 del plano (reporte, clasificación) tienen oferta permisiva
+  abundante; **los eslabones 2, 4, 5 y 6 (cola, decisión, motivos, apelación)
+  suman 0 repos en todo GitHub**, genéricos o de juego. ⇒ **Adoptar la mesa,
+  construir el expediente.**
+- **El desbloqueador, no el freno.** El benchmark **UNLV + KPMG** *State of AI in
+  Gaming 2026* (83 compañías) mide madurez **45/100**, **>80 %** usando IA
+  generativa, **1 de 5** con retorno significativo, y **la IA agéntica rezagada
+  por preocupaciones de compliance y seguridad del jugador**. ⇒ El expediente es
+  lo que **habilita** el programa agéntico que el cliente ya quiere. 🟡 El
+  informe es predominantemente de **gambling**: se cita como el mejor benchmark
+  disponible del sector amplio, no como medición de estudios de videojuego.
+- **Una decisión de plataforma sirve a las cuatro regiones; la variación está en
+  los deberes.** `chatwoot` + `presidio` + un clasificador MIT es el mismo stack
+  en NA, EMEA, APAC y LATAM. Lo que cambia por región es **qué hay que poder
+  demostrar**: borrado del dato de edad (Texas), motivos y apelación (DSA),
+  exposición por feature (Australia), *loot boxes* y autodeclaración (Brasil).
+- ⚠️ **Advertencia de método que vale para toda esta página:** las 4 patas
+  regionales en inglés sobre *"AI gaming"* devolvieron **apuestas**, no
+  videojuegos (KPMG/UNLV, SIGMA, iGamingBusiness, SBC News, Yogonet, Vixio).
+  **"Gaming" es homónimo de industria.** Los próximos passes deben usar
+  `video game` / `game studio` / `player` en las patas regionales.
+- **Mercado: esta KB sigue negándose a dar un número único.** Las cifras
+  disponibles son proyecciones de consultoras con metodologías incompatibles
+  (BCG: inundación de títulos por IA generativa; AlixPartners: múltiplos 2-3×
+  para quien integre IA sobre IP fuerte; Omdia: *AI backlash* + costos de
+  servidor e infraestructura al alza; **>10.000 despidos** en el 1er semestre de
+  2026). **Se citan como forma, no como tamaño.**
 ## Posicionamiento Globant AI Studios
 
 ### Propuesta de valor diferenciada

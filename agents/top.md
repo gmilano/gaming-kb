@@ -1,8 +1,220 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-28
 ---
+
+## 🔴 Lo más importante del pass 2026-11-28 (cycle 26): **el plano del EXPEDIENTE** —lo que pasa DESPUÉS de que el jugador ya entró y algo salió mal: el reporte, la cola, la decisión, los motivos y la apelación— y la **corrección de un "cero" que esta KB declaró en el cycle 15**
+
+El cycle 22 midió **la puerta** (quién entra, con qué edad probada). El cycle 13
+midió **el clasificador** (qué marca un mensaje como tóxico). Ninguno midió lo
+que ocurre **entre que el clasificador marca y el jugador recibe una sanción**:
+la cola de moderación, el revisor humano, la **declaración de motivos**, la
+**apelación** y el rastro auditable. Esa es la capa de este pass.
+
+**Medición antes de escribir** (las 9 páginas de esta KB, grep case-insensitive
+con inspección de cada match, no sólo del conteo):
+
+| Término sonda | Ocurrencias previas | Lectura |
+|---|---|---|
+| `notice-and-action` / `notice and action` | 0 | el mecanismo que el DSA Art. 16 **exige** no estaba nombrado |
+| `statement of reasons` / `declaración de motivos` | 0 | el Art. 17 tampoco |
+| `appeal` / `complaint` | 0 / 0 | el Art. 20 tampoco |
+| `moderation queue` / `cola de moderación` | 0 | la cola no existía como capa |
+| `human review` / `revisor humano` | 0 | el humano en el loop no estaba medido |
+| `auditoría de decisiones` | 0 | ni el rastro |
+| `player support` / `helpdesk` / `customer service` | 0 / 0 / 0 | la mesa de soporte no estaba |
+| `review mining` / `sentiment` | 0 / 0 | la señal de reviews no estaba |
+| `DSA` | 6 | **y los 6 son Art. 28 (menores) o falsos positivos** — ver abajo |
+
+> 🔴 **Trampa de substring, 1ª de tres en este pass y la más barata de evitar:**
+> de los 6 matches de `DSA`, uno es `intel/trends.md:396` → **"Anonymous
+> Credentials from EC·DSA·"**. `age assurance` devolvió 483 repos en la API: casi
+> todos son **"quality ·assurance·"**. Y `player safety` devolvió el curso
+> `6S191_MIT_DeepLearning` y un simulador VR de bomberos. **Inspeccionar los
+> matches, nunca el conteo** — regla heredada de p964/p965, confirmada otra vez.
+
+### 1. 🔴 El hallazgo que corrige a esta KB: el "cero" del cycle 15 era del QUERY, no del mercado
+
+`agents/top.md:2537` (cycle 15) dice: *"Hallazgo nº4: **soporte al jugador y
+moderación de VOZ: dos sub-capas más con oferta cero**"*, y el único candidato
+que registró fue `vinifborgess/azure-guardian` (MIT, **0 ★**), un envoltorio
+sobre un servicio de Azure.
+
+Ese cero es **correcto si se busca una mesa de soporte hecha para juegos, y falso
+como enunciado sobre la oferta**. Medido este pass:
+
+| Capa | Lo que existe | Veredicto |
+|---|---|---|
+| Mesa de soporte **nativa de juegos** | nada por encima de 0–2 ★ | el cero del cycle 15 **se sostiene aquí** |
+| Mesa de soporte **genérica** | `chatwoot` **40.725 ★** MIT-con-carve-out, `uvdesk` 19.661 ★, `zammad` 6.157 ★, `frappe/helpdesk` 3.523 ★ | una de las capas permisivas **más grandes de toda esta KB** |
+| Cola → decisión → motivos → apelación | **0 repos**, genéricos o de juego | **el verdadero cero, y nadie lo había nombrado** |
+
+> 🔴 **Enunciado corregido y falsable:** no es que *no haya oferta*; es que **no
+> hay oferta con forma de juego, la oferta genérica está lista para adoptar, y lo
+> que no existe en ninguna de las dos formas es el EXPEDIENTE**. ⇒ La frase de
+> posicionamiento de esta capa es **"adoptar la mesa, construir el expediente"**,
+> el inverso exacto del cycle 25 ("adoptar la plataforma, construir el agente"
+> era del plano automotriz; aquí la mesa ya está y lo que falta es el
+> procedimiento).
+
+### 2. El catálogo medido: la capa específica de juego (8 direcciones, 7 con grant)
+
+Todas verificadas con `git ls-remote --symref` (vivas + rama default) y licencia
+**leída en bytes** por `raw.githubusercontent.com` en la rama default.
+
+| Agente / repo | Dirección | Licencia (archivo, bytes, sha256₁₂) | ★ | Para qué sirve en este plano |
+|---|---|---|---|---|
+| **toxic-language-detection** | https://github.com/yuanzhe-jia/toxic-language-detection | **MIT** (`LICENSE.txt`, 1.062 B, `d5fb6f7966bd`) | 101 | *Token tagging* de lenguaje tóxico **específicamente para chat in-game**: no clasifica el mensaje, marca el span. Es lo que necesita una declaración de motivos que cite la frase exacta |
+| **PlayerConnect** | https://github.com/RykoTheDev/PlayerConnect | **CC0-1.0** (7.047 B, `6d489af62926`) | 60 | Sistema de reportes embebible en juegos **Godot**. Dominio público: 0 ocurrencias de *Attribution*, *NonCommercial* y *NoDerivatives*, 8 de *waive* |
+| **TinyBERT-Chat-System (Mobile Legends)** | https://github.com/AgungHari/TinyBERT-Enhanced-Chat-System-for-Mobile-Legends | **MIT** (1.096 B, `bf8b6666a40f`) | 9 | Clasificador TinyBERT de chat in-game de un MOBA real. **Único artefacto de origen APAC del plano** |
+| **SteamLensAI** | https://github.com/Matrix030/SteamLensAI | **MIT** (`LICENSE.txt`, 1.072 B, `f84053bcc76c`) | 6 | Reviews de Steam → *insights* de desarrollo. La única pieza medida del lazo review→backlog |
+| **app-pain-skill** | https://github.com/hawkmill/app-pain-skill | **MIT** (1.077 B, `248f0d9e4e90`) | 3 | *Agent skill* de minería de reviews de store (iOS/Android/macOS/Chrome) |
+| **OpenReport** | https://github.com/therealPaulPlay/OpenReport | **MIT** (1.069 B, `70aea6ff4204`) | 2 | Sistema de **reportes** para juegos y plataformas de chat: formularios, anti-spam, anti-profanidad |
+| **toxicity-moderation** | https://github.com/ajanitshimanga/toxicity-moderation | **Apache-2.0** (11.356 B, `43070e2d4e53`) | 2 | Moderación por LLM declarada para **audio y texto** de chat de juego |
+| **anti-toxicity-chat-moderation-agent-skill** | https://github.com/dungnotnull/anti-toxicity-chat-moderation-agent-skill | 🔴 **SIN LICENCIA** — 7 nombres de archivo probados en la rama default, 7 × 404 | 5 | Harness de Claude Code para toxicidad de chat de juego. **VIVO Y SIN GRANT: nombrado, no inferido** |
+
+> **La mediana de ★ de las 7 filas con grant es 6.** La capa genérica que está
+> debajo tiene 12.102 / 15.837 / 40.725. **Dos órdenes de magnitud de diferencia
+> dentro del mismo plano** — la misma firma que el cycle 25 midió en el plano del
+> cuerpo (agentes a 3 ★ sobre plataformas a 429 ★) y que el pass automotriz
+> midió en Catena-X. Es la tercera capa consecutiva con esta forma.
+
+### 3. 🔴 Los hallazgos de licencia del pass: el 7º defecto nombrado, y una familia nueva
+
+**(a) Una licencia que NOMBRA Apache y CONCEDE algo más estrecho — 7ª forma del
+defecto, y la primera con fecha de vencimiento.**
+`baptisteArno/typebot.io` (**10.655 ★**) sirve un `LICENSE` de **3.755 B** cuyo
+encabezado es *"Functional Source License, Version 1.1, **Apache 2.0 Future
+License**"* (`FSL-1.1-Apache-2.0`, `d5e235239f98`). Un grep por `Apache License`
+devuelve "Apache" y un detector de SPDX devuelve `NOASSERTION`. Leída como prosa:
+
+- **Prohíbe el *Competing Use*:** ofrecer el software en un producto o servicio
+  comercial que lo sustituya o que ofrezca *"the same or substantially similar
+  functionality"*.
+- **Permite explícitamente** el uso interno, la educación y la investigación no
+  comerciales **y —la cláusula que decide para Globant— el uso *"in connection
+  with professional services that you provide to a licensee"***.
+- **Concede un futuro Apache-2.0 irrevocable** efectivo *"on the second
+  anniversary of the date we make the Software available"*.
+
+> 🔴 **Por qué importa y por qué NO es el caso de `sovity/edc-ce`:** la Elastic
+> License 2.0 del pass automotriz **excluía la entrega hospedada y no vencía
+> nunca**. La FSL-1.1 **permite el trabajo de servicios profesionales para un
+> cliente que sea licenciatario** y **vence a los 2 años por versión**. Son dos
+> veredictos opuestos a partir del mismo síntoma (*"archivo corto que nombra
+> Apache"*). ⇒ **Familia nueva para esta KB: la permisiva DIFERIDA.** Regla:
+> ante un *source-available*, la pregunta no es "¿es OSI?" sino **"¿hay carve-out
+> de servicios profesionales, y convierte?"**.
+
+**(b) La regla de bytes del pass automotriz funcionó, y hay que ensancharla.**
+Esa regla decía: *"todo archivo de licencia bajo ~2 KB que nombre Apache/GPL es
+un puntero"*. Typebot está en **3.755 B** — **por encima del umbral** y aun así
+es un puntero-con-condiciones. El enunciado correcto no es un umbral fijo:
+**comparar contra la longitud canónica de la licencia que NOMBRA**. Apache-2.0
+canónico medido en esta KB vive en 10.141–11.559 B; 3.755 B es un tercio de eso.
+
+**(c) `NOASSERTION` fue un FALSO NEGATIVO, y confirma la regla del pass de
+education en una segunda familia.** `polonel/trudesk` (**1.495 ★**) sirve 555 B
+(`60eb4da01bb2`) que son **exactamente el apéndice *"How to apply the Apache
+License to your work"***, la forma que el propio licenciante prescribe. Igual que
+`samvera/hyku` (682 B) en el pass de education: **es un grant válido**, y
+cualquier gate por longitud o por digest lo rechazaría. ⇒ **Un archivo de
+licencia corto es un disparador para LEER, nunca para RECHAZAR.** Las dos reglas
+(automotriz: "léelo como prosa"; education: "corto no es inválido") **componen
+bien**: aplicadas juntas dan el veredicto correcto en ambas direcciones —
+Typebot restringido, Trudesk válido.
+
+**(d) Carve-out por directorio, 3ª aparición, y la primera CONDICIONAL.**
+`chatwoot/chatwoot` (**40.725 ★**, rama default `develop`) sirve 1.580 B
+(`76cc36e3670b`) — **por encima de la banda MIT de esta KB (1.052–1.183 B)**
+porque lleva preámbulo. Leído entero: todo lo que vive bajo `enterprise/` va
+por `enterprise/LICENSE`, los componentes de terceros por su licencia original, y
+**el resto es "MIT Expat"**. La cláusula dice *"if that directory exists"*: un
+carve-out **condicional**, redactado para builds donde el directorio no está.
+⇒ **Adoptable, con la disciplina de no vendorizar `enterprise/`.**
+
+### 4. La capa genérica lista para adoptar (12 direcciones, 12 con grant, 12 vivas)
+
+| Repo | Dirección | Licencia (bytes, sha256₁₂) | ★ | Rol en el expediente |
+|---|---|---|---|---|
+| **crowdsec** | https://github.com/crowdsecurity/crowdsec | **MIT** (1.069 B, `b0d4afcd015e`) | 15.837 | IDS/IPS/WAF + detección de bots con señal colaborativa. Rama default `master` |
+| **presidio** | https://github.com/data-privacy-stack/presidio | **MIT** (1.083 B, `ffe37ea6fa0b`) | 12.102 | Detección y redacción de PII: lo que hay que correr **antes** de que un chat reportado llegue a un revisor humano |
+| **rasa** | https://github.com/RasaHQ/rasa | **Apache-2.0** (`LICENSE.txt`, 11.351 B, `3d0f34156eed`) | 21.401 | NLU/diálogo para el *tier 1* de soporte. ⚠️ **rama default `3.6.x`** |
+| **hate-speech-and-offensive-language** | https://github.com/t-davidson/hate-speech-and-offensive-language | **MIT** (1.068 B, `38ff8100cd58`) | 848 | Dataset + paper canónico. Rama `master` |
+| **MIDAS** | https://github.com/Stream-AD/MIDAS | **Apache-2.0** (10.172 B, `59899c6091b5`) | 779 | Anomalías en grafos dinámicos en *streaming*: multi-cuenta, *bot farms* |
+| **DGFraud** | https://github.com/safe-graph/DGFraud | **Apache-2.0** (11.356 B, `43070e2d4e53`) | 766 | Toolbox de fraude sobre grafos. 🟡 **Dormido: último push 2022-04-20 (~44 meses)** |
+| **badwords** | https://github.com/nyvorin/badwords | **MIT** (1.079 B, `c6a58b175b0a`) | 699 | Filtro JS. ⚠️ **movido de `web-mech/`** (ver §5) |
+| **content-moderation-deep-learning** | https://github.com/fcakyon/content-moderation-deep-learning | **MIT** (1.061 B, `1fe59ff3f655`) | 406 | Moderación multimodal: texto, audio, video, imagen |
+| **HateSonar** | https://github.com/Hironsan/HateSonar | **MIT** (1.071 B, `f34d20c1a245`) | 194 | Librería Python lista para importar. Rama `master` |
+| **obscenity** | https://github.com/jo3-l/obscenity | **MIT** (`LICENSE.md`, 1.086 B, `fdcc62cb7d41`) | 193 | Filtro de profanidad Node.js resistente a *leetspeak* |
+| **Profanity** | https://github.com/2Toad/Profanity | **MIT** (1.061 B, `e86b77c5ef08`) | 153 | Multi-idioma, TypeScript nativo |
+| **glin-profanity** | https://github.com/glincker/glin-profanity | **MIT** (1.087 B, `cf9b17822d1f`) | 70 | TensorFlow.js + leetspeak/Unicode. ⚠️ **rama default `release`** |
+
+### 5. 🔴 Canal nuevo (14): **el test de nombre canónico**, y dos proyectos que se mudaron sin que esta KB lo notara
+
+Dos direcciones que cualquier pass anterior habría escrito con el owner viejo:
+
+| Lo que se buscaría | Lo que sirve hoy | Evidencia de que son el MISMO repo |
+|---|---|---|
+| `microsoft/presidio` | **`data-privacy-stack/presidio`** (12.102 ★, MIT) | HEAD **idéntico** `ab2dd2af2efc` y licencia **idéntica** `ffe37ea6fa0b` / 1.083 B por los dos nombres |
+| `web-mech/badwords` | **`nyvorin/badwords`** (699 ★, MIT) | HEAD **idéntico** `9e97da7a5dd5` y licencia **idéntica** `c6a58b175b0a` / 1.079 B |
+
+El diagnóstico tiene **tres canales que no coinciden**, y ahí está el canal nuevo:
+
+- **`git ls-remote`** sirve los **dos** nombres con el mismo HEAD (sigue el
+  redirect). Prueba identidad, **no** canonicidad.
+- **`search/repositories` con `repo:<viejo>`** devuelve **HTTP 422 "Validation
+  Failed"**; con `repo:<nuevo>` devuelve `total=1`. **La búsqueda no sigue
+  renames** — 3ª y 4ª observación del modo LOUD (T95/Gap 546), tras `grobid`.
+- **`WebFetch` de la página del owner viejo** sirve la página del nuevo: el README
+  dice literalmente *"Presidio has moved to a new home!"*.
+
+> 🔴 **Consecuencia que no es técnica sino de procurement:** Presidio es el
+> estándar de facto de redacción de PII y **ya no está en la organización
+> `microsoft`**. Para un cliente al que se le propone, *"mantenido por
+> Microsoft"* **dejó de ser cierto**, y la gobernanza pasó a una org
+> comunitaria. El dato que se vende no es la URL: es **quién la mantiene**.
+> ⇒ Receta 78.
+
+> 🟡 **Y el instrumento tiene un límite nuevo, medido:** `gh api
+> repos/<owner>/<repo>` devuelve **403 "not enabled for this session"** para todo
+> repo fuera del set adjunto, mientras `gh api search/repositories` responde de
+> todo GitHub. **En este harness se puede BUSCAR todo y LEER por repo casi nada**
+> — por eso el test de nombre canónico se hace con `repo:` + `WebFetch`, no con
+> el endpoint por repo.
+
+### 6. Ramas default: 6 de 33 no son `main` ni `master`, y todas cargan su grant
+
+| Repo | Rama default | Qué rompería un *ladder* `{main,master}` |
+|---|---|---|
+| `RasaHQ/rasa` | **`3.6.x`** | 21.401 ★ reportadas **sin grant** |
+| `GroundedCoreAI/nexusdesk` | **`integration`** | 199 ★ sin grant |
+| `glincker/glin-profanity` | **`release`** | 70 ★ sin grant |
+| `chatwoot/chatwoot` | **`develop`** | 40.725 ★ sin grant — y es el carve-out de §3(d) |
+| `zammad/zammad` | **`develop`** | 6.157 ★ sin grant |
+| `frappe/helpdesk` | **`develop`** | 3.523 ★ sin grant |
+
+`rasa@3.6.x` es el **2º default con nombre de versión sin slash** del censo, tras
+`DSpace/xoai@3.x`. **18 % de las direcciones de este pass** no viven en
+`main`/`master`: el censo de ramas (canal 11) sigue pagando.
+
+### 7. 🟡 Un corroborador nuevo y barato: la razón ★/forks en repos jóvenes
+
+Tres mesas de soporte recientes con ★ altas aparecieron en las búsquedas. Las
+tres están **vivas y con grant leído en bytes**, y aun así no son equivalentes:
+
+| Repo | ★ | Forks | Razón | Creado | Lectura |
+|---|---|---|---|---|---|
+| `huabeitech/agent-desk` | 314 | 91 | **3,4 : 1** | 2026-03-25 | ★ acompañadas de uso |
+| `linkcraftstudio/feedlog` | 213 | 49 | **4,3 : 1** | 2026-04-27 | ★ acompañadas de uso |
+| `GroundedCoreAI/nexusdesk` | 199 | **3** | **66 : 1** | 2026-09-23 | 🔴 ★ **sin** uso que las acompañe, a 2 meses de creado |
+
+> El cycle 25 usó la razón al revés (`sg-physics-2d`, 53 ★ / 159 forks = 3,0, *"una
+> pieza que se COPIA"*). Este pass usa el otro extremo: **una razón ★/forks muy
+> alta en un repo joven es ★ sin adopción**. No descalifica el repo —
+> **descalifica la ★ como evidencia**. Las tres se publican con su razón a la
+> vista y ninguna se recomienda como base.
 
 ## 🔴 Lo más importante del pass 2026-11-25 (cycle 25): **el plano del CUERPO** —la simulación que el cable del cycle 24 da por supuesta: punto fijo, física, navegación, animación y el simulador donde se entrena el agente— y el **canal 12: el censo fuera de GitHub por API del host**
 
