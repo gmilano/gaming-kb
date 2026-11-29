@@ -4,6 +4,97 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🔊 Pass 2026-11-29 (cycle 28) — **el plano del oído**: los cuatro tiers del runtime de audio, medidos por licencia
+
+**La forma de la capa en una línea:** el **espacializador** y el **mezclador** son
+permisivos y están vivos; el **dato HRTF** se licencia aparte; la **propagación
+acústica** está bloqueada entera (no comercial o copyleft); y la **autoría** es un
+oligopolio de tres fabricantes. Todas las licencias de abajo están **leídas en
+bytes del archivo que el repo sirve hoy en su rama default** y las 32 direcciones
+de este pass fueron **re-resueltas por `git ls-remote` DESPUÉS de escribirlas**.
+
+### Tier 1 — Espacialización y DSP: **permisivo, vivo, y es el tier que hay que poseer**
+
+| Repo | Licencia (bytes / digest) | ★ | Último push | Origen | Para qué sirve |
+|---|---|---|---|---|---|
+| [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio) | ✅ **Apache-2.0** (`LICENSE.md`, 11.357 B, `58d1e17ffe51`) | **3.020** | 2026-11-20 | Valve (NA) | HRTF, oclusión y reflexiones. **v4.8.1**; integra Unity 2017.3+, Unreal 4.27+, **FMOD Studio 2.0+ y Wwise 2023.1+** |
+| [GoogleChrome/omnitone](https://github.com/GoogleChrome/omnitone) | ✅ **Apache-2.0** (`LICENSE`, 11.342 B, `18e4a3b310e6`) | 920 | 2026-10-22 | Google (NA) | Decodificador ambisónico para Web Audio. Byte-count Apache **nuevo** para esta KB |
+| [leomccormack/Spatial_Audio_Framework](https://github.com/leomccormack/Spatial_Audio_Framework) | 🟡 **ISC por defecto / GPL-2.0 según módulos** (`LICENSE.md`, 1.201 B, `1cf4757585dc`) — **T107** | 774 | 2026-05-30 | **Aalto University** (EMEA/Finlandia) | El framework de investigación de referencia. **Auditar la configuración de build, no el repo** |
+| [stechyo/godot-steam-audio](https://github.com/stechyo/godot-steam-audio) | ✅ **MIT** (`LICENSE`, 1.063 B, `15aa6befdf93`) | 687 | 2026-04-10 | comunidad | Binding de Steam Audio para **Godot** — el puente que Valve no publica |
+| [chris-hld/spaudiopy](https://github.com/chris-hld/spaudiopy) | ✅ **MIT** (`LICENSE`, 1.066 B, `515f265dd7cd`) | 209 | 2026-10-18 | académico (EMEA) | Python: ambisónica, HRTF, análisis. El tier de prototipado y validación |
+| [polarch/JSAmbisonics](https://github.com/polarch/JSAmbisonics) | ✅ **BSD-3** sin título (`LICENSE`, 1.486 B, `d65aa96a4904`, abre en *"Copyright (c) 2016, Archontis Politis"*) | 182 | 2026-09-17 | académico (EMEA/Finlandia) | Ambisónica en navegador. Otro título-menos que explica su `NOASSERTION` |
+| [mrDIMAS/hrtf](https://github.com/mrDIMAS/hrtf) | ✅ **MIT** (`LICENSE`, 1.097 B, `041fe91f9e09`) | 101 | 2026-11-08 | comunidad | Renderer HRTF en **Rust** (el del motor Fyrox) |
+
+### Tier 2 — Motor y mezclador de bajo nivel: **permisivo y abundante**
+
+| Repo | Licencia (bytes / digest) | ★ | Último push | Nota que decide si se puede usar |
+|---|---|---|---|---|
+| [kcat/openal-soft](https://github.com/kcat/openal-soft) | 🟡 **LGPL-2.0** — *"GNU LIBRARY"* (`COPYING`, 23.329 B, `7596f82f1a30`) — **T113** | **2.785** | 2026-11-29 | Ya estaba en esta KB (6 menciones, cycle 21). Copyleft **de biblioteca**: enlazable, no absorbente |
+| [jarikomppa/soloud](https://github.com/jarikomppa/soloud) | 🟡 **zlib** para *"SoLoud proper"* + terceros liberales (`LICENSE`, 1.169 B, `9eb8c4a1f21a`) | **2.202** | **2024-08-13** | 🔴 **Sin push en 15 meses.** El alcance del grant está en **prosa** (*"SoLoud proper"*), no enumerado. 6º byte-count zlib de esta KB |
+| [LabSound/LabSound](https://github.com/LabSound/LabSound) | ✅ **BSD-2 + BSD-3** (`LICENSE`, 1.706 B, `f864ff865393`) — **T112** | 795 | 2026-08-07 | Fork de WebAudio de WebKit **con el LGPL/GPL purgado a propósito**. La divergencia está documentada |
+| [FNA-XNA/FAudio](https://github.com/FNA-XNA/FAudio) | 🟡 **zlib en comentario de C** (`LICENSE`, 1.053 B, `7607ff2ca5c9`) — **T109** | 643 | 2026-11-24 | Reimplementación de **XAudio2**. Permisiva, pero su byte-count miente: cae en la banda MIT |
+| [ddiakopoulos/libnyquist](https://github.com/ddiakopoulos/libnyquist) | ✅ **BSD-2** (`LICENSE`, 1.301 B, `42fb1e151ace`) | 563 | 2026-03-28 | Decodificación de formatos (wav/ogg/flac/mp3). El eslabón de ingesta |
+| [NiklasEi/bevy_kira_audio](https://github.com/NiklasEi/bevy_kira_audio) | ✅ **dual Apache-2.0 / MIT** (`LICENSE-APACHE` 9.647 B `1532e2657652` **+** `LICENSE-MIT` 1.066 B) | 475 | 2026-10-13 | Audio para **Bevy**. Apache de 9.647 B = el más corto que esta KB midió |
+| [AmplitudeAudio/sdk](https://github.com/AmplitudeAudio/sdk) | ✅ **Apache-2.0** (`LICENSE`, 10.172 B, `59899c6091b5`) — **T114** | 83 | 2026-11-22 | 🟡 El motor **más parecido a un middleware** con licencia permisiva: buses, prioridades, atenuación data-driven, 3D. **Beta autodeclarada** |
+| [rednblackgames/gdx-miniaudio](https://github.com/rednblackgames/gdx-miniaudio) | ✅ **Apache-2.0** (`LICENSE`, 11.347 B, `997edaa2d0da`) | 78 | 2026-11-24 | `miniaudio` (ya en la KB) empaquetado para libGDX/Java |
+| [igorski/MWEngine](https://github.com/igorski/MWEngine) | ✅ **MIT** (`LICENSE`, 1.073 B, `6940be4b3ee7`) | 283 | 2026-03-14 | Motor de audio **Android** (C++/NDK) con DSP y secuenciador |
+
+### Tier 3 — El dato HRTF: **el estándar es de pago, el lector es BSD, y el dato medido tiene grant propio**
+
+| Artefacto | Licencia (bytes / digest) | ★ | Último push | Rol en la cadena |
+|---|---|---|---|---|
+| [hoene/libmysofa](https://github.com/hoene/libmysofa) | ✅ **BSD-3** sin título (`LICENSE`, 1.450 B, `06d872db1eeb`, *"Symonics GmbH, Christian Hoene"*) | 180 | 2026-10-25 | **El lector de AES69/SOFA.** Alemania (EMEA). Condiciones numeradas `(1) (2)` entre paréntesis ⇒ un contador de cláusulas que espere `1.` da 0 |
+| [Any2HRTF/Mesh2HRTF](https://github.com/Any2HRTF/Mesh2HRTF) | 🟡 **EUPL-1.2** (`LICENSE.txt`, 13.826 B, `469bc06528d4`) | 205 | 2026-11-20 | Calcula HRTFs desde una malla 3D de cabeza. **EUPL es recíproca** — y mide **1 byte menos** que la EUPL que midió el pase de energy |
+| [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | 🟡 **partida en 3 por tipo de material** (`LICENSE`, 3.650 B, `1bad42f9cfdf`) — **T110** | 282 | 2026-11-28 | Mantiene las **respuestas al impulso HRTF medidas bajo Apache-2.0 aparte** del código MIT |
+
+> **El estándar en sí no es un repo y no es gratis:** **AES69** (*"Convention for
+> spatial acoustic data file format"*, el formato **SOFA**) es un documento de la
+> Audio Engineering Society: **AES69-2015** original, revisado **AES69-2020** y
+> reimpreso como **AES69-2022** (tirada 2022-09-02). Cubre HRTFs **y** respuestas
+> al impulso direccionales de sala (DRIR), con archivos autodescriptivos y
+> *"conventions"* predefinidas. ⚠️ Dato tomado del *preview* del estándar y de
+> prensa del sector; **el texto del estándar no se leyó en esta sesión**.
+
+### Tier 4 — Propagación acústica: 🔴 **el tier está BLOQUEADO, y hay que decirlo así**
+
+| Repo | Licencia (bytes / digest) | ★ | Último push | Por qué no se puede proponer |
+|---|---|---|---|---|
+| [GAMMA-UMD/pygsound](https://github.com/GAMMA-UMD/pygsound) | 🔴 **NO COMERCIAL** — notice propio de UNC (`LICENSE.txt`, 1.832 B, `fbd439b6ceca`) | 179 | **2023-01-17** | *"use for non-commercial purposes only"*, *"EXCEPT for commercial benefit"*, *"will not copy"*, *"will not sell"*, **"will not give the Software to any third party"**, y licencia comercial sólo por la Office of Technology Commercialization de **UNC Chapel Hill**. La API dice `NOASSERTION` |
+| [Universite-Gustave-Eiffel/I-Simpa](https://github.com/Universite-Gustave-Eiffel/I-Simpa) | 🟡 **GPL-3.0** (`LICENSE.md`, 35.120 B, `fe3eea6c599e`) | 308 | 2026-01-18 | Acústica de recintos, **institucional francés (EMEA) y vivo**. Copyleft fuerte: sirve para validar, no para embarcar |
+| [openPSTD/openPSTD](https://github.com/openPSTD/openPSTD) | 🟡 **GPL-3.0** (`LICENSE`, 35.146 B, `c53a65c2fd56`) | 40 | **2019-02-12** | Dominio-tiempo pseudoespectral. Copyleft **y** abandonado hace 7 años |
+| [thecodeboss/AcousticSimulator](https://github.com/thecodeboss/AcousticSimulator) | ✅ **MIT** (`LICENSE`, 1.070 B, `cc0bf4651e92`) | 42 | **2023-11-14** | **El único permisivo del tier** — y mide 42 ★ y lleva 2 años sin push. Honesto: es una referencia, no una base |
+
+**Las tres longitudes de GPL-3.0 medidas en la flota ya son tres**: 35.120
+(I-Simpa), 35.146 (openPSTD) y 35.149 B (el pase de energy). Igual que en Apache,
+el byte-count de GPL **marca y no decide**.
+
+### 🔴 El artefacto más estrellado del plano está bloqueado por una licencia escrita a mano
+
+| Repo | Licencia | ★ | Último push | Qué dice exactamente |
+|---|---|---|---|---|
+| [VoidXH/Cavern](https://github.com/VoidXH/Cavern) | 🔴 **licencia propia NO COMERCIAL** (`LICENSE.md`, 1.036 B, `a52f63b514b7`) | **618** | **2026-11-27** | *"You are **not allowed to sell** any part of the original or the modified version"*, prohíbe publicidad en versiones modificadas, exige nombrar al autor con enlace *"when used in public or **commercially** (e.g. as an API in another software)"* y además *"the original creator's **permission is required** for public use"* |
+
+Cavern se autodescribe como *"the bleeding edge audio framework that gives you
+**Dolby Atmos** and top end room correction on any sound system"* y *"an
+all-in-one toolkit for **game audio development**"*, está publicado en NuGet, y es
+**el artefacto más fresco y más estrellado de todo el plano**. Es también
+**inusable para un entregable comercial**, y su licencia **no tiene identificador
+SPDX**, así que ningún detector basado en SPDX la marca: la API devuelve
+`NOASSERTION`, igual que para una BSD-3 perfectamente usable. 🔴 **Segunda
+aparición en la flota de *"el artefacto más estrellado del plano está bloqueado
+por una cláusula no comercial"*** (el pase de energy la encontró en una licencia
+Creative Commons; acá está **escrita a mano**, que es peor, porque no hay nada que
+coincidir). Autor húngaro (`en.sbence.hu`, verificado dentro del propio archivo).
+
+### Para provenance, no para construir
+
+| Repo | Licencia | ★ | Último push | Por qué igual se cita |
+|---|---|---|---|---|
+| [resonance-audio/resonance-audio](https://github.com/resonance-audio/resonance-audio) | ✅ **Apache-2.0** (11.357 B, `58d1e17ffe51`) | 543 | **2022-09-08** | El SDK espacial de Google, **discontinuado**. Sirve de clearance positiva (**T111**: digest idéntico al de Valve) y de aviso: la ruta permisiva de audio espacial **ya se abandonó una vez** |
+| [videolan/libspatialaudio](https://github.com/videolan/libspatialaudio) | 🟡 **LGPL-2.1+ y además licencia comercial** (`LICENSE`, 27.435 B, `97951637c072`) | 325 | 2026-07-14 | VideoLAN/VideoLabs (EMEA/Francia). Su licencia **promete que cualquier relicenciamiento futuro nunca será más restrictivo que la LGPL** (*"like a BSD/MIT/Apache license"*) — la primera cláusula **a favor** del adoptante que esta KB registra |
+
+
+
 ## 🆕 Pass 2026-11-29 (cycle 27) — fundaciones del **plano del píxel**: lenguaje → compilador → abstracción → acondicionamiento → reescalado → porteo
 
 Seis eslabones, **35 direcciones medidas** (34 GitHub + 1 GitLab inalcanzable), y

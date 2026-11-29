@@ -4,6 +4,126 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🆕 Receta 84: **Stack de audio espacial de coste marginal cero — y la receta TERMINA donde termina lo permisivo**
+
+**Problema.** El cliente quiere audio 3D creíble (fuentes posicionadas, oclusión
+tras paredes, HRTF en auriculares) sin que el coste del middleware escale con sus
+ingresos y sin meter en el repo nada que no pueda embarcar.
+
+**Lo que NO se puede hacer, medido en este pass:** embarcar propagación acústica
+real. [`pygsound`](https://github.com/GAMMA-UMD/pygsound) es **no comercial** por
+notice de UNC Chapel Hill y **prohíbe expresamente pasar el software a un
+tercero** —y un integrador de sistemas **es** un tercero—;
+[`I-Simpa`](https://github.com/Universite-Gustave-Eiffel/I-Simpa) y
+[`openPSTD`](https://github.com/openPSTD/openPSTD) son **GPL-3.0**; y el único
+permisivo del tier, [`AcousticSimulator`](https://github.com/thecodeboss/AcousticSimulator)
+(**MIT**), tiene **42 ★ y dos años sin push**.
+
+**Cableado concreto:**
+
+| # | Pieza | Licencia verificada en bytes | Rol en el pipeline |
+|---|---|---|---|
+| 1 | [hoene/libmysofa](https://github.com/hoene/libmysofa) | ✅ **BSD-3** sin título (1.450 B, `06d872db1eeb`) | **Entrada del dato HRTF**: lee los sets **AES69/SOFA**. Primer eslabón porque define qué oído se está modelando |
+| 2 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio) | ✅ **Apache-2.0** (11.357 B, `58d1e17ffe51`) | **El corazón, y el tier que se posee**: HRTF, oclusión y reflexiones. v4.8.1 |
+| 3 | Wwise **o** FMOD **o** CRIWARE | ⛔ comercial, **precio según el tamaño del comprador** | **Autoría y mezcla: se ADOPTA, no se construye.** `steam-audio` entra como **plug-in** (FMOD 2.0+, Wwise 2023.1+), así que esta elección **no bloquea** la del punto 2 |
+| 4 | [kcat/openal-soft](https://github.com/kcat/openal-soft) **o** [AmplitudeAudio/sdk](https://github.com/AmplitudeAudio/sdk) | 🟡 **LGPL-2.0** (23.329 B) / ✅ **Apache-2.0** (10.172 B) | **Motor y mezclador** cuando NO hay middleware comercial. LGPL-2.0 es copyleft **de biblioteca**: enlazable sin absorber el producto |
+| 5 | [ddiakopoulos/libnyquist](https://github.com/ddiakopoulos/libnyquist) | ✅ **BSD-2** (1.301 B, `42fb1e151ace`) | Decodificación de formatos de entrada (wav/ogg/flac/mp3) |
+| 6 | [stechyo/godot-steam-audio](https://github.com/stechyo/godot-steam-audio) | ✅ **MIT** (1.063 B) | Sólo si el motor es **Godot**: el binding que Valve no publica |
+| 7 | [EYamanS/fmod-studio-mcp](https://github.com/EYamanS/fmod-studio-mcp) | ✅ **MIT** (1.076 B) | La capa agéntica **encima del middleware adoptado** (ver Receta 85) |
+
+**Las tres negativas que se escriben en la propuesta** (y que son el valor del
+entregable, no su límite):
+
+1. **No incluye propagación acústica simulada.** El tier está bloqueado y se dice
+   así; si el cliente la necesita de verdad, el camino es **licenciamiento con la
+   Office of Technology Commercialization de UNC**, no un build.
+2. **No reemplaza la herramienta de autoría.** No existe open source de ese tier,
+   ni genérico ni de juegos, y proponerlo es falsable en diez minutos.
+3. **No se embarca `Cavern`** —618 ★, el más fresco del plano— porque su licencia
+   propia **prohíbe vender cualquier parte** y exige **permiso del autor para uso
+   público**. Es la pieza que un desarrollador encontraría primero y la que hay
+   que descartar por escrito.
+
+**La cláusula de contrato que habilita:** *"la capa de espacialización se entrega
+bajo Apache-2.0 y es propiedad intelectual del cliente; la herramienta de autoría
+es licencia de terceros a nombre del cliente, cuyo tier depende de sus propios
+ingresos y no de la arquitectura entregada; el pipeline termina en «sonido
+colocado y mezclado» y no incluye simulación de propagación."*
+
+---
+
+## 🆕 Receta 85: **El adaptador MCP del middleware que el cliente YA tiene** — el hueco de 17 estrellas
+
+**Problema.** El equipo de audio del cliente pasa horas en tareas mecánicas de
+Wwise/FMOD (crear eventos, nombrar y versionar banks, cablear RTPCs, auditar
+sonidos huérfanos) y quiere un agente que las haga. No hay producto.
+
+**El tamaño del hueco, medido:** del lado **generación** los agentes de audio
+suman **1.390 ★**; del lado **runtime/autoría**, **18 ★** en total
+([`fmod-studio-mcp`](https://github.com/EYamanS/fmod-studio-mcp) 17 ★,
+[`wwise-mcp`](https://github.com/linnn-nb/wwise-mcp) 1 ★). **Asimetría de 77 a 1.**
+No es un mercado disputado.
+
+**Cableado concreto, en este orden porque el paso 1 puede cancelar el proyecto:**
+
+| # | Paso | Herramienta / artefacto | Qué produce |
+|---|---|---|---|
+| 1 | **Compuerta de licencia del puente existente** | `git log --since=2023-06-01 --until=2023-08-08` sobre [alessandrofama/wwise-godot-integration](https://github.com/alessandrofama/wwise-godot-integration) | 🔴 **T108**: su `LICENSE` asigna a **Audiokinetic** el copyright de todo lo creado en esa ventana de 69 días. **Esto no se responde leyendo el archivo de licencia** — y decide si el puente se puede reusar o hay que reescribirlo |
+| 2 | **Compuerta de configuración de build** | `framework/include/saf.h` si entra [`Spatial_Audio_Framework`](https://github.com/leomccormack/Spatial_Audio_Framework) | **T107**: el repo es **ISC o GPL-2.0 según qué módulos se habiliten**. El artefacto auditable es el build, no el repo |
+| 3 | **Forma de referencia** | [`fmod-studio-mcp`](https://github.com/EYamanS/fmod-studio-mcp) (MIT) · [`wwise-mcp`](https://github.com/linnn-nb/wwise-mcp) (MIT) | La superficie de herramientas MCP que ya funciona: se adopta la forma, se amplía la cobertura |
+| 4 | **Adaptador propio** | MCP sobre la API de autoría del middleware del cliente | El entregable. **Uno por herramienta**, porque no hay abstracción común entre Wwise, FMOD y CRIWARE |
+| 5 | 🔴 **El caso APAC** | **CRIWARE / ADX2 (CRI Middleware, Tokio)** | **No existe adaptador MCP alguno.** Si el cliente es japonés, el paso 3 no tiene referencia y el alcance es mayor — hay que cotizarlo distinto |
+| 6 | **Arnés de evaluación** | fixtures de banks + comparación de mezcla antes/después | Lo que hace aceptable un agente que toca la mezcla: el agente **propone**, un diseñador de sonido **aprueba** |
+
+**La negativa que va escrita:** el adaptador **no mezcla en producción sin
+revisión humana**. La mezcla es juicio artístico y el fallo es audible para todos
+los jugadores a la vez. Es la misma forma de la lista de rechazos que esta KB
+viene usando desde el plano de datos: **el agente propone, el humano firma.**
+
+---
+
+## 🆕 Receta 86: **Expediente de marcado de audio sintético (Art. 50) — separando el runtime, que no marca, de la generación, que sí**
+
+**Problema.** El cliente genera SFX, música o voz de NPC con modelos y necesita
+saber **qué** tiene que marcar, **cuándo** y **qué entrega** como prueba. El plazo
+del **marcado legible por máquina del Art. 50(2)** vence el **2-dic-2026**.
+
+**El error que esta receta evita:** tratar *"audio con IA"* como una sola cosa. La
+línea que importa es la que separa las dos mitades del plano, y la industria ya la
+nombró (KPMG: las integraciones profundas serán **back-end**, no de cara al
+jugador):
+
+| Salida de audio | ¿Es contenido sintético a efectos del Art. 50? | Qué se hace |
+|---|---|---|
+| HRTF, oclusión, reflexiones, mezcla, atenuación (`steam-audio`, `openal-soft`, `AmplitudeAudio`) | 🟢 **No.** Procesa un sonido que ya existe; no lo genera | **Nada.** Y es el argumento de que esta mitad se puede desplegar **sin carga de conformidad** |
+| SFX, música o voz **generados** (`audio-studio-mcp`, `music-skill`, `lumina-sfx`, voz de NPC) | 🔴 **Sí, el audio está explícitamente cubierto** | Marcado + divulgación + inventario |
+
+**Cableado concreto del expediente:**
+
+| # | Pieza | Rol |
+|---|---|---|
+| 1 | **Clasificador de salidas** | Recorre el pipeline de audio y etiqueta cada salida como *procesada* o *generada*. **Es el entregable que define el alcance de todo lo demás** |
+| 2 | **Inventario de modelos de audio** | Qué modelo, qué versión, qué pesos, qué licencia de pesos (⚠️ en audio generativo el código suele ser permisivo y **los pesos no**) |
+| 3 | **Marcado en capas** | Según el **Código de Práctica**: metadatos firmados + marca de agua imperceptible + *fingerprinting*. ⚠️ **No es vinculante**, pero se espera que sea la vara del regulador |
+| 4 | **Divulgación de NPC conversacional** | Deber **ya vigente desde el 2-ago-2026**: al jugador se le dice que habla con una IA. No espera al 2-dic |
+| 5 | **Adapter de etiquetado de China** | Esta KB ya lo tiene del cycle 21: la etiqueta **va embebida en el archivo y se escribe al encodear**. **Mecánica distinta de la europea** ⇒ un adapter por régimen, no uno global |
+| 6 | **Nota de política interna** | Decisión explícita tipo **Games Workshop (enero 2026, prohibición total a empleados)**, porque el riesgo de *review-bombing* es de marca, no de norma |
+
+**Las negativas que van escritas:**
+
+1. **No se certifica conformidad.** Se produce el expediente con el que el cliente
+   y sus abogados la sostienen. ⚠️ Todas las fechas de esta receta vienen de
+   **blogs jurídicos y de proveedores verificados en modo extendido**, **no del
+   Diario Oficial**: `eur-lex.europa.eu` no resuelve en esta sesión.
+2. **No se marca el runtime.** Marcar un HRTF como *"contenido generado por IA"*
+   **inventa un deber que el cliente nunca aceptó** — el mismo error que esta KB
+   se prohibió en el plano de reclamos de automotive.
+3. **No se promete que el marcado sobreviva la recompresión.** Es una propiedad
+   medible del pipeline del cliente y se mide, no se afirma.
+
+---
+
+
 ## 🆕 Receta 80: **Pipeline de píxel 100% permisivo, con el reescalado detrás de una interfaz** — la receta que resuelve el cuello cerrado del cycle 27
 
 **Problema.** El cliente quiere calidad visual moderna (reescalado, *frame

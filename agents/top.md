@@ -4,6 +4,170 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🔴 Lo más importante del pass 2026-11-29 (cycle 28): **el plano del OÍDO** —espacialización, oclusión, propagación, mezcla y middleware de autoría— y el hallazgo de que **la capa agéntica de esta capa se fue entera a la GENERACIÓN y dejó el RUNTIME vacío**
+
+Los cycles 13 y 14 cubrieron el audio en dos puntos: **diálogo/voz** (cycle 13) y
+**música y SFX como assets producidos** (cycle 14). El cycle 21 cubrió el audio
+**saliendo** del juego (captura y encode para el espectador) y de ahí vienen las
+5 menciones de `miniaudio` y las 6 de `openal-soft` que esta KB ya tenía. Lo que
+ninguno de los 27 passes tocó es **el audio DENTRO de la escena**: cómo un sonido
+se coloca en el espacio, se ocluye tras una pared, se propaga por una sala, se
+mezcla y se entrega al oído del jugador.
+
+La medición de base, antes de buscar, sobre las 9 páginas de esta KB
+(sensible a mayúsculas y con límite de palabra, por la regla de los homónimos):
+`Wwise` **0**, `FMOD` **0**, `SoLoud` **0**, `Steam Audio` **0**, `HRTF` **0**,
+`ambisonic` **0**, `spatial audio` **0**, `audio middleware` **0**, `mixer` **0**,
+`DSP` **0**, `reverb` **0**, `occlusion` **0**, `audio engine` **0**,
+`motor de audio` **0**, `3D audio` **0**, `binaural` **0**, `XAudio2` **0**,
+`FAudio` **0**, `Audiokinetic` **0**, `ADX2` **0**, `CRIWARE` **0**,
+`Atmos` **0**, `MPEG-H` **0**, `LUFS` **0**, `Phonon` **0**,
+`Project-Acoustics` **0**. **23 de 24 sondas en cero literal.**
+
+### El hallazgo que ordena el pass: **la capa agéntica de este plano existe, es grande, y está TODA del lado de generar sonido — la del runtime pesa 18 ★ en total**
+
+| Sub-capa | Qué hace el agente | Artefactos medidos | ★ sumadas |
+|---|---|---|---|
+| **Generación** (adyacente al cycle 14) | escribe/sintetiza música y SFX | `audio-studio-mcp` · `music-skill` · `lumina-sfx` · `plinkfx` | **1.390** |
+| **Runtime / autoría** (este plano) | maneja el middleware que mezcla y espacializa | `fmod-studio-mcp` (17 ★) · `wwise-mcp` (1 ★) | **18** |
+
+**La asimetría es de 77 a 1** y explica la forma del mercado: el agente que
+*hace* un sonido no necesita permiso de nadie, y el agente que *coloca* un sonido
+tiene que manejar una herramienta propietaria, así que lo único que puede ser
+open source es **el adaptador MCP a esa herramienta**. Es la tercera aparición en
+esta KB de *"lo permisivo vive en la interfaz"* (cycle 25 cuRobo, cycle 27
+Streamline) y **la primera en la capa de agentes**.
+
+### 🟢 Y la inversión: en este plano lo permisivo **NO** vive sólo en la interfaz — el espacializador open source se ENCHUFA dentro del middleware cerrado
+
+`ValveSoftware/steam-audio` (**Apache-2.0**, 3.020 ★) declara en su propio README
+soporte para **Unity 2017.3+, Unreal Engine 4.27+, FMOD Studio 2.0+ y Wwise
+2023.1+**. O sea: el DSP que de verdad decide cómo suena —HRTF, oclusión,
+reflexiones— es **permisivo**, y lo cerrado es la **herramienta de autoría y
+mezcla**. Es el reparto **inverso** al del cycle 27, donde el motor era cerrado y
+lo permisivo era el borde. Consecuencia comercial directa, y es la regla de este
+plano: **se adopta el middleware, se es dueño del espacializador.**
+
+### Agentes y skills medidos de este plano (licencias leídas en bytes del archivo, 2026-11-29)
+
+| Agente | Repo | Licencia (bytes / digest) | ★ | Último push | Qué es |
+|---|---|---|---|---|---|
+| **fmod-studio-mcp** | [EYamanS/fmod-studio-mcp](https://github.com/EYamanS/fmod-studio-mcp) | **MIT** (`LICENSE`, 1.076 B, `2dc4852658e7`) | 17 | 2026-10-12 | Servidor MCP contra **FMOD Studio**. El único artefacto agéntico on-plane del lado FMOD |
+| **wwise-mcp** | [linnn-nb/wwise-mcp](https://github.com/linnn-nb/wwise-mcp) | **MIT** (`LICENSE`, 1.078 B, `a0ca6d1354f8`) | 1 | 2026-06-13 | Servidor MCP contra **Wwise**. 1 ★: existe, no está adoptado — y las dos cosas son el dato |
+| **audio-studio-mcp** | [kanaworksai-hue/audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp) | **MIT** (`LICENSE`, 1.082 B, `cc612638ecc7`) | 719 | 2026-11-22 | Canciones, BGM y SFX **locales** (YuE2 + Stable Audio 3) para clientes MCP. Sin nube ni API key |
+| **lumina-sfx** | [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | 🟡 **licencia partida en 3** (`LICENSE`, 3.650 B, `1bad42f9cfdf`) — ver T110 | 282 | 2026-11-28 | Estudio de SFX offline para agentes de código: 2.882 efectos editables, exporta WAV |
+| **plinkfx** | [maximilianfeix/plinkfx](https://github.com/maximilianfeix/plinkfx) | **MIT** (`LICENSE`, 1.155 B, `1df8a530eef9`) | 91 | 2026-11-15 | 180 SFX **CC0** como código + reproductor Web Audio de 2,9 kB + agent skill. Sin archivos de audio |
+| **music-skill** | [owoevan-dev/music-skill](https://github.com/owoevan-dev/music-skill) | **MIT** (`LICENSE`, 1.080 B, `10a3be37096a`) | 298 | 2026-11-29 | Skill que escribe música como **notas editables** y la toca con instrumentos CC0 — **sin modelo de audio** |
+
+> 🔴 **Los cuatro de generación son MIT limpio; el único con licencia complicada
+> es el de la biblioteca de sonidos.** Eso no es casualidad y es T110: en audio,
+> **el dato medido vale más que el código** y por eso es lo que se licencia
+> aparte.
+
+### Reglas de método que este pass agrega
+
+- **T107 — la licencia puede ser una propiedad del BUILD, no del repo.**
+  [leomccormack/Spatial_Audio_Framework](https://github.com/leomccormack/Spatial_Audio_Framework)
+  (774 ★, Aalto University — `leo.mccormack(at)aalto.fi`, verificado en el propio
+  README) sirve `LICENSE.md` de **1.201 B** (`1cf4757585dc`) que dice textualmente
+  que el software es **dual**: **ISC por defecto**, porque así están licenciados
+  todos los módulos del núcleo, pero *"including and enabling certain optional
+  modules, which are instead provided under the copy-left GNU GPLv2 license, will
+  mean that the use of this software is instead governed by the GNU GPLv2"*. El
+  mismo repo, en el mismo commit, es **ISC o GPL-2.0 según qué módulos compiles**.
+  Las 24 particiones de grant catalogadas hasta el cycle 27 eran espaciales
+  (repo, organización, subdirectorio, raíz, rama, archivo), temporales (versión) o
+  nominales (archivo multiplicado). Ésta es **la primera por BANDERA DE
+  COMPILACIÓN**: el objeto auditable no es el repo, es **la configuración de
+  build**, y vive en `framework/include/saf.h`, no en el archivo de licencia.
+  🔴 **Una auditoría que lea `LICENSE.md` y pare concluye "ISC, permisivo" y puede
+  estar equivocada sin que el archivo mienta.**
+
+- **T108 — hay carve-outs TEMPORALES por rango de fechas, y no se resuelven leyendo la licencia.**
+  [alessandrofama/wwise-godot-integration](https://github.com/alessandrofama/wwise-godot-integration)
+  (455 ★, push **2026-11-28**, el artefacto más fresco de la capa de middleware)
+  sirve un `LICENSE` de **1.236 B** (`724215c4bb6a`) con **dos regímenes en un
+  archivo**: abre con *"Copyright (c) 2023 Audiokinetic — All work created by
+  Alessandro Famà between 01.06.2023 and 08.08.2023, inclusive, is copyrighted by
+  Audiokinetic"* y **después** viene un MIT a nombre de Jorge Garcia & Alessandro
+  Famà. O sea: el puente comunitario Godot↔Wwise es MIT **salvo una ventana de
+  69 días cuyo copyright es del fabricante del producto propietario**. Determinar
+  qué líneas caen en esa ventana **no se puede hacer desde el archivo de
+  licencia**: hace falta `git log` por fecha. Es el carve-out más difícil de
+  auditar que esta KB registró y está en el borde exacto donde el integrador
+  trabaja.
+
+- **T109 — el conteo de bytes produce falso match ENTRE familias, no sólo dentro.**
+  [FNA-XNA/FAudio](https://github.com/FNA-XNA/FAudio) (643 ★) sirve un `LICENSE`
+  de **1.053 B** (`7607ff2ca5c9`) que es **zlib**, y 1.053 cae **dentro de la
+  banda MIT de esta casa (1.052–1.183 B)**. Hasta hoy la banda MIT había fallado
+  por arriba (T101, 1.205 B con tres titulares) pero nunca había **alojado otra
+  familia entera**. Y el archivo agrava el problema de dos maneras más: está
+  escrito **como comentario de C** (`/* FAudio - XAudio Reimplementation for FNA`)
+  así que no tiene línea de título que detectar —T105 en otra familia— y la API
+  devuelve `NOASSERTION`. 🔴 **La banda de bytes es un FILTRO, nunca un
+  veredicto: tres canales fallaron sobre el mismo archivo.**
+
+- **T110 — la licencia puede partirse por TIPO DE ARTEFACTO, y en audio es la partición que importa.**
+  [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) (282 ★)
+  sirve un `LICENSE` de **3.650 B** (`1bad42f9cfdf`) titulado literalmente
+  **"Lumina SFX — Split License"**, con **tres regímenes repartidos por clase de
+  material**: (1) **MIT** para `engine/`, `scripts/`, `adapters/`, `SKILL.md` y
+  el resto del software y la documentación; (2) **Apache-2.0 retenido** para *"the
+  optional measured headphone impulse responses in `engine/hrtf/`"*, con el deber
+  de incluir el `LICENSE.txt` y el `NOTICE.md` de **ese directorio** al
+  distribuir; (3) una licencia propia, **"Lumina Open Game Audio License 1.0"**,
+  para la biblioteca de sonidos. El eje de la partición no es el lugar ni la
+  fecha: es **si el material es software, dato medido o grabación**. Es la quinta
+  aparición en la flota del mecanismo que el pase de automotive formuló como
+  *"el límite lo dibuja la licencia del DATO DE REFERENCIA, no la del código"* —
+  y acá el dato de referencia es **un set de respuestas al impulso HRTF medidas
+  en una cabeza real**.
+
+- **T111 — un digest idéntico entre organizaciones NO relacionadas es clearance positiva; y la misma longitud aloja textos distintos.**
+  [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio) y
+  [resonance-audio/resonance-audio](https://github.com/resonance-audio/resonance-audio)
+  —Valve y Google, sin relación entre sí— sirven Apache-2.0 **byte-idéntico Y
+  digest-idéntico: 11.357 B / `58d1e17ffe51`**. Eso agrega una entrada a la lista
+  blanca de digests, que es la única clearance **positiva** y barata que tiene
+  esta flota. Y al mismo tiempo la refuta por el otro lado: el pase de automotive
+  registró **11.357 B con digest `c71d239df917`**, distinto. **Una misma longitud
+  aloja al menos DOS textos Apache diferentes dentro de la flota**, así que para
+  Apache el byte-count **marca, nunca decide** — cuarta confirmación, ahora con
+  dos digests medidos a la misma longitud en dos industrias.
+
+- **T112 — un fork puede ser MÁS PERMISIVO que el upstream, y eso cierra la regla en las dos direcciones.**
+  [LabSound/LabSound](https://github.com/LabSound/LabSound) (795 ★) sirve 1.706 B
+  (`f864ff865393`) y su primer párrafo explica el método: es *"a significantly
+  modified fork of the WebAudio engine in WebKit"* que **purgó todo el código LGPL
+  y GPL** *"in order to make the engine as permissively licensable as possible"*,
+  quedando **BSD-2 + BSD-3**. El pase de energy había medido lo contrario (un fork
+  GPL-3.0 sobre un upstream MIT). **Juntas cierran la regla: el grant de un fork
+  no se hereda en NINGUNA dirección, y hay que leerlo siempre.** Acá la
+  divergencia además es *deliberada y documentada*, que es el único caso en que
+  el fork es la opción correcta.
+
+- **T113 — "GNU LIBRARY General Public License" es LGPL-2.0, no 2.1.**
+  [kcat/openal-soft](https://github.com/kcat/openal-soft) (2.785 ★, push
+  **2026-11-29**) sirve `COPYING` de **23.329 B** (`7596f82f1a30`) cuyo título es
+  *"GNU LIBRARY GENERAL PUBLIC LICENSE"*. **"Library" es la v2.0; "Lesser" es la
+  2.1.** Un detector que busque la palabra `Lesser` no la encuentra, y la API
+  devuelve `NOASSERTION`. Esta KB ya había escrito *"LGPL-2.0 (`openal-soft`)"* en
+  el cycle 21 **y tenía razón**: queda confirmado por lectura de bytes.
+
+- **T114 — el README puede apuntar al slug viejo tras un rename, y autodeclarar que no sirve para producción.**
+  [AmplitudeAudio/sdk](https://github.com/AmplitudeAudio/sdk) (83 ★, Apache-2.0
+  **10.172 B**, `59899c6091b5`) es el motor de audio de juegos **más completo con
+  licencia permisiva** que este pass encontró, y su propio README (a) enlaza todo
+  a `sparkystudios.github.io` y a `SparkyStudios/AmplitudeAudioSDK`, **el slug
+  anterior al rename**, y (b) dice *"Amplitude is still in beta and has not been
+  fully battle-tested"*. Dos cosas que ninguna auditoría de licencias detecta y
+  que deciden si se puede proponer. Además **10.172 B está a 1 byte de los
+  10.173 B** que el cycle 25 midió en `newton-physics/newton`: cuarto caso del
+  delta de 1 byte en Apache.
+
+
+
 ## 🔴 Lo más importante del pass 2026-11-29 (cycle 27): **el plano del PÍXEL** —del código fuente del shader al frame: compilación, abstracción, acondicionamiento del asset, reescalado y porteo— y el **canal 15: el diff del árbol contra la lista de alcance que la licencia lleva adentro**
 
 Los cycles 19-26 midieron ocho capas y ninguna tocó **cómo se produce la imagen**.

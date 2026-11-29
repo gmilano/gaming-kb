@@ -4,6 +4,51 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🆕 2026-11-29 — pass cycle 28
+
+**Tema del pass:** el **plano del oído** — espacialización → oclusión →
+propagación → mezcla → autoría. Antes de este pass, en las 9 páginas de esta KB
+medían **cero** ocurrencias: `Wwise`, `FMOD`, `SoLoud`, `Steam Audio`, `HRTF`,
+`ambisonic`, `spatial audio`, `audio middleware`, `mixer`, `DSP`, `reverb`,
+`occlusion`, `audio engine`, `motor de audio`, `3D audio`, `binaural`, `XAudio2`,
+`FAudio`, `Audiokinetic`, `ADX2`, `CRIWARE`, `Atmos`, `MPEG-H`, `LUFS`, `Phonon`,
+`Project-Acoustics`. **23 de 24 sondas en cero literal.** Lo que la KB sí tenía
+era el audio **generado** (cycle 14) y el audio **saliendo** del juego (cycle 21:
+de ahí las 5 menciones de `miniaudio` y las 6 de `openal-soft`). El audio **dentro
+de la escena** no estaba.
+
+**El hallazgo del pass: la capa agéntica se fue entera a la generación.** Sumadas,
+los agentes de *generar* sonido pesan **1.390 ★**; los de *manejar el runtime*,
+**18 ★**. Asimetría **77 a 1**, y la causa es estructural: generar un sonido no
+necesita permiso de nadie, colocarlo exige manejar una herramienta propietaria,
+así que lo único que puede ser open source ahí es **el adaptador MCP**.
+
+### Agentes nuevos de este pass (7 artefactos, licencias leídas en bytes)
+
+| Agente | Licencia (bytes / digest) | ★ | Push | Sub-capa |
+|---|---|---|---|---|
+| [kanaworksai-hue/audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp) | **MIT** (1.082 B, `cc612638ecc7`) | 719 | 2026-11-22 | generación (local, YuE2 + Stable Audio 3) |
+| [owoevan-dev/music-skill](https://github.com/owoevan-dev/music-skill) | **MIT** (1.080 B, `10a3be37096a`) | 298 | 2026-11-29 | generación **sin modelo de audio** (notas + instrumentos CC0) |
+| [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | 🟡 **partida en 3** (3.650 B, `1bad42f9cfdf`) | 282 | 2026-11-28 | generación (2.882 SFX editables, offline) |
+| [maximilianfeix/plinkfx](https://github.com/maximilianfeix/plinkfx) | **MIT** (1.155 B, `1df8a530eef9`) | 91 | 2026-11-15 | generación (180 SFX CC0 como código) |
+| [EYamanS/fmod-studio-mcp](https://github.com/EYamanS/fmod-studio-mcp) | **MIT** (1.076 B, `2dc4852658e7`) | 17 | 2026-10-12 | **runtime** — MCP → FMOD Studio |
+| [linnn-nb/wwise-mcp](https://github.com/linnn-nb/wwise-mcp) | **MIT** (1.078 B, `a0ca6d1354f8`) | 1 | 2026-06-13 | **runtime** — MCP → Wwise |
+| [alessandrofama/wwise-godot-integration](https://github.com/alessandrofama/wwise-godot-integration) | ⚠️ **MIT + ventana de copyright de Audiokinetic** (1.236 B, `724215c4bb6a`) | 455 | 2026-11-28 | pegamento motor↔middleware |
+
+**Reglas nuevas: T107–T114** (viven en `agents/top.md`). Las dos que más cambian
+el procedimiento: **T107**, la licencia puede ser una propiedad del **build** y no
+del repo (SAF es ISC o GPL-2.0 *según qué módulos compiles*, en el mismo commit);
+y **T108**, hay carve-outs **temporales por rango de fechas** que **no se
+resuelven leyendo el archivo de licencia** — hace falta `git log`.
+
+**Lo que NO cambió y se vuelve a anotar:** las 4 patas regionales mandadas
+(`AI gaming {región} 2026 adoption regulation players`) devolvieron **4 de 4
+material de *gambling*, no de videojuegos**. Esta KB ya tenía el homónimo
+registrado (tendencia 25) y el informe-faro identificado como del otro rubro, así
+que esto es **confirmación con número nuevo, no hallazgo**: el homónimo no sólo
+contamina el índice de repos, **secuestra la pata regional entera del método**.
+
+
 ## 🆕 2026-11-29 — pass cycle 27
 
 **Tema del pass:** el **plano del píxel** — lenguaje de shading → compilador →

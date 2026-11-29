@@ -4,6 +4,150 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 28 (2026-11-29): **el plano del oído**
+
+### 37. 🟢 El reparto open/cerrado se **invirtió** respecto del cycle 27: lo permisivo está en el MOTOR y lo cerrado en la HERRAMIENTA
+
+El cycle 27 cerró con una regla fuerte: *"lo permisivo vive en la interfaz, nunca
+en el motor"* (el reescalado está en manos de tres fabricantes de silicio y la
+única ruta abierta es la interfaz `Streamline`). **En audio pasa exactamente lo
+contrario.** El DSP que decide cómo suena el juego —HRTF, oclusión, reflexiones—
+es [`steam-audio`](https://github.com/ValveSoftware/steam-audio), **Apache-2.0,
+3.020 ★**, y su propio README declara que se enchufa en **Unity 2017.3+, Unreal
+4.27+, FMOD Studio 2.0+ y Wwise 2023.1+**. Lo cerrado es la **herramienta de
+autoría y mezcla**.
+
+**La regla operativa de este plano, entonces, no es la del cycle 27 ni la de
+p943:** no es *"adoptá la plataforma y construí el agente"* ni *"lo permisivo vive
+en el borde"*. Es **adoptá el middleware y sé dueño del espacializador**. Y tiene
+una consecuencia de arquitectura concreta: como `steam-audio` es un **plug-in**
+del middleware y no un reemplazo, **la decisión de middleware no bloquea la
+decisión de espacialización** — se pueden tomar por separado y en ese orden.
+
+### 38. 🔴 La capa agéntica de este plano existe y es grande, pero se fue **entera a generar sonido**: 1.390 ★ contra 18 ★
+
+Medido por sub-capa, sumando estrellas de los artefactos agénticos encontrados:
+**generación** (`audio-studio-mcp` 719, `music-skill` 298, `lumina-sfx` 282,
+`plinkfx` 91) = **1.390 ★**; **runtime/autoría** (`fmod-studio-mcp` 17,
+`wwise-mcp` 1) = **18 ★**. **Asimetría de 77 a 1.**
+
+La causa es estructural, no de moda: **generar un sonido no necesita permiso de
+nadie, colocarlo exige manejar una herramienta propietaria.** Así que del lado del
+runtime lo único que puede existir en open source es **el adaptador** — y
+efectivamente existe, con 17 y 1 estrella. 🔴 **El hueco de producto está medido y
+es chico: un adaptador MCP de calidad para el middleware que el cliente ya tiene
+es un entregable de pocas semanas, y hoy el mejor del mundo tiene 17 estrellas.**
+
+### 39. 🔴 Frente al Art. 50 del AI Act, este plano es el **inverso exacto** del cycle 25 — y el reloj vence en 3 días
+
+El cycle 25 registró que el plano del cuerpo (física, determinismo) era *"la única
+de las 7 capas inventariadas donde la respuesta es «no aplica»"* al Art. 50,
+porque **no genera audio, imagen, video ni texto sintético**, y de ahí salió la
+recomendación de gastar presupuesto de IA ahí *"con carga de conformidad cero"*.
+**El plano del oído es el otro extremo:** `audio-studio-mcp`, `music-skill`,
+`lumina-sfx`, `soundbox` y la voz sintética de NPC **producen audio sintético, que
+es materia central del Art. 50**.
+
+Verificado con búsqueda extendida (la lección del pase de automotive: toda
+afirmación regulatoria con fecha se corre en modo extendido):
+
+- El **2 de diciembre de 2026** —**en 3 días**— vence el plazo **sólo** del
+  **Art. 50(2)**, el deber de **marcado legible por máquina**, y **sólo** para
+  sistemas generativos **ya en el mercado antes del 2-ago-2026**.
+- Los **demás deberes del Art. 50 ya están vigentes desde el 2-ago-2026**,
+  incluido decirle al usuario que está hablando con una IA. Para **sistemas
+  nuevos** el marcado aplica desde el 2-ago-2026 **sin período de gracia**.
+- **El audio está explícitamente cubierto** junto con imagen, video y texto.
+- El **Digital Omnibus — Reglamento (UE) 2026/1744 — NO lo postergó.**
+- El **Código de Práctica** describe un enfoque **en capas**: metadatos firmados,
+  marca de agua imperceptible y *fingerprinting*. **No es vinculante**, pero se
+  espera que sea la vara con que el regulador juzgue si una solución de marcado
+  es efectiva, robusta e interoperable.
+- Las guías interpretativas de la Comisión se publicaron el **20-jul-2026**.
+
+⚠️ **Las fuentes de todo lo anterior son blogs de estudios jurídicos y de
+proveedores, no el Diario Oficial**: `eur-lex.europa.eu` no resuelve en esta
+sesión, así que **nada de esto está verificado a nivel de documento**. Esta KB ya
+tiene el 2-dic-2026 registrado en 8 lugares y el Art. 50 en 12: **lo nuevo de este
+pass no es la fecha, es que esta capa cae de lleno adentro.**
+
+### 40. 🟡 Los tres middlewares cobran **según el tamaño del comprador** — y es la primera vez que la flota lo mide sobre un RUNTIME
+
+**Wwise**: tier Indie gratis con techo de **presupuesto de producción de
+US$250.000**; alternativa **por regalía del 1% sobre ventas brutas**; licencia
+*Games-as-a-Service* gratis hasta el lanzamiento y después **cuota mensual según
+ingresos totales**. **FMOD**: cuotas **por juego** (gratis / US$2.000 / US$6.000 /
+US$18.000), con elegibilidad del tier gratuito históricamente atada a presupuesto
+e ingresos.
+
+El pase de automotive formuló esta forma sobre **datos de referencia** (cuatro
+consorcios no relacionados que escalan el precio al tamaño del comprador). Acá la
+misma forma aparece sobre **un runtime que se embarca en el producto**.
+🔴 **Consecuencia para cotizar: el coste del middleware no se puede estimar sin el
+P&L del cliente, y en co-desarrollo hay que preguntar DE QUIÉN ES EL JUEGO antes
+de elegir la herramienta, porque el tier lo fija quien publica.** ⚠️ Cifras de
+páginas del fabricante y listados de terceros; `fmod.com` y `audiokinetic.com` **no
+resuelven en esta sesión**, así que **no están verificadas a nivel de documento**.
+
+### 41. 🟡 Dos de los tres fabricantes de middleware son de **APAC**, y el japonés es invisible en inglés
+
+**Audiokinetic** (Wwise) es de Montreal — **NA**. **Firelight Technologies**
+(FMOD) es de Melbourne — **APAC**. Y **CRI Middleware** (CRIWARE / ADX2) es de
+Tokio — **APAC**, con `ADX2 LE` **gratuito para indie y doujin**, lanzado el
+**2010-07-01** como sucesor de ADX, que según el fabricante sirvió a **más de
+2.000 títulos en 15 años**.
+
+🔴 **CRIWARE no apareció en ninguna de las cuatro patas regionales en inglés ni en
+ninguna consulta temática de GitHub: hubo que buscarlo por nombre propio.** Es el
+mismo modo de falla que esta KB ya tiene catalogado para repos (el nombre no se
+puede grepear si no se sabe), ahora sobre **un incumbente de mercado**.
+Consecuencia de delivery: **un engagement en Japón se integra contra otra
+herramienta que uno en Europa o EE.UU.**, y el adaptador MCP que existe (FMOD,
+Wwise) **no cubre al incumbente japonés**. ⚠️ Cifras de adopción de CRIWARE =
+**declaraciones de marketing**, contradictorias entre sí según fecha (3.200 en
+2016 → 3.500 en 2017 → 5.000+ sin fecha) y referidas a **CRIWARE entera**, no a
+ADX2.
+
+### 42. 🔴 El tier de **propagación acústica** está bloqueado entero, y la única salida comercial pasa por una oficina de transferencia tecnológica
+
+Cuatro artefactos medidos, cuatro bloqueos distintos y ninguna ruta embarcable:
+[`pygsound`](https://github.com/GAMMA-UMD/pygsound) (179 ★) es **no comercial** por
+un notice propio de **UNC Chapel Hill** que además prohíbe *"give the Software to
+any third party"* — **y un integrador de sistemas *es* un tercero**, así que la
+cláusula muerde exactamente a Globant; [`I-Simpa`](https://github.com/Universite-Gustave-Eiffel/I-Simpa)
+(308 ★, institucional francés, **vivo**) es **GPL-3.0**;
+[`openPSTD`](https://github.com/openPSTD/openPSTD) (40 ★) es **GPL-3.0 y está
+abandonado desde 2019**; y el único permisivo,
+[`AcousticSimulator`](https://github.com/thecodeboss/AcousticSimulator) (**MIT**),
+tiene **42 ★ y dos años sin push**.
+
+**Esto no es «thin», es «bloqueado», y son hallazgos distintos.** La salida
+honesta para un cliente que necesite propagación de verdad es **una conversación
+de licenciamiento con la Office of Technology Commercialization de UNC** —igual
+que el pase de energy encontró que el camino a OpenREiD era *"una conversación de
+relicenciamiento con un instituto con nombre"*, no un greenfield.
+
+### 43. 🟢 La regalía de audio espacial la paga el **fabricante del dispositivo**, no el estudio: el cuello existe, pero está un tier abajo del juego
+
+**Dolby, Sony y Fraunhofer** pusieron sus patentes de **MPEG-H 3D Audio** en un
+pool administrado por **Via Licensing**, que según titulares del sector **cubre
+cerca del 90% de los derechos relevantes**; Via publicó una **lista de patentes
+MPEG-H del Q1-2026**. El dato que decide la arquitectura: el modelo del pool
+**cobra por unidad a los fabricantes de dispositivos, mientras los creadores de
+contenido acceden sin cargo**. Contexto de escala: los ingresos de licenciamiento
+de Dolby fueron **US$282 M** en su FQ3-2026, con Atmos citado como motor.
+
+🔴 **Por qué importa y por qué no hay que exagerarlo:** un estudio que *embarca
+contenido* con audio espacial **no es el pagador de la regalía**; el que sí lo
+sería es quien embarque **un dispositivo o un encoder**. Así que el *"cuello
+cerrado"* de este plano **no es la patente, es la herramienta de autoría**
+(tendencia 40). ⚠️ El dato del reparto de costes viene de un análisis **anterior**
+y los términos pueden haber cambiado; los titulares de IAM **no se pudieron leer
+en el cuerpo**; y la venta por **US$25 M** de los pools de Via y Access Advance
+quedó **sin confirmar**. Dato adyacente **no adoptado**: que `Cavern` ofrezca
+**Dolby Atmos** en open source deja abierta una pregunta de patentes que esta
+sesión **no resolvió** y que no se afirma en ninguna dirección.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 27 (2026-11-29): **el plano del píxel**
 
 ### 31. El reescalado es la palanca de rendimiento de 2026 y **no tiene ruta permisiva** — sólo una interfaz permisiva

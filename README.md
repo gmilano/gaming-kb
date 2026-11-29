@@ -106,7 +106,30 @@ updated: 2026-11-29
 > encontró para cuRobo: **`NVIDIA-RTX/Streamline` (MIT) es la interfaz, y el
 > permisivo vive en la interfaz, nunca en el motor.**
 
-> **Último pass: 2026-11-29 (cycle 27).**
+> **Desde el cycle 28**, el **plano del oído**: cómo un sonido se coloca en el
+> espacio, se ocluye tras una pared, se propaga por una sala, se mezcla y llega al
+> oído del jugador. Los cycles 13 y 14 cubrieron el audio **generado** (diálogo,
+> voz, música, SFX) y el cycle 21 el audio **saliendo** del juego hacia el
+> espectador; **el audio DENTRO de la escena no estaba** —`Wwise`, `FMOD`,
+> `HRTF`, `ambisonic`, `occlusion`, `mixer`, `DSP`, `Atmos`: **23 de 24 sondas en
+> cero literal**—. Es la **primera capa de esta KB donde el reparto open/cerrado
+> se INVIERTE respecto del cycle 27**: lo permisivo está en el **motor**
+> (`steam-audio`, Apache-2.0, 3.020 ★, que hace HRTF, oclusión y reflexiones) y lo
+> cerrado está en la **herramienta de autoría** (Wwise, FMOD, CRIWARE), así que la
+> regla no es *"lo permisivo vive en la interfaz"* sino **adoptá el middleware y sé
+> dueño del espacializador** — y como `steam-audio` es *plug-in* de FMOD 2.0+ y
+> Wwise 2023.1+, **las dos decisiones son independientes**. Es también la capa
+> donde la **capa agéntica se fue entera a generar sonido**: 1.390 ★ del lado
+> generación contra **18 ★** del lado runtime (`fmod-studio-mcp` 17, `wwise-mcp`
+> 1), **asimetría de 77 a 1** y el hueco de producto más concreto del pass. Y es
+> el **inverso exacto del cycle 25 frente al Art. 50**: aquel plano quedaba *"fuera
+> de alcance"* por no generar contenido sintético; **éste genera audio sintético,
+> que es materia central del marcado del Art. 50(2)**, cuyo plazo vence el
+> **2-dic-2026**. Dos tiers quedaron **medidos como bloqueados y se escriben así**:
+> la **propagación acústica** (no comercial de UNC, o GPL-3.0) y la **autoría**
+> (no existe open source, ni genérico ni de juegos).
+
+> **Último pass: 2026-11-29 (cycle 28).**
 
 ## Estructura
 
@@ -269,6 +292,29 @@ gaming-kb/
   `$(curl …)` (cycle 24) y el ancho de plegado de BSL-1.0, **éste es el primero
   que está en el documento y no en el instrumento.** Un detector por `size` lo
   ve; un humano que lee "MIT" no lo ve nunca.
+  🔴 **Y la decimocuarta, del cycle 28: la licencia puede ser una propiedad del
+  BUILD, no del repo — y puede tener un carve-out TEMPORAL que el archivo no
+  resuelve.** `leomccormack/Spatial_Audio_Framework` (**774 ★**, Aalto University)
+  sirve 1.201 B que dicen que el software es **ISC por defecto**, *"since all of
+  the core (non-optional) modules are licensed as such"*, pero que **habilitar
+  ciertos módulos opcionales hace que el uso quede gobernado por la GNU GPLv2**:
+  el mismo repo, en el mismo commit, es **ISC o GPL-2.0 según qué compiles**, y el
+  objeto auditable es la **configuración de build** (declarada en
+  `framework/include/saf.h`), no el repositorio. Y
+  `alessandrofama/wwise-godot-integration` (**455 ★**) abre su `LICENSE` con
+  *"Copyright (c) 2023 **Audiokinetic** — All work created by Alessandro Famà
+  between **01.06.2023 and 08.08.2023**, inclusive, is copyrighted by
+  Audiokinetic"* **y después** un MIT: saber qué líneas caen en esa ventana de 69
+  días **exige `git log` por fecha**. Las 24 particiones de grant catalogadas
+  hasta el cycle 27 eran espaciales, de versión o nominales; **éstas son la
+  primera por bandera de compilación y la primera por rango de fechas.** El
+  procedimiento es la **Receta 85**.
+  🔵 **Y el cuarto modo del falso match por bytes, ahora ENTRE familias:**
+  `FNA-XNA/FAudio` (**643 ★**) sirve **zlib** en **1.053 B** —dentro de la banda
+  MIT de esta casa (**1.052–1.183 B**)— y además **escrito como comentario de C**,
+  sin línea de título que detectar. La banda de bytes había fallado por arriba
+  (T101) pero nunca había **alojado otra familia entera**. **Filtro, nunca
+  veredicto.**
 - **`curl` y `WebFetch` no son el mismo canal contra el mismo host.** Medido en el
   cycle 24: `github.com` responde **403 a `curl`** y **200 a `WebFetch`** (★,
   `archived`, rama default), mientras `raw.githubusercontent.com` responde **200 a

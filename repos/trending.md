@@ -4,6 +4,69 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🆕 2026-11-29 — pass cycle 28
+
+Canal de ★: **`gh api search/repositories`**; licencias **leídas en bytes** por
+`raw.githubusercontent.com` en la **rama default** (7 nombres de archivo × 3
+ramas); liveness por **`git ls-remote`** *después* de escribir: **32/32 vivas, 0
+muertas**. Tema: **el plano del oído** (espacialización → oclusión → propagación
+→ mezcla → autoría).
+
+**Dos límites nuevos del instrumento, los dos medidos:**
+
+1. **La consulta de 4 términos devuelve `total=0` donde la de 2 devuelve 54.**
+   `audio occlusion propagation game` = **0 repos**; `audio occlusion` = **54**;
+   `sound propagation` = **181**. Sin la regla de consulta corta, este pass
+   habría publicado *"la oclusión de audio no existe en open source"*, que es
+   falso. **5ª confirmación de la regla en la flota.**
+2. **Un lector que para en el primer archivo de licencia encontrado pierde el
+   segundo brazo de un dual.** El script de este pass encontró
+   `LICENSE-APACHE` en `bevy_kira_audio` y se detuvo; el `LICENSE-MIT`
+   (1.066 B) hubo que pedirlo aparte. **Para repos Rust, enumerar `LICENSE-*`
+   antes de concluir.**
+
+### Repos nuevos de este pass, por tier
+
+| Repo | Licencia (bytes / digest) | ★ | Push | Tier |
+|---|---|---|---|---|
+| [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio) | ✅ **Apache-2.0** (11.357 B, `58d1e17ffe51`) | **3.020** | 2026-11-20 | espacializador — **integra Unity, Unreal, FMOD 2.0+ y Wwise 2023.1+** |
+| [kcat/openal-soft](https://github.com/kcat/openal-soft) | 🟡 **LGPL-2.0** *"GNU LIBRARY"* (23.329 B, `7596f82f1a30`) | **2.785** | 2026-11-29 | motor (ya estaba en la KB; licencia confirmada por bytes) |
+| [jarikomppa/soloud](https://github.com/jarikomppa/soloud) | 🟡 **zlib** para *"SoLoud proper"* (1.169 B, `9eb8c4a1f21a`) | **2.202** | **2024-08-13** | motor — 🔴 15 meses sin push |
+| [GoogleChrome/omnitone](https://github.com/GoogleChrome/omnitone) | ✅ **Apache-2.0** (11.342 B, `18e4a3b310e6`) | 920 | 2026-10-22 | ambisónica web |
+| [LabSound/LabSound](https://github.com/LabSound/LabSound) | ✅ **BSD-2 + BSD-3** (1.706 B, `f864ff865393`) | 795 | 2026-08-07 | motor — fork **más permisivo** que su upstream (**T112**) |
+| [leomccormack/Spatial_Audio_Framework](https://github.com/leomccormack/Spatial_Audio_Framework) | 🟡 **ISC o GPL-2.0 según el build** (1.201 B, `1cf4757585dc`) | 774 | 2026-05-30 | framework académico (Aalto) — **T107** |
+| [stechyo/godot-steam-audio](https://github.com/stechyo/godot-steam-audio) | ✅ **MIT** (1.063 B, `15aa6befdf93`) | 687 | 2026-04-10 | binding Godot ↔ Steam Audio |
+| [FNA-XNA/FAudio](https://github.com/FNA-XNA/FAudio) | 🟡 **zlib en comentario de C** (1.053 B, `7607ff2ca5c9`) | 643 | 2026-11-24 | reimplementación XAudio2 — **T109** |
+| [VoidXH/Cavern](https://github.com/VoidXH/Cavern) | 🔴 **propia NO COMERCIAL** (1.036 B, `a52f63b514b7`) | **618** | **2026-11-27** | renderer clase Atmos — **el más fresco del plano y el más bloqueado** |
+| [ddiakopoulos/libnyquist](https://github.com/ddiakopoulos/libnyquist) | ✅ **BSD-2** (1.301 B, `42fb1e151ace`) | 563 | 2026-03-28 | decodificación de formatos |
+| [resonance-audio/resonance-audio](https://github.com/resonance-audio/resonance-audio) | ✅ **Apache-2.0** (11.357 B, `58d1e17ffe51`) | 543 | **2022-09-08** | **discontinuado** — digest idéntico al de Valve (**T111**) |
+| [NiklasEi/bevy_kira_audio](https://github.com/NiklasEi/bevy_kira_audio) | ✅ **Apache-2.0 + MIT** (9.647 B + 1.066 B) | 475 | 2026-10-13 | audio para Bevy |
+| [videolan/libspatialaudio](https://github.com/videolan/libspatialaudio) | 🟡 **LGPL-2.1+ / comercial** (27.435 B, `97951637c072`) | 325 | 2026-07-14 | ambisónica — promete no relicenciar más restrictivo |
+| [Universite-Gustave-Eiffel/I-Simpa](https://github.com/Universite-Gustave-Eiffel/I-Simpa) | 🟡 **GPL-3.0** (35.120 B, `fe3eea6c599e`) | 308 | 2026-01-18 | propagación — institucional francés, vivo |
+| [igorski/MWEngine](https://github.com/igorski/MWEngine) | ✅ **MIT** (1.073 B, `6940be4b3ee7`) | 283 | 2026-03-14 | motor Android NDK |
+| [chris-hld/spaudiopy](https://github.com/chris-hld/spaudiopy) | ✅ **MIT** (1.066 B, `515f265dd7cd`) | 209 | 2026-10-18 | Python: ambisónica/HRTF |
+| [Any2HRTF/Mesh2HRTF](https://github.com/Any2HRTF/Mesh2HRTF) | 🟡 **EUPL-1.2** (13.826 B, `469bc06528d4`) | 205 | 2026-11-20 | HRTF desde malla 3D — recíproca |
+| [polarch/JSAmbisonics](https://github.com/polarch/JSAmbisonics) | ✅ **BSD-3** sin título (1.486 B, `d65aa96a4904`) | 182 | 2026-09-17 | ambisónica en navegador |
+| [hoene/libmysofa](https://github.com/hoene/libmysofa) | ✅ **BSD-3** sin título (1.450 B, `06d872db1eeb`) | 180 | 2026-10-25 | **lector AES69/SOFA** (Symonics GmbH) |
+| [GAMMA-UMD/pygsound](https://github.com/GAMMA-UMD/pygsound) | 🔴 **NO COMERCIAL** (UNC, 1.832 B, `fbd439b6ceca`) | 179 | **2023-01-17** | propagación — **el tier bloqueado** |
+| [mrDIMAS/hrtf](https://github.com/mrDIMAS/hrtf) | ✅ **MIT** (1.097 B, `041fe91f9e09`) | 101 | 2026-11-08 | HRTF en Rust |
+| [AmplitudeAudio/sdk](https://github.com/AmplitudeAudio/sdk) | ✅ **Apache-2.0** (10.172 B, `59899c6091b5`) | 83 | 2026-11-22 | **lo más cercano a un middleware permisivo** — beta autodeclarada (**T114**) |
+| [rednblackgames/gdx-miniaudio](https://github.com/rednblackgames/gdx-miniaudio) | ✅ **Apache-2.0** (11.347 B, `997edaa2d0da`) | 78 | 2026-11-24 | `miniaudio` para libGDX/Java |
+| [thecodeboss/AcousticSimulator](https://github.com/thecodeboss/AcousticSimulator) | ✅ **MIT** (1.070 B, `cc0bf4651e92`) | 42 | **2023-11-14** | **el único permisivo de propagación** — 42 ★, 2 años sin push |
+| [openPSTD/openPSTD](https://github.com/openPSTD/openPSTD) | 🟡 **GPL-3.0** (35.146 B, `c53a65c2fd56`) | 40 | **2019-02-12** | propagación — copyleft y abandonado |
+
+**Rechazados por licencia, con la razón escrita para que nadie los vuelva a
+probar:** `Vextil/Wwise-Unpacker` (816 ★, **sin archivo de licencia**),
+`bnnm/wwiser` (387 ★, **sin licencia**), `VoidXH/Cavern` (**no comercial escrita a
+mano, sin SPDX**), `GAMMA-UMD/pygsound` (**no comercial de UNC, prohíbe pasar el
+software a un tercero** — y un integrador *es* un tercero).
+
+**Longitudes nuevas para el catálogo de huellas:** Apache **11.342** y **9.647 B**
+(nuevas), Apache **10.172 B** (a 1 byte de los 10.173 del cycle 25), zlib
+**1.169 B** y **1.053 B** (6ª y 7ª), GPL-3.0 **35.120** y **35.146 B** (dos más),
+EUPL-1.2 **13.826 B**, LGPL-2.0 **23.329 B** (primera de esta KB).
+
+
 ## 🆕 2026-11-29 — pass cycle 27
 
 Canal de ★: **`gh api search/repositories`**; licencias **leídas en bytes** por

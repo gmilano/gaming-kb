@@ -4,6 +4,70 @@ region: Global
 updated: 2026-11-29
 ---
 
+## 🎛️ Pass 2026-11-29 (cycle 28) — el tier de **autoría de audio**: tres fabricantes, y el tercero es invisible en inglés
+
+La herramienta donde un diseñador de sonido **construye** la mezcla —banks,
+buses, RTPCs, estados, side-chaining— **no existe en open source**, ni genérica ni
+de juegos. Este pass lo midió y lo escribe así en lugar de rellenar la tabla.
+
+### Los tres incumbentes, y el reparto regional que ninguna búsqueda en inglés muestra
+
+| Producto | Fabricante | Sede | Modelo de licencia medido | Qué lo hace el default |
+|---|---|---|---|---|
+| **Wwise** | Audiokinetic | Montreal (**NA**) | Tier **Indie gratis** con techo de presupuesto de producción de **US$250.000**; opción **por regalía del 1% sobre ventas brutas** post-lanzamiento, sin cargo inicial; licencia *Games-as-a-Service* gratis hasta el lanzamiento y después cuota **mensual según ingresos totales** | El estándar de facto en AAA occidental. Es también la herramienta que piden los avisos de empleo de audio en LATAM |
+| **FMOD** | Firelight Technologies | Melbourne (**APAC**) | Cuotas **por juego**: gratis / **US$2.000** / **US$6.000** / **US$18.000** según tier; criterios de elegibilidad del tier gratuito históricamente presupuesto < US$500k e ingresos < US$200k/año | El default de indie y mobile, y el que `steam-audio` soporta desde la versión 2.0 |
+| **CRIWARE / ADX** | CRI Middleware | Tokio (**APAC**) | `ADX2 LE` **gratuito** para indie y *doujin*; el resto, comercial sin tarifa pública | 🔴 **El incumbente de Japón, y no aparece en ninguna búsqueda en inglés.** ADX2 salió el **2010-07-01**, sucediendo a ADX, que el fabricante dice haber provisto a **más de 2.000 títulos en 15 años** |
+
+⚠️ **Las cifras de precio y de adopción son de páginas del propio fabricante y de
+listados de terceros, y no están verificadas a nivel de documento**: `fmod.com` y
+`audiokinetic.com` **no resuelven en esta sesión** (fuera de los dominios
+permitidos; se probó una vez y se dejó de probar). Las cuentas de adopción de
+CRIWARE son **declaraciones de marketing** y se contradicen entre sí según la
+fecha: **3.200 juegos** (blog CRIWARE, 2016) → **3.500** (entrevista, 2017) →
+**más de 5.000** (página CRIWARE, sin fecha), y además cubren **CRIWARE entera**,
+no ADX2 sola. Un comunicado nombra a **Bandai Namco, Sega y Square Enix** como
+usuarios, **sin verificación independiente**. No hay investigación de market
+share auditada en lo que esta sesión pudo leer.
+
+### 🔴 El patrón que importa para cotizar: **los tres cobran según el tamaño del comprador**
+
+Wwise pone un **techo de presupuesto** (US$250k) y una **regalía sobre ventas
+brutas** (1%); FMOD escalona **por juego** según presupuesto e ingresos; la GaaS
+de Wwise cobra **mensual según ingresos totales**. Es la misma forma que el pase
+de automotive midió en cuatro consorcios de datos de referencia no relacionados
+(precio escalado al tamaño del comprador) — **y es la primera vez que esta flota
+la mide sobre un RUNTIME y no sobre un dato**. Consecuencia operativa: **el coste
+del middleware no se puede estimar sin el P&L del cliente**, y en un engagement de
+*co-desarrollo* hay que preguntar **de quién es el juego** antes de elegir la
+herramienta, porque el tier depende de los ingresos de quien publica.
+
+### Lo que sí se puede adoptar, y dónde encaja
+
+| Tier | ¿Hay open source adoptable? | Qué se adopta | Qué se construye |
+|---|---|---|---|
+| **Autoría / mezcla** (banks, buses, RTPC) | 🔴 **No.** Ni genérico ni de juegos | Wwise, FMOD o CRIWARE según región y P&L | El **adaptador MCP** para que un agente maneje la herramienta (`fmod-studio-mcp`, `wwise-mcp`) |
+| **Espacialización / HRTF / oclusión** | ✅ **Sí, y es Apache-2.0** | `steam-audio` 4.8.1 — **se enchufa dentro de Wwise 2023.1+ y FMOD 2.0+** | El perfilado por plataforma y las reglas de oclusión de cada juego |
+| **Motor y mezclador de bajo nivel** | ✅ **Sí, abundante** | `openal-soft`, `soloud`, `FAudio`, `LabSound`, `miniaudio`, `AmplitudeAudio/sdk` | — |
+| **Propagación acústica** | 🔴 **No usable** | nada embarcable: no comercial (`pygsound`) o GPL-3.0 (`I-Simpa`, `openPSTD`) | Si el cliente lo necesita, es **licenciamiento con UNC** o aproximación propia |
+| **Dato HRTF** | 🟡 **Lector sí, dato según set** | `libmysofa` (BSD-3) para leer AES69/SOFA | La **auditoría de procedencia de cada set HRTF**, que es donde está el riesgo real |
+
+### 🟡 El ecosistema open source alrededor de Wwise es de *extracción*, no de extensión — y casi todo sin licencia
+
+Medido en la consulta `wwise` ordenada por estrellas: los artefactos más
+estrellados que rodean al middleware dominante **desempacan sus banks**, no lo
+extienden, y **no se pueden usar**: `Vextil/Wwise-Unpacker` (816 ★, **sin archivo
+de licencia**), `bnnm/wwiser` (387 ★, **sin licencia**), `hcs64/ww2ogg` (404 ★,
+BSD-3). El único puente de integración real es
+[alessandrofama/wwise-godot-integration](https://github.com/alessandrofama/wwise-godot-integration)
+(455 ★, push 2026-11-28) — y su licencia lleva adentro **una ventana de copyright
+de Audiokinetic** (**T108**). El lado FMOD tiene
+[heraldofgargos/godot-fmod-integration](https://github.com/heraldofgargos/godot-fmod-integration)
+(MIT, 177 ★) **sin push desde 2021-10-28**. 🔴 **O sea: la integración del
+middleware con el motor open source del sector está, o vendor-licenciada, o
+abandonada.** Eso es un hueco de producto, y es chico y concreto.
+
+
+
 ## 🆕 Pass 2026-11-29 (cycle 27) — plataformas reales del **plano del píxel**, y la primera capa de esta página donde el líder absoluto NO tiene brazo comercial y lo dice por escrito
 
 El patrón de las ocho capas anteriores era: una plataforma permisiva grande,

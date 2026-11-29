@@ -2241,6 +2241,46 @@ propia oferta local**. No se reutiliza el argumento de LATAM en EMEA.
 
 ### North America
 
+#### 🆕 Oportunidad del pass cycle 28 (2026-11-29) — plano del oído: **las dos puntas de este plano son instituciones norteamericanas, y una de ellas es la que bloquea**
+
+Medido sobre los 32 artefactos del plano: **las dos únicas rutas permisivas
+*productizadas* son corporativas de NA** —
+[`steam-audio`](https://github.com/ValveSoftware/steam-audio) de **Valve**
+(Apache-2.0, 3.020 ★, push 2026-11-20) y
+[`omnitone`](https://github.com/GoogleChrome/omnitone) de **Google** (Apache-2.0,
+920 ★)— y **el bloqueo duro del plano también es de NA**:
+[`pygsound`](https://github.com/GAMMA-UMD/pygsound) lleva un notice de **UNC
+Chapel Hill** que lo restringe a uso **no comercial** y prohíbe expresamente
+*"give the Software to any third party"*. El middleware dominante, **Wwise**, es
+de **Audiokinetic (Montreal)**. Y hay un aviso de historia: el SDK espacial de
+Google, [`resonance-audio`](https://github.com/resonance-audio/resonance-audio),
+está **discontinuado desde 2022-09-08** — **la ruta permisiva de audio espacial
+ya se abandonó una vez en esta región.**
+
+**Los tres entregables, en orden de madurez de venta:**
+
+1. **Auditoría de la ventana de copyright del integrador** (**T108**). Si el
+   cliente usa [`wwise-godot-integration`](https://github.com/alessandrofama/wwise-godot-integration)
+   (455 ★, el puente más fresco de la capa), su `LICENSE` dice que **todo el
+   trabajo creado entre el 01.06.2023 y el 08.08.2023 es copyright de
+   Audiokinetic**. Determinar qué líneas caen adentro **exige `git log` por
+   fecha**: no se puede responder leyendo el archivo de licencia. Es un
+   entregable acotado, con respuesta binaria y de riesgo real.
+2. **El adaptador MCP del middleware que el cliente ya tiene.** Hoy el mejor del
+   mundo del lado FMOD tiene **17 ★** y del lado Wwise **1 ★**. No es un mercado
+   disputado: es un hueco.
+3. **Separar la decisión de middleware de la de espacialización**, que en este
+   plano son independientes porque `steam-audio` es plug-in de **ambos** (FMOD
+   2.0+ y Wwise 2023.1+) y no un reemplazo de ninguno.
+
+⚠️ **Hueco declarado, no silencio:** la pata regional mandada no devolvió
+**ninguna norma estadounidense de 2026 específica de videojuegos** para esta capa.
+El informe que domina los resultados —*State of AI in Gaming 2026* (UNLV/KPMG)—
+es **de *gambling*, no de videojuegos**: esta KB ya tenía el homónimo registrado
+(tendencia 25) y aquí se confirma con número nuevo (**4 de 4 patas regionales**).
+Lo único player-facing que apareció es una **coalición de seguridad infantil de
+Roblox con la Attorney General Alliance**, que no es de audio.
+
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
 
 - **Oportunidad 1 — La auditoría de señal de edad de tienda, que es un deber de
@@ -2922,6 +2962,47 @@ shader** (SSIM/FLIP contra referencia, ms de GPU, vatios) antes de prometer un
 agente que lo optimice.
 
 ### EMEA
+
+#### 🆕 Oportunidad del pass cycle 28 (2026-11-29) — plano del oído: **EMEA es dueña de la investigación de audio espacial, y por eso su stack es el RECÍPROCO**
+
+**La asimetría regional de licencias de este plano está medida y es nítida.** Casi
+todo el sustrato científico del audio espacial es **europeo e institucional**, y
+casi todo él es **recíproco o académico**:
+
+| Artefacto | Origen (verificado en el propio archivo/organización) | Licencia | Qué implica |
+|---|---|---|---|
+| [`Spatial_Audio_Framework`](https://github.com/leomccormack/Spatial_Audio_Framework) | **Aalto University**, Finlandia (`leo.mccormack(at)aalto.fi` en el README) | **ISC o GPL-2.0 según el build** | **T107**: hay que auditar la configuración de compilación, no el repo |
+| [`libspatialaudio`](https://github.com/videolan/libspatialaudio) | **VideoLAN / VideoLabs**, Francia | **LGPL-2.1+** / comercial | Enlazable; y promete **no relicenciar más restrictivo** |
+| [`libmysofa`](https://github.com/hoene/libmysofa) | **Symonics GmbH**, Alemania | **BSD-3** | ✅ El lector AES69/SOFA, y **el único permisivo limpio del grupo** |
+| [`Mesh2HRTF`](https://github.com/Any2HRTF/Mesh2HRTF) | consorcio académico europeo | **EUPL-1.2** | **Recíproca** (la EUPL no es Apache) |
+| [`I-Simpa`](https://github.com/Universite-Gustave-Eiffel/I-Simpa) | **Université Gustave Eiffel**, Francia | **GPL-3.0** | Vivo y serio, pero copyleft fuerte |
+| [`JSAmbisonics`](https://github.com/polarch/JSAmbisonics) | Archontis Politis, Finlandia | **BSD-3** sin título | ✅ Permisivo |
+| [`soloud`](https://github.com/jarikomppa/soloud) | Jari Komppa, Finlandia | **zlib** | Permisivo, pero **15 meses sin push** |
+| [`Cavern`](https://github.com/VoidXH/Cavern) | autor húngaro (`en.sbence.hu`, dentro del `LICENSE.md`) | 🔴 **propia NO COMERCIAL** | El más estrellado y fresco del plano, **inusable** |
+
+🔴 **El argumento de soberanía europea tiene aquí un filo incómodo y hay que
+decirlo entero: Europa produjo el conocimiento y lo licenció de forma que una
+empresa no puede embarcarlo sin pensar, mientras las dos piezas que un estudio
+pone en producción mañana son de Valve y de Google.** El entregable que sale de
+eso es concreto: **el subconjunto compatible con el producto del cliente,
+demostrado con la licencia en la mano** — exactamente la forma que el cycle 17
+encontró para el pipeline europeo y el cycle 14 para los assets.
+
+**Y el reloj regulatorio, que en esta capa aplica de lleno (ver tendencia 39):**
+faltan **3 días** para el **2-dic-2026**, plazo del **marcado legible por máquina
+del Art. 50(2)** para sistemas generativos **ya en el mercado antes del
+2-ago-2026**; el resto del Art. 50 **ya rige desde el 2-ago-2026**; **el audio
+está explícitamente cubierto**; y el **Digital Omnibus — Reglamento (UE)
+2026/1744 — no lo postergó**. A diferencia del plano del cycle 25, que quedaba
+**fuera de alcance**, acá hay generación de audio sintético en producción, así que
+**el expediente de marcado es el entregable con fecha**. ⚠️ Todo verificado en
+**modo extendido pero sobre blogs jurídicos y de proveedores**: `eur-lex.europa.eu`
+**no resuelve en esta sesión** y nada de esto está verificado a nivel de documento.
+
+**Contexto de industria, no de norma:** la **EGDF** fijó *human-led AI* como
+prioridad 2026 junto con pago justo de plataformas y soberanía digital, y **Games
+Workshop prohibió a sus empleados usar contenido generado por IA en sus juegos en
+enero de 2026** — el caso de política interna más citable de la región.
 
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
 
@@ -3766,6 +3847,48 @@ generado **en tiempo real** dentro de un juego).
 
 ### APAC
 
+#### 🆕 Oportunidad del pass cycle 28 (2026-11-29) — plano del oído: **dos de los tres fabricantes de middleware son de APAC, y el japonés no aparece en inglés**
+
+**El dato de delivery más accionable de todo el pass.** El reparto de sedes de los
+tres incumbentes de autoría de audio es: **Audiokinetic / Wwise → Montreal (NA)**;
+**Firelight Technologies / FMOD → Melbourne (APAC)**; **CRI Middleware / CRIWARE
+y ADX2 → Tokio (APAC)**.
+
+🔴 **CRIWARE no apareció en ninguna de las cuatro patas regionales en inglés, ni
+en ninguna consulta temática de GitHub: hubo que buscarlo por nombre propio.**
+ADX2 se lanzó el **2010-07-01** como sucesor de ADX, que según el fabricante
+sirvió a **más de 2.000 títulos en 15 años**, y tiene **`ADX2 LE` gratuito para
+indie y *doujin*`**. ⚠️ Las cuentas de adopción son **marketing del fabricante y
+se contradicen según la fecha** (3.200 juegos en 2016 → 3.500 en 2017 → *"más de
+5.000"* sin fecha), cubren **CRIWARE entera** y no ADX2 sola, y el comunicado que
+nombra a **Bandai Namco, Sega y Square Enix** **no tiene verificación
+independiente**. No hay estudio de market share auditado en lo que esta sesión
+pudo leer.
+
+**Las dos consecuencias operativas, y las dos son vendibles:**
+
+1. **Un engagement en Japón se integra contra una herramienta distinta** que uno
+   en Europa o EE.UU. El inventario de adaptadores MCP del mundo —`fmod-studio-mcp`
+   (17 ★) y `wwise-mcp` (1 ★)— **no cubre al incumbente japonés**. Es un hueco
+   nombrado, medido y chico.
+2. **`steam-audio` sí cruza la frontera** (es plug-in de Unity, Unreal, FMOD y
+   Wwise), así que la capa de espacialización **se puede estandarizar global**
+   aunque la de autoría sea distinta por región. Eso es precisamente lo que hace
+   proponible una arquitectura única para un publisher multirregión.
+
+⚠️ **Huecos declarados:** **no se encontró ninguna norma de audio ni de IA
+específica del sector videojuegos en Japón, Corea o China** en esta pata — lo que
+hay es regulación **transversal** más un *patchwork* de aprobación de títulos,
+límites de monetización y reglas de juego para menores, descrito por los
+analistas como el principal freno estructural de la región. El dato duro
+adyacente: **China aprobó 173 títulos nuevos en agosto de 2025, el lote más
+grande desde 2020** (fuente de análisis sectorial, no oficial). Y una pieza que
+**esta KB ya tiene** del cycle 21 y que **se combina** con la tendencia 39: el
+etiquetado de contenido sintético que exige China **va embebido en el archivo y se
+escribe al encodear** — de modo que **el marcado de audio sintético ahora existe
+en dos regiones con mecánicas distintas**, y el adapter de marcado es uno por
+régimen, no uno global.
+
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
 
 - 🔴 **Oportunidad 1 — El instrumento más famoso de APAC EXCLUYE a los juegos, y
@@ -4567,6 +4690,63 @@ azar. **Cero medido, no silencio:** el riesgo regulatorio de esta capa en APAC
 es, hoy, **de control de exportación de hardware**, no de software gráfico.
 
 ### LATAM
+
+#### 🆕 Oportunidad del pass cycle 28 (2026-11-29) — plano del oído: **cero artefactos de origen LATAM en los 32 del plano, y la restricción de la región no es la licencia: es el precio por asiento**
+
+**Lo primero, medido y dicho sin adornos: de los 32 artefactos de este plano,
+NINGUNO es de origen LATAM.** No es un hueco de búsqueda —se revisó el origen de
+cada uno— es una ausencia real, y es consistente con lo que el cycle 25 midió para
+el plano del cuerpo. **Y aun así este plano tiene el mejor argumento comercial
+LATAM de los últimos cuatro passes, porque la región no está ausente del
+*trabajo*: está ausente del *repositorio*.**
+
+**Lo que sí está medido en la región:**
+
+- **Brasil lidera los ingresos regionales y tiene más de 1.000 desarrolladores de
+  juegos** (informe Xsolla + GamesBeat para gamescom latam 2026); **México tiene
+  72,6 millones de jugadores**; Argentina, Chile y Colombia aportan cada vez más
+  a lanzamientos internacionales.
+- **La región está pasando de *outsourcing* a *ownership*** (cobertura de
+  GamesBeat en gamescom latam, São Paulo): los estudios empiezan a publicar y
+  financiar lo propio en lugar de sólo co-desarrollar.
+- **Los avisos de empleo de audio en Brasil piden experiencia en Wwise o FMOD** y
+  títulos publicados. O sea: **la herramienta propietaria es el requisito de
+  contratación de la región**, no una opción de arquitectura.
+- gamescom latam **2025** tuvo una sesión sobre **cómo se estructuran los
+  departamentos de audio**, y hubo nominados a **Best Sound** de Argentina y
+  Brasil.
+- El estudio **PGB Latam 2026**, presentado en gamescom latam, encontró que **una
+  parte grande de los jugadores latinoamericanos está dispuesta a jugar juegos
+  desarrollados con herramientas de IA**, con reservas explícitas por despidos y
+  pérdida de creatividad.
+
+🔴 **El argumento, y es de economía unitaria, no de conformidad.** Los tres
+middlewares **cobran según el tamaño del comprador** (tendencia 40): Wwise libera
+el tier Indie bajo un **techo de presupuesto de US$250.000** o cobra **1% de
+ventas brutas**, y su licencia GaaS cobra **mensual según ingresos totales**; FMOD
+escalona **por juego** (gratis / US$2.000 / US$6.000 / US$18.000). **Mientras un
+estudio LATAM co-desarrolla para un publisher extranjero, el tier lo paga el
+publisher. En el momento en que pasa a publicar lo propio —que es justo la
+transición que la región está haciendo— el tier pasa a ser SUYO.** Por eso la
+pregunta *"¿de quién es el juego?"* es, en esta región y en este momento, una
+pregunta de costes y no de contrato.
+
+**El entregable que sale de ahí:** un **stack de audio de coste marginal cero**
+sobre `steam-audio` (Apache-2.0) + un motor permisivo (`openal-soft`, `soloud`,
+`miniaudio`, `AmplitudeAudio/sdk`) + `libmysofa` (BSD-3) para el dato HRTF, **con
+el adaptador MCP encima**, propuesto exactamente cuando el estudio cruza de
+co-desarrollo a publicación propia. ⚠️ Un dato que circula y que esta KB **no
+adopta**: *"más de 13.000 profesionales de desarrollo de juegos en Brasil,
+incluidos ingenieros de audio"* es de **2023 y de un post de LinkedIn** — se
+registra como pista, no como cifra. Y el **PNUD** advierte que América Latina y
+el Caribe **van rezagados en adopción de IA**, lo que es el contrapeso honesto de
+todo lo anterior.
+
+⚠️ **Hueco declarado:** no se encontró **ningún estudio de audio LATAM nombrado
+con headcount, ni censo regional de la especialidad, ni norma 2026 de IA en
+videojuegos por país** (Brasil, México, Colombia). Se buscó por nombre y no
+apareció: es hueco **de búsqueda y de publicación**, no necesariamente de
+actividad.
 
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
 
@@ -5559,6 +5739,58 @@ este pass).
   propuesta como dato.
 
 ### Global
+
+#### 🆕 Oportunidad del pass cycle 28 (2026-11-29) — plano del oído: **el backlash parte esta capa en dos, y sólo una mitad está expuesta**
+
+El dato de industria más repetido de 2026 es que **la adopción subió y la
+aceptación bajó**: Omdia pone el *"AI backlash"* como tendencia clave del año, hay
+títulos **review-bombeados por assets generados con IA**, y KPMG (Scott Purdy)
+pronostica que **las integraciones más profundas serán herramientas de back-end,
+no contenido generado de cara al jugador**. En paralelo, una encuesta citada por
+el responsable de juegos de Google Cloud dice que **~90% de los desarrolladores
+usa IA en algún punto del pipeline**, se contaron **más de 10.000 despidos en la
+industria en el primer semestre de 2026**, BCG anticipa una **avalancha de juegos
+nuevos** y AlixPartners proyecta **primas de valuación de 2-3x** para estudios que
+combinen IP duradera con IA avanzada. ⚠️ Todo esto es **pronóstico de consultora o
+fuente secundaria** —la cifra de *7.300 juegos en Steam usando IA generativa*
+llega por cobertura de tercer grado— y se etiqueta como tal, no se adopta.
+
+🔴 **Por qué esto es la observación más útil del pass: la división back-end /
+player-facing cae EXACTAMENTE sobre la línea que separa los dos tiers de esta
+capa.**
+
+| Mitad del plano | ¿La toca el backlash? | Artefactos | Lectura comercial |
+|---|---|---|---|
+| **Runtime** — espacialización, oclusión, mezcla, HRTF | 🟢 **No.** Es infraestructura invisible: nadie review-bombea un HRTF | `steam-audio`, `openal-soft`, `soloud`, `LabSound`, `libmysofa`, `AmplitudeAudio/sdk` | **Donde se puede gastar presupuesto de IA sin tocar la herida** — y encima es el tier permisivo |
+| **Generación** — SFX, música y voz sintética | 🔴 **Sí, de frente.** Es asset de cara al jugador | `audio-studio-mcp`, `music-skill`, `lumina-sfx`, `plinkfx` | Necesita **divulgación, marcado Art. 50 y decisión de política interna** (Games Workshop prohibió, enero 2026) |
+
+Es la misma forma que el cycle 17 encontró para la fábrica (*"lo único que Steam
+exime y el backlash no toca"*) y el cycle 16 para el plano de datos, ahora con una
+diferencia que la hace más fuerte: **acá las dos mitades conviven en el mismo
+equipo y en el mismo sprint**, así que la recomendación no es elegir una, es
+**separarlas explícitamente en la arquitectura y en el contrato** — el runtime va
+sin carga de conformidad, la generación va con expediente de marcado.
+
+**El mapa de tiers del plano, para abrir cualquier engagement de audio:**
+
+| Tier | Estado open source | Qué se hace |
+|---|---|---|
+| Autoría / mezcla | 🔴 **No existe**, ni genérico ni de juegos | Se adopta Wwise / FMOD / CRIWARE según región y P&L |
+| Espacialización / HRTF / oclusión | ✅ **Apache-2.0, vivo, 3.020 ★** | **Se posee**: `steam-audio` entra como plug-in del middleware |
+| Motor y mezclador | ✅ **Permisivo y abundante** | Se adopta |
+| Dato HRTF | 🟡 Lector BSD-3; el dato, según el set | Se audita la procedencia de cada set |
+| Propagación acústica | 🔴 **Bloqueado** (no comercial o GPL-3.0) | Licenciamiento con UNC, o aproximación propia |
+| Agente del runtime | 🟡 **Existe con 17 y 1 ★** | **Se construye** |
+
+> ⚠️ **Nota de método de este pass, y es una confirmación con número nuevo.** Las
+> cuatro patas regionales mandadas (`AI gaming {región} 2026 adoption regulation
+> players`) devolvieron **4 de 4** material de ***gambling***, no de videojuegos,
+> incluido el informe-faro del año (*State of AI in Gaming 2026*, UNLV/KPMG).
+> Esta KB **ya tenía el homónimo registrado** (tendencia 25), así que esto no es
+> un hallazgo: es la medición de **cuánto** cuesta. El homónimo no sólo contamina
+> el índice de repos — **secuestra la pata regional entera del método**, y la
+> única defensa medida es buscar por **nombre propio del artefacto o del
+> fabricante** (así apareció CRIWARE, que ninguna consulta genérica devolvió).
 
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
 
