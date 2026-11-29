@@ -1,8 +1,137 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🆕 2026-11-29 — pass cycle 27
+
+Canal de ★: **`gh api search/repositories`**; licencias **leídas en bytes** por
+`raw.githubusercontent.com` en la **rama default**; liveness + rama + rename por
+**`git ls-remote --symref`**; canal nuevo **15 = diff del árbol contra la lista
+de alcance que la licencia lleva adentro**. Tema: **el plano del píxel**
+(lenguaje → compilador → abstracción → acondicionamiento → reescalado → porteo).
+
+**Dos límites nuevos del instrumento, los dos medidos:**
+
+1. 🔴 **`gitlab.freedesktop.org` está fuera de la política de red de esta
+   sesión**: `403 connect_rejected` por `curl` y `ENOTFOUND` por `WebFetch` —
+   **los dos canales**, como manda la Receta 65. Por eso **Mesa no está
+   tabulado**: es el driver gráfico MIT que ejecuta el eslabón de porteo entero
+   (RADV es el backend Vulkan de DXVK y vkd3d-proton en el Steam Deck). **Cero
+   de instrumento, no de oferta.** Conjetura de espejo propia, probada y
+   fallida: `Mesa3D/mesa` y `mesa3d/mesa`, **ambos DEAD**.
+2. 🔴 **El canal de búsqueda no puede contar un fork, ni aunque sea el
+   canónico.** `repo:ValveSoftware/gamescope` devuelve **`total=0` sin error**;
+   `ls-remote` y `raw` lo sirven; el canal 2 (WebFetch) revela **5,2k ★, 488
+   forks, `forked from ValveSoftware/steamos-compositor`**. **Confirma T95**
+   (cycle 25) en su caso más caro: un ranking del plano por estrellas **omite el
+   compositor por el que pasa cada frame del Steam Deck**.
+
+### Fundaciones del plano medidas este pass (35 direcciones: 34 GitHub + 1 GitLab inalcanzable)
+
+| Repo | ★ | Licencia (bytes, sha256₁₂) | Rama default | Rol |
+|---|---|---|---|---|
+| [google/filament](https://github.com/google/filament) | 20.812 | Apache-2.0 (11.362 B, `02d70b593dd8`) | `main` | motor PBR *real-time* portable |
+| [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) | 18.659 | **dual** MIT (1.078 B) / Apache (10.173 B, `a6cba85bc92e`) | ⚠️ **`trunk`** | implementación de WebGPU |
+| [doitsujin/dxvk](https://github.com/doitsujin/dxvk) | 18.608 | Zlib/libpng (1.074 B, `a5cb1a6ded7d`) | `master` | D3D9/10/11 → Vulkan |
+| [bkaradzic/bgfx](https://github.com/bkaradzic/bgfx) | 17.683 | BSD-2-Clause (1.299 B, `ac2e0d253b15`) | `master` | 15 backends, *bring your own engine* |
+| [wolfpld/tracy](https://github.com/wolfpld/tracy) | 17.199 | BSD-3 **prefaciado** (1.618 B, `27ab6b51e57f`) | `master` | profiler de frame; badge `NOASSERTION` |
+| [baldurk/renderdoc](https://github.com/baldurk/renderdoc) | 11.364 | MIT (1.205 B, `ba3b05b7f5bf`) | ⚠️ **`v1.x`** | captura y debug de frame |
+| [playcanvas/supersplat](https://github.com/playcanvas/supersplat) | 10.747 | MIT (1.064 B, `42fa51ddd556`) | `main` | editor de *gaussian splats* |
+| [floooh/sokol](https://github.com/floooh/sokol) | 10.469 | Zlib (897 B, `72f9367756db`) | `master` | headers single-file |
+| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | 8.969 | MIT (1.079 B, `f03037ca7bad`) | `master` | malla: simplificar, clusterizar, comprimir |
+| [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | 7.683 | 🔴 **TOST 1.0** (49.827 B, `4d6e8e3a9bd0`) | ⚠️ **`dev`** | intercambio de escena + 60 terceros |
+| [google/draco](https://github.com/google/draco) | 7.570 | Apache-2.0 **+ Unlicense** (13.898 B, `d3709b0fb4b8`) | `main` | compresión de geometría glTF |
+| [nerfstudio-project/gsplat](https://github.com/nerfstudio-project/gsplat) | 5.979 | Apache-2.0 (11.345 B, `96a4f89293c0`) | `main` | rasterizador de splats **permisivo** |
+| [shader-slang/slang](https://github.com/shader-slang/slang) | 5.845 | Apache-2.0 **WITH LLVM-exception** (1.490 B, `b738d98b7725`) | `master` | lenguaje de shading bajo Khronos |
+| [KhronosGroup/Vulkan-Samples](https://github.com/KhronosGroup/Vulkan-Samples) | 5.426 | Apache-2.0 (11.355 B, `9c18288ad999`) | `main` | referencia ejecutable Vulkan |
+| [DiligentGraphics/DiligentEngine](https://github.com/DiligentGraphics/DiligentEngine) | 4.530 | Apache-2.0 (**`License.txt`**, 10.173 B, `a6cba85bc92e`) | `master` | abstracción 5 APIs |
+| [microsoft/DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler) | 3.709 | **NCSA + 4 más** (`LICENSE.TXT`, 29.241 B, `27a49e35d1da`) | `main` | compilador HLSL de Windows/Xbox |
+| [KhronosGroup/glslang](https://github.com/KhronosGroup/glslang) | 3.626 | 🔴 **6 grants en 1 archivo** (54.615 B, `17e70c676e15`) | `main` | GLSL/HLSL → SPIR-V |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | 3.532 | 🔴 **Prosperity 3.0.0** (3.096 B, `07011ea2ef98`) | `main` | librería de shaders multi-lenguaje ⛔ noncommercial |
+| [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal) | 3.158 | Apache-2.0 (11.347 B, `065fcf48d6af`) | `master` | textura supercomprimida (base de KTX2) |
+| [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) | 3.063 | 🟡 **LGPL-2.1-or-later** (26.530 B + `COPYING` 800 B) | `master` | **D3D12 → Vulkan** |
+| [PixarAnimationStudios/OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) | 3.092 | 🔴 **TOST 1.0** (10.186 B, `9211071ceaea`) | ⚠️ **`dev`** | subdivisión de superficies |
+| [KhronosGroup/SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross) | 2.565 | Apache-2.0 (11.358 B, `cfc7749b96f6`) | `main` | SPIR-V → GLSL/HLSL/MSL |
+| [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | 2.317 | Apache-2.0 (10.173 B, `a6cba85bc92e`) | `main` | intercambio de materiales |
+| [AcademySoftwareFoundation/OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO) | 2.152 | BSD-3 (1.485 B, `82a40c52065e`) | `main` | gestión de color |
+| [google/shaderc](https://github.com/google/shaderc) | 2.203 | Apache-2.0 **verbatim** (11.357 B, `c71d239df917`) | `main` | GLSL → SPIR-V; badge `NOASSERTION` |
+| [RenderKit/oidn](https://github.com/RenderKit/oidn) | 2.130 | Apache-2.0 (11.358 B, `cfc7749b96f6`) | `master` | **denoiser** por IA de Intel |
+| [AcademySoftwareFoundation/openexr](https://github.com/AcademySoftwareFoundation/openexr) | 1.893 | BSD-3 (1.501 B, `84853c91d4c2`) | `main` | HDR / *deep image* |
+| [NVIDIA/DLSS](https://github.com/NVIDIA/DLSS) | 1.700 | 🔴 **NVIDIA RTX SDKs LICENSE** (26.620 B, `d4216e39ebef`) | `main` | reescalado NVIDIA ⛔ EULA + mayoría de edad |
+| [GPUOpen-LibrariesAndSDKs/FidelityFX-SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) | 1.898 | 🔴 **binario-solamente + MIT para 943 archivos** (`docs/license.md`, 65.681 B) | `main` | reescalado AMD (FSR 4.1.2) |
+| [GPUOpen-Tools/compressonator](https://github.com/GPUOpen-Tools/compressonator) | 1.466 | MIT, **6 archivos / 1 grant** (1.098 B, `a408ebd610b0`) | `master` | compresión de textura AMD |
+| [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | 1.416 | ✅ **MIT** en comentario de C (1.591 B, `7b6f23e7d6f3`) | `main` | **abstracción DLSS/FSR/XeSS** |
+| [KhronosGroup/KTX-Software](https://github.com/KhronosGroup/KTX-Software) | 1.415 | 🟡 **puntero REUSE** (1.796 B, `126070fd09a8`) | `main` | contenedor KTX2 |
+| [KhronosGroup/SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) | 1.406 | Apache-2.0 + anexo (12.900 B, `7d52847928f6`) | `main` | validador/optimizador SPIR-V |
+| [intel/xess](https://github.com/intel/xess) | 1.032 | 🔴 **Intel Simplified Software License** (4.194 B, `784be42c39a4`) | `main` | reescalado Intel ⛔ binario, sin modificación |
+| [AcademySoftwareFoundation/OpenPBR](https://github.com/AcademySoftwareFoundation/OpenPBR) | 846 | Apache-2.0 (11.357 B, `c71d239df917`) | `main` | modelo de *surface shading* unificado |
+| [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) | **5,2k** (canal 2) | BSD-2 + OpenColorIO + ReShade (4.593 B, `907dd845489c`) | `master` | compositor del Steam Deck. ⚠️ **invisible al canal de ★** |
+
+### 🔴 El mismo sha256 de Apache-2.0 en más owners sin relación — cuarta confirmación
+
+- **`a6cba85bc92e` / 10.173 B** apareció este pass en **`gfx-rs/wgpu`**,
+  **`DiligentGraphics/DiligentEngine`**, **`AcademySoftwareFoundation/MaterialX`**
+  y **`newton-physics/newton`** (este último **re-medido del cycle 25**, donde se
+  registró como "Apache 10.173 B": el archivo es **`LICENSE.md`**, no `LICENSE`,
+  y el byte-count y el sha **coinciden exactos un pass después**). Cuatro owners
+  sin relación: un consorcio Rust, una empresa de middleware, una fundación de
+  cine y la Linux Foundation.
+- **`c71d239df917` / 11.357 B**: `google/shaderc`, `AcademySoftwareFoundation/OpenPBR`
+  y `ynput/ayon-docker`.
+- **`cfc7749b96f6` / 11.358 B**: `KhronosGroup/SPIRV-Cross` y `RenderKit/oidn`
+  (Khronos e Intel).
+- **`43070e2d4e53` / 11.356 B**: `AMD-AGI/AgentKernelArena` — **5º owner** del
+  sha que el cycle 26 encontró en cuatro.
+- **GPL-3.0 = 35.149 B por cuarta vez** (`beeradmoore/dlss-swapper`), tras los
+  tres repos independientes del cycle 22.
+
+**Lectura acumulada, ya con cuatro passes de evidencia:** para Apache-2.0 y
+GPL-3.0 el `sha256` es **estable entre owners** y sirve para detectar *copia
+verbatim*; **no** sirve para decidir la licencia, porque la misma familia tiene
+muchos pesos (este pass: **10.173 / 10.186 / 11.345 / 11.347 / 11.355 / 11.356 /
+11.357 / 11.358 / 11.362 / 12.900 / 13.898**) y porque los pesos de familias
+distintas **se superponen**: 🔴 **`dxvk` es Zlib con 1.074 B, en plena banda MIT
+(1.052-1.205), y `slang` es Apache-con-excepción con 1.490 B, en plena banda
+BSD-3 (1.485-1.618).** El byte-count **marca, nunca decide** — cuarta
+confirmación, y la primera donde la superposición es **entre familias**, no
+dentro de una.
+
+### Rangos de peso medidos en este pass (para el detector, no para el veredicto)
+
+| Familia | Pesos vistos este pass | Nota |
+|---|---|---|
+| MIT | 1.064 · 1.066 · 1.068 · 1.072 · 1.078 · 1.079 · 1.085 · 1.097 · 1.098 · 1.140 · **1.205** · **1.591** | techo nuevo por titulares (renderdoc) y por comentario de C (Streamline) |
+| Zlib | **897** · **1.074** | se mete en la banda MIT |
+| BSD-2 | 1.299 · 4.593 | el de 4.593 lleva 3 grants |
+| BSD-3 | 1.485 · 1.501 · 1.618 | |
+| Apache-2.0 | 10.173 · 11.345 · 11.347 · 11.355 · 11.356 · 11.357 · 11.358 · 11.362 · 12.900 · 13.898 | |
+| TOST 1.0 | 10.186 · 49.827 | **nombre propio nuevo**, sin SPDX |
+| Apache + LLVM-exception | 1.490 | **puntero**, no texto |
+| LGPL-2.1 | 26.530 (+ 800 de aviso) | la convención invertida |
+| GPL-3.0 | 35.149 | 4ª medición idéntica |
+| Prosperity 3.0.0 | 3.096 | ⛔ noncommercial |
+| Gaussian-Splatting (Inria+MPII) | 4.274 · 4.912 | ⛔ noncommercial |
+| EULA de fabricante | 4.194 (Intel) · 26.620 (NVIDIA) · 65.681 (AMD) | ⛔ binario / sin ing. inversa |
+
+### Liveness del plano (push leído por `ls-remote`/API el 2026-11-29)
+
+**Vivos esta semana (push ≤ 4 días):** `meshoptimizer` 11-29 · `SPIRV-Tools`
+11-29 · `slang` 11-28 · `dxvk` 11-28 · `MaterialX` 11-28 · `openexr` 11-28 ·
+`tracy` 11-28 · `renderdoc` 11-28 · `blender` 11-28 · `zou` 11-28 ·
+`SPIRV-Cross` 11-27 · `supersplat` 11-27 · `wgpu` 11-27 · `bgfx` 11-27 ·
+`DiligentEngine` 11-27 · `o3de` 11-27 · `AgentKernelArena` 11-26 · `shaderc`
+11-26 · `DirectXShaderCompiler` 11-26 · `glslang` 11-26 · `godot` 11-26 ·
+`filament` 11-25 · `OpenUSD` 11-25 · `vkd3d-proton` 11-25 · `Vulkan-Samples` 11-23.
+**35 de 35 fundaciones vivas; ninguna archivada.**
+
+🟡 **Dormidos o lentos, dicho como dato:** `lygia` 2026-10-24 (y es el que tiene
+la licencia noncommercial) · `intel/xess` 2026-09-09 · `NVIDIA/DLSS` y
+`Streamline` 2026-10-16 · `gsplat` 2026-09-19 · `RetinaGS` 2024-10-17 ·
+`compressonator` 2026-10-20 · `FidelityFX-SDK` 2026-10-28 (**12 commits en total**
+en el repo). **El tier de fabricantes es el menos vivo del plano** — y es el que
+no se puede forkear.
 
 ## 🆕 2026-11-28 — pass cycle 26
 

@@ -1,8 +1,75 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🆕 Pass 2026-11-29 (cycle 27) — plataformas reales del **plano del píxel**, y la primera capa de esta página donde el líder absoluto NO tiene brazo comercial y lo dice por escrito
+
+El patrón de las ocho capas anteriores era: una plataforma permisiva grande,
+customizable, y un mapa propietario al lado. **Acá el reparto es otro.** Las
+plataformas que producen y consumen el píxel son **enormes y copyleft**, las
+permisivas grandes son **motores** (no herramientas de arte), y la pieza
+propietaria no es una plataforma sino **el reescalador de cada fabricante de
+silicio**.
+
+### Plataformas customizables con IA encima (verificadas en bytes)
+
+| Plataforma | ★ | Licencia (bytes, sha256₁₂) | Rama | Qué se puede construir encima |
+|---|---|---|---|---|
+| [godotengine/godot](https://github.com/godotengine/godot) | 121.047 | ✅ **MIT** | `master` | el único motor completo **permisivo** del mapa: pipeline de render customizable (Forward+/Mobile/Compatibility) y shaders propios. Base natural de un entregable de cliente |
+| [blender/blender](https://github.com/blender/blender) | 22.690 | 🔴 **GPL-2.0-or-later**, y el archivo es un **puntero de 302 B** (`COPYING`, `19e6f4b54177`) | `main` | la herramienta de arte del plano. Add-ons en Python, *render pipeline* por nodos, *geometry nodes* como objetivo de generación por agente |
+| [google/filament](https://github.com/google/filament) | 20.812 | ✅ Apache-2.0 (11.362 B) | `main` | motor PBR embebible en app propia (Android/iOS/web/desktop): el camino cuando el cliente **no** quiere un motor de juego |
+| [o3de/o3de](https://github.com/o3de/o3de) | 9.948 | ✅ **dual Apache-2.0 / MIT, a elección** (`LICENSE.txt` 1.475 B, `fff4ba4b7995`) | ⚠️ `development` | motor de la Linux Foundation, modular por *gems*; el carril AAA permisivo |
+| [DiligentGraphics/DiligentEngine](https://github.com/DiligentGraphics/DiligentEngine) | 4.530 | ✅ Apache-2.0 (`License.txt`) | `master` | abstracción sobre D3D11/12, Vulkan, Metal y WebGPU: el *render backend* de un producto propio |
+| [cgwire/zou](https://github.com/cgwire/zou) | 203 | 🟡 **AGPL-3.0** (34.520 B, `76a97c878c9c`) | `main` | API de **Kitsu**: seguimiento de producción de arte/VFX. El *Shotgun* open source. ⚠️ AGPL: si se expone como servicio, el copyleft alcanza la red |
+| [ynput/ayon-docker](https://github.com/ynput/ayon-docker) | 60 | ✅ Apache-2.0 (11.357 B, `c71d239df917`) | `main` | **AYON** (el sucesor de OpenPype): servidor de pipeline de assets con *addons*. El "Odoo" de esta capa: permisivo, extensible, y con el punto de inserción de IA en el *addon* |
+
+🔴 **El dato de Blender que decide un presupuesto, y está en 302 bytes.** Su
+`COPYING` no es un grant: es un puntero a `doc/license/GPL-license.txt` **más una
+frase que es una declaración negativa de disponibilidad** —
+*"**Apart from the GNU GPL, Blender is not available under other licenses.**"*,
+firmada *"2010, Blender Foundation"*. Es decir: **no hay brazo comercial que
+negociar**, y eso está dicho por escrito desde 2010. Práctico:
+
+- **el ARTE que sale de Blender no es un derivado** → el asset del cliente es del cliente, sin contaminación;
+- **un add-on en Python** que se distribuya es GPL;
+- **embeber código de Blender** en un producto cerrado **no tiene ruta legal**, y no existe la licencia comercial a la que recurrir.
+
+Es la contracara exacta de `FSL-1.1-Apache-2.0` (cycle 26) y de `FCL-1.0-MIT`
+(cycle 19): esas licencias **codifican** un modelo de negocio del licenciante;
+Blender **declara que no hay ninguno**. **Las tres son decisiones comerciales
+escritas en el archivo de licencia.**
+
+🔵 **El par AYON / Kitsu es la oportunidad limpia de esta página.** Es el único
+lugar del plano donde hay una **plataforma de pipeline** permisiva (AYON,
+Apache-2.0) con arquitectura de *addons*, y donde el agente tiene trabajo obvio
+y medible: el acondicionamiento del asset (`meshoptimizer`, `draco`,
+`basis_universal`, `KTX-Software`) es **determinista, verificable y aburrido** —
+exactamente el perfil que un agente hace bien y que un artista no debería hacer.
+**60 ★.** La alternativa de seguimiento (Kitsu/zou, 203 ★) es **AGPL**, así que
+la topología importa: AYON como servidor propio del cliente, Kitsu **sólo** si el
+cliente acepta AGPL o lo mantiene interno.
+
+### El mapa propietario contra el que compite esta capa — y la asimetría que lo define
+
+| Pieza propietaria | Dueño | Lo que el open source **sí** tiene | Lo que **no** tiene |
+|---|---|---|---|
+| **Unreal Engine** (render, Nanite, Lumen) | Epic (US) | Godot (MIT), O3DE (dual) | paridad de *virtualized geometry* y GI en tiempo real |
+| **Unity** (SRP, URP/HDRP) | Unity (US) | Godot, Filament | 🔴 y el cycle 24 ya midió que **Unity es MIT en el cable v1 y Unity Companion License en v2/v3 y en la entrada** |
+| **FidelityFX / XeSS / DLSS** | AMD · Intel · NVIDIA (US) | `NVIDIA-RTX/Streamline` (**MIT**) como interfaz | ⛔ **ningún reescalador de calidad permisivo**: los tres motores son binario-solamente o EULA |
+| **Omniverse / Kit** | NVIDIA (US) | **OpenUSD** (TOST) + MaterialX + OpenPBR (Apache) | el runtime y las extensiones; el formato **sí** es abierto |
+| **Houdini / Maya / Substance** | SideFX · Autodesk · Adobe | Blender (GPL) | *interop* sin fricción y el *tooling* de estudio AAA |
+| **Simplygon / InstaLOD** | Microsoft · InstaLOD (US/DE) | `meshoptimizer` (MIT), `meshify` (MIT) | el LOD automático de calidad de producción |
+
+🔴 **La asimetría de este plano, en una línea:** el **formato** convergió abierto
+(OpenUSD, glTF, MaterialX, OpenPBR, KTX2, SPIR-V), el **motor de render**
+convergió permisivo (Godot, Filament, O3DE, bgfx, wgpu), y **el reescalado —la
+única pieza que decide si el juego corre— quedó íntegramente en manos de tres
+fabricantes de silicio estadounidenses, con grants binario-solamente.** El
+cycle 23 midió un estándar que convergió solo (OpenXR); éste mide **lo contrario
+en la misma capa**: estándares abiertos arriba y abajo, con un **cuello cerrado
+en el medio**.
 
 ## 🆕 Pass 2026-11-28 (cycle 26) — plataformas reales del **plano del expediente**, y la primera capa de esta página donde el líder es adoptable pero el procedimiento no se compra
 

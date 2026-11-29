@@ -1,8 +1,181 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🔴 Lo más importante del pass 2026-11-29 (cycle 27): **el plano del PÍXEL** —del código fuente del shader al frame: compilación, abstracción, acondicionamiento del asset, reescalado y porteo— y el **canal 15: el diff del árbol contra la lista de alcance que la licencia lleva adentro**
+
+Los cycles 19-26 midieron ocho capas y ninguna tocó **cómo se produce la imagen**.
+La medición de base, antes de escribir una línea, sobre las 9 páginas de esta KB:
+`bgfx` **0**, `wgpu` **0**, `SPIR-V` **0**, `shader` **1** (y ese 1 es una palabra
+dentro de la descripción de un hub de links), `KTX` **0**, `OpenColorIO` **0**,
+`OpenEXR` **0**, `MaterialX` **0**, `OpenUSD` **0**, `DXVK` **0**, `vkd3d` **0**,
+`HLSL` **0**, `FSR` **0**, `denois` **0**, `texture compression` **0**, `Tracy` **0**,
+`RenderDoc` **0**, `meshopt` **0**, `Draco` **0**. Los 11 matches de `gaussian` y
+los 9 de `splat` eran **todos** la dependencia no comercial de `TRELLIS` del
+cycle 14, nunca una capa. **27 passes y la KB no tenía el camino de la imagen.**
+
+### El hallazgo que ordena el pass: **el número de ARCHIVOS de licencia no es el número de GRANTS, y se midió en las dos direcciones el mismo día**
+
+| Repo | ★ | Archivos de licencia | Grants adentro | Veredicto |
+|---|---|---|---|---|
+| [KhronosGroup/glslang](https://github.com/KhronosGroup/glslang) | 3.626 | **1** (`LICENSE.txt`, 54.615 B, `17e70c676e15`) | **6**: 3-Clause BSD · 2-Clause BSD · MIT · Apache-2.0 (texto completo) · **GPL-3 con excepción bison** · **licencia NVIDIA de 2002** | 🔴 el compilador de shaders del sector exige **decidir qué grant cubre el archivo que linkeás** |
+| [GPUOpen-Tools/compressonator](https://github.com/GPUOpen-Tools/compressonator) | 1.466 | **6** en un directorio llamado `license/` | **1** (MIT) — y **5 de los 6 son byte-idénticos** (`1.098 B`, `a408ebd610b0`) | 🟡 partición **nominal**: parece grant por componente y es una copia por componente |
+
+Las 23 particiones de grant catalogadas hasta el cycle 24 eran espaciales (repo,
+organización, subdirectorio, raíz, rama, archivo) y una temporal (versión). Ésta
+es la **inversa de todas**: no es el grant que se parte, es el **archivo** que se
+multiplica sin que el grant cambie. **El canal del badge no distingue los dos
+casos: glslang devuelve `NOASSERTION` y compressonator devuelve `null`.**
+
+### 🔴 El grant de `compressonator/license/sdklicense.txt` tiene un ERROR DE TIPEO, y mide exactamente 1 byte menos
+
+`license.txt` = `corelicense.txt` = `clilicense.txt` = `guilicense.txt` =
+`frameworklicense.txt` = **1.098 B** (`a408ebd610b0`). `sdklicense.txt` = **1.097 B**
+(`769a4ad73dd5`). El `diff` da **una sola línea**:
+
+```
+<  copies of the Software, and to permit persons to whom the Software is
+>  copies of the Software, and to permit persons to whom the Software i
+```
+
+**Falta la `s` de "is".** El MIT del SDK está **cortado a mitad de palabra**.
+Tercera causa catalogada para un delta de 1 byte, y la primera que no es del
+instrumento ni de la tipografía:
+
+1. **artefacto de herramienta** — `$(curl …)` come el `\n` final (cycle 24).
+2. **ancho de plegado de línea** — BSL-1.0 midió 1.280 B y 1.338 B con texto
+   operativo idéntico palabra por palabra (cycle 23/24).
+3. **🆕 error de transcripción en el propio grant** (este pass). Un `sha256` lo
+   marca; un humano que lee "MIT" no lo ve nunca.
+
+Y el séptimo archivo del directorio, `license_file` (**1.140 B**, `a00515a48a8c`),
+no es copia de ninguno: lleva **una línea de copyright de más** —
+`Copyright (c) 2004-2006 ATI Technologies Inc.`—, la herencia de ATI anterior a
+la compra por AMD. **El peso del archivo de licencia cuenta titulares, no
+cláusulas** (ver también `renderdoc`, abajo).
+
+### Agentes nuevos del plano (verificados: `ls-remote` + licencia en bytes sobre la rama default)
+
+| Agente | ★ | Rama | Licencia (bytes, sha256₁₂) | Qué aporta |
+|---|---|---|---|---|
+| [RightNow-AI/AutoMegaKernel](https://github.com/RightNow-AI/AutoMegaKernel) | 167 | `main` | MIT (1.068 B, `468e1c94fd1d`) | *agent harness* que compila un modelo a **un** kernel probadamente correcto; el lazo keep/revert aplicado a GPU |
+| [AMD-AGI/AgentKernelArena](https://github.com/AMD-AGI/AgentKernelArena) | 126 | `main` | Apache-2.0 (11.356 B, `43070e2d4e53`) | **entorno de evaluación** de agentes sobre kernels: HIP→HIP, Triton→Triton, PyTorch→HIP, y verifica que el *speedup* aguante formas de entrada no vistas |
+| [AMD-AGI/Apex](https://github.com/AMD-AGI/Apex) | 80 | `main` | MIT (1.085 B, `8753e84258b1`) | agentes + entorno de RL para optimizar kernels sobre **ROCm** |
+| [Anjiang-Wei/Astra](https://github.com/Anjiang-Wei/Astra) | 19 | `main` | 🔴 **SIN LICENCIA** (12 nombres, 12 × 404) | multi-agente sobre kernels de SGLang. El paper dice *"code publicly available"*; **el grant no existe** |
+| [rudybear/shaderopt](https://github.com/rudybear/shaderopt) | 10 | `main` | MIT (1.072 B, `bc08ec0b2c29`) | **el único agente del plano que mide**: levanta SPIR-V a una forma editable y optimiza contra medición, no contra intuición |
+| [lxie-leo/meshify](https://github.com/lxie-leo/meshify) | 5 | `main` | MIT (1.064 B, `bc9a2216b6b1`) | simplificación de malla + *baking* de parámetros **como herramienta de agente y CLI** — acondicionamiento del asset |
+| [yangfei1223/VFX-Agent](https://github.com/yangfei1223/VFX-Agent) | 3 | ⚠️ **`v2.0`** | 🔴 **SIN LICENCIA** (12 nombres, 12 × 404) | pipeline de generación de shaders de VFX por agente. **Vivo, sin grant, y su rama default es un número de versión** |
+| [ljunein-oss/Loom-Shader-CodeAgent4Unity](https://github.com/ljunein-oss/Loom-Shader-CodeAgent4Unity) | 1 | `main` | MIT (1.068 B, `45f4bc4b85cc`) | ventana de asistente de shaders dentro de Unity, multi-proveedor |
+| [zacklocx/shader-agent](https://github.com/zacklocx/shader-agent) | 0 | `master` | MIT (1.066 B, `e6dfbbf26968`) | generación + **validación por render** + export. La forma correcta del lazo, con 0 ★ |
+| [beeradmoore/dlss-swapper](https://github.com/beeradmoore/dlss-swapper) | 8.220 | `main` | 🟡 **GPL-3.0** (35.149 B, `3972dc9744f6`) | gestiona/inyecta DLLs de reescalado por juego. **El más usado de la lista y el único copyleft fuerte** |
+
+**Mediana del plano específico de shaders: 3 ★** (shaderopt 10, meshify 5,
+VFX-Agent 3, Loom 1, shader-agent 0). La capa de kernels de GPU al lado mide
+167/126/80. **Cuarta capa consecutiva de esta KB con la firma "agentes de un
+dígito sobre plataformas de cinco dígitos"** — y la primera donde los agentes de
+tres dígitos son **de los fabricantes de silicio**, no de la comunidad.
+
+🔴 **2 de 10 agentes de esta tabla no tienen grant** (`Astra`, `VFX-Agent`), y los
+dos son código académico o de laboratorio con paper publicado. **Nombrados, no
+inferidos.**
+
+### 🔴 El hallazgo de procurement: **los tres reescaladores de los tres fabricantes NO son open source, y el único MIT del tier es la capa de abstracción**
+
+| Fabricante | Repo | Archivo del grant | Qué dice, leído |
+|---|---|---|---|
+| **AMD** | [GPUOpen-LibrariesAndSDKs/FidelityFX-SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (1.898 ★) | raíz **ENUM=0**; el grant vive en `docs/license.md`, **65.681 B** | *"REDISTRIBUTION … **in binary form only**"*, *"**No reverse engineering**, decompilation, or disassembly"*, y un tope de responsabilidad de **US$10**. Arriba de todo: *"The following license applies to all files **except as noted below**"* |
+| **Intel** | [intel/xess](https://github.com/intel/xess) (1.032 ★) | `LICENSE.txt`, **4.194 B** (`784be42c39a4`) | **Intel Simplified Software License (Version October 2022)**: *"provided in binary form only"*, *"without modification"*, *"No reverse engineering"*, y *"Intel grants **no licenses** or other rights by implication, estoppel or otherwise"* |
+| **NVIDIA** | [NVIDIA/DLSS](https://github.com/NVIDIA/DLSS) (1.700 ★) | `LICENSE.txt`, **26.620 B** (`d4216e39ebef`) | **"NVIDIA RTX SDKs LICENSE"**: EULA, y una cláusula que esta KB no había medido en 27 passes — *"This license can be accepted only by **an adult of legal age of majority** in the country in which the SDK is used"* |
+| **NVIDIA** | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) (1.416 ★) | `license.txt`, **1.591 B** (`7b6f23e7d6f3`) | ✅ **MIT** — y es **la capa de abstracción** que pone DLSS, FSR y XeSS detrás de una sola interfaz |
+
+**La salida está en el propio mapa:** integrar contra **Streamline (MIT)** y dejar
+las DLLs de cada fabricante como dependencia de runtime no redistribuible. Es la
+misma forma de la *escape hatch* del cycle 25 (los *Kit-less Newton workflows*
+contra la licencia adicional de cuRobo): **el grant permisivo está en la
+interfaz, nunca en el motor**.
+
+🔵 **Y la licencia con control de edad.** El cycle 22 midió el *age gate* como
+requisito de **producto** en cuatro regiones. Éste es el primero que aparece en
+la **licencia de un SDK de render**: quien acepta el EULA de DLSS tiene que ser
+mayor de edad en su país. Para un estudio con *interns*, el que acepta no puede
+ser cualquiera.
+
+### 🔴 El canal 15: **cuando la licencia lleva adentro su propia lista de alcance, el instrumento es un `diff` del árbol contra esa lista**
+
+Primera lectura de `docs/license.md` de FidelityFX: *"binario solamente, sin
+ingeniería inversa"* ⇒ parecía que el SDK entero estaba cerrado y que el README
+(*"AMD FSR™ Samples are open source, and available under the MIT license"*)
+contradecía al grant. **Medido, es al revés, y la corrección es el hallazgo:**
+
+- La lista de excepciones enumera **943 archivos**, uno por línea.
+- Por extensión: **358 `.h`**, **179 `.cpp`**, **110 `.hlsl`**, 50 `.md`, 41 `.jpg`,
+  32 `.png`, 27 `.hpp`, 23 `.svg`, **17 `.hlsli`**, 15 `.lib`, 14 `.json`,
+  13 `.txt`, **11 `.dll`**, y cola de `.vcxproj`/`.sln`/`.ttf`/`.rc`.
+- Es decir: **691 archivos de código C++/HLSL ESTÁN en el brazo MIT.** El README
+  no miente.
+- Lo que queda bajo el grant restrictivo es **todo lo que no esté en la lista**.
+
+**Procedimiento (canal 15):** enumerar el árbol del repo, **normalizar los
+separadores** —la lista usa `\` de Windows, así que un matcher POSIX falla
+entero—, y hacer la **diferencia de conjuntos** contra las 943 entradas. Lo que
+cae afuera es binario-solamente. **No hay forma de contestar "¿puedo usar este
+archivo?" sin correr esa diferencia**, y el badge de la API dice `null`.
+
+🟡 Y el desfase que el mismo repo muestra sin que nadie lo diga: el README
+anuncia **FSR Upscaling (ML) 4.1.2** y **Frame Generation 4.0.0/4.0.2**, mientras
+`3rdpartynotice.md` (2.519 B) se titula **"Third Party Licensing for AMD FSR™ SDK
+2.4.0"**. **El aviso de terceros quedó dos versiones mayores atrás que el
+producto.** Para un SBOM, el archivo que nombra a los terceros describe otro
+software.
+
+> **Nota de método sobre la prensa.** Las notas de 2025-2026 sobre *"AMD marcó
+> FSR 4 como open source por accidente, lo bajó, y los forks sobreviven"* se
+> refieren a **un commit retirado**, no al estado de hoy. Esta KB no tabula el
+> commit retirado: tabula **el archivo que el repo sirve hoy en su rama default**,
+> y ése es el de arriba. El titular y el grant son dos objetos distintos.
+
+### Reglas de método que este pass agrega
+
+- **T101 — el peso del archivo de licencia cuenta TITULARES, no cláusulas.**
+  [baldurk/renderdoc](https://github.com/baldurk/renderdoc) (11.364 ★) mide
+  **1.205 B** de MIT, por encima del techo 1.183 de la banda MIT de esta casa, y
+  la causa es medible: **tres líneas de copyright** en lugar de una (Baldur
+  Karlsson 2015-2026, **Crytek 2014**, y un puntero a
+  `docs/credits_acknowledgements.rst` por el código de terceros 1998-2018). La
+  banda MIT se ensancha a **1.052-1.205** y el ensanche no es jurídico.
+- **T102 — el preámbulo produce `NOASSERTION` en cualquier familia.**
+  [wolfpld/tracy](https://github.com/wolfpld/tracy) (17.199 ★) empieza con prosa
+  —*"Tracy Profiler … is licensed under the 3-clause BSD license"*— antes del
+  grant, y el badge dice `NOASSERTION` sobre un BSD-3 limpio de 1.618 B. La KB
+  ya lo tenía medido para MIT sin título; ahora está medido para **BSD**.
+  **Corolario inverso y obligatorio:** `google/shaderc` (2.203 ★) sirve Apache-2.0
+  **verbatim** (11.357 B, `c71d239df917`) y **también** devuelve `NOASSERTION`.
+  **`NOASSERTION` no es evidencia de defecto en el grant: es ausencia de
+  evidencia.** No se puede usar como filtro, ni para incluir ni para excluir.
+- **T103 — el badge puede COLAPSAR un dual a un solo brazo, y elige el más
+  restrictivo.** [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) (18.659 ★) sirve
+  `LICENSE.APACHE` (10.173 B, `a6cba85bc92e`) **y** `LICENSE.MIT` (1.078 B,
+  `f427ebe372a8`) en la rama `trunk`: es **dual, a elección del usuario**. El
+  badge dice `Apache-2.0`, a secas. Un lector del badge pierde el brazo MIT, que
+  es justamente el que un integrador querría. Y el defecto tiene su espejo:
+  `o3de/o3de` (9.948 ★) es dual Apache-2.0/MIT **declarado en prosa** y su badge
+  dice `NOASSERTION`. **El mismo hecho jurídico, dos lecturas falsas del mismo
+  canal.**
+- **T104 — `ENUM=0` tiene una cuarta causa: la MAYÚSCULA.** Tres repos de este
+  pass dieron `ENUM=0` en la primera pasada y **los tres tenían grant**:
+  `wgpu` (`LICENSE.APACHE`/`LICENSE.MIT`), `DiligentEngine` (**`License.txt`**,
+  *CamelCase*) y `DirectXShaderCompiler` (**`LICENSE.TXT`**, extensión en
+  mayúscula). `raw.githubusercontent.com` es **sensible a mayúsculas**. Después
+  de `LICENCE.md` (ortografía británica, cycle 24), el MIT sin título (cycle 24)
+  y el grant en subdirectorio de paquete (cycle 25), ésta es la cuarta: **la
+  sonda tiene que enumerar variantes de caja, no sólo de nombre.**
+- **T105 — una licencia MIT puede venir envuelta en un comentario de C.**
+  `NVIDIA-RTX/Streamline` sirve su MIT dentro de un bloque `/* … */` con ` * ` al
+  principio de cada línea: **1.591 B** para un grant cuyo texto operativo entra
+  en 1.07 kB. Cuarta causa de inflación de la banda MIT, y la primera
+  **sintáctica**.
 
 ## 🔴 Lo más importante del pass 2026-11-28 (cycle 26): **el plano del EXPEDIENTE** —lo que pasa DESPUÉS de que el jugador ya entró y algo salió mal: el reporte, la cola, la decisión, los motivos y la apelación— y la **corrección de un "cero" que esta KB declaró en el cycle 15**
 

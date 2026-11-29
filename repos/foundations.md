@@ -1,8 +1,154 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🆕 Pass 2026-11-29 (cycle 27) — fundaciones del **plano del píxel**: lenguaje → compilador → abstracción → acondicionamiento → reescalado → porteo
+
+Seis eslabones, **35 direcciones medidas** (34 GitHub + 1 GitLab inalcanzable), y
+el reparto de licencias **se invierte respecto de todas las capas anteriores**:
+los cinco primeros eslabones son permisivos y de fundación institucional; el
+sexto —**el porteo**, que es el que convierte un juego de Windows en un juego de
+Linux/Steam Deck— es **copyleft y de autor individual**.
+
+### Eslabón 1-2: lenguaje de shading y compilador
+
+| Repo | ★ | Rama | Licencia (bytes, sha256₁₂) | Badge API | Lectura |
+|---|---|---|---|---|---|
+| [shader-slang/slang](https://github.com/shader-slang/slang) | 5.845 | `master` | **Apache-2.0 WITH LLVM-exception** (1.490 B, `b738d98b7725`) | 🟡 `NOASSERTION` | 🔴 **el archivo NO contiene el texto Apache**: es un SPDX + un **puntero a apache.org** + la excepción LLVM + una cláusula de interacción con **GPLv2**. 1.490 B cae en plena banda **BSD-3** de esta casa (1.485-1.618) |
+| [KhronosGroup/glslang](https://github.com/KhronosGroup/glslang) | 3.626 | `main` | **6 grants en un archivo** (54.615 B, `17e70c676e15`) | 🟡 `NOASSERTION` | 🔴 incluye **GPL-3 con excepción bison** y una **licencia NVIDIA de 2002** que cubre *el preprocesador*, con restricción de marca y *"No hardware is licensed hereunder"* |
+| [microsoft/DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler) | 3.709 | `main` | **LLVM Release License** (U. Illinois/**NCSA**) + RAD Game Tools/Valve + **Unlicense** + Henry Spencer + Unicode Inc. (`LICENSE.TXT`, 29.241 B, `27a49e35d1da`) | 🟡 `NOASSERTION` | el compilador de HLSL de Windows/Xbox: **5 regímenes**, ninguno es Apache ni MIT |
+| [KhronosGroup/SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross) | 2.565 | `main` | Apache-2.0 (11.358 B, `cfc7749b96f6`) | ✅ `Apache-2.0` | traduce SPIR-V a GLSL/HLSL/MSL: la pieza del *cross-compile* |
+| [google/shaderc](https://github.com/google/shaderc) | 2.203 | `main` | Apache-2.0 **verbatim** (11.357 B, `c71d239df917`) | 🟡 `NOASSERTION` | la prueba de que `NOASSERTION` no implica defecto (**T102**) |
+| [KhronosGroup/SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) | 1.406 | `main` | Apache-2.0 + anexo (12.900 B, `7d52847928f6`) | ✅ `Apache-2.0` | validador y optimizador; push de **2026-11-29**, el más vivo del eslabón |
+
+🔵 **Slang pasó a gobernanza abierta de Khronos** y su hoja de ruta pública da
+Vulkan/SPIR-V + CUDA desde **2026.11** y Metal + CPU desde **2026.13**. El
+comunicado de Khronos dice *"Apache 2.0"*; **el archivo dice `Apache-2.0 WITH
+LLVM-exception`**, y la diferencia no es cosmética: la excepción libera de las
+secciones 4(a), 4(b) y 4(d) a lo que queda **embebido en la forma Object** al
+compilar — es decir, **exactamente al shader compilado que el juego distribuye**.
+Es la primera licencia de esta KB cuya excepción está escrita **para el caso de
+uso del plano** en el que vive.
+
+### Eslabón 3: abstracción gráfica
+
+| Repo | ★ | Rama | Licencia (bytes, sha256₁₂) | Badge API | Rol |
+|---|---|---|---|---|---|
+| [google/filament](https://github.com/google/filament) | 20.812 | `main` | Apache-2.0 (11.362 B, `02d70b593dd8`) | ✅ `Apache-2.0` | motor PBR *real-time* portable; el más estrellado permisivo del eslabón |
+| [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) | 18.659 | ⚠️ `trunk` | **dual**: `LICENSE.APACHE` 10.173 B (`a6cba85bc92e`) + `LICENSE.MIT` 1.078 B (`f427ebe372a8`) | 🟡 `Apache-2.0` (colapsa el dual, **T103**) | la implementación de WebGPU; carril Rust/web |
+| [bkaradzic/bgfx](https://github.com/bkaradzic/bgfx) | 17.683 | `master` | BSD-2-Clause (1.299 B, `ac2e0d253b15`) | ✅ `BSD-2-Clause` | *"bring your own engine/framework"*: 15 backends |
+| [floooh/sokol](https://github.com/floooh/sokol) | 10.469 | `master` | **Zlib** (897 B, `72f9367756db`) | ✅ `Zlib` | headers single-file; el grant más corto y limpio del plano |
+| [KhronosGroup/Vulkan-Samples](https://github.com/KhronosGroup/Vulkan-Samples) | 5.426 | `main` | Apache-2.0 (11.355 B, `9c18288ad999`) | ✅ `Apache-2.0` | la referencia ejecutable de buenas prácticas Vulkan |
+| [DiligentGraphics/DiligentEngine](https://github.com/DiligentGraphics/DiligentEngine) | 4.530 | `master` | Apache-2.0 (**`License.txt`**, 10.173 B, `a6cba85bc92e`) | ✅ `Apache-2.0` | abstracción D3D11/D3D12/Vulkan/Metal/WebGPU. ⚠️ nombre de archivo en *CamelCase* (**T104**) |
+
+### Eslabón 4: acondicionamiento del asset (malla, textura, color)
+
+| Repo | ★ | Rama | Licencia (bytes, sha256₁₂) | Badge API | Rol |
+|---|---|---|---|---|---|
+| [playcanvas/supersplat](https://github.com/playcanvas/supersplat) | 10.747 | `main` | MIT (1.064 B, `42fa51ddd556`) | ✅ `MIT` | editor de *gaussian splats* en navegador — **el permisivo grande del lado splatting** |
+| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | 8.969 | `master` | MIT (`LICENSE.md`, 1.079 B, `f03037ca7bad`) | ✅ `MIT` | simplificación, *clusterización* y compresión de malla. Push **2026-11-29** |
+| [google/draco](https://github.com/google/draco) | 7.570 | `main` | **Apache-2.0 + Unlicense** apilados (13.898 B, `d3709b0fb4b8`) | ✅ `Apache-2.0` | compresión de geometría de glTF. 🟡 el badge ve un grant; **el archivo tiene dos** |
+| [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal) | 3.158 | `master` | Apache-2.0 (11.347 B, `065fcf48d6af`) + `NOTICE` 998 B | ✅ `Apache-2.0` | *supercompressed* GPU texture (ETC1S/UASTC): la base de KTX2 |
+| [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | 2.317 | `main` | Apache-2.0 (10.173 B, `a6cba85bc92e`) | ✅ `Apache-2.0` | intercambio de materiales; estándar de facto del *look* |
+| [AcademySoftwareFoundation/OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO) | 2.152 | `main` | BSD-3-Clause (1.485 B, `82a40c52065e`) | ✅ `BSD-3-Clause` | gestión de color; **vendorizado dentro de `gamescope` de Valve** |
+| [AcademySoftwareFoundation/openexr](https://github.com/AcademySoftwareFoundation/openexr) | 1.893 | `main` | BSD-3-Clause (`LICENSE.md`, 1.501 B, `84853c91d4c2`) | ✅ `BSD-3-Clause` | HDR/*deep* image; **vendorizado dentro de `compressonator` de AMD** |
+| [GPUOpen-Tools/compressonator](https://github.com/GPUOpen-Tools/compressonator) | 1.466 | `master` | MIT, **6 archivos en `license/`**, 5 byte-idénticos (1.098 B, `a408ebd610b0`) | 🔴 `null` | compresión de textura de AMD. El grant es un **directorio**, con 7 subcarpetas de terceros (astc, directxtex, etcpack, imgui, json, opencv, openexr) |
+| [KhronosGroup/KTX-Software](https://github.com/KhronosGroup/KTX-Software) | 1.415 | `main` | 🟡 **puntero/índice REUSE** (`LICENSE.md`, 1.796 B, `126070fd09a8`) | 🟡 `NOASSERTION` | el contenedor KTX2. El archivo **no es un grant**: es prosa que dice *"there are many other licenses in use in this repository"* y manda a `LICENSES/*.txt`, con la frase *"**with rare exceptions** all are open source licenses"* |
+| [AcademySoftwareFoundation/OpenPBR](https://github.com/AcademySoftwareFoundation/OpenPBR) | 846 | `main` | Apache-2.0 (11.357 B, `c71d239df917`) | ✅ `Apache-2.0` | el modelo de *surface shading* unificado de ASWF/Adobe/Autodesk |
+
+🔴 **`KTX-Software` es el caso límite del canal 9 (el archivo de licencia como
+puntero):** 1.796 B que admiten por escrito que hay excepciones no open source
+adentro, sin enumerarlas. Es el contenedor de textura **que la industria está
+adoptando** y la única respuesta honesta sobre su licencia es *"correr el
+comprobador REUSE sobre el checkout"*. **No es tabulable como una licencia; es
+tabulable como un procedimiento** (→ Receta 82).
+
+### Eslabón 5: intercambio de escena — y el nombre de licencia que la KB no tenía
+
+| Repo | ★ | Rama | Licencia (bytes, sha256₁₂) | Badge API | Lectura |
+|---|---|---|---|---|---|
+| [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | 7.683 | ⚠️ `dev` | **Tomorrow Open Source Technology License 1.0** (`LICENSE.txt`, 49.827 B, `4d6e8e3a9bd0`) | 🟡 `NOASSERTION` | 🔴 **no es Apache-2.0**: difiere en la **Sección 6 (Trademarks)**, y el archivo apila **60 secciones de terceros** (RapidJSON, double-conversion, OpenEXR/Half, libdeflate, una Technical Q&A de Apple, LZ4, stb…) |
+| [PixarAnimationStudios/OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) | 3.092 | ⚠️ `dev` | **Tomorrow Open Source Technology License 1.0** (`LICENSE.txt`, 10.186 B, `9211071ceaea`) | 🟡 `NOASSERTION` | misma licencia, sin los terceros: **10.186 B contra 10.173 del Apache puro — 13 bytes de diferencia** |
+
+🔴 **El hallazgo nominal del pass.** USD —el formato de intercambio de escena
+sobre el que convergieron Pixar, Adobe, Apple, Autodesk y NVIDIA en la AOUSD—
+**se distribuyó durante años como "modified Apache 2.0 License"**, y fue
+renombrado en la release **24.08** a *Tomorrow Open Source Technology License*
+("TOST"). El motivo, declarado por el propio proyecto al anunciar el cambio en
+OpenSubdiv v3.7.0: **la Apache Software Foundation pidió que le cambiaran el
+nombre**. La revisión de licencias de Fedora de la época registra que **no estaba
+en la lista de SPDX**, y esta sesión no encontró evidencia de que se haya
+agregado después.
+
+**Consecuencia operativa, no teórica:** un SBOM que diga `Apache-2.0` para
+OpenUSD **está mal**, y un SBOM que diga `NOASSERTION` está *correcto* y es
+inútil. **No hay identificador SPDX que poner.** Es el segundo caso que esta KB
+mide de una licencia con nombre propio en una pieza de adopción obligada, tras
+`FCL-1.0-MIT` (cycle 19) y `FSL-1.1-Apache-2.0` (cycle 26) — con la diferencia de
+que **TOST no restringe nada**: es Apache con otra cláusula de marca y otro
+nombre. **El problema es de identificación, no de permisos.** Esa es exactamente
+la clase de hallazgo que un filtro por badge no puede producir.
+
+### Eslabón 6: porteo y presentación — donde el plano se vuelve copyleft
+
+| Repo | ★ | Rama | Licencia (bytes, sha256₁₂) | Badge API | Rol |
+|---|---|---|---|---|---|
+| [doitsujin/dxvk](https://github.com/doitsujin/dxvk) | 18.608 | `master` | **Zlib/libpng** (1.074 B, `a5cb1a6ded7d`) | ✅ `Zlib` | D3D9/10/11 → Vulkan. Push 2026-11-28 |
+| [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) | 3.063 | `master` | 🟡 **LGPL-2.1-or-later** (`LICENSE` 26.530 B `dc626520dcd5` + `COPYING` 800 B `f51ad4bf5a3b`) | ✅ `LGPL-2.1` | **D3D12 → Vulkan**: el camino de todo juego moderno de Windows al Steam Deck |
+| [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) | **5,2k** (web) | `master` | BSD-2-Clause **+ OpenColorIO + ReShade** en un archivo (4.593 B, `907dd845489c`) | — (invisible al canal) | el compositor por el que pasa cada frame del Steam Deck |
+
+🔴 **El riesgo medido de este eslabón no es la licencia: es el *bus factor*.**
+`dxvk` lleva el copyright de **cuatro personas nombradas** (Philip Rebohle 2017,
+Joshua Ashton 2019, Robin Kertels 2019, Jeffrey Ellison 2023) y `vkd3d-proton`
+es el repo personal de **Hans-Kristian Arntzen**. Dos repos de autor individual,
+ambos de origen **EMEA**, sostienen la compatibilidad Windows→Linux de toda la
+industria. El cycle 24 midió el riesgo de proveedor (Hathora cerró, Rivet
+repivotó); **acá el riesgo es de persona, y no hay fundación detrás.**
+
+🔵 **Y la inversión de convención en `vkd3d-proton`:** el archivo de **800 B**
+(`COPYING`) es el que **otorga** —*"vkd3d-proton is free software; you can
+redistribute it … under the terms of the GNU Lesser General Public License …
+version 2.1, or (at your option) any later version"*— y el de **26.530 B**
+(`LICENSE`) es el **texto referenciado**. En el resto de la KB la proporción es
+la opuesta. **Quien lea sólo el archivo grande sabe qué dice la LGPL y no sabe
+que este repo la eligió "or later".**
+
+### 🔴 T106 — el repo canónico de 5.200 ★ que el canal de búsqueda NO PUEDE CONTAR, y por qué
+
+`ValveSoftware/gamescope`: `git ls-remote` lo sirve (rama `master`, HEAD
+`7ed5e25f565f`), `raw` sirve su `LICENSE`, y
+`gh api search/repositories -f q="repo:ValveSoftware/gamescope"` devuelve
+**`total=0`, sin error y sin 422**. Una búsqueda por el término `gamescope`
+devuelve `winesapOS`, `OpenGamepadUI` y `nyx` — **nunca el proyecto**.
+
+Resuelto por el canal 2 (WebFetch de la página): **5.2k ★, 488 forks, y
+`forked from ValveSoftware/steamos-compositor`.** Es decir: **confirma T95 del
+cycle 25** (`0 items` ⇒ el repo es un *fork*) en su caso más consecuente —
+el compositor oficial de Valve es, técnicamente, un fork de su propio
+predecesor, y por eso **es invisible a todo censo por estrellas**. Un ranking de
+"lo más adoptado del plano del píxel" construido con el canal de búsqueda
+**omite la pieza por la que pasan todos los frames del Steam Deck**.
+
+### 🔴 Gap de instrumento declarado: **Mesa no se puede medir desde esta sesión**
+
+`gitlab.freedesktop.org` responde **403 `connect_rejected`** al proxy de egreso
+por `curl` y **`ENOTFOUND`** por `WebFetch`: **los dos canales de la casa**, como
+manda la Receta 65 antes de declarar un recurso muerto. El recurso **no está
+muerto; está fuera de la política de red de esta sesión.**
+
+Lo que eso cuesta, dicho con precisión: **Mesa es el driver gráfico open source
+que ejecuta el eslabón 6 entero** (RADV es el backend Vulkan que usan DXVK y
+vkd3d-proton en el Steam Deck) y es **MIT**. No se tabula acá porque **no se
+midió**, no porque no exista. Para el próximo pase: pedir `gitlab.freedesktop.org`
+en la configuración de red del entorno. 🔴 **Conjetura propia que 404eó, probada
+en este mismo pase:** un espejo en GitHub — `Mesa3D/mesa` y `mesa3d/mesa`,
+**ambos DEAD por `ls-remote`**. No hay ruta alternativa; el host hay que
+habilitarlo. Misma clase de fallo que `nicolausYes/soft-float-starter-pack`
+(cycle 25) y los tres slugs ACP: **inferir un slug es inventar un dato.** **Un cero de instrumento no es un
+cero de oferta** — y ésta es la segunda vez que esta KB lo registra por un host
+de GitLab, tras el `crates.io` 403 del cycle 25.
 
 ## 🆕 Pass 2026-11-28 (cycle 26) — fundaciones del **plano del expediente**: reporte → cola → clasificación → decisión → motivos → apelación
 

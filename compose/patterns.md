@@ -1,8 +1,148 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🆕 Receta 80: **Pipeline de píxel 100% permisivo, con el reescalado detrás de una interfaz** — la receta que resuelve el cuello cerrado del cycle 27
+
+**Problema.** El cliente quiere calidad visual moderna (reescalado, *frame
+generation*, denoising) y un entregable que Globant pueda mantener, sin EULA de
+fabricante en el repositorio del producto.
+
+**Lo que NO se puede hacer, medido:** poner `FidelityFX-SDK`, `intel/xess` o
+`NVIDIA/DLSS` dentro del repo del cliente. Los tres son **binario-solamente**,
+los tres prohíben **ingeniería inversa**, AMD acota la responsabilidad a **US$10**
+y NVIDIA exige que quien acepte sea **mayor de edad**.
+
+**Cableado concreto:**
+
+| # | Pieza | Licencia verificada | Rol en el pipeline |
+|---|---|---|---|
+| 1 | [shader-slang/slang](https://github.com/shader-slang/slang) | Apache-2.0 WITH LLVM-exception (1.490 B) | **lenguaje único de shading**. La excepción LLVM libera de 4(a)/4(b)/4(d) lo *"embedded into an Object form"*: escrita para el shader compilado que se distribuye |
+| 2 | [KhronosGroup/SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) + [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross) | Apache-2.0 (12.900 B / 11.358 B) | validar y optimizar SPIR-V; traducir a HLSL/MSL para las plataformas que no lo toman |
+| 3 | [bkaradzic/bgfx](https://github.com/bkaradzic/bgfx) **o** [DiligentGraphics/DiligentEngine](https://github.com/DiligentGraphics/DiligentEngine) | BSD-2 (1.299 B) / Apache-2.0 (10.173 B) | abstracción de API. bgfx si el equipo es C++ puro; Diligent si hay que llegar a WebGPU |
+| 4 | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | ✅ **MIT** (1.591 B) | **la única pieza permisiva del tier de reescalado**: una interfaz, tres backends |
+| 5 | DLLs de DLSS/FSR/XeSS | ⛔ EULA de cada fabricante | **dependencia de runtime, NO vendorizada**: se descargan en build/instalación, nunca entran al repo |
+| 6 | [RenderKit/oidn](https://github.com/RenderKit/oidn) | Apache-2.0 (11.358 B) | denoising; el único del tier que **sí** es permisivo |
+| 7 | [wolfpld/tracy](https://github.com/wolfpld/tracy) + [baldurk/renderdoc](https://github.com/baldurk/renderdoc) | BSD-3 (1.618 B) / MIT (1.205 B) | la medición, que es lo que hace vendible el punto 4 |
+
+**La cláusula de contrato que esta receta habilita:** *"ningún binario sujeto a
+EULA de fabricante se incorpora al repositorio ni al artefacto de build; la
+integración de reescalado se realiza contra la interfaz MIT de Streamline, con
+degradación verificada a un camino sin reescalado"*. Es la misma forma del
+*escape hatch* del cycle 25 — y **el fallback no es cortesía: es lo que permite
+firmar esa cláusula.**
+
+---
+
+## 🆕 Receta 81: **Auditoría de alcance cuando la licencia lleva su propia lista de archivos (canal 15)** — el procedimiento de 943 líneas
+
+**Cuándo.** Cuando el archivo de licencia abre con *"applies to all files
+**except as noted below**"* o equivalente. Medido en
+`GPUOpen-LibrariesAndSDKs/FidelityFX-SDK` (`docs/license.md`, 65.681 B).
+
+**Por qué no alcanza leer el grant.** Hay **dos** grants en el archivo: el
+restrictivo (default) y MIT (excepción). **Qué grant cubre un archivo dado es una
+pregunta de pertenencia a un conjunto de 943 elementos**, no de lectura.
+
+**Procedimiento:**
+
+1. **Localizar el grant.** Raíz `ENUM=0` **no** es "sin licencia": probar
+   `docs/`, `license/`, y variantes de caja (`License.txt`, `LICENSE.TXT`) —
+   **T104**.
+2. **Extraer la lista** de entradas enumeradas (acá: líneas que empiezan con
+   `` - ` ``). Contarlas y **declarar el número** en el informe (943).
+3. **Normalizar separadores.** La lista usa `\` de Windows. **Un matcher POSIX
+   falla en el 100% de las entradas y produce un falso "no está en la
+   excepción"** — es decir, el error cae del lado de declarar propietario lo que
+   es MIT, y el equipo descarta código que podía usar.
+4. **Enumerar el árbol** del checkout en la **misma rama** que se midió (**canal
+   11**: la rama es la versión y la versión es la licencia).
+5. **Diferencia de conjuntos.** Lo que está en el árbol y no en la lista queda
+   bajo el grant restrictivo. **Clasificar por extensión** y reportar: en
+   FidelityFX la excepción cubre **358 `.h` + 179 `.cpp` + 110 `.hlsl` + 27
+   `.hpp` + 17 `.hlsli` = 691 archivos de código**.
+6. **Comparar el aviso de terceros contra la versión del producto.** Acá:
+   `3rdpartynotice.md` dice **"FSR™ SDK 2.4.0"** y el README anuncia **4.1.2**.
+   **Dos versiones mayores de desfase ⇒ el archivo que nombra a los terceros
+   describe otro software**, y eso se escribe en el informe.
+7. **Fijar el commit.** La respuesta vale para el HEAD medido. Registrarlo
+   (`7539ae8b6568`).
+
+**Resultado entregable:** una tabla de tres columnas —ruta, grant que la cubre,
+evidencia— y **no** una frase del tipo "el SDK es MIT" ni "el SDK es
+propietario". **Las dos son falsas.**
+
+---
+
+## 🆕 Receta 82: **Resolver un repo cuya licencia es un índice REUSE** (`KTX-Software`)
+
+**Cuándo.** El archivo de licencia es **prosa que admite pluralidad**: `LICENSE.md`
+de `KhronosGroup/KTX-Software` (1.796 B) dice *"there are many other licenses in
+use in this repository"* y, crucialmente, *"**with rare exceptions** all are open
+source licenses that we believe to be mutually compatible"*.
+
+**Lo que esa frase significa, sin adornos:** el proyecto **declara que hay
+excepciones no open source adentro y no las enumera**. Ninguna lectura del
+archivo de licencia puede cerrar la pregunta. **Es tabulable como procedimiento,
+no como licencia** — y el badge dice `NOASSERTION`, que acá sí es honesto.
+
+**Procedimiento:**
+
+1. Clonar la rama default (`main`) y **fijar el commit** (`983695c10561`).
+2. Enumerar `LICENSES/*.txt` — es el índice real que el `LICENSE.md` nombra.
+3. Correr el **comprobador REUSE** (el propio proyecto declara que el repo pasa
+   REUSE, lo que significa que **cada archivo lleva su SPDX o está cubierto por
+   `REUSE.toml`**). Eso convierte la pregunta en una consulta mecánica por
+   archivo.
+4. **Listar las "rare exceptions"**: todo SPDX del inventario que no esté en la
+   lista permisiva del cliente. Ésas son las que el README admite y no nombra.
+5. Decidir por **subconjunto de uso**: si sólo se necesita leer/escribir KTX2, el
+   subconjunto es la librería, no las herramientas ni los tests.
+
+**Aplicable también a:** `GPUOpen-Tools/compressonator` (7 subcarpetas de
+terceros: astc, directxtex, etcpack, imgui, json, opencv, openexr) y
+`PixarAnimationStudios/OpenUSD` (**60 secciones de terceros** en un archivo).
+**Regla transversal del plano del píxel: en esta capa el acondicionamiento de
+assets vendoriza terceros por diseño, y el inventario por archivo es el único
+instrumento.**
+
+---
+
+## 🆕 Receta 83: **El gate de SBOM para licencias sin identificador SPDX** (TOST, Prosperity, y el `NOASSERTION` inocente)
+
+**Problema.** El pipeline de conformidad del cliente exige un SPDX ID por
+componente. Tres casos medidos en este pass **rompen ese requisito de tres
+maneras distintas**, y hay que distinguirlas porque **la respuesta correcta es
+distinta en cada una**:
+
+| Caso | Repo | Qué pasa | Qué se escribe en el SBOM |
+|---|---|---|---|
+| **No hay ID** | `OpenUSD` 7.683 ★ · `OpenSubdiv` 3.092 ★ | **TOST 1.0**: permisiva, difiere de Apache sólo en la Sección 6, renombrada a pedido de la ASF, **no está en SPDX** | `LicenseRef-TOST-1.0` + texto adjunto + nota *"Apache-2.0 con Sección 6 distinta"*. 🔴 **`Apache-2.0` es un dato falso** |
+| **El ID existe y es prohibitivo** | `lygia` 3.532 ★ | **Prosperity-3.0.0**: noncommercial, trial comercial de **30 días para toda la empresa**, no por persona | `Prosperity-3.0.0` + 🔴 **excluir del entregable**. El badge decía `NOASSERTION`: **el canal no distingue noncommercial de desconocido** |
+| **El ID falta pero el grant es impecable** | `shaderc` 2.203 ★ · `tracy` 17.199 ★ | `NOASSERTION` por **preámbulo o archivos múltiples**, con Apache verbatim / BSD-3 limpio adentro | el SPDX **real leído del archivo** + sha256 como evidencia. **No escalar: no hay hallazgo** |
+
+**Gate ejecutable, en orden:**
+
+1. `git ls-remote --symref` → existe, rama default, HEAD. **Único árbitro de
+   existencia** (y recordar **T95/T106**: `total=0` en el canal de búsqueda
+   significa **fork**, no ausencia — `gamescope`, 5,2k ★, es invisible).
+2. Leer el archivo **en bytes** sobre esa rama, probando **variantes de caja**
+   (T104). Guardar **tamaño + sha256₁₂**.
+3. **Buscar la cláusula operativa, nunca el título** (el grant puede no tener
+   título, ser un puntero, estar en el README o venir en un comentario de C —
+   T105).
+4. Clasificar en una de las **tres filas** de la tabla de arriba.
+5. Sólo entonces decidir. **Un `NOASSERTION` no abre un ticket; un `Prosperity`
+   cierra una puerta; un TOST exige un `LicenseRef` y una nota.**
+
+🔵 **Y el control de integridad que esta receta hereda de la Receta 21:** guardar
+el `sha256` permite detectar el cambio que **no mueve el tamaño** (el Change
+Date de SpacetimeDB, cycle 24) **y el delta de 1 byte que es un typo en el
+grant** (`compressonator/license/sdklicense.txt`: falta la `s` de *"is"*,
+1.097 B contra 1.098 de sus cinco hermanos byte-idénticos). **Un diff de
+licencias por `size` no ve ninguno de los dos.**
 
 ## 🆕 Recetas del pass cycle 26 (2026-11-28) — el plano del expediente
 

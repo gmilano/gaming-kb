@@ -1,8 +1,42 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
+
+Los cycles 19-26 midieron ocho capas. En todas, el patrón de licencia era
+*"plataforma permisiva grande + mapa propietario al lado"*. **Este plano rompe el
+patrón en una forma que decide arquitecturas:**
+
+- **El formato convergió abierto:** SPIR-V, glTF, KTX2, MaterialX, OpenPBR y
+  OpenUSD. Todos públicos, todos adoptables.
+- **El motor de render convergió permisivo:** Godot (MIT, 121.047 ★), Filament
+  (Apache, 20.812 ★), O3DE (dual, 9.948 ★), bgfx (BSD-2, 17.683 ★), wgpu (dual,
+  18.659 ★).
+- 🔴 **Y el reescalado —la única pieza que decide si el juego CORRE— quedó
+  íntegramente en manos de tres fabricantes de silicio estadounidenses, con
+  grants binario-solamente, sin ingeniería inversa, uno de ellos con tope de
+  responsabilidad de US$10 y otro con cláusula de mayoría de edad.**
+
+**La salida está medida y es una sola:** `NVIDIA-RTX/Streamline` (**MIT**,
+1.591 B) es la capa de abstracción que pone DLSS, FSR y XeSS detrás de una
+interfaz. **El permisivo está en la interfaz, el propietario en el motor** — la
+misma forma que el cycle 25 encontró en los *Kit-less Newton workflows* frente a
+la licencia adicional de cuRobo. Es la **segunda vez en tres passes** que la
+salida de una capa es "integrar contra la interfaz y no vendorizar el motor":
+**ya es un patrón de esta KB, no una casualidad.**
+
+**Lo segundo que cambió, y es de conformidad, no de técnica:** el formato de
+intercambio de escena de la industria —OpenUSD, el de la alianza Pixar/Adobe/
+Apple/Autodesk/NVIDIA— se distribuye bajo la **Tomorrow Open Source Technology
+License 1.0**, que es Apache-2.0 con la Sección 6 (Trademarks) distinta,
+**renombrada a pedido de la Apache Software Foundation** y **sin identificador
+SPDX**. Un SBOM que diga `Apache-2.0` para OpenUSD **está mal**; uno que diga
+`NOASSERTION` es correcto e inútil. **Primera vez que esta KB mide una
+conformidad que se rompe por un grant PERMISIVO que las herramientas no pueden
+nombrar** — hasta ahora se rompía por grants restrictivos.
 
 ## 🔴 Lo que cambió — pass cycle 26 (2026-11-28): **la primera capa de esta KB donde la obligación legal existe desde 2024 y la oferta open source es CERO ABSOLUTO — y donde el benchmark del sector dice, con números, que es eso lo que frena la IA agéntica**
 
@@ -2844,6 +2878,49 @@ ese requisito, porque el requisito es posterior al patrón.
   presupuesto propio.
 - **Composición:** Receta 26 (`compose/patterns.md`).
 
+
+#### 🆕 cycle 27 (2026-11-29) — el plano del píxel: NA es dueña de la gobernanza **y** del cuello cerrado
+
+**Lo que NA controla, medido repo por repo.** La institucionalidad de esta capa
+es estadounidense casi sin excepción: **Khronos** (Slang bajo gobernanza
+abierta; SPIRV-Cross, SPIRV-Tools, KTX-Software, Vulkan-Samples), **Academy
+Software Foundation** (OpenColorIO, OpenEXR, MaterialX, OpenPBR), **Linux
+Foundation** (O3DE), **Google** (Filament 20.812 ★, Draco, shaderc),
+**Microsoft** (DirectXShaderCompiler, bajo licencia **NCSA**, no Apache ni MIT) y
+**Pixar/AOUSD** (OpenUSD, OpenSubdiv). **La capa es permisiva y la gobierna NA.**
+
+🔴 **Y el bloqueador de procurement es NA y es contractual, no de precio.** Los
+tres reescaladores son de **AMD, Intel y NVIDIA**, y los tres grants están leídos
+en bytes en `agents/top.md`: **binario solamente**, **sin ingeniería inversa**,
+`US$10` de tope de responsabilidad (AMD), *"no licenses by implication,
+estoppel"* (Intel) y **aceptación sólo por mayor de edad** (NVIDIA). Para un
+estudio de NA esto no es una curiosidad legal: es la razón por la que el
+reescalado **no puede entrar al repositorio del producto**.
+
+**Oferta concreta para un engagement de NA:**
+
+1. **Due diligence de licencias del pipeline gráfico** con el canal 15 y la
+   Receta 81. El entregable es la tabla ruta → grant → evidencia, y el caso
+   FidelityFX muestra por qué hace falta: **943 archivos enumerados** dentro de
+   un `docs/license.md` de 65.681 B, con **separadores de Windows** que rompen
+   cualquier matcher POSIX. Ningún equipo responde esto leyendo el README.
+2. **Migración a la ruta Streamline (MIT)** con *fallback* medido y cláusula
+   contractual de no-vendorización (Receta 80).
+3. **Remediación de SBOM** para TOST y para los `NOASSERTION` inocentes
+   (Receta 83): de 9 piezas centrales del plano, **4 devuelven `NOASSERTION`** y
+   **2 de esas 4 son impecables** (`shaderc` sirve Apache verbatim; `tracy`, un
+   BSD-3 limpio con un párrafo de prosa antes).
+
+🔵 **El dato de mercado que ordena el pitch de agentes en NA:** los agentes de
+tres dígitos de esta capa **son de los fabricantes de silicio** —
+`AMD-AGI/AgentKernelArena` (126 ★, Apache) y `AMD-AGI/Apex` (80 ★, MIT) — y los
+agentes de shaders de la comunidad miden **0-10 ★**. Donde la función objetivo es
+un número (ms de kernel, *speedup* verificado en formas no vistas), **el agente
+ya lo construyó el fabricante**. Donde la función objetivo es percepción visual,
+**no hay agente**. Ése es el hueco vendible: **definir la función objetivo del
+shader** (SSIM/FLIP contra referencia, ms de GPU, vatios) antes de prometer un
+agente que lo optimice.
+
 ### EMEA
 
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
@@ -3627,6 +3704,66 @@ incómoda, es ninguna licencia.
   en este mismo pass antes de enumerar.
 - **Composición:** Receta 25 (`compose/patterns.md`).
 
+
+#### 🆕 cycle 27 (2026-11-29) — el plano del píxel: el **único** plano donde la regulación europea premia optimizar, y el único eslabón del stack que depende de **dos personas**
+
+**1. El reescalado como palanca de conformidad energética (y no sólo de FPS).**
+Las consolas de sobremesa están cubiertas en la UE por el **Games Consoles
+Voluntary Agreement**, reconocido por la Comisión en 2015, última versión
+reportada **GCVA 5.1 (2025)**: fija **auto-power-down**, **potencia máxima en
+navegación y en reproducción de medios**, repuestos y reparación fuera de
+garantía, y **excluye** a las portátiles y a las consolas de **menos de 20 W** en
+juego activo.
+
+La conexión con esta capa no la está vendiendo nadie: **el reescalado existe para
+renderizar menos píxeles, y menos píxeles son menos vatios.** Hoy se justifica
+por *frames*; en un expediente de GCVA se justifica por **W en modo navegación**,
+que es uno de los parámetros que el acuerdo fija. **Es el mismo trabajo técnico
+con una segunda justificación documental** — y es la primera capa de las nueve
+inventariadas desde el cycle 19 donde la palanca regulatoria **premia una
+optimización** en lugar de imponer un control, un *gate* o un expediente.
+
+🔴 **Límite del dato, declarado antes de que entre a una propuesta:**
+`energy-efficient-products.ec.europa.eu` responde **`ENOTFOUND`** desde esta
+sesión. La versión **5.1** y el umbral de **20 W** salen del **canal de
+búsqueda**, y las fuentes **se contradicen** entre VA 4.1 (2022) y GCVA 5.1
+(2025). **No verificado en primaria. Confirmarlo es tarea del próximo pase.**
+
+**2. 🔴 El riesgo de esta capa en EMEA no es conformidad: es BUS FACTOR.** El
+eslabón que convierte un juego de Windows en un juego de Linux/Steam Deck son
+dos repos de **autor individual** y **origen EMEA**:
+
+- [doitsujin/dxvk](https://github.com/doitsujin/dxvk) (18.608 ★, **Zlib**,
+  1.074 B) — copyright de **cuatro personas nombradas** (Philip Rebohle 2017,
+  Joshua Ashton 2019, Robin Kertels 2019, Jeffrey Ellison 2023).
+- [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton)
+  (3.063 ★, **LGPL-2.1-or-later**) — el repo **personal** de Hans-Kristian
+  Arntzen, y el único camino de **D3D12 → Vulkan**.
+
+El cycle 24 midió riesgo de **proveedor** (Hathora cerró, Rivet repivotó). Acá el
+riesgo es **de persona**, no hay fundación detrás, y **la mitad del eslabón es
+copyleft** (LGPL-2.1). **Oferta: *stewardship* y mantenimiento financiado del
+eslabón de porteo** — es la clase de trabajo que un publisher europeo con
+catálogo en Steam Deck puede justificar, y hoy nadie la vende.
+
+**3. La restricción no comercial que EMEA exportó al mundo.** La
+**Gaussian-Splatting License de Inria + MPII** (FR/DE) ya no es un problema
+europeo: este pass la encontró **intacta** en los dos repos del lado render del
+fabricante chino de GPU (`MooreThreads/LiteGS` 435 ★, `RetinaGS` 29 ★). **Tres
+owners, tres passes, tres regiones.** La ruta permisiva, para nombrarla en una
+propuesta: `nerfstudio-project/gsplat` (Apache-2.0) y `playcanvas/supersplat`
+(MIT, 10.747 ★). **Nunca el código del paper.**
+
+🔵 **Art. 50 del AI Act, con la distinción que importa:** el pipeline de render
+**no genera contenido sintético** —reescalar un frame renderizado no es producir
+una imagen que se presente como real—, así que la capa queda **fuera de alcance**,
+igual que el plano del cuerpo del cycle 25. **Pero la frontera está en el
+entregable, no en la capa:** un agente que **genere texturas o shaders** a partir
+de un prompt sí produce contenido sintético, y entra. **Razonado, no medido** —
+esta sesión no encontró una guía que trate el caso del render en tiempo real
+distinto del ya documentado en el cycle 11 (la excepción escrita para contenido
+generado **en tiempo real** dentro de un juego).
+
 ### APAC
 
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
@@ -4362,6 +4499,72 @@ IA en gaming a **facturación**, no a eficiencia de producción.
   de gracia antes de multas) **y** territorio excluido de la licencia Tencent.
   La línea de world models de Tencent **no se puede usar en un engagement
   coreano**, igual que en EMEA.
+
+
+#### 🆕 cycle 27 (2026-11-29) — el plano del píxel: APAC abrió el **cómputo** y dejó el **gráfico** cerrado, medido en el repo del fabricante
+
+**La medición, no la prensa.** Las notas de compra y los resúmenes sobre GPUs
+chinas se contradicen entre sí sobre qué versión de Vulkan soportan. Así que esta
+KB midió lo único que es verificable: **la organización en GitHub del principal
+fabricante chino de GPU.**
+
+`org:MooreThreads` por `search/repositories`: **52 repos**. Los 12 primeros por
+estrellas:
+
+| Repo | ★ | Licencia (badge) | Qué es |
+|---|---|---|---|
+| `MooreThreads/Moore-AnimateAnyone` | 3.517 | Apache-2.0 | animación de personaje (2024) |
+| `MooreThreads/torch_musa` | 523 | NOASSERTION | PyTorch sobre MUSA |
+| `MooreThreads/LiteGS` | 435 | NOASSERTION | 🔴 *gaussian splatting* — **Gaussian-Splatting License (Inria+MPII)**, ⛔ no comercial |
+| `MooreThreads/MooER` | 219 | NOASSERTION | modelo de voz |
+| `MooreThreads/SimuMax` | 179 | NOASSERTION | modelo analítico de entrenamiento distribuido |
+| `MooreThreads/MobiMaliangSDK` | 122 | BSD-3-Clause | SDK (2024) |
+| `MooreThreads/TurboRAG` | 101 | null | RAG |
+| `MooreThreads/torchada` | 50 | MIT | adaptador de compatibilidad **CUDA** |
+| `MooreThreads/tutorial_on_musa` | 49 | NOASSERTION | tutoriales |
+| `MooreThreads/MTClaw` | 30 | MIT | proxy de ruteo de herramientas |
+| `MooreThreads/RetinaGS` | 29 | NOASSERTION | 🔴 splatting — **misma licencia no comercial** |
+| `MooreThreads/mate` | 26 | Apache-2.0 | MUSA AI Tensor Engine |
+
+**Dos ceros medidos, y los dos son el hallazgo:**
+
+1. 🔴 **Cero repos de gráficos** entre los 12 más estrellados: hay cómputo, IA,
+   voz, RAG y compatibilidad CUDA. **El pixel path no está.** Una búsqueda por
+   un driver gráfico abierto (`musa vulkan`, `musa graphics driver`) devuelve
+   **cero resultados**.
+2. 🔴 **Los dos únicos repos del lado render llevan la licencia NO COMERCIAL de
+   Inria + MPII**, con el texto europeo intacto y una línea de copyright de
+   Moore Threads encima. **El fabricante abrió su stack de cómputo
+   (Apache/MIT/NOASSERTION) y su único código de render es inusable
+   comercialmente — y no por decisión propia, sino por la licencia que heredó.**
+
+**La lectura estratégica:** la estrategia declarada del fabricante es **dual** —
+plataforma propia (MUSA) **más** compatibilidad con los ecosistemas
+internacionales (CUDA, OpenGL, Vulkan). Es decir: **la compatibilidad es el
+producto, y la compatibilidad es trabajo de porteo y validación, no de
+investigación.** Eso es exactamente lo que un studio puede vender.
+
+**Oferta concreta para un engagement de APAC:**
+
+1. **Validación de conformidad gráfica sobre silicio doméstico**: correr
+   `KhronosGroup/Vulkan-Samples` (5.426 ★, Apache) y la suite de SPIRV-Tools
+   contra el driver del fabricante, y entregar la matriz de extensiones
+   soportadas. **Es medible, es repetible y hoy la hace la prensa a mano con
+   FurMark.**
+2. **Porteo del eslabón 6** con `dxvk`/`vkd3d-proton` sobre ese silicio — con el
+   aviso de **LGPL-2.1** por delante.
+3. **Sustitución del splatting encumbrado** por `gsplat` (Apache) + `supersplat`
+   (MIT) en cualquier producto que el cliente quiera comercializar. **Es un
+   reemplazo de dependencia, no una investigación**, y resuelve un bloqueo real
+   de dos repos del fabricante.
+
+🔴 **Gap de región declarado:** esta sesión **no encontró ninguna regulación
+APAC específica del plano del píxel** — ni de render, ni de drivers, ni de
+reescalado, ni de consumo energético de consolas en CN/JP/KR. Las búsquedas
+regionales devolvieron aprobación de títulos, límites de monetización y reglas
+de juego juvenil (todo ya cubierto en los cycles 19-22) más material de juego de
+azar. **Cero medido, no silencio:** el riesgo regulatorio de esta capa en APAC
+es, hoy, **de control de exportación de hardware**, no de software gráfico.
 
 ### LATAM
 
@@ -5283,6 +5486,78 @@ en la Cámara, y el relator anunció el **24-ago-2026** que la votación quedaba
   que generarlo, no citarlo**: ahí hay un entregable de investigación vendible.
 
 
+
+#### 🆕 cycle 27 (2026-11-29) — el plano del píxel: LATAM **está** en esta capa, en los dos extremos, y en uno de los dos la licencia cierra la puerta — con la vía de entrada escrita en la propia licencia
+
+Los cycles anteriores midieron repetidamente **cero origen LATAM** en las capas
+inventariadas, con la excepción indirecta del cycle 25 (los fundadores argentinos
+de Godot acreditados en el `COPYRIGHT.txt` del motor que vendoriza Jolt y
+Recast). **En el plano del píxel la presencia LATAM es directa y se mide en dos
+lugares, los dos de primer orden:**
+
+| Pieza | ★ | Origen | Licencia medida | Estado para un entregable |
+|---|---|---|---|---|
+| [godotengine/godot](https://github.com/godotengine/godot) | **121.047** | fundadores **argentinos** (Juan Linietsky, Ariel Manzur), acreditados en el `COPYRIGHT.txt` del repo | ✅ **MIT** | ✅ **el único motor completo permisivo del mapa**, con pipeline de render customizable |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | **3.532** | **Patricio Gonzalez Vivo** (argentino), nombrado como *Contributor* en la primera línea del grant | 🔴 **Prosperity Public License 3.0.0** (3.096 B, `07011ea2ef98`) | ⛔ **noncommercial**, con trial comercial de **30 días para toda la empresa** |
+
+🔴 **LYGIA es el caso más instructivo que esta KB midió sobre una licencia
+LATAM.** Es la librería de shaders multi-lenguaje (GLSL/HLSL/WGSL/Metal/CUDA) más
+usada del *creative coding*, y su licencia dice, textual:
+
+- *"This license allows you to use and share this software for **noncommercial
+  purposes** for free and to **try** this software for commercial purposes for
+  **thirty days**."*
+- *"**one trial period for all personnel, not one trial per person**"* — el reloj
+  es de la empresa, no del desarrollador.
+- Y el badge de la API dice **`NOASSERTION`**: 🔴 **el canal del badge no
+  distingue "noncommercial" de "desconocido"**, que es el peor de los dos errores
+  posibles para procurement. **Un pipeline que filtre por badge mete LYGIA en un
+  entregable comercial sin enterarse, y a los 30 días está en infracción.**
+
+🔵 **Y la vía de entrada está escrita en la propia licencia, lo que la convierte
+en oportunidad y no sólo en riesgo.** La cláusula *"Contributions Back"* de
+Prosperity 3.0.0 dice que desarrollar *feedback*, cambios o adiciones **y
+contribuirlos de vuelta** bajo una licencia pública estandarizada —nombra Blue
+Oak 1.0, **Apache-2.0**, **MIT** o **BSD-2**— **no cuenta como uso comercial**.
+Es decir: **la licencia premia por escrito la contribución upstream**, al revés
+de `FishNet` (cycle 24), cuyo §2.b **prohíbe** por escrito que un competidor la
+use. **Tres modelos de negocio medidos en el archivo de licencia, y los tres
+distintos:** prohibir al competidor (FishNet), permitir los servicios
+profesionales (FCL-1.0-MIT, cycle 19) y **premiar la contribución** (Prosperity,
+este pass).
+
+**Oferta concreta para un engagement de LATAM, en orden de limpieza:**
+
+1. **Carril Godot (MIT) de punta a punta.** Es el único motor permisivo completo,
+   es el más estrellado del mapa (121.047 ★), tiene fundación argentina y pipeline
+   de render customizable. Para un cliente LATAM con presupuesto acotado y
+   necesidad de *multiplataforma*, **es el default técnico y además es el
+   argumento regional**.
+2. **Relación formal con LYGIA, no uso silencioso.** Dos rutas, las dos legítimas
+   y medidas: **(a)** contribuir upstream bajo MIT/Apache —que la licencia declara
+   **no comercial** y por tanto gratuito—, o **(b)** licenciamiento comercial con
+   el autor. **Lo que no es una ruta es el trial de 30 días como plan.**
+3. **Auditoría del `NOASSERTION`** en el pipeline gráfico del cliente (Receta 83):
+   el caso LYGIA es la demostración de por qué un badge no alcanza, y se explica
+   en una reunión con un solo repo sobre la mesa.
+
+🔴 **Gaps de región declarados, medidos este pass:**
+
+- **De las 35 fundaciones del plano, 0 tienen owner LATAM.** La presencia LATAM
+  es **de autoría individual** (Gonzalez Vivo) y **de fundación de proyecto**
+  (Godot), **no de organización**. Es un dato estable: el cycle 25 midió lo mismo
+  con otra forma.
+- **Cero regulación LATAM del plano del píxel.** No hay en la región equivalente
+  del GCVA europeo (eficiencia energética de consolas) ni norma de render. Las
+  búsquedas regionales devolvieron **iGaming** y material de adopción/mercado, no
+  marco técnico.
+- **Cero datos de *hardware install base* por región medidos esta sesión.** El
+  argumento "el reescalado importa más donde el hardware es más viejo" es
+  **estructural y razonado**, y para LATAM —mercado *mobile-first*, con más de
+  **335 M** de jugadores según el informe Xsolla/GamesBeat ya registrado en esta
+  KB— es plausible y **no está medido**. Marcado como tal: no entra a una
+  propuesta como dato.
+
 ### Global
 
 #### 🆕 Pass cycle 26 (2026-11-28) — plano del expediente
@@ -5319,6 +5594,60 @@ LATAM, y le faltaba el 5º valor del vocabulario cerrado.)*
   para quien integre IA sobre IP fuerte; Omdia: *AI backlash* + costos de
   servidor e infraestructura al alza; **>10.000 despidos** en el 1er semestre de
   2026). **Se citan como forma, no como tamaño.**
+
+#### 🆕 cycle 27 (2026-11-29) — el plano del píxel: lo que vale en las cuatro regiones
+
+**1. La asimetría del plano, en una línea.** El **formato** convergió abierto
+(SPIR-V, glTF, KTX2, MaterialX, OpenPBR, OpenUSD), el **motor de render**
+convergió permisivo (Godot, Filament, O3DE, bgfx, wgpu) y **el reescalado quedó
+cerrado en tres fabricantes**. El cycle 23 midió un estándar que convergió solo
+(OpenXR, con CTS Apache-2.0 y sin que ninguna norma lo obligara); **este pass
+mide lo contrario dentro de la misma capa: estándares abiertos arriba y abajo,
+cuello cerrado en el medio.** Toda arquitectura de este plano se decide en ese
+cuello, y la respuesta medida es **integrar contra `Streamline` (MIT) y no
+vendorizar** (Receta 80).
+
+**2. El número de ARCHIVOS de licencia no es el número de GRANTS — y se midió en
+las dos direcciones el mismo día.** `glslang` (3.626 ★): **un archivo, seis
+grants**, incluidos **GPL-3 con excepción bison** y una **licencia NVIDIA de
+2002** que cubre el preprocesador. `compressonator` (1.466 ★): **seis archivos,
+un grant**, cinco de ellos **byte-idénticos**. **Los dos son opacos al badge**
+(`NOASSERTION` y `null`). Ninguna herramienta de SBOM que cuente archivos acierta
+en los dos casos.
+
+**3. La conformidad de 2026 también se rompe por grants permisivos.** **TOST
+1.0** (OpenUSD, OpenSubdiv) es permisiva, difiere de Apache sólo en la cláusula
+de marca, fue renombrada **a pedido de la Apache Software Foundation** y **no
+tiene identificador SPDX**. Hasta este pass, esta KB documentaba conformidad
+rota por restricciones (FCL, FSL, BUSL, Gaussian-Splatting, UCL). **Éste es el
+primer caso donde lo que falta es un NOMBRE.** Se escribe
+`LicenseRef-TOST-1.0` + texto adjunto (Receta 83).
+
+**4. `NOASSERTION` no es una señal — corrección a 26 passes de esta KB.** De las
+9 piezas centrales del plano, **4 devolvieron `NOASSERTION`** y **2 de esas 4
+eran impecables** (`shaderc` sirve Apache verbatim; `tracy` un BSD-3 limpio con
+prosa antes del grant). Y al revés: **`wgpu` es dual MIT/Apache y el badge dice
+un tranquilizador `Apache-2.0`**, perdiendo el brazo que el integrador quiere.
+**El semáforo del badge significa "leé el archivo", nunca "hay un problema".**
+
+**5. El agente de este plano existe, hace lo correcto y nadie lo adoptó.**
+Mediana del plano de shaders: **3 ★**. La capa de kernels de GPU al lado mide
+167/126/80 **y dos de los tres son de AMD**. La diferencia es la **función
+objetivo**: el kernel tiene *speedup* verificable, el shader tiene percepción
+visual. **El entregable que falta en toda la capa es la función objetivo**
+(SSIM/FLIP contra referencia, ms de GPU, vatios), no el prompt — y `shaderopt`
+(10 ★, MIT) y `shader-agent` (0 ★, MIT) ya tienen la forma correcta del lazo:
+generar → compilar → **renderizar** → comparar.
+
+**6. Dos ceros de instrumento, declarados como tales.** `gitlab.freedesktop.org`
+(**Mesa**, el driver MIT que ejecuta el eslabón de porteo entero) y
+`energy-efficient-products.ec.europa.eu` (**GCVA**, el acuerdo de eficiencia
+energética de consolas) están **fuera de la política de red de esta sesión**,
+verificado por **los dos canales** de la casa. **Lo que falta en este pass por
+esa razón está escrito como falta, no omitido** — y la conjetura de un espejo
+propio (`Mesa3D/mesa`, `mesa3d/mesa`) se probó y **404eó en las dos
+ortografías**.
+
 ## Posicionamiento Globant AI Studios
 
 ### Propuesta de valor diferenciada

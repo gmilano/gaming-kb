@@ -1,8 +1,155 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🆕 2026-11-29 — pass cycle 27
+
+**Tema del pass:** el **plano del píxel** — lenguaje de shading → compilador →
+abstracción → acondicionamiento → reescalado → porteo. Antes de este pass, en
+las 9 páginas de esta KB medían **cero** ocurrencias: `bgfx`, `wgpu`, `SPIR-V`,
+`SPIRV-Cross`, `KTX`, `OpenColorIO`, `OpenEXR`, `MaterialX`, `OpenUSD`, `DXVK`,
+`vkd3d`, `HLSL`, `FSR`, `denois`, `texture compression`, `Tracy`, `RenderDoc`,
+`meshopt`, `Draco`, `OpenSubdiv`, `Filament`, `Diligent`, `sokol`. `shader`
+medía **1** y era una palabra dentro de la descripción de un hub de links.
+
+**Novedad de la semana, y es la de más consecuencia comercial que esta KB midió
+en el tier de fabricantes:** los **tres** reescaladores —AMD FidelityFX, Intel
+XeSS, NVIDIA DLSS— **no son open source**, leídos en el archivo, y el único MIT
+del tier es **la capa de abstracción** (`NVIDIA-RTX/Streamline`, 1.591 B) que
+los pone a los tres detrás de una interfaz. El reescalado es *la* palanca de
+rendimiento de 2026 y **la ruta permisiva es la interfaz, nunca el motor**.
+
+### Agentes nuevos del plano (verificados: `ls-remote` + licencia en bytes)
+
+| Agente | ★ | Licencia (bytes, sha256₁₂) | Qué aporta |
+|---|---|---|---|
+| [RightNow-AI/AutoMegaKernel](https://github.com/RightNow-AI/AutoMegaKernel) | 167 | MIT (1.068 B, `468e1c94fd1d`) | modelo → **un** kernel probadamente correcto; lazo keep/revert |
+| [AMD-AGI/AgentKernelArena](https://github.com/AMD-AGI/AgentKernelArena) | 126 | Apache-2.0 (11.356 B, `43070e2d4e53`) | arena de evaluación de agentes sobre kernels; verifica *speedup* en formas no vistas |
+| [AMD-AGI/Apex](https://github.com/AMD-AGI/Apex) | 80 | MIT (1.085 B, `8753e84258b1`) | agentes + entorno RL sobre ROCm |
+| [Anjiang-Wei/Astra](https://github.com/Anjiang-Wei/Astra) | 19 | 🔴 **SIN LICENCIA** (12 × 404) | multi-agente sobre kernels SGLang; paper dice *"publicly available"* |
+| [rudybear/shaderopt](https://github.com/rudybear/shaderopt) | 10 | MIT (1.072 B, `bc08ec0b2c29`) | **el único que mide**: SPIR-V levantado a forma editable, optimización contra medición |
+| [lxie-leo/meshify](https://github.com/lxie-leo/meshify) | 5 | MIT (1.064 B, `bc9a2216b6b1`) | malla + *baking* como herramienta de agente y CLI |
+| [yangfei1223/VFX-Agent](https://github.com/yangfei1223/VFX-Agent) | 3 | 🔴 **SIN LICENCIA** (12 × 404) | shaders de VFX por agente; rama default **`v2.0`** |
+| [ljunein-oss/Loom-Shader-CodeAgent4Unity](https://github.com/ljunein-oss/Loom-Shader-CodeAgent4Unity) | 1 | MIT (1.068 B, `45f4bc4b85cc`) | asistente de shaders dentro de Unity |
+| [zacklocx/shader-agent](https://github.com/zacklocx/shader-agent) | 0 | MIT (1.066 B, `e6dfbbf26968`) | generación + validación por render + export |
+| [beeradmoore/dlss-swapper](https://github.com/beeradmoore/dlss-swapper) | 8.220 | 🟡 **GPL-3.0** (35.149 B, `3972dc9744f6`) | gestión/inyección de DLLs de reescalado. El más adoptado y el único copyleft fuerte |
+
+**Mediana del plano específico de shaders: 3 ★.** La capa de kernels al lado mide
+167/126/80 y **es de los fabricantes de silicio**. 🔴 **2 de 10 sin grant**, los
+dos con paper publicado.
+
+### 🔴 El canal 15: la licencia que lleva adentro su propia lista de alcance
+
+`GPUOpen-LibrariesAndSDKs/FidelityFX-SDK` (1.898 ★, badge **`null`**, raíz
+**ENUM=0**) guarda el grant en `docs/license.md`, **65.681 B / 968 líneas**, que
+abre con *"The following license applies to all files **except as noted
+below**"*, y el grant por defecto es **binario solamente**, **sin ingeniería
+inversa**, con tope de responsabilidad de **US$10**.
+
+**Corrección de la primera lectura de este mismo pase** —y el motivo del canal
+nuevo: la lista de excepciones **no son los docs**, son **943 archivos**, de los
+cuales **358 `.h` + 179 `.cpp` + 110 `.hlsl` + 27 `.hpp` + 17 `.hlsli` = 691
+archivos de código** bajo **MIT**. El README (*"AMD FSR™ Samples are open source
+… under the MIT license"*) **no miente**; lo que no dice es que el default es el
+otro, y que **determinar el brazo de un archivo cualquiera exige una diferencia
+de conjuntos** entre el árbol y una lista de 943 entradas **con separador `\`
+de Windows** (un matcher POSIX falla entero).
+
+🟡 Y el desfase que el repo muestra solo: README anuncia **FSR 4.1.2**;
+`3rdpartynotice.md` se titula *"Third Party Licensing for AMD FSR™ SDK **2.4.0**"*.
+**El aviso de terceros describe otro software que el que se distribuye.**
+
+> La prensa de 2025-2026 sobre *"AMD marcó FSR 4 como MIT por accidente y los
+> forks sobreviven"* habla de **un commit retirado**. Esta KB tabula el archivo
+> que el repo sirve **hoy en su rama default**. Titular y grant son dos objetos.
+
+### 🔴 El número de ARCHIVOS no es el número de GRANTS — medido en las dos direcciones el mismo día
+
+- **1 archivo, 6 grants:** `KhronosGroup/glslang` (3.626 ★) `LICENSE.txt` 54.615 B
+  = 3-Clause BSD + 2-Clause BSD + MIT + Apache-2.0 + **GPL-3 con excepción
+  bison** + **licencia NVIDIA de 2002** sobre *el preprocesador* (restricción de
+  marca; *"No hardware is licensed hereunder"*).
+- **6 archivos, 1 grant:** `GPUOpen-Tools/compressonator` (1.466 ★) tiene un
+  **directorio** `license/` con `license.txt`, `corelicense.txt`,
+  `clilicense.txt`, `guilicense.txt`, `frameworklicense.txt` — **los 5
+  byte-idénticos**, 1.098 B, `a408ebd610b0` — más `sdklicense.txt` y
+  `license_file`.
+- **Los dos son opacos al badge:** `NOASSERTION` y `null`.
+
+### 🔴 Un delta de 1 byte que es un ERROR DE TIPEO en el grant
+
+`sdklicense.txt` mide **1.097 B** contra los 1.098 de sus cinco hermanos, y el
+`diff` es una línea: `…to whom the Software i` — **falta la `s` de "is"**. El MIT
+del SDK está cortado a mitad de palabra. Tercera causa catalogada de un delta de
+1 byte, tras el `\n` que come `$(curl …)` (cycle 24) y el ancho de plegado de
+BSL-1.0 (cycle 23/24), y **la primera que está en el documento, no en el
+instrumento**. El séptimo archivo, `license_file` (1.140 B, `a00515a48a8c`),
+suma **un copyright de más**: `Copyright (c) 2004-2006 ATI Technologies Inc.`
+
+### 🔴 Canal 14 otra vez: Streamline se mudó de organización
+
+`NVIDIAGameWorks/Streamline` → **`NVIDIA-RTX/Streamline`** (1.416 ★). `ls-remote`
+sirve **los dos** con el **mismo HEAD** (`625db07d4bca`) y la **misma licencia**
+(1.591 B, `7b6f23e7d6f3`); `repo:NVIDIAGameWorks/Streamline` en
+`search/repositories` devuelve **HTTP 422** y `repo:NVIDIA-RTX/Streamline`
+devuelve `total=1`. **5ª observación del modo LOUD**, tras `grobid`, `presidio`,
+`badwords` y los renames del cycle 25. Para procurement: todo tutorial y todo
+SBOM que cite `NVIDIAGameWorks/...` apunta a un redirect.
+
+### Licencias: un nombre propio nuevo, y una familia noncommercial que ya conocíamos en un owner nuevo
+
+- 🔴 **`Tomorrow Open Source Technology License 1.0` (TOST)** — `OpenUSD`
+  (7.683 ★, rama `dev`, 49.827 B) y `OpenSubdiv` (3.092 ★, rama `dev`, 10.186 B).
+  **No es Apache-2.0**: difiere en la **Sección 6 (Trademarks)**. Se llamaba
+  *"modified Apache 2.0"* y fue renombrada en USD **24.08** porque **la Apache
+  Software Foundation pidió el cambio de nombre**. La revisión de Fedora de la
+  época registra que **no estaba en SPDX**. **No restringe nada; no se puede
+  identificar.** Un SBOM que ponga `Apache-2.0` ahí está mal.
+- 🔴 **Prosperity Public License 3.0.0** — `patriciogonzalezvivo/lygia`
+  (3.532 ★, `LICENSE.md` 3.096 B, `07011ea2ef98`), la librería de shaders más
+  usada del *creative coding*: **noncommercial, con un trial comercial de
+  TREINTA DÍAS**, *"one trial period for all personnel, not one trial per
+  person"*. Badge: **`NOASSERTION`** — es decir, **el canal del badge no
+  distingue "noncommercial" de "desconocido"**, que es el peor de los dos
+  errores posibles. Primera medición de Prosperity en esta KB.
+- 🔴 **Gaussian-Splatting License (Inria + MPII) en un owner nuevo y de otra
+  región:** `MooreThreads/LiteGS` (435 ★, 4.912 B, `9f12cb2bc31c`) y
+  `MooreThreads/RetinaGS` (29 ★, 4.274 B, `c2297cb5b2dd`) — **los dos repos del
+  lado render del fabricante chino de GPU llevan la licencia no comercial
+  francesa/alemana**, con una línea de copyright de Moore Threads encima y el
+  texto de Inria intacto. Badge de ambos: `NOASSERTION`. **Tercer owner en tres
+  passes** para el mismo grant: Inria (cycle 14) → `microsoft/TRELLIS`
+  (cycle 14) → Moore Threads (cycle 27). **La restricción dejó de ser europea y
+  es global.**
+- 🔵 **`Apache-2.0 WITH LLVM-exception`** — `shader-slang/slang` (5.845 ★,
+  1.490 B): el archivo **no contiene el texto Apache**, es un puntero a
+  apache.org + la excepción + una cláusula de interacción con **GPLv2**. Y la
+  excepción está escrita **para este plano**: libera de 4(a), 4(b) y 4(d) lo que
+  queda *"embedded into an Object form"* al compilar — **el shader compilado que
+  el juego distribuye**.
+
+### Las cuatro cosas que esta KB aprende a no confiar, esta semana
+
+1. **`NOASSERTION` no es evidencia de defecto** (T102): `google/shaderc` sirve
+   Apache **verbatim** y devuelve `NOASSERTION`; `wolfpld/tracy` sirve BSD-3
+   limpio con **un párrafo de prosa antes** y devuelve `NOASSERTION`. No sirve
+   de filtro ni para incluir ni para excluir.
+2. **El badge colapsa los duales** (T103): `wgpu` es MIT **o** Apache a elección
+   y el badge dice `Apache-2.0` —el brazo que el integrador **no** quiere—;
+   `o3de` es Apache **o** MIT declarado en prosa y el badge dice `NOASSERTION`.
+   Mismo hecho jurídico, dos lecturas falsas.
+3. **`ENUM=0` tiene una cuarta causa: la caja de las letras** (T104). `wgpu`
+   (`LICENSE.APACHE`), `DiligentEngine` (**`License.txt`**) y
+   `DirectXShaderCompiler` (**`LICENSE.TXT`**) dieron `ENUM=0` en la primera
+   pasada **y los tres tienen grant**. `raw.githubusercontent.com` distingue
+   mayúsculas.
+4. **El peso cuenta titulares, no cláusulas** (T101): `renderdoc` mide **1.205 B**
+   de MIT —por encima del techo 1.183 de la banda— porque lleva **tres líneas de
+   copyright** (Karlsson, **Crytek 2014**, y un puntero a terceros 1998-2018). Y
+   `Streamline` mide 1.591 B porque su MIT viene **envuelto en un comentario de
+   C** con ` * ` en cada línea (T105).
 
 ## 🆕 2026-11-28 — pass cycle 26
 

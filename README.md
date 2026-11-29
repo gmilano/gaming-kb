@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 # 🎮 Gaming KB
@@ -80,7 +80,33 @@ updated: 2026-11-25
 > repivotó a infraestructura de agentes**, mientras las siete plataformas open
 > source de la capa siguen en pie.
 
-> **Último pass: 2026-11-25 (cycle 24).**
+> **Desde el cycle 26**, el **plano del expediente**: el reporte, la cola, la
+> clasificación, la decisión, los motivos y la apelación. Corrige el *"oferta
+> cero"* que el cycle 15 declaró para soporte al jugador: **el cero es de la
+> forma del producto, no de la oferta** — no hay mesa nativa de juegos, pero la
+> mesa genérica es una de las capas permisivas más grandes de esta KB
+> (`chatwoot`, 40.725 ★). Lo que de verdad no existe —ni genérico ni de juego—
+> es **el expediente**: cola → revisor → motivos → apelación → rastro.
+
+> **Desde el cycle 27**, el **plano del píxel**: del código fuente del shader al
+> frame — lenguaje de shading, compilador, abstracción de API, acondicionamiento
+> del asset, reescalado y porteo. Es la capa que **todo juego atraviesa en cada
+> frame** y la que esta KB tenía más vacía (`bgfx`, `wgpu`, `SPIR-V`, `KTX`,
+> `OpenColorIO`, `OpenUSD`, `DXVK`, `HLSL`, `FSR`, `Tracy`, `RenderDoc`,
+> `meshopt`, `Draco`: **cero ocurrencias en 26 passes**; `shader` medía **1**, y
+> era una palabra dentro de la descripción de un hub de links). Y es la **primera
+> capa donde los estándares convergieron abiertos arriba y abajo con un CUELLO
+> CERRADO en el medio**: el formato es abierto (SPIR-V, glTF, KTX2, MaterialX,
+> OpenPBR, OpenUSD), el motor de render es permisivo (Godot, Filament, O3DE,
+> bgfx, wgpu) y **el reescalado —la única pieza que decide si el juego corre—
+> está íntegramente en manos de tres fabricantes de silicio**, con grants
+> *binario-solamente*, prohibición de ingeniería inversa, un tope de
+> responsabilidad de **US$10** (AMD) y una **cláusula de mayoría de edad**
+> (NVIDIA). La salida medida es una sola y es la misma forma que el cycle 25
+> encontró para cuRobo: **`NVIDIA-RTX/Streamline` (MIT) es la interfaz, y el
+> permisivo vive en la interfaz, nunca en el motor.**
+
+> **Último pass: 2026-11-29 (cycle 27).**
 
 ## Estructura
 
@@ -193,6 +219,56 @@ gaming-kb/
   que buscar la **cláusula operativa** y nunca el título; (3) **falso positivo** —
   el `LICENSE` de **216 B** de `gschup/ggrs` es un **puntero** que nombra *"Apache
   License"* y en realidad ofrece **dual MIT/Apache a elección del usuario**.
+  🔴 **Y la undécima, del cycle 27: el número de ARCHIVOS de licencia no es el
+  número de GRANTS, y se midió en las dos direcciones el mismo día.**
+  `KhronosGroup/glslang` (**3.626 ★**, el compilador de shaders del sector) tiene
+  **un archivo** de 54.615 B con **seis grants** adentro —3-Clause BSD, 2-Clause
+  BSD, MIT, Apache-2.0 completo, **GPL-3 con excepción bison** y una **licencia
+  NVIDIA de 2002** que cubre *el preprocesador*, con restricción de marca y
+  *"No hardware is licensed hereunder"*—. `GPUOpen-Tools/compressonator`
+  (**1.466 ★**) tiene **seis archivos** en un **directorio** llamado `license/`
+  y **un solo grant**: MIT, con **cinco de los seis byte-idénticos**. Los dos son
+  opacos al badge (`NOASSERTION` y `null`). **Contar archivos no responde la
+  pregunta, y leer uno tampoco.** El procedimiento es el **canal 15** y las
+  **Recetas 81 y 82**.
+  🔴 **Y la duodécima: el grant puede traer su propia LISTA DE ALCANCE, y
+  entonces la licencia es una pregunta de pertenencia a un conjunto.**
+  `GPUOpen-LibrariesAndSDKs/FidelityFX-SDK` (**1.898 ★**, badge `null`, raíz
+  `ENUM=0`) guarda el grant en `docs/license.md`, **65.681 B**, que abre con
+  *"applies to all files **except as noted below**"*: el default es **binario
+  solamente**, **sin ingeniería inversa** y con tope de **US$10**, y la excepción
+  MIT enumera **943 archivos** —entre ellos **358 `.h` + 179 `.cpp` + 110
+  `.hlsl`**— con **separadores `\` de Windows**, así que un matcher POSIX falla
+  entero. **Saber si un archivo cualquiera es MIT exige una diferencia de
+  conjuntos, no una lectura.**
+  🔵 **Y la corrección de semáforo del cycle 27, que revisa 26 passes de esta
+  KB: `NOASSERTION` no es una señal.** De las 9 piezas centrales del plano del
+  píxel, **4 devolvieron `NOASSERTION`** y **2 de esas 4 eran impecables**
+  (`google/shaderc` sirve Apache-2.0 **verbatim**; `wolfpld/tracy`, **17.199 ★**,
+  un BSD-3 limpio con **un párrafo de prosa antes** del grant). Y al revés:
+  `gfx-rs/wgpu` (**18.659 ★**) es **dual MIT/Apache a elección** y el badge dice
+  un tranquilizador **`Apache-2.0`**, perdiendo justo el brazo que un integrador
+  querría, mientras `o3de/o3de` es dual **declarado en prosa** y su badge dice
+  `NOASSERTION`: **el mismo hecho jurídico, dos lecturas falsas del mismo
+  canal.** 🟡 en `NOASSERTION` se lee **"hay que leer el archivo"**, nunca "hay un
+  problema".
+  🔴 **Y la decimotercera: hay licencias permisivas que NO SE PUEDEN NOMBRAR.**
+  `PixarAnimationStudios/OpenUSD` (**7.683 ★**, rama `dev`) y `OpenSubdiv`
+  (**3.092 ★**) usan la **Tomorrow Open Source Technology License 1.0**: es
+  Apache-2.0 con la **Sección 6 (Trademarks)** distinta, se llamaba *"modified
+  Apache 2.0"* y fue renombrada en USD **24.08** **porque la Apache Software
+  Foundation pidió el cambio de nombre**; la revisión de Fedora de la época
+  registra que **no estaba en SPDX**. **No restringe nada y no tiene
+  identificador**: un SBOM que diga `Apache-2.0` ahí **está mal** y uno que diga
+  `NOASSERTION` es correcto e inútil. Primera conformidad que esta KB mide rota
+  por un grant **permisivo**. El procedimiento es la **Receta 83**.
+  🔵 **Y el tercer modo del delta de 1 byte: el ERROR DE TIPEO en el grant.**
+  `compressonator/license/sdklicense.txt` mide **1.097 B** contra los **1.098 B**
+  de sus cinco hermanos byte-idénticos, y el `diff` es una línea:
+  `…to whom the Software i` — **falta la `s` de "is"**. Tras el `\n` que come
+  `$(curl …)` (cycle 24) y el ancho de plegado de BSL-1.0, **éste es el primero
+  que está en el documento y no en el instrumento.** Un detector por `size` lo
+  ve; un humano que lee "MIT" no lo ve nunca.
 - **`curl` y `WebFetch` no son el mismo canal contra el mismo host.** Medido en el
   cycle 24: `github.com` responde **403 a `curl`** y **200 a `WebFetch`** (★,
   `archived`, rama default), mientras `raw.githubusercontent.com` responde **200 a

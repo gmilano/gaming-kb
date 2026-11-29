@@ -1,8 +1,145 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 27 (2026-11-29): **el plano del píxel**
+
+### 31. El reescalado es la palanca de rendimiento de 2026 y **no tiene ruta permisiva** — sólo una interfaz permisiva
+
+**Confianza: alta (leído en los tres archivos).** AMD, Intel y NVIDIA publican
+sus reescaladores en GitHub, en organizaciones llamadas *GPUOpen*, *intel* y
+*NVIDIA*, y **ninguno de los tres es open source**:
+
+- **AMD** `FidelityFX-SDK`: grant por defecto *"in binary form only"*, *"No
+  reverse engineering, decompilation, or disassembly"*, tope de responsabilidad
+  **US$10**, y **MIT solamente para 943 archivos enumerados** dentro de un
+  `docs/license.md` de 65.681 B.
+- **Intel** `xess`: *Intel Simplified Software License (October 2022)* — binario,
+  **sin modificación**, sin ingeniería inversa, y *"grants **no licenses** … by
+  implication, estoppel or otherwise"*.
+- **NVIDIA** `DLSS`: *NVIDIA RTX SDKs LICENSE*, EULA de 26.620 B que además
+  **sólo puede aceptar un mayor de edad**.
+
+**La única puerta permisiva es `NVIDIA-RTX/Streamline` (MIT, 1.591 B)**, que es
+la **capa de abstracción** que pone a los tres detrás de una interfaz. El patrón
+repite exacto el del cycle 25 (los *Kit-less Newton workflows* como salida a la
+licencia adicional de cuRobo): **el permisivo está en la interfaz, el
+propietario en el motor.** Implicación para una propuesta: el reescalado se
+**integra**, no se **entrega**; y el entregable de Globant es la integración, el
+*fallback* y la medición — nunca el algoritmo.
+
+### 32. El formato de escena de la industria tiene un nombre de licencia que **no existe en SPDX**
+
+**Confianza: alta (archivo + anuncio del proyecto + revisión de Fedora).**
+OpenUSD y OpenSubdiv se distribuyen bajo la **Tomorrow Open Source Technology
+License 1.0 (TOST)**, que difiere de Apache-2.0 **sólo en la Sección 6
+(Trademarks)**. Se llamaba *"modified Apache 2.0 License"* y fue renombrada en
+USD **24.08** —y en OpenSubdiv **v3.7.0**— **porque la Apache Software Foundation
+pidió el cambio de nombre**. La revisión de licencias de Fedora de la época
+registra que **no estaba en la lista de SPDX**, y esta sesión no encontró
+evidencia de que se haya agregado.
+
+**Por qué es una tendencia y no una curiosidad:** USD es el formato sobre el que
+convergieron Pixar, Adobe, Apple, Autodesk y NVIDIA en la AOUSD, y está entrando
+en el pipeline de juego por Omniverse y por los DCC. **El SBOM de cualquier
+producto que lo use no tiene identificador correcto que poner**: `Apache-2.0` es
+falso y `NOASSERTION` es verdadero e inútil. Es el tercer nombre propio de
+licencia que esta KB mide en una pieza de adopción obligada —tras `FCL-1.0-MIT`
+(cycle 19) y `FSL-1.1-Apache-2.0` (cycle 26)— y el **primero que no restringe
+nada**: el problema es **de identificación**, no de permisos. **La conformidad de
+licencias de 2026 ya no se rompe sólo por grants restrictivos; se rompe por
+grants permisivos que las herramientas no pueden nombrar.**
+
+### 33. El reescalado es, además, una palanca de **conformidad energética** en EMEA — y es el único ángulo regulatorio de este plano
+
+**Confianza: media (sólo canal de búsqueda; el host de la Comisión está fuera de
+la política de red de esta sesión y está dicho abajo).** Las consolas de sobremesa
+están cubiertas en la UE por el **Games Consoles Voluntary Agreement**,
+reconocido por la Comisión en 2015, cuya última versión reportada es la **GCVA
+5.1 (2025)**. Fija **auto-power-down (APD)**, **límites máximos de potencia en
+navegación y en reproducción de medios**, disponibilidad de **repuestos** y un
+servicio de reparación fuera de garantía; y **excluye** a las consolas portátiles
+y a las que consumen **menos de 20 W** en juego activo.
+
+**La conexión con este plano es directa y nadie la está vendiendo:** el
+reescalado y el *frame generation* existen para **renderizar menos píxeles**, y
+renderizar menos píxeles **consume menos vatios**. Hoy se justifican por FPS. En
+un expediente de GCVA se justifican por **W en modo navegación**, que es
+justamente uno de los parámetros que el acuerdo fija. **Es el mismo trabajo
+técnico con una segunda justificación documental**, y es la única capa de las
+nueve inventariadas desde el cycle 19 donde la palanca regulatoria **premia** una
+optimización en lugar de imponer un control.
+
+🔴 **Límite del dato, declarado:** `energy-efficient-products.ec.europa.eu`
+responde **`ENOTFOUND`** desde esta sesión, igual que `gitlab.freedesktop.org`.
+La versión **5.1** y el umbral de **20 W** vienen del **canal de búsqueda**, no de
+la página primaria, y las fuentes consultadas **se contradicen** entre VA 4.1
+(2022) y GCVA 5.1 (2025). **Marcado como no verificado en primaria. El próximo
+pase debe confirmarlo con el host habilitado antes de que esto entre en una
+propuesta.**
+
+### 34. La restricción no comercial del *splatting* dejó de ser europea: ahora está en el repo del fabricante chino de GPU
+
+**Confianza: alta (archivo leído en los dos repos).** El cycle 14 midió que el
+renderer de *Gaussian splatting* del que depende la generación 3D abierta lleva
+la **Gaussian-Splatting License de Inria + MPII** (⛔ no comercial), y lo planteó
+como *"la restricción comercial de origen europeo"*. Este pass la encuentra en
+**`MooreThreads/LiteGS` (435 ★)** y **`MooreThreads/RetinaGS` (29 ★)** —los dos
+únicos repos del lado render del fabricante chino de GPU— con el texto de Inria
+**intacto** y una línea de copyright de Moore Threads encima.
+
+**Tres owners, tres passes, tres regiones: Inria/MPII (EMEA) → Microsoft
+(NA, cycle 14) → Moore Threads (APAC, cycle 27).** La conclusión del cycle 14
+hay que **ampliarla, no corregirla**: no es una restricción europea, es **la
+licencia de facto del splatting de investigación en todo el mundo**. La ruta
+permisiva existe y hay que nombrarla por separado:
+**`nerfstudio-project/gsplat` (5.979 ★, Apache-2.0, 11.345 B)** y
+**`playcanvas/supersplat` (10.747 ★, MIT)** — rasterizador y editor. **Para un
+entregable comercial, ésos dos; nunca el código del paper.**
+
+### 35. El agente de este plano existe, hace lo correcto, y tiene 0-10 ★ — mientras el agente de kernels lo hacen los fabricantes
+
+**Confianza: alta (10 repos medidos).** Mediana del plano específico de shaders:
+**3 ★** (`shaderopt` 10, `meshify` 5, `VFX-Agent` 3, `Loom` 1, `shader-agent` 0).
+La capa de **kernels de GPU** al lado mide 167 / 126 / 80 — y **dos de esos tres
+son de AMD** (`AMD-AGI/Apex`, `AMD-AGI/AgentKernelArena`).
+
+Dos lecturas, las dos útiles:
+
+1. **La forma correcta ya está escrita y nadie la adoptó.** `shaderopt` levanta
+   SPIR-V a una forma editable y optimiza **contra medición**; `shader-agent`
+   cierra el lazo con **validación por render**. Ése es exactamente el diseño que
+   un agente de shaders necesita —*generar, compilar, renderizar, comparar*— y
+   está en repos de 10 y 0 estrellas. **Cuarta capa consecutiva con la firma
+   "agentes de un dígito sobre plataformas de cinco dígitos."**
+2. **Donde hay plata medible, el agente lo hace el fabricante.** El kernel de GPU
+   tiene *benchmark*, *speedup* y factura de cómputo; el shader de juego tiene
+   percepción visual. **El agente aparece donde la función objetivo es un
+   número.** Para Globant: el trabajo de shaders por agente **necesita primero su
+   función objetivo** (SSIM/FLIP contra referencia, ms de GPU, vatios), y ése es
+   el entregable que falta en toda la capa, no el prompt.
+
+### 36. 🔴 Corrección a esta KB: `NOASSERTION` se usó como señal y no lo es
+
+**Confianza: alta (dos contraejemplos directos en el mismo pass).** Esta KB
+acumuló 26 passes marcando `NOASSERTION` con 🟡 y tratándolo como indicio de
+defecto. Medido este pass:
+
+- **`google/shaderc`** sirve Apache-2.0 **verbatim** (11.357 B, sha idéntico al
+  de OpenPBR y ayon-docker) y el badge dice **`NOASSERTION`**.
+- **`wolfpld/tracy`** (17.199 ★) sirve un BSD-3 limpio **con un párrafo de prosa
+  antes del grant** y el badge dice **`NOASSERTION`**.
+- Y al revés: **`gfx-rs/wgpu`** es **dual MIT/Apache** y el badge dice un
+  tranquilizador **`Apache-2.0`**, perdiendo el brazo que un integrador querría.
+
+**`NOASSERTION` significa "el parser no pudo decidir", y las causas son
+tipográficas tanto como jurídicas.** No es filtro de inclusión ni de exclusión.
+La regla operativa de esta casa no cambia —**leer el archivo en bytes**— pero el
+**semáforo del badge sí**: 🟡 en `NOASSERTION` debe leerse *"hay que leer el
+archivo"*, no *"hay un problema"*. En este pass, **de 9 piezas centrales del
+plano, 4 devolvieron `NOASSERTION`** y de esas 4 **dos eran impecables**.
 
 ## 🆕 Tendencias — pass cycle 26 (2026-11-28)
 
