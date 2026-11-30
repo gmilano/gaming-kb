@@ -4,6 +4,101 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 30 (2026-11-30): **el plano del final**
+
+### 🔴 Tendencia 1 — la divergencia regulatoria: una región RECHAZÓ el deber, la otra estudia un ESCUDO
+
+Es el primer plano de los diez inventariados donde las dos regiones grandes se
+mueven **en direcciones opuestas sobre el mismo hecho**. EMEA recibió
+**1.294.188 firmas verificadas** pidiendo una obligación y la Comisión la
+**declinó el 2026-06-16**, ofreciendo un código voluntario que **a 2026-11-15
+sigue sin publicarse**. NA no recibió ninguna petición ciudadana, pero la
+solicitud de **un particular** metió la *"replacement network infrastructure"*
+en un **NPRM vivo publicado el 2026-10-28**. **Una obligación crea mercado de
+cumplimiento; una exención sólo despenaliza al constructor.** La UE declinó el
+primero; EEUU puede abrir el segundo.
+
+### 🔴 Tendencia 2 — la capa agéntica eligió DESMONTAR y no CONSERVAR, y el mecanismo es el mismo que la flota ya nombró
+
+`ghidra mcp server` → **techo 12.093 ★, Apache-2.0**. `digital preservation
+agent` → **9 repos en total, techo 8 ★**. `LLM agent game archive metadata` →
+**0 repos**. Y el único agente de IA específico de JUEGOS que se midió
+(`i12bp8/decomp.wtf`, 555 ★, MIT) está **ARCHIVADO**.
+
+**Mecanismo, y es una confirmación cruzada del pass de retail:** allí se
+estableció que *una reclamación financiera POR INCIDENTE recluta a un
+desarrollador; un coste de cumplimiento difuso no*. Aquí **no hay reclamación de
+ninguna clase**: la decompilación da un beneficio individual inmediato (obtienes
+el código, el mod, el hallazgo) y la preservación es un bien público sin
+reclamante. **Y, a diferencia de retail, la ley tampoco creó el reclamante: la
+Comisión lo rechazó explícitamente.** Misma mecánica, polaridad opuesta, **y la
+variable que cambia es si existe alguien con derecho a exigir**.
+
+**FALSADOR PRE-REGISTRADO:** si la Class 10 se concede en el ciclo 2027, o si la
+enmienda al DFA prospera, debe aparecer herramienta de **lado preservador** por
+encima de 100 ★. Hoy ese lado entero está en **41 ★** como techo
+([PocketRelay/Server](https://github.com/PocketRelay/Server), MIT).
+
+### 🆕 Tendencia 3 — la AGPL en la capa de servidor de reemplazo NO es casualidad: es anti-apropiación deliberada
+
+| Pieza de reemplazo de red | ★ | Licencia | Push |
+|---|---|---|---|
+| [PretendoNetwork/Inkay](https://github.com/PretendoNetwork/Inkay) | 236 | GPL-3.0 | 2026-11-02 |
+| [PretendoNetwork/account](https://github.com/PretendoNetwork/account) | 108 | **AGPL-3.0** | 2026-10-23 |
+| [thepeacockproject/Peacock](https://github.com/thepeacockproject/Peacock) | 721 | **AGPL-3.0** | 2026-11-29 |
+| [openspy/openspy-core](https://github.com/openspy/openspy-core) | 192 | 🔴 **SIN concesión** | 2026-01-04 |
+| [PocketRelay/Server](https://github.com/PocketRelay/Server) | 41 | MIT | 2026-11-12 |
+| [Dreadnought-Revival/Dreadnought-Revival-server](https://github.com/Dreadnought-Revival/Dreadnought-Revival-server) | 2 | Apache-2.0 | 2026-11-29 |
+
+🔴 **La observación que importa: la AGPL se dispara por USO EN RED, que es
+exactamente el acto que un servidor de reemplazo realiza.** No es una licencia
+elegida por inercia —es la única cuyo disparador coincide con la función de la
+pieza—, y su efecto es impedir que un editor o una empresa se lleve el servidor
+revivido de la comunidad a un entorno cerrado. **Consecuencia comercial directa
+y poco intuitiva: si la Class 10 se concede, la exención legaliza el ACTO pero
+la AGPL seguirá gobernando el CÓDIGO. Globant podría OPERAR un servidor de
+reemplazo y estaría obligado a PUBLICAR su versión.** La ventana legal y la
+ventana de licencia no son la misma ventana.
+
+### 📏 Correcciones de instrumento de este pass — dos de ellas afectan a detectores que la flota usa en TODAS las industrias
+
+| Hallazgo | Medida | Qué corrige |
+|---|---|---|
+| 🔴 **PRIMER FALSO POSITIVO MEDIDO DENTRO DE LA BANDA MIT** | `xemu-project/xemu` sirve `LICENSE` de **1.177 B**, dentro de la banda MIT de la casa (1.052–1.183 B) — y **no es MIT**: es la nota de aclaración de licencia de **QEMU**, cuyo proyecto es **GPL-2.0** | La banda MIT llevaba 7+ industrias sin un falso positivo. **Ya no es suficiente por sí sola: hay que leer la primera línea, no sólo pesar el fichero** |
+| 🔴 **La "firma BSL a ~3,6 KB" del pass de retail es en realidad una BANDA FAIR-SOURCE con ≥2 licencias distintas** | `DevilutionX` sirve **3.629 B** = *Sustainable Use License 1.0*; BSL 1.1 medida en retail = **3.653 B**. **24 B de diferencia, licencias distintas** | Retail concluyó *"NOASSERTION a ~3,6 KB = firma de BSL"*. **Se amplía: ~3,6 KB = NO-OSS de tipo fair-source, y cuál de ellas exige leer el título** |
+| **El tamaño NO guarda relación monótona con la permisividad** | `ruffle` sirve `LICENSE.md` de **108.294 B** y la concesión es **MIT OR Apache-2.0**, máximamente permisiva. Al lado, 3.629 B es no-comercial | Mata cualquier heurística de "fichero grande = licencia compleja/restrictiva". **3,6 KB restrictivo y 108 KB permisivo, el mismo día** |
+| **CC-BY-NC-ND 4.0 = 19.127 B** (banda nueva) | `duckstation`; licencia de **CONTENIDO aplicada a CÓDIGO** | Banda nueva para el catálogo, y en una zona antes vacía (entre Apache ~11 KB y LGPL-2.1 ~26 KB) |
+| **Un `COPYING` de 494 B es un PUNTERO, no una licencia** | `dolphin`: prosa que remite a **tags SPDX por fichero** y al directorio `LICENSES/`, y declara que el agregado es compatible con GPLv3 | Estilo REUSE. Un lector de raíz no obtiene veredicto: **hay que leer los tags** |
+| **Casi-colisión con la banda Apache** | `mame` sirve `COPYING` de **11.532 B** que es **prosa + preámbulo GPL-2.0**, justo por encima del máximo Apache de la flota (11.431 B) | La banda Apache (10.142–11.431) **tiene vecino a 101 B de distancia que no es Apache** |
+| **ISC permisiva a 43.473 B** | `ares`: concesión ISC verbatim + **57 avisos de copyright** de los subcores | Otra confirmación de que el peso lo infla el AGREGADO, no la concesión |
+| **MIT a 80.280 B** | `CorsixTH`: MIT verbatim + lista enorme de titulares | Igual que arriba, y en el mismo pass |
+| **GPL-3.0 en markdown pesa 32.265 B, no 35.148** | `RetroPie/RetroPie-Setup`, con preámbulo propio y encabezados `###` | **Segunda industria** que confirma la regla de retail: *el texto de licencia en markdown derrota una whitelist de digests* |
+| **LGPL-3.0 reconfirmada a 7.652 B** | `batocera` sirve `COPYING.LESSER` de 7.652 B | Confirma la regla de retail de **ramificar por VERSIÓN**: LGPL-3.0 ~7,4–7,7 KB frente a LGPL-2.1 ~26,5 KB |
+| 🆕 **Defecto nuevo: el permiso a medida de 90 B, nominativo y no transferible** | `batocera/.../sinden-guns-libs/licence.txt`: *"permission given by Andy (contact@sindenlightgun.com) to copy this program into batocera."* | **En una DISTRO hay que auditar los grants de PAQUETE**; y éste no tiene SPDX que filtrar |
+| **HTTP 422 = renombrado O slug equivocado** | `Emudeck/EmuDeck` y `EmuDeck/emudeck` muertos en `ls-remote`; el real es **`dragoonDorise/EmuDeck`** (3.551 ★, GPL-3.0) | Reconfirma T95, **y registra conjetura propia fallida**: el nombre del proyecto NO es el nombre del owner (misma clase que el fallo del cycle 25) |
+| **`gh api repos/<o>/<r>` sigue en 403** | Canal que sí funciona: **`search/repositories` con `q=repo:<owner>/<name>`** → ★, SPDX, `pushed_at`, `archived`, `fork` | Reconfirma el límite del cycle 26 y fija el canal sustituto |
+
+### ⚠️ Riesgo de medición nuevo: **"gaming" significa APUESTAS en el canal regulatorio**
+
+Las **cuatro** patas regionales obligatorias (`AI gaming {región} 2026 adoption
+regulation players`) devolvieron **mayoritariamente iGaming, casinos y apuestas
+en línea**, no videojuegos: el informe insignia que domina las cuatro es
+*State of AI in Gaming 2026* (UNLV + KPMG, **83 empresas, operadores terrestres
+y en línea**). Es deriva semántica del mismo tipo que el pass de retail midió
+con *"workforce"* (que ya significa flota de agentes). **Para este plano, la
+pata regional útil hubo que reformularla con vocabulario de preservación.**
+Dato aprovechable del informe, con su alcance declarado: **sólo 1 de cada 5
+empresas declara retorno significativo de la IA**, y la adopción **agéntica**
+sigue limitada por **cumplimiento y seguridad del jugador** — pero es un panel
+de apuestas, **no de estudios de videojuegos**, y así debe citarse.
+
+### 📊 Dato de inventario que justifica el plano entero
+
+**87% de los juegos publicados antes de 2010 están fuera de catálogo**, según un
+estudio de la Video Game History Foundation. No es una proyección de riesgo: es
+el estado actual del inventario, y es la cifra que sostiene cualquier
+conversación de preservación con una institución.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 29 (2026-11-30): **el plano del invitado**
 
 ### 44. 🔴 El reparto open/cerrado de este plano no divide por capa sino por **función**, y es el tercer eje distinto en tres passes

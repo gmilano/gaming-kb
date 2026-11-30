@@ -4,6 +4,51 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 2026-11-30 — pass cycle 30
+
+**Plano: el FINAL** (preservación, emulación, reimplementación y servidor de
+reemplazo). Capa agéntica medida con `search/repositories` porque
+`gh api repos/<o>/<r>` sigue en **403** fuera del set adjunto.
+
+### 🔴 El titular: la capa agéntica de este plano se fue ENTERA a desmontar juegos
+
+| Cabeza de búsqueda | Repos totales | Techo ★ | Lectura |
+|---|---|---|---|
+| `ghidra mcp server` | 1.000+ | **12.093** | El lado que ABRE binarios está maduro, permisivo y vivo |
+| `digital preservation agent` | **9** | **8** | Los 9 son ajenos al dominio (arte, "consciencia IA", copyright genérico) |
+| `game server revival discontinued` | **6** | **18** | Techo de 18 ★ y la mitad muertos o archivados |
+| `LLM agent game archive metadata` | **0** | — | **Cero. No hay agente de catalogación de acervo** |
+
+⛔ **Y el único agente de IA específico de JUEGOS está ARCHIVADO**:
+[i12bp8/decomp.wtf](https://github.com/i12bp8/decomp.wtf) — 555 ★, MIT,
+*"your AI agent decompiles games you own"*, `archived=true`, push 2026-10-15.
+
+### Agentes nuevos de este pass (todos verificados por `ls-remote` el 2026-11-30)
+
+| Agente | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12.093 | **Apache-2.0** | 2026-10-10 | Techo del plano entero |
+| [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.402 | **Apache-2.0** | 2026-11-28 | 200+ herramientas MCP |
+| [Dryxio/reagent](https://github.com/Dryxio/reagent) | 2.476 | **MIT** | 2026-09-09 | Reconstruye **y valida** C/C++ desde binario |
+| [drhelius/Gearboy](https://github.com/drhelius/Gearboy) | 1.236 | GPL-3.0 | 2026-11-29 | 🆕 **Emulador con MCP EMBEBIDO** |
+| [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) | 984 | **Apache-2.0** | 2026-11-30 | MCP de RE en Ghidra |
+| [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) | 822 | **MIT** | 2026-11-23 | Extensión MCP nativa |
+| [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 630 | **MIT** | 2026-11-30 | MCP de *game hacking* |
+| [drhelius/Gearsystem](https://github.com/drhelius/Gearsystem) | 403 | GPL-3.0 | 2026-11-29 | MCP embebido, Master System |
+| [tangosdev/sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp) | 279 | **MIT** | 2026-11-30 | Decomp *byte-matching*; MIT declarado sobre material de editor |
+| [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) | 271 | GPL-3.0 | 2026-10-18 | Ghidra para agentes por CLI |
+| [drhelius/Geargrafx](https://github.com/drhelius/Geargrafx) | 266 | GPL-3.0 | 2026-11-29 | MCP embebido, PC Engine |
+| [mrphrazer/ghidra-headless-mcp](https://github.com/mrphrazer/ghidra-headless-mcp) | 200 | GPL-2.0 | 2026-09-16 | Ghidra headless |
+| [jtsylve/re-mcp](https://github.com/jtsylve/re-mcp) | 181 | **Apache-2.0** | 2026-09-18 | IDA Pro **y** Ghidra |
+| [drhelius/Gearcoleco](https://github.com/drhelius/Gearcoleco) | 146 | GPL-3.0 | 2026-11-29 | MCP embebido, ColecoVision |
+
+**Reparto que invierte el del plano que opera:** los agentes son **Apache-2.0 y
+MIT casi sin excepción**; los emuladores que esos agentes manipulan son **19/28
+copyleft**. La costura comercial está exactamente en ese borde.
+
+**Capa agéntica del lado preservador: NO EXISTE.** Se buscó y se escribe como
+ausencia, no como silencio.
+
 ## 🆕 2026-11-30 — pass cycle 29
 
 **Tema del pass:** el **plano del invitado** — el código ajeno que el juego

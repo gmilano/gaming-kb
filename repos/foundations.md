@@ -4,6 +4,81 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🧫 Pass 2026-11-30 (cycle 30) — **el plano del FINAL**: lo que queda cuando el editor apaga el servidor — y la capa entera es copyleft salvo cuatro piezas
+
+**Plano virgen antes de escribir.** Medido por grep sobre el corpus clonado, no
+sobre la nota del pass anterior: `emulation` 0 · `emulator` 0 · `libretro` 0 ·
+`Dolphin` 0 · `PCSX2` 0 · `ScummVM` 0 · `DOSBox` 0 · `Ruffle` 0 · `OpenTTD` 0 ·
+`OpenRCT2` 0 · `devilutionX` 0 · `TrinityCore` 0 · `AzerothCore` 0 ·
+`private server` 0 · `server emulator` 0 · `DMCA` 0 · `ROM` 0 (word-bounded) ·
+`preservation` 0 · `archival` 0 · `abandonware` 0 · `delisted` 0 ·
+`always-online` 0 · `right to repair` 0. Los dos únicos ecos: `retroarch`
+aparece **una vez y como TÉRMINO DE BÚSQUEDA** en `agents/top.md:1700` (un pass
+anterior lo buscó y no tabuló nada) y `MAME` da 0 real con `grep -oEw`
+sensible a mayúsculas. **Nueve planos inventariados desde el cycle 19 y éste es
+el primero que mira hacia ATRÁS: no cómo se construye un juego, sino qué
+sobrevive a su apagado.**
+
+**Canal de medición.** `gh api repos/<owner>/<repo>` sigue devolviendo **403
+"not enabled for this session"** para todo repo fuera del set adjunto (límite
+del cycle 26, reconfirmado). El canal que SÍ sirve metadatos completos es
+**`search/repositories` con `q=repo:<owner>/<name>`** → estrellas, SPDX,
+`pushed_at`, `archived`, `fork`. Árbitro de existencia: `git ls-remote`. Lectura
+de bytes de licencia: **clone blobless + `git ls-tree -r` + `cat-file -s`/`-p`**.
+
+### 🔴 El reparto de licencias del plano — **19 de 28 copyleft, 5 permisivas, 2 NO-OSS y 2 sin concesión alguna**
+
+Es el reparto más cerrado de los nueve planos inventariados. **No es anécdota:
+es una restricción de compra.** Lo que preserva no se puede embarcar cerrado.
+
+| Repo | ★ | Licencia **resuelta leyendo bytes** | Push | Qué es |
+|---|---|---|---|---|
+| [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) | 34.420 | GPL-2.0 | 2026-11-30 | Emulador de PS4; **el más estrellado del plano** |
+| [ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle) | 19.004 | **MIT OR Apache-2.0** | 2026-11-30 | Emulador de Flash en Rust; **la única pieza grande y permisiva** |
+| [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | 17.877 | GPL-3.0 | 2026-11-22 | Motor reimplementado de los Westwood tempranos (C&C, Dune 2000) |
+| [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 16.629 | GPL-3.0 | 2026-11-30 | Reimplementación de RollerCoaster Tycoon 2 |
+| [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) | 16.194 | GPL-3.0 | 2026-11-30 | Emulador de PlayStation 2 |
+| [dolphin-emu/dolphin](https://github.com/dolphin-emu/dolphin) | 15.918 | **GPL-2.0+** (`COPYING` = puntero de 494 B a tags SPDX por fichero) | 2026-11-29 | Emulador de GameCube / Wii |
+| [libretro/RetroArch](https://github.com/libretro/RetroArch) | 14.746 | GPL-3.0 | 2026-11-30 | Frontend y API de cores; el sustrato del plano |
+| [SFTtech/openage](https://github.com/SFTtech/openage) | 14.655 | GPL-3.0+ (`copying.md` 24.110 B = prosa + tabla de autores) | 2026-11-22 | Reimplementación del motor de Age of Empires II |
+| [stenzek/duckstation](https://github.com/stenzek/duckstation) | 11.093 | 🔴 **CC-BY-NC-ND-4.0 — NO es open source** | 2026-11-30 | Emulador de PS1; **sin uso comercial y sin derivados** |
+| [TrinityCore/TrinityCore](https://github.com/TrinityCore/TrinityCore) | 10.915 | GPL-2.0 | 2026-11-29 | Framework de servidor MMO (WoW) |
+| [mamedev/mame](https://github.com/mamedev/mame) | 10.765 | GPL-2.0 (`COPYING` 11.532 B de prosa) | 2026-11-30 | Emulación de arcade y hardware histórico |
+| [RetroPie/RetroPie-Setup](https://github.com/RetroPie/RetroPie-Setup) | 10.464 | GPL-3.0 (`LICENSE.md` 32.265 B, GPL **en markdown**) | 2026-11-08 | Distribución de emulación para Raspberry Pi |
+| [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) | 10.066 | 🔴 **Sustainable Use License 1.0 — NO es open source** | 2026-11-30 | Diablo sobre sistemas modernos |
+| [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk) | 9.228 | GPL-2.0 | 2026-11-30 | Servidor MMO modular |
+| [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 8.545 | GPL-2.0 (`COPYING.md` 17.949 B en markdown) | 2026-11-30 | Reimplementación de Transport Tycoon Deluxe |
+| [OpenMW/openmw](https://github.com/OpenMW/openmw) | 6.800 | GPL-3.0 | 2026-11-30 | Motor libre para Morrowind |
+| [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.762 | **MIT** (`LICENSE.txt` 80.280 B: MIT + lista enorme de copyright) | 2026-11-30 | Reimplementación de Theme Hospital |
+| [xemu-project/xemu](https://github.com/xemu-project/xemu) | 4.333 | GPL-2.0 (derivado de QEMU) | 2026-11-29 | Emulador de Xbox original |
+| [Interkarma/daggerfall-unity](https://github.com/Interkarma/daggerfall-unity) | 3.596 | **MIT** | 2026-11-13 | Recreación de Daggerfall sobre Unity |
+| [scummvm/scummvm](https://github.com/scummvm/scummvm) | 2.914 | GPL-3.0 | 2026-11-30 | Runtime para aventuras gráficas clásicas |
+| [flyinghead/flycast](https://github.com/flyinghead/flycast) | 2.688 | GPL-2.0 | 2026-11-29 | Emulador de Dreamcast / Naomi |
+| [OpenLoco/OpenLoco](https://github.com/OpenLoco/OpenLoco) | 1.979 | **MIT** | 2026-11-28 | Reimplementación de Chris Sawyer's Locomotion |
+| [ares-emulator/ares](https://github.com/ares-emulator/ares) | 1.878 | **ISC** (`LICENSE` 43.473 B = ISC + 57 avisos de copyright) | 2026-11-29 | Emulador multisistema de precisión |
+| [otland/forgottenserver](https://github.com/otland/forgottenserver) | 1.850 | GPL-2.0 | 2026-11-30 | Servidor MMORPG (Tibia) en C++ |
+| [emmercm/igir](https://github.com/emmercm/igir) | 981 | GPL-3.0 | 2026-11-29 | Gestor de colecciones ROM (orden, filtro, verificación) |
+| [zeldaret/oot](https://github.com/zeldaret/oot) | 5.816 | 🔴 **SIN concesión** (deliberado) | 2026-11-30 | Decompilación de Ocarina of Time |
+| [pret/pokered](https://github.com/pret/pokered) | 5.052 | 🔴 **SIN concesión** (deliberado) | 2026-11-24 | Desensamblado de Pokémon Rojo/Azul |
+| [pmmp/PocketMine-MP](https://github.com/pmmp/PocketMine-MP) | 3.575 | LGPL-3.0 | 2026-07-09 | ⛔ **ARCHIVADO**: servidor alternativo de Minecraft Bedrock |
+
+**Las cinco permisivas, y es la lista entera que un estudio puede embarcar
+cerrado:** `ruffle` (MIT OR Apache-2.0, **19.004 ★ — y es la pieza MÁS
+estrellada de todo el plano**), `CorsixTH` (MIT), `ares` (ISC), `OpenLoco` y
+`daggerfall-unity` (MIT). **Todo lo demás obliga a publicar el derivado.**
+
+### 🔴 Las dos trampas que suman 21.159 ★ y PARECEN open source sin serlo
+
+Ninguna de las dos lo declara en la API: GitHub dice `NOASSERTION` en ambas.
+
+| Repo | ★ | Lo que GitHub dice | Lo que dice el fichero | Lo que prohíbe |
+|---|---|---|---|---|
+| [stenzek/duckstation](https://github.com/stenzek/duckstation) | 11.093 | `NOASSERTION` | `LICENSE` **19.127 B** = *Attribution-NonCommercial-NoDerivatives 4.0 International* | **uso comercial Y obras derivadas**; es una licencia de CONTENIDO aplicada a CÓDIGO |
+| [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) | 10.066 | `NOASSERTION` | `LICENSE.md` **3.629 B** = *Sustainable Use License 1.0* | uso sólo *"internal business purposes or non-commercial or personal use"*; distribuir sólo **gratis y no comercial** |
+
+**Un filtro por SPDX no las separa de las 9 `NOASSERTION` restantes del plano,
+que sí son libres.** El veredicto exige leer bytes.
+
 ## 🧫 Pass 2026-11-30 (cycle 29) — **el plano del invitado**: los tres tiers del código ajeno, y la frontera copyleft cae entre EJECUTAR y DISTRIBUIR
 
 **La forma de la capa en una línea:** el estudio puede **embarcar el sandbox** sin

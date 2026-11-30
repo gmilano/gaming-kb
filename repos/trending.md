@@ -4,6 +4,87 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 2026-11-30 — pass cycle 30
+
+**Plano: el FINAL.** 59 direcciones verificadas por `ls-remote` **después** de
+escribirlas, 0 muertas, con **control negativo deliberado** (un slug inexistente
+que dio DEAD, el único de 60). Licencias resueltas por **clone blobless +
+`git ls-tree -r` + `cat-file -s`/`-p`**, no por la API.
+
+### 🔴 Las dos trampas del plano: 21.159 ★ que parecen open source y no lo son
+
+| Repo | ★ | API dice | Bytes dicen | Prohíbe |
+|---|---|---|---|---|
+| [stenzek/duckstation](https://github.com/stenzek/duckstation) | 11.093 | `NOASSERTION` | `LICENSE` **19.127 B** = **CC-BY-NC-ND 4.0** | uso comercial **y** derivados |
+| [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) | 10.066 | `NOASSERTION` | `LICENSE.md` **3.629 B** = **Sustainable Use License 1.0** | uso no interno/no personal; distribución de pago |
+
+### Repos nuevos de este pass, por tier
+
+**Tier emulación — el sustrato (copyleft salvo dos):**
+[shadPS4](https://github.com/shadps4-emu/shadPS4) 34.420 ★ GPL-2.0 ·
+[ruffle](https://github.com/ruffle-rs/ruffle) 19.004 ★ **MIT OR Apache-2.0** ·
+[pcsx2](https://github.com/PCSX2/pcsx2) 16.194 ★ GPL-3.0 ·
+[dolphin](https://github.com/dolphin-emu/dolphin) 15.918 ★ GPL-2.0+ ·
+[RetroArch](https://github.com/libretro/RetroArch) 14.746 ★ GPL-3.0 ·
+[mame](https://github.com/mamedev/mame) 10.765 ★ GPL-2.0 ·
+[xemu](https://github.com/xemu-project/xemu) 4.333 ★ GPL-2.0 ·
+[scummvm](https://github.com/scummvm/scummvm) 2.914 ★ GPL-3.0 ·
+[flycast](https://github.com/flyinghead/flycast) 2.688 ★ GPL-2.0 ·
+[ares](https://github.com/ares-emulator/ares) 1.878 ★ **ISC**
+
+**Tier reimplementación — el juego reescrito desde cero:**
+[OpenRA](https://github.com/OpenRA/OpenRA) 17.877 ★ GPL-3.0 ·
+[OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) 16.629 ★ GPL-3.0 ·
+[openage](https://github.com/SFTtech/openage) 14.655 ★ GPL-3.0+ ·
+[OpenTTD](https://github.com/OpenTTD/OpenTTD) 8.545 ★ GPL-2.0 ·
+[openmw](https://github.com/OpenMW/openmw) 6.800 ★ GPL-3.0 ·
+[CorsixTH](https://github.com/CorsixTH/CorsixTH) 4.762 ★ **MIT** ·
+[daggerfall-unity](https://github.com/Interkarma/daggerfall-unity) 3.596 ★ **MIT** ·
+[OpenLoco](https://github.com/OpenLoco/OpenLoco) 1.979 ★ **MIT**
+
+**Tier servidor de reemplazo — el tier que la ley aún no protege (techo 721 ★):**
+[Peacock](https://github.com/thepeacockproject/Peacock) 721 ★ AGPL-3.0 ·
+[PretendoNetwork/Inkay](https://github.com/PretendoNetwork/Inkay) 236 ★ GPL-3.0 ·
+[openspy/openspy-core](https://github.com/openspy/openspy-core) 192 ★ **sin concesión** ·
+[PretendoNetwork/account](https://github.com/PretendoNetwork/account) 108 ★ AGPL-3.0 ·
+[PocketRelay/Server](https://github.com/PocketRelay/Server) 41 ★ MIT ·
+[Dreadnought-Revival-server](https://github.com/Dreadnought-Revival/Dreadnought-Revival-server) 2 ★ Apache-2.0
+
+**Tier servidor MMO maduro (el contraste: aquí sí hay escala, y es GPL):**
+[TrinityCore](https://github.com/TrinityCore/TrinityCore) 10.915 ★ GPL-2.0 ·
+[azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk) 9.228 ★ GPL-2.0 ·
+[forgottenserver](https://github.com/otland/forgottenserver) 1.850 ★ GPL-2.0
+
+**Tier acervo y colección:**
+[romm](https://github.com/rommapp/romm) 14.536 ★ AGPL-3.0 ·
+[EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) 4.376 ★ GPL-3.0 ·
+[steam-rom-manager](https://github.com/SteamGridDB/steam-rom-manager) 2.632 ★ GPL-3.0 ·
+[gaseous-server](https://github.com/gaseous-project/gaseous-server) 962 ★ AGPL-3.0 ·
+[igir](https://github.com/emmercm/igir) 981 ★ GPL-3.0
+
+**Tier decompilación como oráculo:**
+[zeldaret/oot](https://github.com/zeldaret/oot) 5.816 ★ **sin concesión** ·
+[pret/pokered](https://github.com/pret/pokered) 5.052 ★ **sin concesión** ·
+[awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) 1.603 ★ MIT ·
+[sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp) 279 ★ MIT
+
+### ⛔ Muertos, archivados y sin grant
+[pmmp/PocketMine-MP](https://github.com/pmmp/PocketMine-MP) 3.575 ★ **ARCHIVADO** (push 2026-07-09) ·
+[i12bp8/decomp.wtf](https://github.com/i12bp8/decomp.wtf) 555 ★ **ARCHIVADO** ·
+[skywind3000/preserve-cd](https://github.com/skywind3000/preserve-cd) 7.044 ★ CC0-1.0 **muerto desde 2024-11-01** ·
+[libretro/Lakka-LibreELEC](https://github.com/libretro/Lakka-LibreELEC) 2.073 ★ **sin concesión** ·
+[openspy/openspy-core](https://github.com/openspy/openspy-core) 192 ★ **sin concesión**
+
+### 📏 Pesos de licencia que este pass aporta al checksum de la casa
+**CC-BY-NC-ND 4.0 = 19.127 B** (banda nueva) · **Sustainable Use License 1.0 =
+3.629 B** (banda nueva, a 24 B de BSL 1.1) · **ISC = 43.473 B** con 57 avisos ·
+**MIT = 80.280 B** (`CorsixTH`, agregado) · **MIT OR Apache-2.0 = 108.294 B**
+(`ruffle`) · **GPL-2.0 en prosa = 11.532 B** (`mame`, a 101 B del techo Apache de
+la flota) · **GPL-2.0 en markdown = 17.949 B** (`OpenTTD`) · **GPL-3.0 en
+markdown = 32.265 B** (`RetroPie`, frente a 35.148 canónica) · **LGPL-3.0 =
+7.652 B** (`batocera`, reconfirma ~7,4–7,7 KB) · **puntero = 494 B**
+(`dolphin`) · 🆕 **permiso nominativo a medida = 90 B** (`batocera`/sinden).
+
 ## 🆕 2026-11-30 — pass cycle 29
 
 Canal de ★ y metadatos: **`gh api search/repositories -f q='repo:OWNER/NAME'`**

@@ -4,6 +4,56 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🔴 Lo que cambió — pass cycle 30 (2026-11-30): **el plano del final es el primero donde la UE RECHAZÓ crear el deber y EEUU está considerando, en silencio, un ESCUDO para quien construya — dos jurisdicciones moviéndose en direcciones opuestas sobre el mismo hecho**
+
+**El hecho:** un juego en línea se apaga y deja de ser jugable. 1.294.188
+europeos pidieron por ley que eso no pasara y **la Comisión dijo que no**. En
+EEUU nadie votó nada y **un particular metió el servidor de reemplazo en una
+norma federal viva**. La diferencia no es de grado, es de NATURALEZA:
+
+| | EMEA | North America |
+|---|---|---|
+| **Instrumento** | Iniciativa Ciudadana Europea (ICE) → respuesta de la Comisión | Exención trienal DMCA §1201 (10º ciclo, "ciclo 2027") |
+| **Quién lo pidió** | **1.294.188 firmas verificadas**, presentadas 2026-01-26 | **Dan Elkins, un particular** (Proposed Class 10: *Video Games—Network Play*) |
+| **Qué se pedía** | **OBLIGACIÓN** al editor: mantener el juego jugable tras el cierre comercial | **EXENCIÓN** al usuario: poder eludir el control para conectarse a infraestructura de red de reemplazo |
+| **Estado** | ⛔ **Rechazada el 2026-06-16**: *"at this stage it cannot propose a legal obligation"*, por derechos de PI y copyright existentes | 🟡 **Abierta**: NPRM publicado **2026-10-28** (Federal Register 2026-21939); la Oficina **aún no ha decidido** |
+| **Remedio ofrecido** | **Código de conducta VOLUNTARIO**, sin publicar a 2026-11-15 | Si se concede, rige **oct-2027 → oct-2030** |
+| **Qué crea para un estudio** | **Nada exigible** → no hay mercado de cumplimiento | **Un escudo para CONSTRUIR** → no hay deber de nadie, pero sí ventana |
+
+🔴 **La lectura comercial, y es la que corrige la intuición:** una OBLIGACIÓN
+habría creado mercado de cumplimiento (alguien tiene que cumplir y paga por
+ello); una EXENCIÓN sólo despenaliza al que construye. **La UE declinó el
+mercado de cumplimiento y EEUU puede abrir la ventana de construcción.** Por eso
+este plano NO se vende como *compliance* en ninguna de las dos regiones — se
+vende como ingeniería de fin de vida en EMEA y como diligencia de §1201 en NA.
+
+**El vector vivo en EMEA es el Digital Fairness Act, y esta KB ya lo tiene
+fechado.** La campaña declaró que no se detiene y que presiona a eurodiputados
+para **enmendar Stop Killing Games dentro del DFA** — el mismo DFA que el cycle
+10 de esta KB registró como **publicado el 2026-11-11, COM(2026) 1100**. Es
+decir: el deber rechazado por la Comisión podría volver por la puerta
+legislativa en un instrumento que esta KB ya sigue por otras razones (Art. 15,
+loot boxes). **Punto de vigilancia explícito para el próximo pass de gaming.**
+
+### ⚠️ Límite de verificación de este pass, escrito como límite y no como dato
+
+**Los dos registros primarios de esta sección son INALCANZABLES desde esta
+sesión**: `www.copyright.gov` y `citizens-initiative.europa.eu` fallan en
+resolución DNS porque están **fuera de los dominios de red permitidos** de la
+sesión (no es un 404: el host no resuelve). Por tanto:
+
+| Dato | Estado de verificación |
+|---|---|
+| Respuesta de la Comisión el **2026-06-16**, declinando la obligación | **Corroborado por TRES fuentes independientes** (France24, TechXplore, The Star), las tres fechadas 2026-06-16/17 |
+| **1.294.188** firmas verificadas, presentadas 2026-01-26 | Corroborado por fuente secundaria; **NO leído del registro de la ICE** |
+| NPRM **2026-10-28**, Federal Register **2026-21939**, Proposed Class 10 | Corroborado por **dos búsquedas independientes** con cita del Federal Register; **NO leído de copyright.gov** |
+| Plazos **2026-08-24** (peticiones de renovación) y **2026-09-28** (comentarios), NOI 2026-06-09 | Corroborado por fuente secundaria; **NO leído del registro** |
+| Que la **VGHF haya presentado petición en el ciclo 2027** | 🔴 **NO CONFIRMADO** — se buscó explícitamente y no se encontró. Se registra como pregunta abierta, **no** como hallazgo |
+
+**Regla de la flota aplicada (tercer plano de cumplimiento consecutivo): no se
+cita fecha de vigencia como leída del registro si el registro no se abrió.**
+Aquí no se pudo abrir, y queda dicho en la propia tabla.
+
 ## 🔴 Lo que cambió — pass cycle 29 (2026-11-30): **el plano del invitado es el primero donde el deber regulatorio y la frontera copyleft caen sobre LA MISMA PIEZA — y la pieza es la que el estudio no puede embarcar**
 
 Los cycles 19-28 midieron diez capas. En todas, el riesgo legal y el riesgo de
@@ -45,6 +95,46 @@ la oferta más fuerte y la regulación más débil de las cuatro.**
 - **No hay norma federal sobre mods.** El benchmark del sector (UNLV + KPMG, *State of AI in Gaming 2026*, 83 compañías) sitúa la actividad regulatoria en NA y Europa occidental, y pone el **índice de madurez de IA en 45 sobre 100** como techo del sector, con gobernanza que *no* acompaña a la adopción. ⚠️ Ese informe mide **gambling** mucho más que videojuegos: se cita por el índice, no por el alcance.
 - **Oportunidad concreta:** vender **due diligence de licencia y de CVE** sobre el sustrato (Receta P89), porque el comprador NA es el que más lo embarca y el que menos obligado está a documentarlo. Y vender la **migración del manager**: el único manager permisivo vivo es `r2modmanPlus`; la alternativa de mayor marca (`Nexus-Mods/NexusMods.App`, GPL-3.0, 2.020 ★) está **archivada desde 2026-02-16**.
 
+
+#### 🆕 cycle 30 — el plano del final: la exención de §1201 es un ESCUDO PARA CONSTRUIR, y el comprador institucional ya está nombrado en la norma vigente
+
+**Lo que está en juego ahora mismo.** El NPRM del 10º ciclo trienal se publicó
+el **2026-10-28** (Federal Register 2026-21939) e incluye la **Proposed Class
+10: *Video Games—Network Play***, pedida por **un particular, Dan Elkins**:
+permitiría eludir controles de acceso en juegos **adquiridos legalmente** para
+conectarlos a **infraestructura de red de reemplazo construida de forma
+independiente**, en juegos cuya funcionalidad de servidor original fue
+*"discontinued, materially degraded, or replaced without providing equivalent
+functionality"*. **La Oficina aún no ha decidido.** Si se concede, rige
+**oct-2027 → oct-2030**.
+
+**Y la exención que YA existe nombra al cliente.** La exención vigente —en
+renovación en este mismo ciclo— cubre juegos sin soporte de servidor para
+*"individual play by gamers and preservation of games by **libraries, archives,
+and museums**"*. **El comprador institucional no hay que inventarlo: la norma
+estadounidense ya lo escribió.** Eso lo distingue de EMEA, donde el remedio es
+un código voluntario sin destinatario definido.
+
+**El precedente de 2024 marca el límite de lo vendible.** En el 9º ciclo la
+**VGHF** y la **Software Preservation Network** pidieron ampliar la exención
+para que bibliotecas y archivos pudieran dar **acceso remoto** a juegos fuera de
+catálogo: **denegado**, regla final en vigor 2024-10-28. El Register sí
+recomendó aclarar la redacción para que una obra pueda ser consultada por tantas
+personas como copias tenga la institución. **Conclusión operativa: el acceso
+ON-PREMISES es terreno firme; el acceso REMOTO fue denegado una vez y no debe
+venderse como disponible.**
+
+**Dato de mercado que justifica el gasto:** un estudio de la VGHF cifra en
+**87% los juegos publicados antes de 2010 que están fuera de catálogo**. No es
+un riesgo futuro: es el inventario actual.
+
+**Qué vender, en una línea:** (a) **diligencia de §1201** antes de firmar
+cualquier trabajo que toque emulación, controles de acceso o servidores de
+reemplazo; (b) **preparación de "replacement infrastructure"** para el supuesto
+de que la Class 10 se conceda, con la arquitectura lista y la decisión de
+licencia tomada de antemano; (c) **capa de acceso on-premises** para biblioteca,
+archivo o museo, que es el único perímetro que la norma vigente ya autoriza.
+**Lo que NO se vende: eludir controles hoy, ni acceso remoto.**
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -56,6 +146,50 @@ cae sobre una plataforma de juego nominada.**
 - ⚠️ **Hay disputa académica sobre el alcance**: un paper de KU Leuven se titula *"Digital games, a missed target of the Digital Services Act?"*. Se publica la disputa, no una resolución.
 - **Oportunidad concreta:** el **expediente DSA de un portal de mods** (Receta P88) y el **expediente CRA del sustrato** (Receta P89). Son entregables de documentación con fecha límite, no proyectos de plataforma — el tipo de trabajo que se vende en semanas.
 
+
+#### 🆕 cycle 30 — el plano del final: 1,29 M de firmas y CERO deber — el remedio es un código SIN ESCRIBIR, y ahí está la silla
+
+**La única región donde la ciudadanía pidió el deber por vía formal y perdió.**
+La ICE *Stop Destroying Videogames* se presentó el **2026-01-26** con
+**1.294.188 declaraciones de apoyo verificadas** y la Comisión respondió el
+**2026-06-16** que **no puede, por ahora, proponer una obligación legal** de
+mantener los juegos jugables tras el fin de su provisión comercial, apoyándose
+en los derechos de propiedad intelectual existentes. Remedio ofrecido: un
+**código de conducta VOLUNTARIO**. **A 2026-11-15 no hay código publicado ni
+fecha de implementación**, y la Comisión declaró que se sentaría con consumidores
+y editores **antes de finales de 2026**.
+
+🔴 **La oportunidad está precisamente en que el código no está escrito.** Quedan
+semanas del plazo que la propia Comisión se fijó, y quien llegue a esa mesa con
+un **plan de fin de vida ya implementado** —no un documento de posición— escribe
+el estándar en lugar de heredarlo. Es la inversión del patrón habitual de esta
+KB: aquí **no hay obligación que cumplir, hay una norma voluntaria que redactar**.
+
+**El vector legislativo sigue abierto y esta KB ya lo sigue.** La campaña
+presiona a eurodiputados para **enmendar Stop Killing Games dentro del Digital
+Fairness Act**, que el cycle 10 de esta KB registró como **publicado el
+2026-11-11, COM(2026) 1100**. Si esa enmienda prospera, el deber rechazado por
+la Comisión reaparece como obligación dura en un instrumento ya en tramitación.
+
+**Y este plano NO dispara el Art. 50 del AI Act — segundo plano de los diez
+inventariados donde la respuesta es "no aplica".** El plazo de marcado legible
+por máquina para sistemas ya en el mercado es el **2026-12-02, dos días después
+de esta medición**, pero un emulador, una reimplementación o un servidor de
+reemplazo **no generan audio, imagen, vídeo ni texto sintéticos**. La excepción
+a vigilar es la capa agéntica de decompilación, que genera **código** — y el
+marcado del Art. 50 no cubre código. **Igual que el plano del cuerpo (cycle 25):
+es sitio donde gastar presupuesto de IA con carga de conformidad nula.**
+
+**Activo regional que las otras tres regiones no tienen: la CUSTODIA
+institucional.** La Biblioteca Nacional de España figura como depositaria
+obligada de al menos un ejemplar de cada videojuego publicado en el país
+(⚠️ fuente académica secundaria, **no leído del BOE**). EMEA tiene institución
+depositaria; LATAM, según lo medido en este pass, no.
+
+**Qué vender:** ingeniería de **fin de vida** (modo offline, servidor
+documentado, export de datos del jugador) como entregable de producto, no como
+cumplimiento; y asiento en la mesa del código voluntario para quien quiera
+fijar el estándar antes de que se lo fijen.
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -67,6 +201,38 @@ que el fabricante no publica.**
 - 🔵 **El dato de oferta:** el loader más estrellado para el engine de un publisher japonés es **de un tercero y es MIT** — `praydog/REFramework` (5.800 ★), que cubre *todos* los juegos RE Engine de Capcom. **El fabricante no publica SDK de mods; la comunidad publicó el loader.** Y Luau, el lenguaje diseñado para ejecutar código ajeno, es MIT.
 - **Oportunidad concreta:** el **etiquetado de UGC como requisito de producto** (no como feature de confianza), que es lo que la norma del CAC pide y lo que ningún manager open source implementa.
 
+
+#### 🆕 cycle 30 — el plano del final: CERO estatuto medido en 2026, y el riesgo se decide en la jurisdicción del TITULAR, no del cliente
+
+**Lo que se buscó y lo que NO había — y decirlo es el hallazgo.** Se buscó
+explícitamente legislación japonesa de 2026 sobre emuladores o preservación:
+**no existe.** Lo que existe es interpretación, no norma nueva:
+
+| Pieza | Qué es | Estado |
+|---|---|---|
+| **Unfair Competition Prevention Act** (Japón) | Prohíbe la distribución de dispositivos destinados a eludir medidas técnicas de protección | Vigente; es la base de la posición de Nintendo |
+| Posición del abogado de Nintendo (ene-2025) | Un emulador **con función que desactive cifrado u otras medidas técnicas** podría infringir la UCPA; copiar el programa de la consola plantea además problema de copyright | **Interpretación declarada, NO legislación** |
+| Reforma de la UCPA en el **IP Strategic Program 2026** | Discusiones de enmienda en curso | 🔴 Cubren **imitación de voz por IA, NO emuladores**; sin calendario |
+| Exención de preservación en derecho japonés | Equivalente a la §1201 estadounidense | **No se encontró ninguna** |
+
+🔴 **La asimetría que hay que tasar:** el artefacto más estrellado de todo el
+plano, [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) (34.420 ★,
+GPL-2.0, push 2026-11-30), emula una consola **japonesa**. **La oferta es global
+y el riesgo legal está concentrado en la jurisdicción del titular de derechos.**
+Es la misma forma que el cycle 14 de esta KB nombró —*la restricción se decide
+por JURISDICCIÓN DEL LICENCIANTE, no del cliente*— y éste es su segundo caso
+medido: **un cliente europeo o latinoamericano no reduce su exposición por estar
+fuera de Japón.**
+
+**Qué vender:** evaluación de **exposición jurisdiccional** antes de aceptar
+cualquier trabajo adyacente a emulación, con la UCPA y no sólo el copyright
+local en el perímetro. **Lo que NO se vende en esta región: nada que desactive
+una medida técnica de protección, en ningún grado.**
+
+**🔴 HUECOS DECLARADOS DE ESTA REGIÓN (no son cobertura, son ausencias):**
+**China y Corea NO se buscaron para este plano**; **las fuentes primarias
+(JPO/METI, Japanese Law Translation) NO se leyeron**; y no se midió oferta local
+de preservación en CN/JP/KR. Quien retome este plano debe empezar por ahí.
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -79,6 +245,49 @@ acotado — no asumido.**
 - Contexto de mercado: **335 M de jugadores** (GamesBeat/Xsolla) contra 372,3 M (Newzoo) — la KB sigue sin elegir entre las dos metodologías. Estudio PGB Latam 2026 (gamescom latam): los jugadores están **abiertos** al uso de IA, con reservas sobre despidos y pérdida de creatividad.
 - **Oportunidad concreta, y es la inversa de EMEA:** EMEA tiene el deber y necesita el expediente; **LATAM tiene la comunidad de mods —medida, en forma de localización— y no tiene la infraestructura.** La contribución regional existente es traducir mods, que es trabajo de contenido sobre una plataforma de otro. El salto vendible es pasar de localizar el mod a **alojar el mod con el dictamen incluido**, y todas las piezas para hacerlo son MIT/Apache-2.0 y legalmente transplantables.
 
+
+#### 🆕 cycle 30 — el plano del final: aquí el hueco NO es la ley, es la CUSTODIA — y es la única región sin institución depositaria
+
+**Lo medido.** No se encontró estatuto latinoamericano de 2026 que regule
+emulación o preservación de videojuegos. Lo que describen las fuentes
+—académicas y divulgativas, **ninguna primaria**— es un limbo:
+
+| Hallazgo | Fuente y cautela |
+|---|---|
+| Los emuladores están en *"una especie de limbo legal"*; se toleran como herramienta de preservación cuando el título está descatalogado | Trabajo académico (TFM/TFG español) — **secundaria** |
+| **El *abandonware* NO es categoría legal reconocida** en la mayoría de jurisdicciones LATAM; descargar material protegido sigue siendo ilegal, incluido México | Guía comercial 2026 — **secundaria, sesgo comercial** |
+| En México, buena parte de los emuladores y títulos en circulación **no son de origen mexicano y las licencias se obtienen de forma ilegal**; falta **personal curador con formación técnica para crear acervos** | Estudio de patrimonio gamer (ResearchGate) — **secundaria** |
+
+🔴 **El hallazgo estructural de la región, y es distinto al de las otras tres:
+LATAM no tiene el problema de la NORMA, tiene el problema del DEPOSITARIO.**
+EMEA tiene una institución con depósito legal de videojuegos (BNE, España);
+**en este pass no se identificó ninguna biblioteca nacional latinoamericana con
+mandato de depósito de videojuegos**. En NA la norma vigente **ya nombra** a
+bibliotecas, archivos y museos como beneficiarios de la exención. **Aquí no hay
+ni deber ni beneficiario designado: hay acervo sin custodio.** Y la fuente
+mexicana identifica el cuello exacto —**falta de curadores técnicos**—, que es
+un problema de herramienta y formación, es decir, vendible.
+
+**Qué vender:** la **capa de custodia** — catalogación, procedencia, integridad
+y verificación de un acervo regional, más el *tooling* que permite a un curador
+no técnico operarlo. Es construcción institucional, no cumplimiento, y no
+depende de que ninguna región legisle.
+
+⚠️ **TRAMPA DE CIFRA, REGISTRADA PARA QUE NADIE LA REPITA:** la búsqueda
+devolvió **316 M de jugadores y 8.400 M USD** para LATAM, pero **son datos de
+2022 (Wikipedia), NO de 2026**. Esta KB ya arrastra desde el cycle 25 el
+conflicto **335 M (GamesBeat/Xsolla 2026-04-29) vs 372,3 M (Newzoo)** y **no
+elige entre metodologías**. **La cifra de 2022 no entra como actual.**
+
+**🔴 HUECOS DECLARADOS:** no se leyeron las leyes de derechos de autor de
+**México, Argentina, Brasil ni Colombia**, ni ninguna política de depósito legal
+de biblioteca nacional de la región. La afirmación *"no hay depositario"* es por
+tanto **un no-hallazgo de búsqueda, no una ausencia probada**, y así debe citarse.
+
+**Cruce con el cycle 25 que sigue siendo válido:** LATAM no aparece como origen
+en la capa, pero **sí en el motor que la distribuye** — `godotengine/godot`
+acredita en su `COPYRIGHT.txt` a *"2007-2014, Juan Linietsky, Ariel Manzur"*,
+los fundadores argentinos.
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -2314,7 +2523,7 @@ operación, no vender el arte.
 
 ---
 
-## Opportunities by region
+## Opportunities by region — archivo histórico (passes ≤ 24)
 
 Una regla de este archivo: **cada región tiene su propio gancho regulatorio y su
 propia oferta local**. No se reutiliza el argumento de LATAM en EMEA.

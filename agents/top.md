@@ -4,6 +4,87 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🔴 Lo más importante del pass 2026-11-30 (cycle 30): **el plano del FINAL** —qué sobrevive al apagado de un juego— y el hallazgo de que **la capa agéntica se fue entera a DESMONTAR juegos y no hay NI UN agente que los PRESERVE**
+
+**La asimetría, medida y no argumentada.** El mismo canal de búsqueda, el mismo
+día, ordenado por estrellas:
+
+| Lado del plano | Cabeza de búsqueda | Repos totales | Techo de estrellas | Licencia del techo |
+|---|---|---|---|---|
+| **Desmontar** (ingeniería inversa, decompilación) | `ghidra mcp server` | 1.000+ | **12.093 ★** | Apache-2.0 |
+| **Preservar** (mantener jugable, archivar) | `digital preservation agent` | **9** | **8 ★** | sin concesión |
+| **Revivir** (servidor de reemplazo) | `game server revival discontinued` | **6** | **18 ★** | AGPL-3.0 |
+| **Catalogar con IA** | `LLM agent game archive metadata` | **0** | — | — |
+
+**1.512 veces más estrellas en el lado que abre los binarios que en el lado que
+los conserva, y CERO agentes en el lado que cataloga.** Es la misma forma que el
+cycle 29 encontró en el plano del invitado (*un agente de 9.809 ★ que ESCRIBE
+mods y ninguno que REVISE uno*): **la capa agéntica de esta industria se instala
+donde hay un beneficio individual inmediato y no donde hay un bien público.**
+
+🔴 **Y el único agente de IA medido que apuntaba específicamente a JUEGOS está
+ARCHIVADO**: [i12bp8/decomp.wtf](https://github.com/i12bp8/decomp.wtf) (555 ★,
+MIT, *"your AI agent decompiles games you own"*), `archived=true`, último push
+2026-10-15. El resto de la capa apunta a binarios en general, no a juegos.
+
+### La capa agéntica del plano — permisiva, viva y grande (lo contrario del plano que opera)
+
+**El reparto de licencias se INVIERTE respecto a la capa de artefactos:** donde
+los emuladores son 19/28 copyleft, los agentes son **Apache-2.0 y MIT casi sin
+excepción**. La costura comercial está exactamente ahí.
+
+| Agente | Repo | ★ | Licencia | Push | Qué hace |
+|---|---|---|---|---|---|
+| **GhidraMCP** | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12.093 | **Apache-2.0** | 2026-10-10 | Servidor MCP para Ghidra: expone el decompilador a un agente |
+| **ghidra-mcp** | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.402 | **Apache-2.0** | 2026-11-28 | 200+ herramientas MCP sobre Ghidra |
+| **reagent** | [Dryxio/reagent](https://github.com/Dryxio/reagent) | 2.476 | **MIT** | 2026-09-09 | Reconstruye **y valida** C/C++ desde binarios compilados |
+| **reverse-engineering-assistant** | [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) | 984 | **Apache-2.0** | 2026-11-30 | Servidor MCP de tareas de RE en Ghidra |
+| **GhidrAssistMCP** | [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) | 822 | **MIT** | 2026-11-23 | Extensión MCP nativa de Ghidra |
+| **Decompile** | [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 630 | **MIT** | 2026-11-30 | MCP para *game hacking* e ingeniería inversa |
+| **ghidra-cli** | [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) | 271 | GPL-3.0 | 2026-10-18 | Ghidra desde línea de comandos para agentes |
+| **ghidra-headless-mcp** | [mrphrazer/ghidra-headless-mcp](https://github.com/mrphrazer/ghidra-headless-mcp) | 200 | GPL-2.0 | 2026-09-16 | Ghidra headless para agentes |
+| **re-mcp** | [jtsylve/re-mcp](https://github.com/jtsylve/re-mcp) | 181 | **Apache-2.0** | 2026-09-18 | MCP headless para IDA Pro **y** Ghidra |
+| **decomp.wtf** | [i12bp8/decomp.wtf](https://github.com/i12bp8/decomp.wtf) | 555 | MIT | 2026-10-15 | ⛔ **ARCHIVADO** — el único agente específico de juegos |
+
+### 🆕 Hallazgo propio del pass: **el emulador que trae servidor MCP dentro** — un solo autor, cuatro sistemas
+
+No es un agente que mira un binario desde fuera: es el **emulador** exponiendo
+su depurador a un agente. Cuatro repos del mismo autor, los cuatro GPL-3.0, los
+cuatro con push el 2026-11-29, y **ninguno aparece en ninguna búsqueda de
+`mcp server` por nombre** — sólo salen buscando el sistema emulado.
+
+| Emulador con MCP embebido | Repo | ★ | Licencia | Sistema |
+|---|---|---|---|---|
+| **Gearboy** | [drhelius/Gearboy](https://github.com/drhelius/Gearboy) | 1.236 | GPL-3.0 | Game Boy / Color / Super Game Boy |
+| **Gearsystem** | [drhelius/Gearsystem](https://github.com/drhelius/Gearsystem) | 403 | GPL-3.0 | Master System / Game Gear / SG-1000 |
+| **Geargrafx** | [drhelius/Geargrafx](https://github.com/drhelius/Geargrafx) | 266 | GPL-3.0 | PC Engine / TurboGrafx-16 / SuperGrafx |
+| **Gearcoleco** | [drhelius/Gearcoleco](https://github.com/drhelius/Gearcoleco) | 146 | GPL-3.0 | ColecoVision / ADAM |
+
+**Por qué importa y por qué es GPL:** es el primer artefacto medido en esta KB
+donde **el agente entra DENTRO del proceso emulado** — puede leer memoria,
+poner breakpoints y conducir la ejecución. Es la pieza correcta para *regression
+testing* de un port o para validar una decompilación contra el original, y
+**está en el lado copyleft de la costura**, así que sirve como herramienta
+interna de verificación y no como componente embarcable.
+
+### El corpus decompilado como ORÁCULO, y su licencia es el problema
+
+| Proyecto | Repo | ★ | Licencia | Push | Para qué sirve |
+|---|---|---|---|---|---|
+| **sm64ds-decomp** | [tangosdev/sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp) | 279 | **MIT** | 2026-11-30 | Decompilación *byte-matching* de Super Mario 64 DS |
+| **oot** | [zeldaret/oot](https://github.com/zeldaret/oot) | 5.816 | 🔴 **sin concesión** | 2026-11-30 | Decompilación de Ocarina of Time |
+| **pokered** | [pret/pokered](https://github.com/pret/pokered) | 5.052 | 🔴 **sin concesión** | 2026-11-24 | Desensamblado de Pokémon Rojo/Azul |
+| **awesome-reverse-engineered** | [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | 1.603 | **MIT** | 2026-11-29 | Índice de 17.000+ herramientas de RE |
+
+🔴 **La ausencia de licencia en `oot` y `pokered` (10.868 ★ combinadas) NO es un
+descuido ni un defecto de instrumento: es coherente.** Un *byte-matching decomp*
+produce una obra cuya titularidad sigue siendo del editor original, así que el
+proyecto no puede conceder lo que no tiene. **`sm64ds-decomp` declara MIT sobre
+material de la misma clase, lo que es una contradicción declarada y no
+resuelta** — se registra como tal, no se elige un bando. **Consecuencia
+operativa dura: ninguno de los tres es material de entrenamiento ni de
+*retrieval* para un producto. Sirven como ORÁCULO DE LECTURA y nada más.**
+
 ## 🔴 Lo más importante del pass 2026-11-30 (cycle 29): **el plano del INVITADO** —el código ajeno que el juego EJECUTA: aislamiento, cargador, registro, procedencia y responsabilidad— y el hallazgo de que **existe un agente de 9.809 ★ que ESCRIBE mods y ninguno que REVISE uno**
 
 Esta KB ya tenía el mod, pero lo tenía por el lado contrario. El cycle 9 lo

@@ -4,6 +4,56 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🧫 Pass 2026-11-30 (cycle 30) — el tier de **plataforma de acervo**: siete sistemas reales que se alojan y se personalizan, y la licencia decide cuál llega a producción
+
+Son el equivalente de Odoo en este plano: sistemas completos, instalables, con
+interfaz y modelo de datos propios, sobre los que se construye encima. **Ninguno
+es permisivo, y eso define el contrato con el cliente antes de escribir código.**
+
+| Plataforma | Repo | ★ | Licencia | Push | Qué es y qué se puede montar encima |
+|---|---|---|---|---|---|
+| **RomM** | [rommapp/romm](https://github.com/rommapp/romm) | 14.536 | **AGPL-3.0** | 2026-11-30 | Gestor de acervo autoalojado con reproductor web, scraping de metadatos y biblioteca multiusuario. **El candidato más completo del plano — y AGPL, que en servicio web obliga a publicar** |
+| **RetroPie** | [RetroPie/RetroPie-Setup](https://github.com/RetroPie/RetroPie-Setup) | 10.464 | GPL-3.0 | 2026-11-08 | Distribución de emulación sobre Raspberry Pi/PC. Base para un puesto de consulta físico en sala |
+| **EmulatorJS** | [EmulatorJS/EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) | 4.376 | GPL-3.0 | 2026-10-21 | Frontend de emulación **en navegador**: el único camino a acceso sin instalación, clave para el perímetro *on-premises* de una institución |
+| **EmuDeck** | [dragoonDorise/EmuDeck](https://github.com/dragoonDorise/EmuDeck) | 3.551 | GPL-3.0 | 2026-11-27 | Aprovisionamiento automatizado de emuladores sobre hardware tipo Steam Deck |
+| **batocera.linux** | [batocera-linux/batocera.linux](https://github.com/batocera-linux/batocera.linux) | 3.330 | **LGPL con excepciones** | 2026-11-30 | Distribución completa de arcade/consola lista para kiosco. 🔴 Ver el defecto de concesión de 90 B más abajo |
+| **Lakka** | [libretro/Lakka-LibreELEC](https://github.com/libretro/Lakka-LibreELEC) | 2.073 | 🔴 **SIN concesión declarada** | 2026-11-21 | Distribución ligera que convierte un equipo pequeño en consola. **Sin licencia en la API: no apto para producción sin resolver el grant** |
+| **Gaseous** | [gaseous-project/gaseous-server](https://github.com/gaseous-project/gaseous-server) | 962 | **AGPL-3.0** | 2026-11-28 | Gestor de ROMs con emulador web integrado; alternativa menor a RomM con el mismo problema de AGPL |
+
+**Fuera de GitHub — canal 12 (la API del propio host), reutilizado del cycle 25:**
+**ES-DE** (*EmulationStation Desktop Edition*) **no está en GitHub**: los cuatro
+slugs conjeturados fallan en `ls-remote` sin redirección. Vive en GitLab como
+[es-de/emulationstation-de](https://gitlab.com/es-de/emulationstation-de) —
+**255 ★, 191 forks** (ratio 1,34: pieza que se COPIA más que se adopta),
+`last_activity` 2026-11-28, rama `master`, y la API de GitLab informa
+**`license: None`**. Su propia descripción dice que es un **espejo de sólo
+lectura**, así que el desarrollo real está en otro sitio. **Un frontend muy
+usado, vivo, y sin concesión legible por API en el único host donde está.**
+
+### 🔴 Defecto de concesión NUEVO para la flota: **el permiso a medida de 90 BYTES, nominativo y NO transferible**
+
+Dentro de `batocera.linux`, el fichero
+`package/batocera/controllers/guns/sinden-guns-libs/licence.txt` pesa **90 B** y
+dice, completo y literal:
+
+> `permission given by Andy (contact@sindenlightgun.com) to copy this program into batocera.`
+
+**Es un permiso personal, nominativo y limitado A UNA distribución.** No es
+MIT, no es propietario estándar, no es una excepción de GPL: es un correo
+convertido en licencia. **Consecuencia: ese componente NO viaja.** Un derivado
+de batocera que no sea batocera no está cubierto por esa frase, y ninguna
+herramienta de SBOM lo va a marcar porque no hay identificador SPDX que
+asignarle.
+
+**Regla de la flota que se deriva, y es nueva:** en una **distribución**
+—a diferencia de una librería— hay que auditar los grants de los PAQUETES, no
+el `COPYING` de la raíz, porque una distro agrega cientos de concesiones
+heterogéneas y **basta una frase de 90 B para que una pieza no sea
+redistribuible**. Es el mismo principio que el pass de retail estableció para
+monorepos (*resolver la licencia en el paquete que se va a consumir*), **pero
+con un agravante: aquí el paquete ni siquiera declara un SPDX que se pueda
+filtrar.**
+
 ## 🧫 Pass 2026-11-30 (cycle 29) — el tier de **plataforma de mods**: tres sistemas reales que se pueden alojar y personalizar, y la licencia decide cuál
 
 Esta página tenía tres caminos a producción: engine propio (Godot), juego open

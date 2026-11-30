@@ -4,6 +4,137 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 Receta P92: **Puesto de consulta de acervo institucional** — y vive ENTERA dentro del único perímetro que la norma estadounidense vigente ya autoriza
+
+**Para quién:** biblioteca, archivo o museo. **No hay que convencer al comprador
+de que existe:** la exención §1201 vigente ya lo nombra —*"preservation of games
+by **libraries, archives, and museums**"*— y está en renovación en el ciclo 2027.
+
+**Piezas, todas verificadas el 2026-11-30:**
+
+| Capa | Pieza | Licencia | Por qué ésta |
+|---|---|---|---|
+| Integridad de la colección | [emmercm/igir](https://github.com/emmercm/igir) | GPL-3.0 | Ordena, filtra, extrae y **verifica** contra ficheros DAT: produce la evidencia de que cada pieza es la que dice ser |
+| Catálogo y multiusuario | [rommapp/romm](https://github.com/rommapp/romm) | **AGPL-3.0** | Metadatos, biblioteca y usuarios; la pieza más completa del plano |
+| Entrega sin instalación | [EmulatorJS/EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) | GPL-3.0 | Corre **en el navegador**: el visitante no instala nada y el binario no sale del servidor |
+| Núcleo de precisión | [ares-emulator/ares](https://github.com/ares-emulator/ares) | **ISC** | La única pieza de emulación **permisiva** del plano: si algo debe embarcarse o modificarse sin publicar, va aquí |
+
+**Cómo se cablea:** `igir` normaliza y verifica la colección contra DAT y emite
+el manifiesto de integridad → ese manifiesto es la fuente de verdad del catálogo
+de `RomM` (no al revés: el catálogo no debe inventar procedencia) → `RomM` sirve
+metadatos y control de acceso → `EmulatorJS` ejecuta en el navegador del puesto
+→ **el control de acceso se hace en el borde de la red de la institución, no en
+la aplicación**, porque el perímetro es justamente lo que define la legalidad.
+
+🔴 **NEGATIVAS ESCRITAS, y son el núcleo de la receta, no el apéndice:**
+1. **Nada de acceso REMOTO.** La ampliación para acceso remoto de bibliotecas la
+   pidieron la VGHF y la SPN y fue **DENEGADA** en el 9º ciclo (regla final en
+   vigor 2024-10-28). On-premises es terreno firme; remoto no está disponible.
+2. **Nada de eludir controles de acceso** mientras la Class 10 no se conceda.
+3. **RomM es AGPL-3.0 y se sirve por red**: cualquier modificación que la
+   institución despliegue **debe publicarse**. Esto se dice en la propuesta, no
+   en la fase de integración.
+4. **No usar `duckstation` ni `DevilutionX`** en este stack: CC-BY-NC-ND y
+   Sustainable Use License respectivamente. Ver P95.
+
+---
+
+## 🆕 Receta P93: **El verificador de port con el emulador como ORÁCULO** — primer uso medido de un agente que entra DENTRO del proceso emulado
+
+**El problema real:** se porta o se reimplementa un título y nadie puede
+demostrar que el comportamiento coincide con el original. Es juicio humano
+contra capturas de pantalla.
+
+**La pieza que lo cambia:** [drhelius/Gearboy](https://github.com/drhelius/Gearboy)
+(1.236 ★, GPL-3.0, push 2026-11-29) **trae servidor MCP embebido**, igual que
+sus hermanos [Gearsystem](https://github.com/drhelius/Gearsystem) (403 ★),
+[Geargrafx](https://github.com/drhelius/Geargrafx) (266 ★) y
+[Gearcoleco](https://github.com/drhelius/Gearcoleco) (146 ★). El agente no mira
+el binario desde fuera: **lee memoria, pone breakpoints y conduce la ejecución.**
+
+**Cómo se cablea:**
+1. Un guion de entradas **determinista** (misma secuencia, mismos frames) se
+   aplica al ROM original dentro de Gearboy vía MCP.
+2. El agente captura **estado de memoria en direcciones declaradas** y el
+   framebuffer en frames fijados — no "se ve igual", sino valores.
+3. El mismo guion se aplica al port.
+4. El entregable es un **informe de divergencia por dirección y por frame**.
+5. Referencia de contraste cuando existe decompilación *byte-matching*:
+   [tangosdev/sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp) (279 ★,
+   MIT) para la clase de títulos que la tienen.
+
+**Métrica correcta, tomada de la forma del plano y no de la productividad:** no
+es "horas ahorradas", es **divergencias detectadas por frame determinista**. Un
+verificador que no diverge nunca no está midiendo.
+
+🔴 **NEGATIVAS:** Gearboy es **GPL-3.0** → es **herramienta interna de
+verificación**, no componente embarcable; y `zeldaret/oot` y `pret/pokered`
+(10.868 ★ combinadas) **no tienen concesión alguna** → se leen como oráculo y
+**jamás entran como material de entrenamiento ni de *retrieval***.
+
+---
+
+## 🆕 Receta P94: **Dossier de fin de vida (EOL) para llegar ANTES de que se escriba el código voluntario de la Comisión**
+
+**La ventana, y es estrecha:** la Comisión declinó la obligación el
+**2026-06-16** y se comprometió a sentarse con consumidores y editores **antes
+de finales de 2026**. **A 2026-11-15 el código voluntario no estaba publicado.**
+Quien llegue con un plan **implementado** fija el estándar; quien llegue con una
+posición lo hereda.
+
+**El entregable NO es un documento, son tres capacidades demostrables:**
+
+| Capacidad | Prueba de que existe | Referencia construible |
+|---|---|---|
+| **Modo sin red** | El título arranca y es jugable con la interfaz de red **apagada a nivel de sistema**, no simulada | Es la pregunta exacta que la ICE planteó |
+| **Protocolo de servidor documentado** | Un tercero levanta un servidor mínimo **sólo con la documentación entregada** | [PretendoNetwork/account](https://github.com/PretendoNetwork/account) (AGPL-3.0) y [thepeacockproject/Peacock](https://github.com/thepeacockproject/Peacock) (AGPL-3.0) como forma de referencia |
+| **Export de datos del jugador** | Fichero legible y completo, generado por el propio juego | Deber adyacente ya existente en protección de datos |
+
+**Cómo se vende, y esto es lo que corrige la intuición:** **no es cumplimiento,
+porque no hay obligación.** Se vende como ingeniería de producto y como
+posición ante un estándar que aún se está redactando — y, en EMEA, con el
+argumento añadido de que este plano **no dispara el Art. 50 del AI Act** (no
+genera medios sintéticos), así que la carga de conformidad de IA es nula.
+
+🔴 **NEGATIVAS:** (a) **no citar el código voluntario como si estuviera
+publicado** — no lo está; (b) **no prometer que la enmienda al Digital Fairness
+Act prosperará**: es presión de campaña sobre un instrumento publicado el
+2026-11-11 (COM(2026) 1100), no un texto acordado; (c) **no vender esto en NA
+como cumplimiento**: allí el instrumento es una exención, no un deber.
+
+---
+
+## 🆕 Receta P95: **El cortafuegos de licencia del plano del final — siete sondas antes de firmar.** COPIAR A TODAS LAS KB
+
+Este plano produjo, **en una sola medición**, dos trampas que suman **21.159 ★**
+y parecen open source sin serlo, un permiso de **90 bytes** no transferible, y
+el **primer falso positivo dentro de la banda MIT** en siete industrias. Un
+filtro por SPDX no detecta ninguna de las tres cosas.
+
+| # | Sonda | Qué caza | Caso real de este pass |
+|---|---|---|---|
+| 1 | Si la API dice `NOASSERTION`, **leer los bytes de la raíz** | Todo lo demás de esta tabla | 9 de 28 repos del plano |
+| 2 | Pesar el fichero **y leer su primera línea** | Falso positivo dentro de banda conocida | `xemu` a **1.177 B**, dentro de la banda MIT, y es nota **GPL-2.0** de QEMU |
+| 3 | Un fichero de **~3,6 KB** es sospechoso de **fair-source no-OSS** | BSL 1.1 **y** Sustainable Use License | `DevilutionX` 3.629 B = SUL 1.0 (BSL 1.1 = 3.653 B: **24 B de diferencia**) |
+| 4 | Un fichero **enorme** no implica restrictivo | Heurística de tamaño | `ruffle` a **108.294 B** es **MIT OR Apache-2.0** |
+| 5 | Un fichero **diminuto** (<600 B) suele ser **puntero** | Grant que vive en tags SPDX por fichero | `dolphin`: `COPYING` de **494 B** → `LICENSES/` + tags |
+| 6 | En una **distro**, auditar grants de **PAQUETE**, no la raíz | Concesiones nominativas sin SPDX | `batocera`: permiso de **90 B** a nombre de batocera |
+| 7 | Resolver existencia con **`ls-remote`**, no con la API | 403 fuera de scope, 422 por renombrado o slug mal conjeturado | `Emudeck/EmuDeck` muerto; el real es `dragoonDorise/EmuDeck`. **ES-DE no está en GitHub: está en GitLab** |
+
+**Las dos piezas que esta sonda bloquea en este plano, y conviene nombrarlas
+para que nadie las vuelva a proponer:**
+[stenzek/duckstation](https://github.com/stenzek/duckstation) (11.093 ★,
+**CC-BY-NC-ND-4.0**: sin uso comercial y sin derivados) y
+[diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) (10.066 ★,
+**Sustainable Use License 1.0**: sólo uso interno o no comercial).
+
+**Las cinco que la sonda aprueba:**
+[ruffle](https://github.com/ruffle-rs/ruffle) (MIT OR Apache-2.0, 19.004 ★),
+[CorsixTH](https://github.com/CorsixTH/CorsixTH) (MIT),
+[ares](https://github.com/ares-emulator/ares) (ISC),
+[OpenLoco](https://github.com/OpenLoco/OpenLoco) (MIT) y
+[daggerfall-unity](https://github.com/Interkarma/daggerfall-unity) (MIT).
+
 ## 🆕 Receta P87: **Host de mods no confiables 100% permisivo** — y la receta TERMINA donde empieza la distribución
 
 **Problema.** El cliente quiere abrir su juego a mods (o ya los tiene como DLL
