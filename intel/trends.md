@@ -4,6 +4,157 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 31 (2026-11-30): **el plano del dictamen**
+
+### 🔴 T115 — el rating dejó de ser una ETIQUETA y pasó a ser un CAMPO DE API POR SKU que bloquea el envío
+
+La tendencia que ordena el plano, y las cuatro regiones la empujan a la vez con
+instrumentos distintos. **Apple** pasó a **cinco niveles** (4+ / 9+ / 13+ / 16+ /
+18+, anunciado el **2025-07-24**), el rating lo **calcula Apple** desde el
+cuestionario —no lo elige el estudio— se fija **por país o región**, y las
+preguntas nuevas eran **obligatorias para el 2026-01-31**: **un cuestionario
+incompleto impide enviar actualizaciones**. **Texas SB 2420** obliga al
+desarrollador a asignar clasificación **a cada app Y a cada compra in-app** y
+entregarla a cada tienda. **Brasil** introdujo **autoclassificação**.
+**Indonesia** y **Corea** también.
+
+🔵 **La consecuencia de arquitectura es la venta:** el dictamen **ya no es un
+documento que se archiva, es un campo que se versiona** — y como bloquea el envío,
+pertenece al **pipeline de release**, no al área legal. Esta KB ya había movido la
+edad *del build al runtime* (Receta 18); **T115 la mueve también del título al
+SKU.**
+
+### 🔴 T116 — la frontera de automatización de este plano es *API DE PLATAFORMA* contra *PORTAL DE ESTADO*, y no tiene nada que ver con la licencia
+
+El hallazgo más transferible del pass, y **refuta la hipótesis de entrada** (*"el
+veredicto no se automatiza"*). Se automatiza **exactamente donde una plataforma
+privada publicó un campo**, y **cero veces donde un Estado publicó un régimen**:
+
+| Lado | Régimen | Interfaz | Repos permisivos que lo tocan |
+|---|---|---|---|
+| **Plataforma** | App Store Connect, Google Play | **campo de API** (`ageRatingDeclaration`) | **4, todos MIT** (107, 93, 42, 22 ★) |
+| **Estado** | ClassInd (BR), IGRS (ID), GCRB (KR), NPPA (CN) | **formulario web** | **0** |
+
+**No es escasez de interés ni de licencia: no hay nada a lo que conectarse.** La
+regla para la flota: antes de declarar que una capa de conformidad *"no se
+automatiza"*, **preguntar quién publicó la interfaz** — y si la publicó un Estado,
+el entregable es un **adaptador con el humano como transporte** (Receta 89), no un
+cliente de API.
+
+### 🔴 T117 — la cuarta clase de restricción del catálogo, y la primera que NO es una licencia: el SECRETO DEL REQUISITO
+
+Esta KB y la flota llevan catalogadas tres razones por las que una capa no tiene
+open source: **licencia** (copyleft, no comercial, anti-competencia),
+**precio** (registro de pago) y **autoridad legal** (sólo el Estado emite el
+documento). **La certificación de consola añade la cuarta y es la peor:** el
+requisito de **Sony TRC** y **Nintendo Lotcheck** está **bajo NDA**, así que
+**el enunciado no puede publicarse en un repositorio público** sin romper el
+contrato.
+
+🔵 **Por qué importa más que un tier vacío cualquiera:** las otras tres
+restricciones admiten *"construirlo nosotros"*. **Ésta no**, porque lo que falta
+no es la implementación sino **el texto de la regla**. Es la **única vez en 31
+passes** que esta KB declara un tier **imposible de llenar con open source**, y
+**la causa no caduca** — conviene no volver a gastar un pass buscándolo. Lo único
+automatizable es **el chequeo**, nunca **el enunciado** (Receta 90).
+
+### 🔴 T118 — PEGI movió el rating del CONTENIDO al MODELO DE NEGOCIO: una decisión de live-ops ahora mueve el mercado direccionable
+
+Las **cuatro categorías nuevas** de PEGI —*in-app purchases*, **paid random
+items**, *play by appointment*, *online community*— **no describen contenido**:
+describen **cómo se cobra y cómo se convive**. **Paid random items ⇒ PEGI 16** por
+defecto (**18** para *social casino*); **battle pass ⇒ PEGI 12**, con posible
+**7 si el gasto viene desactivado por defecto**; **NFT/blockchain ⇒ 18**.
+
+🔵 **Primera vez en esta KB que una elección de monetización tiene consecuencia de
+CLASIFICACIÓN y no sólo de ingreso**, y por eso **el gate hay que correrlo en el
+diseño**: cuando el *paid random item* ya está embarcado, el 16 ya está puesto.
+Corolario medido: **el mismo juego puede llevar dos notas según el soporte** —
+PEGI re-clasifica lo **sólo-digital** (reportado hasta octubre de 2026) y **la
+caja física ya impresa conserva la suya**. ⚠️ Fecha de entrada en conflicto:
+**junio de 2026** (mayoría) contra **julio de 2026** (Wikipedia); anuncio en
+**marzo de 2026**. No se elige.
+
+### 🟡 T119 — la autoclasificación es la convergencia global del año, y el Estado se mudó de CLASIFICAR a AUDITAR
+
+Tres regímenes se movieron en la misma dirección en doce meses: **Brasil**
+(autoclassificação, ECA Digital vigente **2026-03-17**), **Indonesia**
+(autoevaluación web, exigible **2026-01-24**), **Corea** (mobile a manos del
+privado **GCRB** desde **2026-11-02**, cierre previsto **fin de diciembre de
+2026**; GRAC retiene arcade y simulación de apuestas). 🔵 **El riesgo del estudio
+cambia de naturaleza: de ESPERAR UN VEREDICTO a SOSTENER UNA DECLARACIÓN.** Y una
+declaración que se audita después necesita **expediente** — que es exactamente el
+producto que el cycle 26 encontró que **no existe** ni genérico ni de juego. **Los
+dos planos se encuentran y refuerzan la misma oportunidad.**
+
+### 🟡 T120 — Steam separó la IA DE DESARROLLO de la IA EMBARCADA, y es donde el Art. 50 aterriza comercialmente
+
+El **2026-01-17** Valve reescribió su política de divulgación de IA (vigente desde
+enero de 2024) para distinguir **herramientas usadas en desarrollo** (no se
+declaran) de **contenido generado que llega al jugador** (se declara: arte, audio,
+música, voz, texto, localización y material de la página de tienda), con
+tratamiento aparte del contenido **generado en vivo** y de sus barreras.
+Reportados **>7.300 juegos** con declaración a **marzo de 2026**, y **algunas
+respuestas no son editables tras el lanzamiento sin contactar a Soporte**.
+
+🔵 **La lectura que conecta con el reloj del 2026-12-02:** la obligación del
+**Art. 50** del AI Act no se cumple en el código, **se cumple en el cuestionario
+de la tienda** — y como la respuesta es **casi inmutable**, hay que acertarla a la
+primera. ⚠️ Todo este punto es de **fuentes secundarias**: no se alcanzó la
+documentación primaria de Steamworks.
+
+### 🔵 T121 — en la capa agéntica de este plano hay MÁS ESTRELLAS MUERTAS QUE VIVAS
+
+Primera vez que esta KB mide eso. Los dos servidores MCP más estrellados del tier
+están **archivados a la vez** —`JoshuaRileyDev/app-store-connect-mcp-server`
+(**332 ★**, sin push desde 2025-09-02) y `antoniolg/play-store-mcp` (**168 ★**,
+**archivado con push de hace 24 días**)— y suman **500 ★** contra un máximo
+**vivo de 107**. **Ordenar por ★ elige un repo archivado 2 de 2 veces, y ordenar
+por `pushed_at` tampoco descarta el segundo.** `archived` es columna obligatoria.
+
+### 🔵 T122 — corrección de instrumento: la SIGLA no es la entidad, y `ESRB` tiene dos dueños
+
+La sonda `ESRB generative AI policy 2026` devuelve mayoritariamente el **European
+Systemic Risk Board** —aviso **ESRB/2026/3**, riesgo cibernético sistémico de
+modelos frontera **elevado a 'severe'**— y no el *Entertainment Software Rating
+Board*. **Esto explica retroactivamente por qué esta KB arrastra marcada como no
+verificable la afirmación de que la ESRB adoptó en 2024 una política de
+clasificación de contenido IA: el canal estaba contaminado y el defecto era la
+sonda.** La afirmación **sigue sin verificar y sigue marcada** — lo que se corrige
+es el instrumento: sondear **`"Entertainment Software Rating Board"` literal**,
+nunca la sigla. Se suma al registro de homónimos de la flota (`CSMS`, `DMS`,
+`OpenOBD`/`pyobd` en automotive).
+
+### 🟢 Vacíos declarados de este pass (un cero medido es información; el silencio parece cobertura)
+
+1. **Tres fuentes primarias caídas por política de red** (`ENOTFOUND`):
+   **`learn.microsoft.com`**, **`docs.xbox.com`** y **`create.roblox.com`**. Eran
+   las primarias del **roster de IARC**, de la guía de ratings por país y del
+   **requisito de divulgación de IA generativa de Roblox** (que una fuente
+   secundaria describe como obligatorio en el *Content Ratings Questionnaire* si
+   el jugador puede interactuar con un modelo generativo). 🔴 **Nada se parafraseó
+   de memoria.** Habría que permitir esos hosts.
+2. **El roster 2026 de IARC queda SIN RESOLVER por conflicto de fuentes:** una
+   dice que **IGRS** (Indonesia) y **Gmedia** (Arabia Saudí) se incorporaron **en
+   2026** y que **la integración de IGRS está EN PAUSA** (de modo que la tienda
+   sigue mostrando el rating IARC genérico en Indonesia); otra fecha ambas
+   incorporaciones en **2024**. **No se elige.**
+3. **La propia fecha de incorporación de GRAC a IARC es inconsistente en la
+   fuente** (metadato dice ~165 días; la referencia citada es de **diciembre de
+   2017**).
+4. **Totales domésticos de la NPPA en conflicto** (≈1.571 a septiembre vs ≈1.766 a
+   octubre), **todas fuentes secundarias**; no se alcanzó tabla primaria.
+5. **Japón (CERO) no medido** en este pass. **Arabia Saudí (Gmedia/GAMR) no medido**
+   más allá de la mención de IARC. **México** sólo como equivalencia SMECCV↔ESRB
+   para físico.
+6. **El mapeo sigla→plataforma de `XR`/`TCR`/`Lotcheck` queda SIN CONFIRMAR**: dos
+   fuentes lo asignan a plataformas distintas. No se publica como dato.
+7. **Sin medir y sería el siguiente paso natural de este plano:** el régimen de
+   **retirada** de una nota (quién y cómo reclasifica a la baja), que es el único
+   tramo del dictamen del que no se encontró ni norma ni repo.
+
+---
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 30 (2026-11-30): **el plano del final**
 
 ### 🔴 Tendencia 1 — la divergencia regulatoria: una región RECHAZÓ el deber, la otra estudia un ESCUDO

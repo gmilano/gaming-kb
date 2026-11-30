@@ -2300,6 +2300,79 @@ alarmas separadas de 2 hallazgos reales); categoría nueva de **foundation model
 de agente de juego** con 4 filas; cadena de renames de 3 saltos en
 `rivet-gg/opengb` + el pivot de Rivet a infraestructura de agentes. 2026-11-21.*
 
+---
+
+## 🆕 Pass cycle 31 — **el plano del DICTAMEN**: los fundacionales del envío
+
+> El tramo que va del **binario terminado** al **permiso de venta**. Tres tiers,
+> y la oferta open source **se apaga a medida que uno se acerca al veredicto**:
+
+| Tier | Qué resuelve | Oferta permisiva | ★ del mayor | Por qué |
+|---|---|---|---|---|
+| **S · el envío** | subir binario y metadatos a la tienda | 🟢 **Abundante y viva** | **42.542** | Las tiendas publicaron APIs y la comunidad las envolvió |
+| **D · la declaración** | cuestionario de edad por SKU y territorio | 🟡 **Fina pero real** (4 repos MIT) | **107** vivo | Sólo donde **Apple/Google** expusieron el campo |
+| **C · la certificación** | TRC / Lotcheck / requisitos de plataforma | 🔴 **Imposible** | — | **El requisito está bajo NDA** |
+
+### Tier S — 9 fundacionales, licencias leídas byte a byte
+
+| Repo | ★ | Licencia (verificada) | Push | Para qué sirve aquí |
+|---|---|---|---|---|
+| [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42.542 | ✅ **MIT** (1.092 B, `master/LICENSE`) | 2026-11-30 | El estándar de facto del envío móvil: `deliver` (metadatos, capturas) y `supply` (`.aab`/`.apk`). Push de **hoy**. |
+| [Triple-T/gradle-play-publisher](https://github.com/Triple-T/gradle-play-publisher) | 4.322 | ✅ **MIT** (1.143 B, `master/LICENSE`) | 2026-11-12 | Publicación a Play desde Gradle. ⚠️ Se describe a sí mismo como **"unofficial"**: Google no publica plugin. |
+| [game-ci/unity-builder](https://github.com/game-ci/unity-builder) | 1.116 | ✅ **MIT** (1.097 B) | 2026-11-28 | Construir Unity para N plataformas en CI: la pieza inmediatamente anterior a todo este plano. |
+| [game-ci/steam-deploy](https://github.com/game-ci/steam-deploy) | 348 | ✅ **MIT** (1.097 B) | 2026-11-18 | **El único camino permisivo y vivo a Steam** que devolvió la búsqueda. |
+| [yeslayla/butler-publish-itchio-action](https://github.com/yeslayla/butler-publish-itchio-action) | 146 | ⚠️ **GPL-3.0** (**35.149 B**) | 2026-03-08 | Publicar a itch.io vía `butler`. 🔵 **Cuarta medición independiente de los 35.149 B** de GPL-3.0 en esta casa. |
+| [remarkablegames/setup-butler](https://github.com/remarkablegames/setup-butler) | 19 | ✅ **MIT** (1.110 B) | 2026-11-30 | **El sustituto permisivo del anterior**: instala `butler` y el push lo escribe uno. Push de **hoy**. |
+| [buildalon/unity-xcode-builder](https://github.com/buildalon/unity-xcode-builder) | 23 | ✅ **MIT** (1.082 B) | 2026-11-08 | Unity → proyecto Xcode → archivo → subida: el tramo iOS completo. |
+| [buildalon/unity-uwp-builder](https://github.com/buildalon/unity-uwp-builder) | 12 | ✅ **MIT** (1.082 B) | 2026-11-08 | El tramo UWP. Licencia **byte-idéntica** al anterior (misma org, 1.082 B las dos). |
+| [RageAgainstThePixel/upload-google-play-console](https://github.com/RageAgainstThePixel/upload-google-play-console) | 4 | ✅ **MIT** (1.076 B) | 2026-11-08 | Sube `aab`/`apk` **y artefactos de metadatos de build** a Play Console. Se lista por función, no por tracción. |
+
+**9 filas, 9 repos reales, 9 licencias en bytes.** Veredicto del tier: **está
+resuelto y no hay nada que construir** — se adopta. La única fila copyleft
+(GPL-3.0) **tiene sustituto permisivo en la fila siguiente**, así que el tier es
+adoptable **entero** sin tocar copyleft.
+
+### 🔴 El tier C y la restricción nueva: SECRETO DEL REQUISITO
+
+Las restricciones catalogadas por esta KB eran de **licencia** (copyleft, no
+comercial, anti-competencia), de **precio** (registro de pago) y de **autoridad
+legal** (sólo el Estado emite el documento). **Ésta es la cuarta y la peor para el
+open source:** el requisito de **Sony TRC** (PlayStation DevNet) y **Nintendo
+Lotcheck** (Nintendo Developer Portal) está **bajo NDA**, de modo que **el
+enunciado no puede publicarse en un repo** sin romper el contrato.
+
+- **No hay build-vs-buy acá.** Hay **"licenciá la documentación o no embarcás"**.
+- Lo único automatizable es **el chequeo**, nunca **el enunciado** (**Receta 90**).
+- Lo que existe y **no** es open source: **CertGate MCP** (comercial; evalúa *19
+  gates* de PS5 TRC / Xbox XR / Lotcheck / App Store / Steam Deck Verified
+  **contra evidencia en Jira y firmas en Confluence** — audita el expediente, no
+  el build) y una *skill* de checklist `console-certification`.
+- ⚠️ **Conflicto mostrado sin resolver:** las fuentes **no coinciden** en si `XR`
+  es el documento de Nintendo o el de Microsoft, ni en si `TCR` es de Microsoft.
+  **El mapeo sigla→plataforma queda SIN CONFIRMAR** y no se publica como dato.
+
+### 🟢 Gaps medidos
+
+- **Repo que implemente un régimen estatal de clasificación: CERO** (ClassInd,
+  IGRS, GCRB, NPPA 版号 — los cuatro sondeados).
+- **Verificador de certificación de consola open source: CERO y estructural.**
+  **Única vez en 31 passes que esta KB declara un tier imposible de llenar con
+  open source**, y conviene no volver a buscarlo: la causa no caduca.
+- **Hosts irresolubles desde esta sesión** (`ENOTFOUND`, política de red):
+  `learn.microsoft.com`, `docs.xbox.com`, `create.roblox.com` — eran las primarias
+  del roster IARC, de la guía de ratings por país y del requisito de divulgación de
+  IA generativa de Roblox. 🔴 **Nada se parafraseó de memoria**; los hallazgos
+  dependientes quedan marcados como no verificados en primaria.
+
+---
+*Pass cycle 31 (2026-11-30): tier del envío inventariado completo (9 filas, 9
+licencias en bytes, 1 sola copyleft **con sustituto permisivo medido**); tier de
+certificación **declarado estructuralmente imposible por NDA sobre el requisito**
+— cuarta clase de restricción del catálogo y primera no-licenciataria; 4ª medición
+independiente de la constante **35.149 B** de GPL-3.0; 1 par de licencias
+byte-idénticas dentro de una misma org; 3 hosts primarios caídos por política de
+red y declarados. 2026-11-30.*
+
 *Ver también: `verticals/solutions.md` para plataformas verticales completas y
 `agents/top.md` para el método de verificación, el checksum de bytes y los grants
 bloqueantes.*

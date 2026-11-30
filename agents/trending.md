@@ -4,6 +4,81 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 2026-11-30 — pass cycle 31
+
+**Plano: el DICTAMEN.** Quién autoriza a *vender* un juego terminado en un
+territorio. 18 direcciones verificadas por `ls-remote` **después** de escribirlas,
+0 muertas, con **control negativo deliberado** (un slug inexistente que dio DEAD).
+Licencias leídas **byte a byte** desde `raw.githubusercontent.com`, sondeando
+`main`/`master`/`develop` × 8 nombres de archivo.
+
+### 🔴 El hallazgo del plano: la capa agéntica SÍ llega al dictamen — pero sólo donde una PLATAFORMA publicó una API
+
+La predicción razonable era *"el dictamen no se automatiza"*. **Es falsa, y el
+límite real es mucho más útil:** la declaración de edad es alcanzable desde un
+agente **exactamente donde Apple y Google expusieron un campo de API**, y **cero
+veces** donde un **Estado** publicó un régimen con formulario web.
+
+| Agente / servidor MCP | ★ | Licencia (verificada byte a byte) | Último push | ¿Toca el dictamen? |
+|---|---|---|---|---|
+| [zelentsov-dev/asc-mcp](https://github.com/zelentsov-dev/asc-mcp) | 93 | ✅ **MIT** (1.074 B, `main/LICENSE`) | 2026-11-24 | 🟢 **Sí, y es el más profundo del tier.** Expone `app_versions_get_age_rating_declaration`, `app_versions_update_age_rating` y —la pieza que importa— `app_versions_list_territory_age_ratings`: *"List **calculated** age ratings by territory"*. 502 tools declarados. |
+| [tunaarikaya/magaza-mcp](https://github.com/tunaarikaya/magaza-mcp) | 107 | ✅ **MIT** (1.068 B) | 2026-11-30 | 🟢 **Sí, las dos tiendas.** `appstore__yas_derecelendirme` *"reads or fills in the age rating questionnaire (Apple's **2025 questions**)"*. Push de **hoy**. |
+| [mikusnuz/app-publish-mcp](https://github.com/mikusnuz/app-publish-mcp) | 42 | ✅ **MIT** (1.065 B) | 2026-10-19 | 🟢 **Sí, y documenta la excepción territorial**: *"**Korea** age-rating overrides now also support `ALL` and `TWELVE_PLUS`"*. 91 tools. |
+| [FidelisMM/shipstores](https://github.com/FidelisMM/shipstores) | 22 | ✅ **MIT** (1.072 B) | 2026-11-19 | 🟡 Parcial: expone `age_rating`, sin cuestionario por territorio. *"Ship iOS and Android apps from your AI agent."* |
+| [appeeky/google-play-console-cli](https://github.com/appeeky/google-play-console-cli) | 41 | ✅ **MIT** (1.101 B) | 2026-10-20 | 🔴 **No.** CLI + MCP + SDK de Play Console, **sin** ninguna mención de age rating en el README. Sirve para el envío, no para el dictamen. |
+
+### ⛔ La trampa del tier: 500 ★ archivados, y el vivo más grande tiene 107
+
+Reaparición de la **T74** a escala, y la primera vez en esta KB que **los dos
+repos más estrellados de un tier están archivados a la vez**:
+
+| Repo | ★ | Licencia | Último push | Estado |
+|---|---|---|---|---|
+| [JoshuaRileyDev/app-store-connect-mcp-server](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server) | **332** | ✅ MIT (1.068 B) | 2025-09-02 | ⛔ **`archived=true`** + **~15 meses** sin push |
+| [antoniolg/play-store-mcp](https://github.com/antoniolg/play-store-mcp) | **168** | ✅ MIT (1.065 B) | 2026-11-06 | ⛔ **`archived=true`** con push de **hace 24 días** — archivado *vivo*, el peor caso para un lector que ordena por fecha |
+
+**Regla operativa:** en este tier, **ordenar por ★ elige un repo archivado 2 de 2
+veces**. `archived` es una columna obligatoria, no un adorno — y `pushed_at`
+reciente **no** descarta el archivado.
+
+### 🟢 Control negativo y gaps medidos
+
+- **Agente que responda el cuestionario de un ESTADO: CERO.** Sondeado para los
+  cuatro regímenes con portal propio —**ClassInd** (autoclasificación, Brasil),
+  **IGRS** (autoevaluación web, Indonesia), **GCRB/GRAC** (Corea) y **NPPA**
+  (China)—: ningún repositorio, con ninguna licencia, en ninguna ★. No es
+  escasez: es **ausencia de API a la que agarrarse**.
+- **Agente de certificación de consola: CERO, y por una razón nueva.** Ver
+  `repos/trending.md` de este pass: el requisito de Sony **TRC** y Nintendo
+  **Lotcheck** está **bajo NDA**, así que el texto no puede estar en un repo
+  público. Lo que devolvió la búsqueda es **comercial** (CertGate MCP, de
+  evidencia en Jira) o una *skill* de checklist, **no** un verificador.
+- **Predictor de clasificación por ML:** existe uno y es académico —
+  [RobertoFalconi/GameRatingsPredictor](https://github.com/RobertoFalconi/GameRatingsPredictor)
+  **6 ★**, ✅ MIT (1.072 B), push 2026-01-13. *"Machine learning algorithm solves
+  multi-class classification problem of video games content rating."* 🔴 **No es
+  un entregable de conformidad**: predecir la nota del ESRB no es declararla, y
+  ningún régimen de este plano acepta una predicción como respuesta.
+- **Coherencia de ratings IARC:** `moaldeen/IARC_age_rating_coherence` existe,
+  **0 ★**, **`ENUM=0`** (sondeadas 3 ramas × 8 nombres de archivo, todas 404) ⇒
+  **sin grant**. Rechazado con evidencia, no por ausencia de búsqueda.
+
+### 🔵 Nota de método — el homónimo que envenena el instrumento
+
+**`ESRB` tiene DOS dueños en 2026 y el otro es más ruidoso.** La búsqueda
+`ESRB generative AI content rating policy 2026` devuelve mayoritariamente el
+**European Systemic Risk Board** y su aviso **ESRB/2026/3** sobre riesgo cibernético
+sistémico de modelos frontera (clasificación elevada **a 'severe'**), no el
+*Entertainment Software Rating Board*. **Esto explica retroactivamente por qué un
+pass anterior de esta KB dejó marcada como no verificable la afirmación de que
+*"la ESRB adoptó en 2024 una política de clasificación de contenido IA"*: el canal
+está contaminado.** La afirmación **sigue sin verificar** y se mantiene marcada —
+lo que cambia es que ahora se sabe **que la sonda es el problema**, y la sonda
+correcta dice `"Entertainment Software Rating Board"` literal, nunca la sigla.
+Se suma al registro de homónimos de la flota.
+
+---
+
 ## 🆕 2026-11-30 — pass cycle 30
 
 **Plano: el FINAL** (preservación, emulación, reimplementación y servidor de

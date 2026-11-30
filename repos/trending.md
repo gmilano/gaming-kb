@@ -4,6 +4,87 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🆕 2026-11-30 — pass cycle 31
+
+**Plano: el DICTAMEN.** Del binario terminado al permiso de venta. Canal de ★ y
+`archived`: `gh api -X GET search/repositories -f q='repo:owner/name'` (el canal
+`gh api repos/{owner}/{repo}` da **403** para repos no adjuntos a la sesión).
+Licencias en **bytes de archivo**. 18/18 direcciones vivas por `ls-remote`,
+control negativo DEAD.
+
+### 🔴 El gradiente del plano: tres tiers, y la oferta open source se APAGA a medida que uno se acerca al veredicto
+
+Primera vez que esta KB mide un plano donde **la cantidad de open source es
+función de la distancia al dictamen**, y donde el bloqueo del último tier **no es
+una licencia**:
+
+| Tier | Qué resuelve | Oferta permisiva | ★ del mayor | Por qué |
+|---|---|---|---|---|
+| **S · el envío** | subir el binario y los metadatos a la tienda | 🟢 **Abundante y viva** | **42.542** | Las tiendas publicaron APIs y la comunidad las envolvió |
+| **D · la declaración** | responder el cuestionario de edad por SKU y territorio | 🟡 **Fina pero real** (4 repos, todos MIT) | **107** vivo | Sólo donde **Apple/Google** expusieron el campo; **cero** donde lo publicó un Estado |
+| **C · la certificación de consola** | pasar TRC / Lotcheck / requisitos de plataforma | 🔴 **Estructuralmente imposible** | — | **El requisito está bajo NDA**: no puede vivir en un repo público |
+
+### Tier S — los fundacionales del envío (todos verificados byte a byte)
+
+| Repo | ★ | Licencia (verificada) | Último push | Para qué sirve aquí |
+|---|---|---|---|---|
+| [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42.542 | ✅ **MIT** (1.092 B, `master/LICENSE`) | 2026-11-30 | El estándar de facto del envío móvil. `deliver` sube metadatos y capturas; `supply`, el `.aab`/`.apk`. Push de **hoy**. |
+| [Triple-T/gradle-play-publisher](https://github.com/Triple-T/gradle-play-publisher) | 4.322 | ✅ **MIT** (1.143 B, `master/LICENSE`) | 2026-11-12 | Publicación a Play desde Gradle. ⚠️ El propio repo se describe como **"unofficial"**: no hay plugin de Google. |
+| [game-ci/unity-builder](https://github.com/game-ci/unity-builder) | 1.116 | ✅ **MIT** (1.097 B) | 2026-11-28 | Construir Unity para N plataformas en CI. La pieza previa a todo este plano. |
+| [game-ci/steam-deploy](https://github.com/game-ci/steam-deploy) | 348 | ✅ **MIT** (1.097 B) | 2026-11-18 | **El único camino permisivo y vivo a Steam** que devolvió la búsqueda. Steam no tiene régimen de rating propio, pero sí **encuesta de contenido IA** (abajo). |
+| [yeslayla/butler-publish-itchio-action](https://github.com/yeslayla/butler-publish-itchio-action) | 146 | ⚠️ **GPL-3.0** (**35.149 B**) | 2026-03-08 | Publicar a itch.io vía `butler`. 🔵 **Cuarta medición independiente de los 35.149 B de GPL-3.0** en esta casa: la constante aguanta. |
+| [remarkablegames/setup-butler](https://github.com/remarkablegames/setup-butler) | 19 | ✅ **MIT** (1.110 B) | 2026-11-30 | La alternativa **permisiva** al anterior: sólo instala `butler`, el push lo escribe uno. Push de **hoy**. |
+| [buildalon/unity-xcode-builder](https://github.com/buildalon/unity-xcode-builder) | 23 | ✅ **MIT** (1.082 B) | 2026-11-08 | Unity → proyecto Xcode → archivo → **subida**. El tramo iOS del envío de un juego. |
+| [buildalon/unity-uwp-builder](https://github.com/buildalon/unity-uwp-builder) | 12 | ✅ **MIT** (1.082 B) | 2026-11-08 | El tramo UWP, byte-idéntico en licencia al anterior (misma org). |
+| [RageAgainstThePixel/upload-google-play-console](https://github.com/RageAgainstThePixel/upload-google-play-console) | 4 | ✅ **MIT** (1.076 B) | 2026-11-08 | Sube `aab`/`apk` **y artefactos de metadatos de build** a Play Console. 4 ★: se lista por función, no por tracción. |
+
+**Lectura para el estudio:** el tier S está resuelto y es MIT salvo una excepción
+GPL-3.0 que **tiene sustituto permisivo** (`setup-butler`). **Nada que construir
+acá** — se adopta.
+
+### 🔴 Tier C — el primer tier de esta KB bloqueado por SECRETO del REQUISITO, no por licencia
+
+Las restricciones que esta KB lleva catalogadas son: **licencia** (copyleft,
+no comercial, anti-competencia), **precio** (registro de pago) y **autoridad
+legal** (el documento legal lo emite el Estado). **Ésta es nueva y es peor para
+el open source:**
+
+- **Sony TRC** vive en **PlayStation DevNet** y **Nintendo Lotcheck** en el
+  **Nintendo Developer Portal**, ambos **bajo NDA**. El *texto del requisito* no
+  puede publicarse, así que **ningún repositorio público puede codificar la
+  regla** — no por falta de ganas ni de licencia, sino porque publicarla
+  **rompe el contrato**.
+- Consecuencia que invierte la pregunta de siempre: acá **no hay build-vs-buy**.
+  Hay **"licenciá la documentación o no embarcás"**, y lo único automatizable es
+  **el chequeo**, nunca **el enunciado** (ver `compose/patterns.md` → **Receta 90**).
+- Lo que devolvió la búsqueda y **no** es un verificador: **CertGate MCP**
+  (comercial, evalúa *19 gates* de PS5 TRC / Xbox XR / Lotcheck / App Store /
+  Steam Deck Verified **contra evidencia en Jira y firmas en Confluence** — audita
+  el expediente, no el build) y una *skill* de checklist de `console-certification`
+  que mapea áreas sensibles (*suspend/resume*, cuentas, almacenamiento, red,
+  comercio). 🟡 **Los dos son útiles y ninguno es open source verificable.**
+- ⚠️ **Conflicto de siglas mostrado sin resolver:** una fuente llama **XR** al
+  documento de **Nintendo Lotcheck** y **TCR** al de Microsoft; otra llama **XR**
+  al de Microsoft y **Lotcheck** a un régimen aparte. **El mapeo sigla→plataforma
+  queda SIN CONFIRMAR** y no se escribe como dato.
+
+### 🟢 Gaps medidos de este pass (la mitad del dato)
+
+- **Repo que implemente un régimen estatal de clasificación: CERO**, los cuatro
+  sondeados (ClassInd, IGRS, GCRB, NPPA 版号).
+- **Verificador de certificación de consola open source: CERO**, y es
+  **estructural** (arriba), no coyuntural. **Esta es la única vez en 31 passes que
+  esta KB declara un tier imposible de llenar con open source.**
+- **Hosts irresolubles desde esta sesión** (`getaddrinfo ENOTFOUND`, política de
+  red): **`learn.microsoft.com`**, **`docs.xbox.com`** y **`create.roblox.com`**.
+  Las tres eran las fuentes primarias del **roster de IARC**, de la guía de ratings
+  por país de Xbox y del **requisito de divulgación de IA generativa de Roblox**.
+  🔴 **Nada de su contenido se parafraseó de memoria**, y los tres hallazgos que
+  dependían de ellas quedan marcados como **no verificados en primaria** en
+  `intel/market.md`. Habría que permitir esos hosts en la red de la sesión.
+
+---
+
 ## 🆕 2026-11-30 — pass cycle 30
 
 **Plano: el FINAL.** 59 direcciones verificadas por `ls-remote` **después** de

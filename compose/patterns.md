@@ -5335,3 +5335,173 @@ cubre **sólo el Art. 50(2)** y **sólo lo anterior al 2-ago-2026** — un títu
 lanzado después **nunca tuvo período de gracia**, y el Art. 50(1) vence para
 todos desde agosto. **C2PA queda explícitamente como elección de ingeniería, no
 como requisito legal** (el Acta no nombra tecnología de marcado). 2026-11-21.*
+
+---
+
+# 🆕 Pass cycle 31 (2026-11-30) — Recetas del **plano del dictamen**
+
+> **El plano.** Quién autoriza a **vender** un juego terminado en un territorio.
+> Tres tiers con oferta decreciente: **envío** (9 repos, MIT, resuelto),
+> **declaración** (4 repos MIT, sólo donde una plataforma publicó la API) y
+> **certificación de consola** (imposible: el requisito está bajo NDA).
+
+## 🆕 Receta 87 · **El inventario de dictamen por SKU** (Global; obligatorio en NA)
+
+**Problema.** El rating dejó de ser una etiqueta del título y pasó a ser **un
+campo por SKU y por territorio que bloquea el envío** (T115). Texas SB 2420 exige
+clasificación **por cada compra in-app**; Apple **calcula** la nota por país desde
+el cuestionario y **no deja enviar actualizaciones** si está incompleto; y una
+sola casilla mal marcada **reclasifica un país entero** (el caso brasileño del
+loot box → 18+ automático en la vitrina de Brasil).
+
+**Entregable.** Un archivo versionado en el repo —**no una planilla**— que es la
+única fuente de verdad del dictamen, más un paso de CI que falla si falta una
+respuesta.
+
+| Columna | De dónde sale | Herramienta |
+|---|---|---|
+| `title` · `sku` | catálogo propio (incluye **cada compra in-app**) | el inventario de la R7 |
+| `store` | App Store / Play / Steam / itch | — |
+| `declared_answers` | el cuestionario tal como está hoy en la tienda | [`zelentsov-dev/asc-mcp`](https://github.com/zelentsov-dev/asc-mcp) → `app_versions_get_age_rating_declaration` |
+| `calculated_rating[territory]` | lo que la tienda **calculó** por país | `asc-mcp` → `app_versions_list_territory_age_ratings` |
+| `override[territory]` | las excepciones manuales | [`mikusnuz/app-publish-mcp`](https://github.com/mikusnuz/app-publish-mcp) (**Korea**: `ALL`, `TWELVE_PLUS`) |
+| `ai_disclosure` | la encuesta de IA de Steam | manual (sin API; y **casi inmutable** tras el lanzamiento) |
+
+**Cableado.** `fastlane` (`deliver`/`supply`) y
+[`Triple-T/gradle-play-publisher`](https://github.com/Triple-T/gradle-play-publisher)
+mueven **binario y metadatos**; `asc-mcp` y
+[`tunaarikaya/magaza-mcp`](https://github.com/tunaarikaya/magaza-mcp) (dos tiendas,
+un servidor, **push de hoy**) leen y rellenan **el cuestionario**. ⛔ **No usar**
+`JoshuaRileyDev/app-store-connect-mcp-server` (332 ★) ni `antoniolg/play-store-mcp`
+(168 ★): **los dos están `archived`** (T121).
+
+**Por qué se vende.** En NA el deber es **estatutario y por compra in-app**, y
+**no existe producto que lo produzca**. Lo que se entrega no es el *age gate* —ése
+lo da la tienda— sino el **expediente de confianza razonable** que habilita el
+*safe harbor* de Utah y la protección de Texas (que **no tiene período de cura**).
+⚠️ Y el dato de edad que entrega la tienda **hay que borrarlo** (Texas) y **no se
+puede usar con fin comercial** (Utah): es tóxico y de vida corta, al revés de lo
+que hace un pipeline de analítica por defecto.
+
+**Esfuerzo.** 1-2 semanas para el inventario + el paso de CI. 🟢 Desbloquea el
+envío, que es la definición de crítico.
+
+## 🆕 Receta 88 · **El gate de PEGI por modelo de negocio** (EMEA)
+
+**Problema.** Desde **junio de 2026** (⚠️ una fuente dice julio; anuncio en marzo)
+PEGI clasifica por **cuatro categorías que no son de contenido**: *in-app
+purchases*, **paid random items**, *play by appointment* y *online community*
+(T118). **Una decisión de live-ops mueve la nota, y la nota mueve el mercado
+direccionable.** Cuando el *paid random item* ya está embarcado, el **16** ya está
+puesto.
+
+**Entregable.** Un chequeo que corre **en el diseño, no en la certificación**, y
+que calcula la **nota piso** a partir de la configuración de monetización:
+
+| Mecánica detectada | Nota piso | Palanca que la baja |
+|---|---|---|
+| **Paid random items** (loot box, gacha, sobre de cartas) | **PEGI 16** | quitar el azar pago, o aceptar el 16 |
+| **Social casino** | **PEGI 18** | — |
+| **Battle pass** / compra limitada por tiempo o cantidad | **PEGI 12** | 🟢 **gasto DESACTIVADO por defecto** con control parental ⇒ posible **PEGI 7** |
+| **NFT / blockchain** | **PEGI 18** | — |
+
+**Cableado.** Un archivo de reglas en el repo + un paso en
+[`game-ci/unity-builder`](https://github.com/game-ci/unity-builder) que lee la
+configuración de monetización (la misma que la Receta del camino del dinero ya
+inventaría) y **falla el build de la rama de diseño** cuando la nota piso sube sin
+decisión firmada. La regla de PEGI es **pública**, así que esto es **construible
+entero** y no hay producto que lo haga.
+
+**Y el tramo retroactivo, que es trabajo aparte.** PEGI está re-clasificando
+títulos **sólo-digitales** ya publicados (reportado hasta octubre de 2026),
+mientras **la caja física ya impresa conserva su nota** ⇒ **el mismo juego con dos
+notas según el soporte**: el inventario de la Receta 87 necesita la columna
+`soporte`, o el dato se contradice solo.
+
+**Esfuerzo.** 3-5 días para las reglas + el gate. 🟢 Evita descubrir un PEGI 16 en
+certificación, cuando el rediseño ya no es opción.
+
+## 🆕 Receta 89 · **El adaptador de portal estatal** (LATAM + APAC)
+
+**Problema.** Cuatro regímenes exigen declaración y **ninguno publicó una API**
+(T116): **ClassInd/MJSP** (Brasil, autoclassificação, vigente **2026-03-17**),
+**IGRS** (Indonesia, autoevaluación web, exigible **2026-01-24**), **GCRB/GRAC**
+(Corea, privatización del rating móvil desde **2026-11-02**) y **NPPA 版号**
+(China). **Cero repositorios, en cualquier licencia.**
+
+**Patrón.** Es la forma de la **Receta 61** (N adaptadores detrás de una
+interfaz), con una diferencia que hay que decirle al cliente en la primera
+reunión: **acá los adaptadores son humano + documento, no código.**
+
+```
+  declaración canónica (1 sola, la de la Receta 87)
+        │
+        ├─→ adaptador ClassInd  → PDF/portal MJSP      (BR)
+        ├─→ adaptador IGRS      → autoevaluación web   (ID)
+        ├─→ adaptador GCRB      → portal privado       (KR)  ⚠️ override de Apple
+        └─→ adaptador NPPA      → vía publisher local  (CN)  ⚠️ ~5% son importados
+```
+
+**Reglas que hay que cablear, no sólo documentar.**
+- **Corea NO es traducible desde el cuestionario global** y la prueba está en el
+  código: existe un **campo de override territorial** (`ALL`, `TWELVE_PLUS`) y
+  Apple **fuerza 12+** por lenguaje soez infrecuente. **Cuando un territorio
+  necesita un campo propio, su régimen es un adaptador aparte.**
+- **China:** los importados corren a **~5%** de las aprobaciones (**~46** de enero
+  a septiembre de 2026 **+12** en octubre). **El cuello no es la cuota, es ser
+  extranjero** ⇒ el adaptador es **un publisher local**, no un formulario.
+- **Brasil:** un **18+** puede conservar loot boxes **sólo para adultos
+  verificados** ⇒ este adaptador **depende del age gate del cycle 22**: son la
+  misma entrega.
+- **Indonesia:** el rollout fue **inconsistente** (críticas en abril de 2026) ⇒
+  presupuestar **re-trabajo de nota**, no sólo envío.
+
+**Esfuerzo.** 2-3 semanas por región la primera vez; luego es el mismo paquete
+renderizado. 🟢 **Es el único trabajo de este plano que no se puede comprar en
+ninguna región.**
+
+## 🆕 Receta 90 · **Automatizar la certificación sin publicar el requisito** (Global)
+
+**Problema.** El requisito de **Sony TRC** y **Nintendo Lotcheck** está **bajo
+NDA** (T117). No hay repo que adoptar ni plataforma que alojar, y **la causa no
+caduca**. Pero **el chequeo sí se puede automatizar** — lo que no se puede es
+**publicar el enunciado**.
+
+**La regla de oro.** **Se versiona el CHEQUEO, nunca el REQUISITO.**
+
+| Se puede | No se puede |
+|---|---|
+| un test que verifique *suspend/resume*, desconexión de mando, overflow de localización, cuentas, almacenamiento, red y comercio | **citar** o parafrasear el texto del requisito |
+| referenciar el requisito por **identificador interno** (`CERT-017`) | pegar el ID, el título o la redacción oficial de la plataforma |
+| publicar el **resultado** (pasa / no pasa) en CI | publicar el documento, ni en un repo privado del cliente que luego se abra |
+
+**Cableado.** [`buildalon/unity-xcode-builder`](https://github.com/buildalon/unity-xcode-builder)
+y [`buildalon/unity-uwp-builder`](https://github.com/buildalon/unity-uwp-builder)
+(MIT, **1.082 B los dos**, byte-idénticos) producen los builds de plataforma;
+el mapa requisito→test vive en **un repo privado del cliente** con los enunciados
+**por referencia**, nunca por contenido. El *checklist* se deriva de la
+documentación licenciada **por el cliente**, y el estudio **no la redistribuye**.
+
+**Lo que existe y no es open source** (decirlo en la propuesta, para no venderlo
+como novedad): **CertGate MCP**, comercial, evalúa *19 gates* de PS5 TRC / Xbox XR
+/ Lotcheck / App Store / Steam Deck Verified **contra evidencia en Jira y firmas
+en Confluence** — **audita el expediente, no el build**, que es precisamente el
+hueco que esta receta llena desde el otro lado.
+
+⚠️ **Y lo que NO se escribe como dato:** las fuentes **no coinciden** en si `XR`
+es el documento de Nintendo o el de Microsoft, ni en si `TCR` es de Microsoft.
+**El mapeo sigla→plataforma se confirma con el cliente**, que sí tiene los
+documentos.
+
+**Esfuerzo.** 1-2 semanas para el andamio + 2-4 días por área. 🟡 No acelera la
+certificación: **reduce el número de vueltas**, que es donde está el costo.
+
+---
+*Pass cycle 31 (2026-11-30): 4 recetas nuevas (87-90) sobre el plano del dictamen.
+Hipótesis de entrada refutada con evidencia (**el dictamen SÍ se automatiza, pero
+sólo del lado de las plataformas**). 1 tier declarado **imposible para open source
+por NDA sobre el requisito** — primera vez en 31 passes — con la regla operativa
+derivada (**versionar el chequeo, nunca el enunciado**). 2 repos marcados como
+**no usar** por `archived` pese a ser los más estrellados del tier. Receta 89
+reconocida como **la forma de la Receta 61 con adaptadores humanos**, y 87
+declarada dependencia de 88 y 89. 2026-11-30.*

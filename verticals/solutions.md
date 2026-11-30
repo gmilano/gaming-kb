@@ -4,6 +4,65 @@ region: Global
 updated: 2026-11-30
 ---
 
+## 🧾 Pass 2026-11-30 (cycle 31) — el tier de **plataforma de dictamen**: seis sistemas reales que hay que ATRAVESAR y ninguno que se pueda ALOJAR
+
+> Primera vez en esta página que el tier vertical **no ofrece nada desplegable**.
+> En los 30 passes anteriores la pregunta era *"¿cuál de estas plataformas
+> alojamos y personalizamos?"*. Acá las plataformas son **regímenes**: se
+> atraviesan, no se instalan — y el entregable del estudio es el **adaptador**,
+> nunca el sistema.
+
+| Plataforma / régimen | Quién la opera | Modo de operación | ¿Alojable? | ¿API para el estudio? |
+|---|---|---|---|---|
+| **IARC** (International Age Rating Coalition) | consorcio de autoridades (ESRB, PEGI, USK, ClassInd, ACB, GRAC) | **un cuestionario → N ratings nacionales** | 🔴 No | 🔴 No pública. Se accede **a través de la tienda**, no en directo |
+| **App Store Connect** (Apple) | Apple | cuestionario → rating **calculado por país**, 5 niveles (**4+ / 9+ / 13+ / 16+ / 18+**) | 🔴 No | 🟢 **Sí — y es la única con tier agéntico real** (`ageRatingDeclaration`; 4 repos MIT) |
+| **Google Play Console** | Google | cuestionario IARC + declaraciones | 🔴 No | 🟢 Sí (`gradle-play-publisher` 4.322 ★ MIT, *"unofficial"*) |
+| **ClassInd / MJSP** (Brasil) | Ministério da Justiça | **autoclassificação** del proveedor + classificação oficial del MJSP | 🔴 No | 🔴 **Portal web, sin API** |
+| **IGRS** (Indonesia) | MOCD | **autoevaluación web**, verificable a posteriori; 3+/7+/13+/15+/18+/RC | 🔴 No | 🔴 **Portal web, sin API** |
+| **GCRB / GRAC** (Corea) | privado (GCRB) + comité público (GRAC) | **autoclasificación** del operador, GRAC audita después | 🔴 No | 🔴 **Portal, sin API** |
+
+### 🔴 El patrón que define el tier: la frontera de automatización es *API de plataforma* contra *portal de Estado*
+
+No es una frontera de licencia ni de precio: **es de quién publicó la interfaz.**
+Donde la interfaz la publicó **una plataforma privada** (Apple, Google), hay
+**cuatro servidores MCP MIT** que leen y rellenan el cuestionario de edad. Donde
+la publicó **un Estado** (Brasil, Indonesia, Corea, China), hay **cero
+repositorios** — y no por falta de demanda, sino porque **no hay nada a lo que
+conectarse**. El entregable correcto para esos cuatro es **la Receta 89**: un
+paquete de declaración generado una vez y **renderizado por portal**, con el
+humano como transporte.
+
+### 🧱 El tier que no se puede atravesar con open source: la certificación de consola
+
+**Sony TRC** (PlayStation DevNet) y **Nintendo Lotcheck** (Nintendo Developer
+Portal) están **bajo NDA**: el requisito **no puede publicarse**. No hay
+plataforma que alojar ni repo que adoptar, y **la causa no caduca**. Lo que
+existe es **comercial** —**CertGate MCP**, que evalúa *19 gates* de PS5 TRC /
+Xbox XR / Lotcheck / App Store / Steam Deck Verified **contra evidencia en Jira y
+firmas en Confluence**— y audita **el expediente, no el build**. Ver **Receta 90**.
+
+### 🟡 La plataforma que sí publica su cuestionario: Steam, y es de IA, no de edad
+
+Steam **no opera un régimen de edad propio**, pero sí una **encuesta de contenido
+de IA** que es el único cuestionario de este plano cuyo contenido es público y
+cuyo resultado es **visible en la página de tienda**. 🔵 **El 17-ene-2026 Valve
+reescribió la política** para separar **IA usada en desarrollo** (no se declara)
+de **contenido de IA que llega al jugador** (se declara). Fuentes secundarias
+reportan **>7.300 juegos** con declaración a marzo-2026, y que **algunas
+respuestas no se pueden editar después del lanzamiento sin contactar a Soporte**
+— es decir: **la respuesta es casi inmutable y hay que acertarla a la primera.**
+🔴 **No se pudo leer la documentación primaria de Steamworks en este pass**: las
+cifras y la fecha quedan como **fuente secundaria**.
+
+---
+*Pass cycle 31 (2026-11-30): **primer tier vertical de esta página sin nada
+desplegable** — 6 regímenes que se atraviesan, 0 alojables. La frontera medida es
+**API de plataforma vs portal de Estado** (4 repos MIT de un lado, 0 del otro), no
+licencia ni precio. 1 tier **imposible por NDA sobre el requisito**. Apple pasó a
+**5 niveles** de rating y el cuestionario **bloquea actualizaciones** si está
+incompleto. Steam separó IA-de-desarrollo de IA-embarcada el 17-ene-2026. Ver
+`agents/top.md` para el tier agéntico y `compose/patterns.md` Recetas 87-90.*
+
 ## 🧫 Pass 2026-11-30 (cycle 30) — el tier de **plataforma de acervo**: siete sistemas reales que se alojan y se personalizan, y la licencia decide cuál llega a producción
 
 Son el equivalente de Odoo en este plano: sistemas completos, instalables, con

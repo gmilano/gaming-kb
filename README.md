@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🎮 Gaming KB
@@ -129,7 +129,36 @@ updated: 2026-11-29
 > la **propagación acústica** (no comercial de UNC, o GPL-3.0) y la **autoría**
 > (no existe open source, ni genérico ni de juegos).
 
-> **Último pass: 2026-11-29 (cycle 28).**
+> **Desde el cycle 31**, el **plano del dictamen**: quién autoriza a **vender** un
+> juego terminado en un territorio — clasificación por edad, certificación de
+> plataforma y envío a tienda. Medido virgen antes de abrirlo (`certification`,
+> `lotcheck`, `TRC`, `submission`, `age rating`, `IARC`, `USK`, `GRAC`: **cero
+> ocurrencias en 30 passes**). Es la **primera capa de esta KB donde la oferta
+> open source es función de la DISTANCIA AL VEREDICTO**: el envío está resuelto y
+> es permisivo (**`fastlane`, 42.542 ★ MIT**, 9 repos), la declaración de edad se
+> automatiza **sólo donde Apple o Google publicaron el campo** (4 servidores MCP
+> MIT, el mayor vivo con **107 ★**) y la certificación de consola es
+> **estructuralmente imposible** — y acá está el hallazgo que la flota debería
+> heredar: **la cuarta clase de restricción del catálogo no es una licencia, es el
+> SECRETO DEL REQUISITO.** Sony **TRC** y Nintendo **Lotcheck** están **bajo NDA**,
+> así que el enunciado **no puede vivir en un repo público**: es la única vez en 31
+> passes que esta KB declara un tier **imposible de llenar con open source**, y la
+> causa **no caduca**. La hipótesis de entrada (*"el veredicto no se automatiza"*)
+> quedó **refutada con evidencia**, y el límite real es más útil: **API de
+> plataforma contra portal de Estado** (4 repos permisivos de un lado, **0** del
+> otro, con la licencia sin jugar ningún papel). Y el movimiento regulatorio de
+> 2026 apunta todo al mismo sitio: **el rating dejó de ser una etiqueta y pasó a
+> ser un campo de API por SKU que bloquea el envío** —Apple a **cinco niveles** con
+> cuestionario obligatorio desde el **2026-01-31**, **Texas SB 2420** exigiendo nota
+> **por cada compra in-app**, y **PEGI clasificando por MODELO DE NEGOCIO** desde
+> junio de 2026 (*paid random items* ⇒ **16**; *battle pass* ⇒ **12**, o **7** si el
+> gasto viene apagado)—, mientras **Brasil, Indonesia y Corea** mudaron al Estado
+> **de clasificar a AUDITAR** lo que el estudio declara.
+
+> **Último pass: 2026-11-30 (cycle 31).** (Los cycles **29** —*el plano del
+> invitado*— y **30** —*el plano del final*— están registrados en
+> `agents/trending.md`, `repos/trending.md` e `intel/trends.md`, pero **no dejaron
+> blurb en este README**.)
 
 ## Estructura
 
@@ -315,6 +344,16 @@ gaming-kb/
   sin línea de título que detectar. La banda de bytes había fallado por arriba
   (T101) pero nunca había **alojado otra familia entera**. **Filtro, nunca
   veredicto.**
+  🔴 **Y la decimoquinta, del cycle 31: la SIGLA no es la entidad, y una sigla
+  contaminada puede dejar una afirmación sin verificar durante passes.**
+  `ESRB` tiene **dos dueños** y en 2026 domina el **European Systemic Risk Board**
+  (aviso **ESRB/2026/3**, riesgo cibernético de modelos frontera elevado a
+  *'severe'*), no el *Entertainment Software Rating Board*. Eso **explica
+  retroactivamente** por qué esta KB arrastra marcada como no verificable la
+  afirmación de una política de clasificación de contenido IA de la ESRB en 2024:
+  **el defecto estaba en la sonda, no en la fuente.** La afirmación **sigue sin
+  verificar y sigue marcada**; la sonda correcta escribe **`"Entertainment
+  Software Rating Board"` literal**. Se suma al registro de homónimos de la flota.
 - **`curl` y `WebFetch` no son el mismo canal contra el mismo host.** Medido en el
   cycle 24: `github.com` responde **403 a `curl`** y **200 a `WebFetch`** (★,
   `archived`, rama default), mientras `raw.githubusercontent.com` responde **200 a

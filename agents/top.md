@@ -5727,3 +5727,85 @@ Apache-2.0**, no sólo Apache-2.0); 9 agentes nuevos verificados; typología de
 7 repos con rama default ≠ `main`/`master` señalados, 1 regla de checksum derivada
 y validada 4/4 sobre datos preexistentes, 38 repos verificados en dos canales con
 control negativo en ambos sentidos. 2026-11-20.*
+
+---
+
+## 🆕 Pass cycle 31 — **el plano del DICTAMEN**: agentes que tocan el permiso de venta
+
+> **Qué es este plano.** No *quién puede jugar* (eso es el cycle 22, la puerta),
+> ni *cómo entra la plata* (cycle 20), sino **quién autoriza a VENDER un juego
+> terminado en un territorio**: la clasificación por edad, la certificación de
+> plataforma y el envío a tienda. Medido virgen antes de abrirlo: `certification`
+> **0**, `lotcheck` **0**, `TRC` **0**, `submission` **0**, `age rating` **0**,
+> `IARC` **0**, `USK` **0**, `GRAC` **0** ocurrencias en 30 passes.
+
+### 🔴 El hallazgo que invierte la expectativa: el dictamen SÍ es alcanzable por un agente
+
+La hipótesis de entrada era *"el veredicto no se automatiza"*. **Es falsa.** Y el
+límite real es más accionable que la hipótesis: **la declaración de edad se
+automatiza exactamente donde una PLATAFORMA publicó un campo de API, y cero veces
+donde un ESTADO publicó un régimen.**
+
+| Agente / servidor MCP | ★ | Licencia (byte a byte) | Push | `archived` | Alcance sobre el dictamen |
+|---|---|---|---|---|---|
+| [tunaarikaya/magaza-mcp](https://github.com/tunaarikaya/magaza-mcp) | 107 | ✅ **MIT** (1.068 B) | 2026-11-30 | `false` | 🟢 **El vivo más grande del tier.** Dos tiendas en un servidor. `appstore__yas_derecelendirme` *lee o rellena* el cuestionario de edad (**"Apple's 2025 questions"**). Lista además *"missing declarations … age rating"* como causa de rechazo de revisión. |
+| [zelentsov-dev/asc-mcp](https://github.com/zelentsov-dev/asc-mcp) | 93 | ✅ **MIT** (1.074 B) | 2026-11-24 | `false` | 🟢 **El más profundo.** `..._get_age_rating_declaration`, `..._update_age_rating` y `app_versions_list_territory_age_ratings` = *"List **calculated** age ratings by territory"*. **502 tools.** Es el repo que modela el dictamen *por territorio*, no por app. |
+| [mikusnuz/app-publish-mcp](https://github.com/mikusnuz/app-publish-mcp) | 42 | ✅ **MIT** (1.065 B) | 2026-10-19 | `false` | 🟢 **El que documenta la excepción territorial:** *"**Korea** age-rating overrides now also support `ALL` and `TWELVE_PLUS`"*. 91 tools, Apple + Play. |
+| [FidelisMM/shipstores](https://github.com/FidelisMM/shipstores) | 22 | ✅ **MIT** (1.072 B) | 2026-11-19 | `false` | 🟡 **Parcial.** Expone `age_rating`; **sin** cuestionario por territorio. *"Ship iOS and Android apps from your AI agent."* |
+| [appeeky/google-play-console-cli](https://github.com/appeeky/google-play-console-cli) | 41 | ✅ **MIT** (1.101 B) | 2026-10-20 | `false` | 🔴 **No toca el dictamen.** CLI + MCP + SDK de Play Console; **cero** menciones de age rating en el README. Se lista para marcar el borde: *envío ≠ declaración*. |
+| [RobertoFalconi/GameRatingsPredictor](https://github.com/RobertoFalconi/GameRatingsPredictor) | 6 | ✅ **MIT** (1.072 B) | 2026-01-13 | `false` | 🔴 **No es conformidad.** Clasificador ML multi-clase de rating de contenido. **Predecir la nota del ESRB no es declararla**, y ningún régimen de este plano acepta una predicción como respuesta. Académico. |
+
+**6 filas, 6 repos reales, 6 licencias leídas en bytes. 4 de las 6 tocan el
+dictamen; las 2 últimas están para marcar los bordes del tier**, y se escriben
+como lo que son.
+
+### ⛔ La trampa obligatoria del tier: ordenar por ★ elige un archivado 2 de 2 veces
+
+| Repo | ★ | Licencia | Push | Estado |
+|---|---|---|---|---|
+| [JoshuaRileyDev/app-store-connect-mcp-server](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server) | **332** | ✅ MIT (1.068 B) | 2025-09-02 | ⛔ **`archived=true`** + ~15 meses sin push |
+| [antoniolg/play-store-mcp](https://github.com/antoniolg/play-store-mcp) | **168** | ✅ MIT (1.065 B) | **2026-11-06** | ⛔ **`archived=true`** con push de hace **24 días** |
+
+🔴 **Los dos repos más estrellados del tier están archivados a la vez — 500 ★
+muertos contra un máximo vivo de 107.** Es la **T74** otra vez, pero con un
+agravante nuevo: `antoniolg/play-store-mcp` está **archivado con push reciente**,
+de modo que **un lector que ordene por `pushed_at` tampoco lo descarta**. En este
+tier, `archived` es una columna obligatoria.
+
+### 🟢 Control negativo y gaps medidos
+
+- **Agente que responda el cuestionario de un ESTADO: CERO**, en los cuatro
+  regímenes con portal propio y sin API: **ClassInd** (autoclasificación, Brasil),
+  **IGRS** (autoevaluación web, Indonesia), **GCRB/GRAC** (Corea), **NPPA 版号**
+  (China). No es escasez de interés: **no hay API a la que agarrarse.**
+- **Agente de certificación de consola: CERO, y es estructural** — el requisito
+  (Sony **TRC**, Nintendo **Lotcheck**) está **bajo NDA** y no puede vivir en un
+  repo público. Ver `repos/trending.md` de este pass y la **Receta 90**.
+- `moaldeen/IARC_age_rating_coherence`: existe, **0 ★**, **`ENUM=0`** (3 ramas ×
+  8 nombres de archivo, todas 404) ⇒ **sin grant**. Rechazo con evidencia.
+- **Asimetría del tier, medida:** los 4 servidores que tocan el dictamen suman
+  **264 ★**; los dos archivados, **500 ★**. **La capa agéntica de este plano tiene
+  más estrellas muertas que vivas** — primera vez que esta KB mide eso.
+
+### 🔵 Regla de método nueva (la decimoquinta cosa que esta KB aprende a no confiar)
+
+**La sigla no es la entidad: `ESRB` tiene dos dueños y el otro domina la búsqueda
+de 2026.** `ESRB generative AI policy 2026` devuelve el **European Systemic Risk
+Board** y su aviso **ESRB/2026/3** (riesgo cibernético sistémico de modelos
+frontera, elevado **a 'severe'**), no el *Entertainment Software Rating Board*.
+**Esto explica retroactivamente la fila que esta KB dejó marcada como no
+verificable** sobre una supuesta política de clasificación de contenido IA de la
+ESRB en 2024: **el canal estaba contaminado y la sonda era el defecto.** La
+afirmación **sigue sin verificar y sigue marcada**; lo que se corrige es el
+instrumento — la sonda correcta escribe **`"Entertainment Software Rating Board"`
+literal**, nunca la sigla. Se suma al registro de homónimos de la flota (`CSMS`
+y `DMS` en automotive, `OpenOBD`/`pyobd` por colisión de nombre de repo).
+
+---
+*Pass cycle 31 (2026-11-30): plano del dictamen abierto desde cero (8 sondas de
+control en 0). 18/18 direcciones vivas por `ls-remote` con control negativo DEAD.
+18 licencias resueltas byte a byte sondeando 3 ramas × 8 nombres de archivo
+(1 `ENUM=0` real). 6 agentes nuevos + 2 trampas de archivado documentadas.
+**1 tier declarado estructuralmente imposible para open source por NDA sobre el
+requisito** — el primero en 31 passes. 1 homónimo de sigla catalogado y 1
+afirmación vieja explicada sin darla por verificada. 2026-11-30.*
