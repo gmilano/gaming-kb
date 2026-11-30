@@ -1,9 +1,198 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🆕 Receta P87: **Host de mods no confiables 100% permisivo** — y la receta TERMINA donde empieza la distribución
+
+**Problema.** El cliente quiere abrir su juego a mods (o ya los tiene como DLL
+inyectadas) sin que un mod pueda leer el disco del jugador, abrir sockets,
+colgar el servidor o tocar el estado del juego fuera de lo permitido. Y sin
+meter en el repo nada que no pueda embarcar.
+
+**Cableado, con las licencias leídas en bytes el 2026-11-30.**
+
+| Paso | Pieza | Licencia | Por qué esta |
+|---|---|---|---|
+| 1. Elegir el aislamiento | **Wasmtime** (`LICENSE` 12.243, Apache-2.0) si hay JIT disponible; **wasm3** (1.092, MIT) si la plataforma prohíbe memoria ejecutable (iOS, consolas); **WAMR** (12.242, Apache-2.0, org `wasm-micro-runtime/`) para huella chica | Apache-2.0 / MIT | Los tres permisivos. La decisión es de plataforma, no de licencia. |
+| 2. No escribir el host a mano | **Extism** (1.457, BSD-3-Clause) — SDK de host en 10 lenguajes, `max_pages` + `timeout_ms` deny-by-default | BSD-3-Clause | Evita reimplementar fuel/epoch/límites. El SDK .NET sirve los mismos 1.457 B byte a byte. |
+| 3. Fijar el ABI | **Copiar la forma de `hordeforge/7dtd-wasm`** (MIT 1.080): callbacks `on_enable`/`on_tick`/`on_player_join`/`on_shutdown`, **fuel por callback**, tope de memoria verificado **en load** (no en runtime), tope de tamaño de módulo, y **cero objetos de juego, cero Reflection, cero tipos del host** expuestos al guest | MIT | Es la única implementación de referencia completa del plano. **0 ★: se cita como prueba de que el patrón cierra, no como dependencia.** |
+| 4. Si la comunidad ya escribe scripts | **Luau** (1.124 + 1.068, MIT) con VM separada por nivel de confianza, vía **mlua** (1.182, MIT prefaciado) si el host es Rust; **QuickJS-ng** (1.212, MIT) si ya escriben JS | MIT | Luau está diseñado para esto: superficie de API recortada de fábrica. |
+| 5. Si el aislamiento de runtime no alcanza | **Hyperlight** (`LICENSE.txt` 10.719, Apache-2.0) — micro-VM, aislamiento por hardware | Apache-2.0 | Para mods que *deben* correr código nativo. Cuesta más por llamada. |
+
+**El paso que nadie pone y es el que ahorra el incidente:** el tope de memoria se
+verifica **al cargar el módulo**, contra el declarado en el `.wasm`, y se
+**rechaza** el módulo si lo excede. Verificarlo en runtime significa que el
+servidor ya reservó la memoria.
+
+⛔ **Lo que esta receta NO promete.** Aísla **ejecución**, no **distribución**:
+no dice nada sobre cómo llega el mod al jugador, quién responde por su
+contenido, ni quién decide si se publica. Eso es P88 y P90, y ahí **se acaba lo
+permisivo**.
+
+⚠️ **Y un gate obligatorio antes de fijar la versión:** correr P89. El runtime
+de este stack tiene un aviso de escape de sandbox con deber de reporte encima.
+
+---
+
+## 🆕 Receta P88: **El expediente DSA de un portal de mods** — y la bifurcación AGPL que hay que poner en la propuesta ANTES de firmar
+
+**Problema.** El cliente aloja (o quiere alojar) contenido hecho por jugadores
+que se difunde a otros jugadores. Eso lo convierte en **plataforma en línea** bajo
+el DSA, con deberes que no son de producto sino de **procedimiento**: reglas de
+moderación publicadas, canal de reporte de contenido ilícito, **declaración de
+motivos por cada restricción**, reclamaciones internas y transparencia.
+
+**La bifurcación, y es de licencia, no de arquitectura.** Hay tres caminos y hay
+que elegir en la propuesta:
+
+| Camino | Qué se entrega | Coste real |
+|---|---|---|
+| **A. Alojar `thunderstore-io/Thunderstore`** (AGPL-3.0, `LICENSE` 34.520 `76a97c878c9c`) | Catálogo, API, comunidades por juego, dependencias, moderación — ya construidos | 🔴 **AGPL-3.0 sobre el servicio entero.** El fuente del derivado se ofrece a sus usuarios. Viable sólo si el entregable es **operar**, con el valor en la operación y el dictamen. |
+| **B. Adoptar `ebkr/r2modmanPlus`** (MIT 1.067, push 2026-11-30) y no alojar registro | Cliente de escritorio multi-juego, cero carga de licencia | La distribución —y el expediente— quedan en Thunderstore. El cliente **no controla ni responde**, y tampoco puede exigir. |
+| **C. Integrar mod.io** (servicio cerrado; SDK C++ MIT+BSL-1.0, plugin UE MIT 1.062) | Consola resuelta y moderación incluida | Se hereda el expediente de un operador que el cliente **no audita**. |
+
+**El entregable que no se puede comprar**, y es el mismo hallazgo que el cycle 26
+hizo en moderación: el **registro de declaraciones de motivos**. Ningún manager,
+registro ni loader del tier lo produce. Se construye: cada decisión sobre un mod
+(rechazo, retirada, despublicación) escribe una fila con el motivo, la regla
+invocada, quién decidió, cuándo, y el canal de apelación — y esa tabla **es** el
+cumplimiento.
+
+🔴 **El reloj, y es el más corto de este plano.** Si el cliente es, o se parece
+a, una plataforma UGC grande en la UE: **Roblox fue designada VLOP el
+2026-08-31** con **46,6 M de usuarios UE** contra un umbral de **45 M**, plazo de
+**cuatro meses** (fin-dic-2026 / principios-ene-2027, las fuentes discrepan),
+coordinador **ACM** neerlandés. El margen estrecho es el dato accionable: **otras
+plataformas UGC están cerca del umbral y no lo han modelado.** Medir usuarios
+medios mensuales UE es una conversación de una semana y evita una designación
+sin preparar.
+
+⚠️ **Honestidad de alcance:** hay disputa académica sobre cuánto del DSA alcanza
+a los juegos (KU Leuven, *"Digital games, a missed target of the DSA?"*). La
+designación de Roblox es un hecho; el alcance general no está cerrado. **Va en
+la propuesta como tal.**
+
+---
+
+## 🆕 Receta P89: **El gate CRA del sustrato de sandbox** — cuando el deber no es parchear sino DECIDIR POR ESCRITO si el escape es alcanzable
+
+**Problema.** Desde el **2026-09-11** rigen las obligaciones de reporte del CRA.
+El **Art. 13(5)** impone **diligencia debida al integrar componentes de
+terceros, incluido FOSS no puesto en el mercado comercialmente** — es decir, el
+runtime y el loader de P87. Y una vulnerabilidad activamente explotada en un
+componente de terceros se reporta **si es explotable en el producto propio**.
+
+**El caso concreto, con los datos primarios:**
+
+```
+RUSTSEC-2026-0269  /  CVE-2026-115392  /  GHSA-vqjp-4c8c-hfgg
+fecha        2026-08-20
+paquete      wasmtime
+título       "Filesystem sandbox escape when paths or symlinks contain trailing slashes"
+parcheado    >=24.0.13 <25 | >=36.0.14 <37 | >=46.0.3 <47 | >=47.0.4
+hermano      RUSTSEC-2026-0268 / CVE-2026-115391  (heap del host controlado por el guest,
+             streams WASIp3; unaffected <46.0.0)
+```
+
+**Los cinco pasos, y el tercero es el entregable:**
+
+1. **Enumerar la versión REAL, no la del README.** `cargo tree -i wasmtime` o el lockfile. Extism `main` pide `wasmtime = "49"`; el **artefacto publicado** que consume el proyecto puede pedir otra. **La rama es la versión y la versión es la exposición.**
+2. **Comprobar la línea major.** 🔴 **No hay release parcheada en la línea 43.x**: quien esté ahí no tiene arreglo dentro de su major y tiene que saltar de versión. Eso es presupuesto, no un bump.
+3. 🟢 **ESCRIBIR LA DECISIÓN DE ALCANZABILIDAD.** *"El host no monta filesystem en el guest; los imports del ABI son `<lista>`; no hay ninguno que acepte una ruta; por lo tanto el escape de filesystem de 0269 no es alcanzable desde este producto."* **Fechada, firmada, con la lista de imports adjunta.** Eso es lo que el CRA pide y lo que nadie tiene.
+4. **Volver a correrla cuando cambie el ABI**, no cuando cambie el runtime. El ABI es lo que determina la alcanzabilidad.
+5. **No publicar el score de terceros.** El aviso trae un **vector CVSS 4.0 y ningún número**. El "8.8" que circula es cálculo ajeno: en un expediente regulatorio se cita el vector.
+
+**Por qué se vende solo:** el cliente que embarca un sandbox cree que el sandbox
+*es* el control. El CRA no pregunta si hay sandbox: pregunta si se hizo
+diligencia sobre el componente y si se evaluó la explotabilidad **en el producto
+propio**. Son dos párrafos y un anexo, y hoy no existen.
+
+---
+
+## 🆕 Receta P90: **El dictaminador de mods** — la pieza que hay que CONSTRUIR porque la industria tiene quien escribe mods y nadie que los revise
+
+**El hueco, medido el 2026-11-30:** `mod review agent stars:>5` → 15 filas, **0
+del plano**. `plugin security agent stars:>5` → 89 filas, **0 del plano** (todo
+el volumen es seguridad de agentes AI genéricos: 1.457 + 1.133 + 1.022 ★).
+Mientras tanto `universal-modder` **escribe** mods con 9.809 ★. **El agente que
+falta no es el que programa: es el que dictamina.**
+
+**Qué dictamina, y es lo que lo hace construible en vez de aspiracional.** No
+"¿es este mod malicioso?" —pregunta abierta, sin criterio de parada— sino
+**cuatro preguntas cerradas y mecánicas sobre el artefacto**:
+
+| Pregunta | Instrumento | Veredicto |
+|---|---|---|
+| ¿Qué imports del host pide el módulo? | `wasm-objdump -x` / sección de imports del `.wasm` | **Diff contra la lista blanca del ABI.** Un import fuera de la lista = rechazo automático, sin modelo. |
+| ¿Declara más memoria que el tope? | cabecera del `.wasm`, en load | rechazo automático |
+| ¿Trae grant y es compatible con la distribución? | el árbol del paquete + `cat-file`, **nunca** el campo del clasificador (ver P91) | rechazo o escalado |
+| ¿Qué hace lo que queda? | **acá, y sólo acá, entra el LLM**: resumen del comportamiento declarado contra el comportamiento observable en los imports | **propone, nunca decide** |
+
+**El cableado concreto:** host de P87 → extractor de imports (`wasm-objdump`,
+sección 2) → diff contra el ABI declarado en el repo → si pasa, el LLM redacta
+el **motivo** → la fila entra en el registro de declaraciones de motivos de P88.
+Para mods de script (Luau/JS) el equivalente del diff de imports es el conjunto
+de globals alcanzables, que `AegisLua/AegisVM` (MIT 1.072) ya recorta y es la
+única pieza medida que nombra **código generado** como su caso de uso.
+
+🔴 **La regla que no se negocia: propone, nunca decide.** En EMEA una retirada de
+contenido necesita **declaración de motivos** y **canal de apelación**; un
+rechazo automático sin motivo legible es incumplimiento, no eficiencia. El
+rechazo mecánico (imports, memoria, tamaño) **sí** puede ser automático porque su
+motivo es citable en una línea: *"importa `fd_write`, que no está en el ABI"*.
+
+---
+
+## 🆕 Receta P91: **El inventario de grants de este plano**, con direcciones de aceptación asertadas para que un pass posterior sepa si se corrió de verdad
+
+**Procedimiento** (sustituye cualquier escalera de nombres literales de archivo):
+
+```bash
+git ls-remote --symref https://github.com/OWNER/REPO HEAD     # vive + rama default
+gh api -X GET search/repositories -f q='repo:OWNER/REPO'      # metadatos: repos/ da 403 en esta sesión
+git clone --filter=blob:none --no-checkout --depth 1 URL d    # árbol sin blobs
+git -C d ls-tree HEAD                                         # filtrar type==blob y (licen[cs]e|copying|notice), excluir .svg/.png/.jpg/.gif
+git -C d cat-file -s SHA ; git -C d cat-file -p SHA | sha256sum
+```
+
+**Las cuatro razones por las que se mide así y no con `raw`:** (1) `cat-file -s`
+es el tamaño del objeto git — **ninguna captura puede recortarlo**; (2) no hay
+trampa de mayúsculas (`License.txt` ≠ `LICENSE.txt` en `raw`); (3) **el centinela
+de 404 no puede aparecer** como grant de 14 B, porque no hay respuesta HTTP; (4)
+el filtro del árbol encuentra nombres que ninguna lista predice — `MIT-LICENSE`,
+`lua_LICENSE.txt`, `LICENSE.Harmony`, `THIRD-PARTY-NOTICES.md`.
+
+**Direcciones de aceptación asertadas el 2026-11-30.** Un inventario que
+reproduzca estas cifras está midiendo bien; uno que no, está leyendo a través de
+un canal que recorta y **todos** sus números son dudosos:
+
+| Dirección | Archivo | Bytes | sha256-12 |
+|---|---|---|---|
+| `bytecodealliance/wasmtime` | `LICENSE` | **12.243** | `268872b9816f` |
+| `wasm-micro-runtime/wasm-micro-runtime` | `LICENSE` | **12.242** | `0a274df3755e` |
+| `RimSort/RimSort` | `LICENSE.md` | **35.149** | `3972dc9744f6` |
+| `BepInEx/Il2CppInterop` | `LICENSE` | **42.802** | `5eecce16e59e` |
+| `thunderstore-io/Thunderstore` | `LICENSE` | **34.520** | `76a97c878c9c` |
+| `modio/modio-sdk` | `LICENSE` | **2.848** | `9c5cb97fc177` |
+
+**Tres gates que salen de esos seis valores:**
+
+1. **wasmtime 12.243 y WAMR 12.242 difieren en UN byte** y tienen digests
+   distintos. Ambos medidos con `cat-file`, donde nada se recorta: **la
+   diferencia es real**, no el artefacto de captura que esta KB persiguió cuatro
+   passes. Un gate que trate "−1 B" como señal de instrumento defectuoso se
+   equivoca acá.
+2. **Si el inventario reporta `Il2CppInterop` como "sin licencia" o
+   "NOASSERTION" y para ahí, no se corrió.** Son 42.802 B que contienen
+   **addendum LGPL-3.0 (7.653 B) + GPL-3.0 completa (35.149 B, byte-idéntica a
+   RimSort)**, en ese orden. El clasificador falla ante una concatenación.
+3. **Si reporta `modio/modio-sdk` como no permisivo, no se corrió.** Son MIT
+   (bytes 0–1.070) **+ atribuciones BSL-1.0** de zlib y de un módulo CMake —
+   ambas permisivas. `NOASSERTION` es del clasificador. El plugin Unreal del
+   mismo publisher sale `MIT` limpio en 1.062 B: **mismo publisher, dos grants,
+   y el mal clasificado es el que se empotra en el binario.**
 ## 🆕 Receta 84: **Stack de audio espacial de coste marginal cero — y la receta TERMINA donde termina lo permisivo**
 
 **Problema.** El cliente quiere audio 3D creíble (fuentes posicionadas, oclusión

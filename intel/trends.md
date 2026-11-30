@@ -1,9 +1,167 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 29 (2026-11-30): **el plano del invitado**
+
+### 44. 🔴 El reparto open/cerrado de este plano no divide por capa sino por **función**, y es el tercer eje distinto en tres passes
+
+El cycle 27 concluyó *"lo permisivo vive en la interfaz, nunca en el motor"*. El
+cycle 28 lo **invirtió** (*"permisivo en el motor, cerrado en la herramienta"*).
+Este plano no encaja en ninguno de los dos porque la frontera **no es de altura
+de stack**: es de **qué hace la pieza**.
+
+| Función | Licencia | Direcciones medidas |
+|---|---|---|
+| Ejecutar/aislar | permisiva | **11 de 11** |
+| Cargar/inyectar | permisiva | 6 de 8 (2 copyleft, las dos de la familia BepInEx) |
+| Distribuir/administrar | 🔴 copyleft | **6 de 7** — AGPL-3.0 el registro, GPL-3.0 cuatro managers |
+
+**Por qué importa y no es una curiosidad de licencias:** el deber regulatorio de
+2026 cae sobre la **distribución** (DSA, tendencia 46), y la distribución es
+exactamente el tier que el estudio **no puede embarcar** sin tomar copyleft. El
+riesgo legal y el riesgo de licencia aterrizan en la misma pieza. Las tres
+inversiones juntas dicen algo que ninguna dice sola: **en gaming no existe una
+regla general sobre dónde vive lo permisivo; hay que medirlo plano por plano.**
+
+### 45. 🔴 Hay un agente de **9.809 ★ que escribe mods** y **cero agentes que revisen uno** — y la asimetría ahora tiene un deber encima
+
+`universal-modder` (MIT, 9.809 ★) ya está en esta KB desde el cycle 28 como
+"modding asistido por AI". Lo que este pass mide es la otra mitad:
+
+- `mod review agent stars:>5` → **15 filas, 0 del plano**
+- `plugin security agent stars:>5` → **89 filas, 0 del plano** (todo es seguridad de agentes AI genéricos: 1.457 + 1.133 + 1.022 ★)
+- `wasm plugin host stars:>5` → **total_count 9**
+- `mod sandbox stars:>5` → 85 filas, **1 del plano** y es `Facepunch/garrysmod` **sin licencia**
+
+**El tier "proteger al agente AI" suma >3.600 ★; el tier "revisar el mod que un
+agente acaba de escribir" suma 0.** Es la tercera repetición consecutiva de la
+forma (cycle 27 píxel, cycle 28 oído, cycle 29 invitado): **sustrato permisivo
+maduro, capa agéntica inexistente.** Tres de tres la hace estructural y no
+anecdótica: lo que falta en gaming no es el agente que produce, es el agente que
+**dictamina**.
+
+### 46. 🔴 EMEA: **Roblox es VLOP desde el 2026-08-31** y el reloj vence en semanas — la plataforma de código escrito por jugadores entra al tier más estricto del DSA
+
+Esta KB tenía `Roblox` en 68 menciones y `DSA` en 22, pero **`VLOP` en 0 y
+`Digital Services Act` en 0**: el ángulo es nuevo.
+
+- El **2026-08-31** la Comisión Europea designó **Roblox** como *Very Large Online Platform* y Reddit como VLOP, y ChatGPT como VLOSE (nota de prensa `ip_26_1772`). Roblox es **la primera plataforma de juego** designada.
+- Base: **46,6 M de usuarios medios mensuales en la UE** en los seis meses al 2026-03-31, contra un umbral de 45 M. **Pasó el umbral por margen estrecho** — lo que significa que el estatus es reversible y que otras plataformas UGC están cerca.
+- Plazo: **cuatro meses** desde la designación. 🟡 **Las fuentes discrepan**: Agence Europe dice "hasta fin de diciembre de 2026", otros medios dicen enero de 2027. Cuatro meses desde el 31 de agosto cae en el límite exacto. **La KB no elige**: el rango es fin-dic-2026 / principios-ene-2027 y en cualquiera de los dos casos **es el deber con el reloj más corto de este plano**.
+- Coordinador nacional: la **ACM** neerlandesa, por el establecimiento de la compañía en Países Bajos.
+- Total designados a la fecha: 28 VLOP/VLOSE.
+
+⚠️ **Y la disputa académica se publica en vez de resolverse.** Un paper de KU
+Leuven se titula *"Digital games, a missed target of the Digital Services
+Act?"* y argumenta que obligaciones importantes **no** alcanzan a los juegos
+digitales. El texto llegó fragmentado a este entorno. **Hay posiciones
+encontradas sobre el alcance del DSA en juegos y esta KB no cierra la
+pregunta**; lo que sí está cerrado es la designación concreta de Roblox.
+
+### 47. 🔴 La primera vez que esta KB puede atar un **deber de reporte vivo** a un **CVE con nombre** en el sustrato de un plano
+
+Tres hechos, los tres de fuente primaria, que sólo significan algo juntos:
+
+1. **`RUSTSEC-2026-0269`** / `CVE-2026-115392` / `GHSA-vqjp-4c8c-hfgg`, con fecha **2026-08-20**: *"Filesystem sandbox escape when paths or symlinks contain trailing slashes"* en **wasmtime**. Parcheado en `>=24.0.13 <25`, `>=36.0.14 <37`, `>=46.0.3 <47`, `>=47.0.4`. Hermano: `RUSTSEC-2026-0268` (`CVE-2026-115391`), misma fecha, asignación de heap del host controlada por el guest vía streams WASIp3, `unaffected <46.0.0`.
+2. 🔴 **No hay release parcheada en la línea 43.x.** Quien esté pineado ahí no tiene arreglo dentro de su major: tiene que saltar de versión.
+3. El **CRA** exige desde el **2026-09-11** reportar una vulnerabilidad activamente explotada en un componente de terceros **si es explotable en el producto propio** (Art. 13 y guía de la Comisión de 2026), y el Art. 13(5) impone **diligencia debida al integrar componentes de terceros, incluido FOSS no puesto en el mercado comercialmente**.
+
+**El deber no es "parchear": es DECIDIR Y DOCUMENTAR si el escape es alcanzable
+desde el ABI que el juego expone.** Un host que no monta filesystem en el guest
+probablemente no es explotable — y esa frase hay que poder defenderla por
+escrito. Ver Receta P89.
+
+🔧 **Dos correcciones a lo que devolvió la búsqueda web, y son del tipo que
+importa.** (a) La fecha del aviso es **2026-08-20**, no 2026-08-31 — el 31 de
+agosto es la fecha de la designación VLOP de Roblox (tendencia 46): **dos hechos
+distintos del mismo plano a once días de distancia, y el canal secundario los
+mezcló.** (b) El **"CVSS 8.8"** que circula **no está en el aviso**: la base de
+RustSec publica un **vector CVSS 4.0** y ningún score numérico. El 8.8 es cálculo
+de terceros y no se publica como dato primario.
+
+🔵 **Y el canal 11 del cycle 24 se extiende de licencias a CVEs.** La búsqueda
+reportó que `extism 1.30.0` arrastra `wasmtime 43.0.2`. El `Cargo.toml` de
+`main` de Extism hoy pide **`wasmtime = "49"`** — o sea **más nuevo que el
+parche**. Las dos cosas son verdad: *main* está limpio y el **artefacto
+publicado** que los downstreams consumen no lo estaba. **La rama es la versión y
+la versión es la exposición**, igual que era la licencia.
+
+### 48. 🔧 Corrección a una regla publicada por esta casa: **GPL-3.0 también FLAGEA y no DECIDE**
+
+El cycle 23 (§4.1) estableció que *"GPL-3.0 sigue siendo la única familia donde
+el checksum decide"*, y la KB lo reafirmó después. **Este pass midió cuatro
+archivos GPL-3.0 en una sola hora y dio cuatro pesos y cuatro digests:**
+
+| Repo | Bytes | sha256-12 | Líneas | Qué lo hace distinto |
+|---|---|---|---|---|
+| `Kesomannen/gale` | 34.888 | `f817886ee6bb` | 674 | un espacio tras el punto; URL `https://www.gnu.org/licenses/why-not-lgpl.html` |
+| `Nexus-Mods/NexusMods.App` | 34.991 | `1fd5970aca69` | **594** | 🔴 **reflowed a Markdown**: título con `====` y entidades HTML `&lt;…&gt;` |
+| `ModOrganizer2/modorganizer` | 35.147 | `8ceb4b9ee5ad` | 674 | dos espacios tras el punto; URL `http://…/philosophy/…` |
+| `RimSort/RimSort` | 35.149 | `3972dc9744f6` | 674 | dos espacios; URL `https://…/licenses/…` |
+
+**Mecanismo, nombrado:** convención de espaciado, la URL del párrafo final
+(`http`/`https`, `/philosophy/` vs `/licenses/`) y **el formato del archivo**.
+Un allowlist por longitud o hash para "el texto de la GPL-3.0" **rechaza tres de
+estos cuatro**, y uno de ellos ni siquiera es texto plano.
+
+🔵 **Cuál es el canónico, y se puede afirmar por reproducción dentro de la misma
+hora:** **35.149 B / `3972dc9744f6`**, porque esos bytes exactos reaparecen
+**embutidos dentro de `BepInEx/Il2CppInterop`** (ver 49). Los otros tres son las
+variantes.
+
+### 49. 🔵 La pregunta que el cycle 23 dejó abierta tiene respuesta: **el addendum LGPL-3.0 de 7.652 B tiene su base en el MISMO archivo**
+
+El cycle 23 (§3.5) anotó *"LGPL-3.0 en 7.652 B: un addendum cuya base no está en
+el repo"* y lo dejó abierto. `BepInEx/Il2CppInterop` lo cierra:
+
+```
+LICENSE = 42.802 B  (API: NOASSERTION)
+  ├─ bytes 0 … 7.653   → addendum LGPL-3.0  (sha256-12 1a45b1d0a860)
+  └─ bytes 7.653 … fin → GPL-3.0 COMPLETA, 35.149 B, sha256-12 3972dc9744f6
+                          ← byte-idéntica al LICENSE.md de RimSort/RimSort
+```
+
+Es decir: **el addendum va PRIMERO y la base va APPENDEADA detrás, en un solo
+archivo**, y GitHub clasifica la concatenación como `NOASSERTION`. 7.653 contra
+los 7.652 del cycle 23 **es el byte separador**, no un defecto de instrumento —
+se midió con `cat-file`, donde no hay captura que recorte nada.
+
+⚠️ **Y mi propia conjetura sobre el ORDEN fue equivocada y se escribe.** Partí de
+la aritmética (35.149 + 7.652 + 1 = 42.802) y asumí *base primero, addendum
+después*. El archivo tiene el encabezado `GNU LESSER` en la **línea 1** y el
+`GNU GENERAL PUBLIC LICENSE` en la **línea 167**. La suma era correcta y el
+orden que inferí de ella no: **una aritmética que cierra no prueba una
+estructura.**
+
+### 50. ⚠️ LATAM: el nil está medido y acotado, y la causa es una **palabra que colapsa en español**
+
+Las cuatro sondas regionales prescritas volvieron, como en los cycles 20 y 22,
+**mayoritariamente a apuestas y no a videojuegos** — séptima revalidación del gap
+de vocabulario de esta KB. Para el plano, la sonda acotada por idioma dio:
+
+| Consulta | `total_count` | Qué devolvió realmente |
+|---|---|---|
+| `mods español` | 36 | **traducciones y guías**; el tope son 10 ★ |
+| `mods brasil` | 12 | traducciones pt-BR |
+| `cargador de mods` | **3** | tope 1 ★ |
+| `sandbox juego` | 43 | 🔴 **todos juegos del GÉNERO sandbox**, ni uno de aislamiento |
+
+🔴 **El hallazgo de vocabulario, y es nuevo:** en repos de juego en español
+**`sandbox` significa el GÉNERO, nunca el mecanismo de aislamiento.** Es el
+equivalente, dentro del plano, del colapso `gaming`→`gambling` que esta KB mide
+desde el cycle 20: una consulta correcta en inglés se vuelve inservible en
+español porque la palabra ya está ocupada. Para medir este plano en LATAM hay
+que preguntar por `aislamiento`, `permisos` o `ejecución de código`, no por
+`sandbox`.
+
+**Lo que la sonda mide y lo que NO:** mide **código visible en GitHub**. No se
+sondearon forges autoalojados ni GitLab regional. La contribución LATAM
+localizada a este plano es **localización de mods**, no infraestructura de mods —
+y eso, en una industria de 335 M de jugadores, es una posición de demanda, no de
+oferta.
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 28 (2026-11-29): **el plano del oído**
 
 ### 37. 🟢 El reparto open/cerrado se **invirtió** respecto del cycle 27: lo permisivo está en el MOTOR y lo cerrado en la HERRAMIENTA

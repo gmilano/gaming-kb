@@ -1,9 +1,89 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🧫 Pass 2026-11-30 (cycle 29) — **el plano del invitado**: los tres tiers del código ajeno, y la frontera copyleft cae entre EJECUTAR y DISTRIBUIR
+
+**La forma de la capa en una línea:** el estudio puede **embarcar el sandbox** sin
+tocar copyleft y **no puede embarcar el portal de mods** sin tomarlo. 32 archivos
+de grant medidos sobre 28 direcciones vivas, todos por `git cat-file` sobre la
+rama default.
+
+### Tier 1 — Aislamiento: **permisivo en 11 de 11**
+
+Ver la tabla completa con bytes y digests en `agents/top.md` (pass cycle 29). Resumen de licencias: Apache-2.0 ×3 (12.243 / 12.242 / 10.719), MIT ×6 (1.082–1.212), BSD-3-Clause ×1 (1.457), MIT prefaciado→NOASSERTION ×1 (1.182).
+
+### Tier 2 — Loaders e inyección: permisivo con **dos islas copyleft**, y las dos están en la misma familia
+
+| Repo | Licencia (archivo, bytes, sha256-12) | ★ | push | Rama default | Qué carga |
+|---|---|---|---|---|---|
+| [tModLoader/tModLoader](https://github.com/tModLoader/tModLoader) | **MIT** (`LICENSE`, 1.056, `472279759f98`) | 5.828 | 2026-11-29 | 🔵 **`1.4.5`** | Terraria. El loader más estrellado del tier y el MIT **más corto** medido en este pass. |
+| [praydog/REFramework](https://github.com/praydog/REFramework) | **MIT** (`LICENSE`, 1.064, `7124c298a1fe`) | 5.800 | 2026-11-29 | `master` | **Todos los juegos RE Engine (Capcom)**: loader + plataforma de scripting + VR. Tercero, no del fabricante. |
+| [pardeike/Harmony](https://github.com/pardeike/Harmony) | **MIT** (`LICENSE`, 1.073, `a5883d0c45eb`) | 6.752 | 2026-11-27 | `master` | Parcheo de métodos .NET en runtime. La base de casi todo el modding de Unity. |
+| [LavaGang/MelonLoader](https://github.com/LavaGang/MelonLoader) | **Apache-2.0** (`LICENSE.md`, **10.764**, `6c2bc3fe1d5a`) + `NOTICE.txt` 195 `fa8a41e3af29` | 4.382 | 2026-11-27 | `master` | Loader universal de Unity (Mono **e** IL2CPP). Apache-2.0 **como Markdown**: peso nuevo para el checksum. |
+| [BepInEx/HarmonyX](https://github.com/BepInEx/HarmonyX) | **MIT** (`LICENSE`, 1.063, `7e54ab4766ef`) + `LICENSE.Harmony` **1.072** `27e65b8adeed` | 542 | 2026-07-08 | `master` | Fork de Harmony usado por BepInEx. 🔴 **Dos grants, y el segundo pesa 1.072 B — lo mismo que AegisVM con OTRO digest** (`8c06de5fbe44`): T89 en su versión más apretada, misma longitud y texto distinto. |
+| [FabricMC/fabric-loader](https://github.com/FabricMC/fabric-loader) | **Apache-2.0** (`LICENSE`, **11.357**, `b40930bbcf80`) | 909 | 2026-10-19 | `master` | Minecraft. 11.357 B es el peso canónico que esta KB ya midió — con **digest distinto** al `58d1e17ffe51` publicado en otro pass: Apache-2.0 confirma ≥2 digests en su peso más común. |
+| [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader) | 🟡 **CC0-1.0** (`LICENSE`, 7.048, `a2010f343487`) | 705 | 2026-08-21 | 🔵 **`4.x-dev`** | Godot/GDScript. **CC0 no es una licencia OSI y renuncia explícitamente a conceder derechos de patente**: pasa cualquier gate de "¿es permisivo?" y falla uno de patentes. Única CC0 del plano. |
+| [BepInEx/BepInEx](https://github.com/BepInEx/BepInEx) | 🔴 **LGPL-2.1** (`LICENSE`, 25.338, `f2ceca48af03`) | 9.120 | 2026-11-05 | `master` | El loader de Unity **más usado del mundo** y es copyleft débil. Se enlaza, no se absorbe — pero entra en el expediente. |
+| [BepInEx/Il2CppInterop](https://github.com/BepInEx/Il2CppInterop) | 🔴 **NOASSERTION** = **LGPL-3.0 + GPL-3.0 concatenados** (`LICENSE`, 42.802, `5eecce16e59e`) | 410 | 2026-07-08 | `master` | Dependencia obligatoria de BepInEx para juegos IL2CPP (casi todo Unity moderno). **Ver el desglose en `intel/trends.md` 979-F5: responde una pregunta que el cycle 23 dejó abierta.** |
+
+### Tier 3 — Registro, distribución y managers: 🔴 **copyleft en 6 de 7, y el registro es AGPL-3.0**
+
+| Repo | Licencia (archivo, bytes, sha256-12) | ★ | push | Estado |
+|---|---|---|---|---|
+| [thunderstore-io/Thunderstore](https://github.com/thunderstore-io/Thunderstore) | 🔴 **AGPL-3.0** (`LICENSE`, **34.520**, `76a97c878c9c`) | 201 | 2026-11-27 | vivo | 
+| [ebkr/r2modmanPlus](https://github.com/ebkr/r2modmanPlus) | 🟢 **MIT** (`LICENSE`, 1.067, `ab4643c18a58`) | 2.411 | **2026-11-30** | vivo, rama default **`develop`** |
+| [Kesomannen/gale](https://github.com/Kesomannen/gale) | **GPL-3.0** (`LICENSE.md`, **34.888**, `f817886ee6bb`) | 875 | 2026-11-29 | vivo |
+| [ModOrganizer2/modorganizer](https://github.com/ModOrganizer2/modorganizer) | **GPL-3.0** (`LICENSE`, **35.147**, `8ceb4b9ee5ad`) | 3.186 | 2026-10-05 | vivo |
+| [RimSort/RimSort](https://github.com/RimSort/RimSort) | **GPL-3.0** (`LICENSE.md`, **35.149**, `3972dc9744f6`) | 1.354 | **2026-11-30** | vivo — 🔵 **el peso canónico, ver 979-F4** |
+| [Nexus-Mods/NexusMods.App](https://github.com/Nexus-Mods/NexusMods.App) | **GPL-3.0** (`LICENSE.md`, **34.991**, `1fd5970aca69`) | 2.020 | 2026-02-16 | ⛔ **ARCHIVADO** |
+| [Nexus-Mods/NexusMods.Paths](https://github.com/Nexus-Mods/NexusMods.Paths) | **GPL-3.0** (`LICENSE.md`, 34.991, `1fd5970aca69` — byte-idéntico) | 6 | 2025-10-15 | 🟡 vivo de nombre, **13 meses sin push** |
+
+**La muerte con mapa del pass.** El manager open source del sitio de mods más
+grande del mundo está **archivado** desde 2026-02-16, y su librería de soporte
+—que sigue marcada como viva— no recibe un commit desde 2025-10-15. **Todo el
+esfuerzo open source de Nexus Mods está frío, no sólo la app.** Quien hoy elija
+base para un manager tiene exactamente una opción permisiva viva:
+`r2modmanPlus` (MIT, push de hoy). Las otras cinco son GPL-3.0.
+
+### El SDK de mod.io: permisivo, y **el clasificador dice que no**
+
+| Repo | Licencia real (medida) | API dice | ★ |
+|---|---|---|---|
+| [modio/modio-sdk](https://github.com/modio/modio-sdk) | 🟢 **MIT** (bytes 0–1.070) **+ atribuciones BSL-1.0** de zlib (Vinnie Falco) y un módulo CMake (Iowa State University) — total `LICENSE` 2.848, `9c5cb97fc177` | 🔴 `NOASSERTION` | 58 |
+| [modio/modio-ue](https://github.com/modio/modio-ue) | **MIT** (`LICENSE`, 1.062, `2fbb84f66581`) | `MIT` | 145 |
+
+**Mismo publisher, dos grants, y el que se empotra es el mal clasificado.** El
+SDK en C++ —la pieza que entra en el binario— es íntegramente permisiva (MIT +
+BSL-1.0, ambas permisivas) y sale `NOASSERTION` sólo porque el archivo
+**concatena un bloque de atribución de terceros**. El plugin de Unreal del mismo
+publisher, que no vendoriza nada, sale `MIT` limpio. Un gate de SBOM que confíe
+en el campo de la API **rechaza un SDK completamente permisivo**. Es la
+instancia más limpia de la corrección del cycle 27 (*"`NOASSERTION` se usó como
+señal y no lo es"*).
+
+⛔ **Cuatro repos legacy de mod.io están archivados**, todos MIT:
+`modio-ue4-legacy` (89 ★), `modio-sdk-legacy` (82 ★), `modio-unity-legacy`
+(70 ★), `modio-construct2-legacy` (9 ★). El servicio mod.io es cerrado; sus
+clientes son permisivos.
+
+### ⛔ Sin grant y muerto: lo que se publica porque el silencio se lee como cobertura
+
+| Dirección | Qué pasó | Instrumento |
+|---|---|---|
+| [Facepunch/garrysmod](https://github.com/Facepunch/garrysmod) 1.331 ★ | 🔴 **Sin ningún archivo de grant.** El sandbox UGC canónico de la industria no tiene licencia. | Verificado por **`ls-tree` de la raíz** (`.editorconfig`, `.gitignore`, `CONTRIBUTING.md`, `README.md`, `bin`, `garrysmod` y nada más), no por una escalera de 404s de `raw`: el archivo **no existe**, no es que no se encontró. |
+| `Placeholder-Software/wasmbox` 3 ★ | ⛔ **Muerto y sin grant**: push 2023-07-31, licencia `None`. **Es el único host Wasm del lado Unity que este pass localizó.** | `search` + `ls-remote`. Y el nombre `wasmbox` lo comparten 5 repos no relacionados (`jamsocket` 28 ★ 2022, `imasahiro` Apache-2.0 2021): el test de nombre canónico del cycle 26 es obligatorio acá. |
+| `alec-deason/wasm_plugin` 70 ★ | ⛔ **ARCHIVADO**, push 2024-03-14. Aparecía como host de plugins Wasm en la búsqueda web de hoy. | `search` (`archived: true`) |
+| `microsoft/hyperlight` | 🔴 **404.** El slug vivo es `hyperlight-dev/hyperlight`. | `ls-remote` |
+
+🔴 **El último metro, otra vez, y en su forma más cara.** La KB lleva cuatro
+passes midiendo que *"la pieza que el estudio toca a diario es la única que no es
+open source"*. Acá es peor: **la pieza del lado Unity —el engine mayoritario de
+los clientes de este estudio— está muerta Y sin licencia.** Las rutas vivas a
+Unity son indirectas: `mlua` (Rust, vía interop), Hyperlight (micro-VM, fuera
+del proceso) o escribir el host sobre Wasmtime como hizo `7dtd-wasm` en .NET.
 ## 🔊 Pass 2026-11-29 (cycle 28) — **el plano del oído**: los cuatro tiers del runtime de audio, medidos por licencia
 
 **La forma de la capa en una línea:** el **espacializador** y el **mezclador** son

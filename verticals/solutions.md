@@ -1,9 +1,41 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🧫 Pass 2026-11-30 (cycle 29) — el tier de **plataforma de mods**: tres sistemas reales que se pueden alojar y personalizar, y la licencia decide cuál
+
+Esta página tenía tres caminos a producción: engine propio (Godot), juego open
+source para forkear, y **el mod de un juego comercial** (cycle 9). Falta el
+cuarto, que es el que convierte una comunidad en producto: **alojar la
+plataforma de mods uno mismo**. Es el equivalente de Odoo en ERP u OpenMRS en
+salud — un sistema completo, en producción, que se personaliza y al que se le
+pone IA encima.
+
+| Plataforma | Licencia (leída en bytes 2026-11-30) | Repo | Qué habilita | Límite duro |
+|---|---|---|---|---|
+| **Thunderstore** — el registro | 🔴 **AGPL-3.0** (`LICENSE`, 34.520, `76a97c878c9c`) | [thunderstore-io/Thunderstore](https://github.com/thunderstore-io/Thunderstore) (201 ★, push 2026-11-27) | **La base de datos y la API de mods completa**: comunidades por juego, paquetes, versiones, dependencias, moderación. Es el registro que usan Lethal Company, Risk of Rain 2, Valheim, Deep Rock Galactic. | 🔴 **Copyleft de RED.** Alojarlo como servicio obliga a ofrecer el fuente de **todo el servicio derivado** a sus usuarios. Es la licencia más dura de las diez capas que esta KB ha inventariado. Personalizarlo para un cliente y no publicar el resultado **no es una opción**. |
+| **r2modman** — el cliente | 🟢 **MIT** (`LICENSE`, 1.067, `ab4643c18a58`) | [ebkr/r2modmanPlus](https://github.com/ebkr/r2modmanPlus) (2.411 ★, push **2026-11-30**, rama `develop`) | Manager de escritorio multi-juego sobre el catálogo de Thunderstore: perfiles, instalación, resolución de dependencias, Windows/macOS/Linux. | **Único manager permisivo vivo del tier.** El límite no es legal: es que habla el catálogo de Thunderstore, así que adoptarlo sin alojar el registro deja la distribución en manos de un tercero. |
+| **mod.io** — el servicio gestionado | 🟡 servicio **cerrado**, clientes permisivos: SDK C++ `LICENSE` 2.848 = **MIT (1.070 B) + atribuciones BSL-1.0**, API dice `NOASSERTION`; plugin Unreal **MIT** 1.062 | [modio/modio-sdk](https://github.com/modio/modio-sdk) (58 ★), [modio/modio-ue](https://github.com/modio/modio-ue) (145 ★) | Cross-platform incluida **consola** —el único del tier que resuelve certificación de plataforma— con moderación y reporte ya montados. | **No se aloja.** Se integra y se depende del operador: su expediente DSA es el que el estudio hereda. Cuatro repos legacy (Unity, UE4, SDK, Construct2) están **archivados**. |
+
+### 🔴 Por qué la elección es de licencia y no de features, y cómo se parte
+
+El tier tiene **tres grados de control y ninguno es gratis**:
+
+1. **Alojar Thunderstore** → control total del catálogo y del expediente de moderación, **y AGPL-3.0 sobre el servicio**. Viable si el entregable al cliente es *operar* la plataforma (el fuente se publica y el valor está en la operación y en el dictamen), inviable si el cliente quiere un portal propietario.
+2. **Adoptar `r2modmanPlus` (MIT) y no alojar nada** → cero carga de licencia, **y la distribución queda en Thunderstore**: el estudio no controla qué se publica ni responde por ello, pero tampoco puede exigir nada.
+3. **Integrar mod.io** → consola resuelta y moderación incluida, **y dependencia de un operador cerrado** cuyo cumplimiento regulatorio el estudio no audita.
+
+**La cuarta opción —portal propio permisivo— no existe en open source.** Se
+buscó; el tier es copyleft en 6 de 7 direcciones.
+
+### ⛔ Lo que este tier NO tiene, medido
+
+- **No hay registro de mods permisivo.** `Thunderstore` AGPL-3.0, `gale` GPL-3.0, `modorganizer` GPL-3.0, `RimSort` GPL-3.0, `NexusMods.App` GPL-3.0 **y archivado**. Un solo MIT en todo el tier y es un cliente, no un servidor.
+- **No hay host de mods del lado Unity vivo.** `Placeholder-Software/wasmbox`: push 2023-07-31, licencia `None`. **Muerto y sin grant**, y el nombre lo comparten 5 repos no relacionados.
+- **No hay capa de dictamen.** Ningún manager, registro o loader del tier revisa lo que distribuye más allá de dependencias y firmas. El `.wasm` o el `.dll` llega al jugador sin que nada haya mirado qué hace.
+- 🔴 **`Facepunch/garrysmod`** (1.331 ★) — el sandbox UGC canónico — **no publica licencia**, verificado por listado del árbol raíz.
 ## 🎛️ Pass 2026-11-29 (cycle 28) — el tier de **autoría de audio**: tres fabricantes, y el tercero es invisible en inglés
 
 La herramienta donde un diseñador de sonido **construye** la mezcla —banks,

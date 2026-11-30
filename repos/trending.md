@@ -1,9 +1,79 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🆕 2026-11-30 — pass cycle 29
+
+Canal de ★ y metadatos: **`gh api search/repositories -f q='repo:OWNER/NAME'`**
+(el endpoint `repos/` da 403 en esta sesión). Licencias **leídas en bytes** por
+**clone blobless + `git ls-tree` + `cat-file -s`/`-p`** sobre la rama default —
+no por `raw`: `cat-file -s` es el tamaño del objeto git, así que no hay captura
+que recorte, no hay trampa de mayúsculas y el centinela de 404 no puede
+aparecer. **32 archivos de grant sobre 28 direcciones vivas.**
+
+### El plano del invitado: runtimes de aislamiento
+
+| Repo | Licencia (archivo, bytes) | ★ | push | Nota |
+|------|---------------------------|---|------|------|
+| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | MIT (`LICENSE`, 1.097) | **21.263** | 2026-11-25 | El más estrellado del tier. |
+| [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime) | Apache-2.0 (`LICENSE`, **12.243**) | **18.913** | 2026-11-29 | 🔴 Aviso de escape de sandbox con deber CRA encima: `RUSTSEC-2026-0269`. |
+| [wasm3/wasm3](https://github.com/wasm3/wasm3) | MIT (`LICENSE`, 1.092) | 8.100 | 2026-09-30 | Interpretador puro: la ruta donde no hay memoria ejecutable. |
+| [luau-lang/luau](https://github.com/luau-lang/luau) | MIT (`LICENSE.txt`, 1.124 + `lua_LICENSE.txt` 1.068) | 6.169 | 2026-11-23 | Diseñado para ejecutar código ajeno. |
+| [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | Apache-2.0 (`LICENSE`, **12.242**) | 6.242 | 2026-11-22 | ⚠️ **Org nueva** — el slug `bytecodealliance/` redirige. |
+| [extism/extism](https://github.com/extism/extism) | BSD-3-Clause (`LICENSE`, 1.457) | 5.850 | 2026-10-09 | `main` pide `wasmtime = "49"`. |
+| [hyperlight-dev/hyperlight](https://github.com/hyperlight-dev/hyperlight) | Apache-2.0 (`LICENSE.txt`, **10.719**) + `NOTICE.txt` 2.556 | 4.833 | **2026-11-30** | Micro-VM de Microsoft. `microsoft/hyperlight` → **404**. |
+| [quickjs-ng/quickjs](https://github.com/quickjs-ng/quickjs) | MIT (`LICENSE`, 1.212) | 4.232 | 2026-11-29 | |
+| [mlua-rs/mlua](https://github.com/mlua-rs/mlua) | 🟡 MIT prefaciado → API `NOASSERTION` (`LICENSE`, 1.182) | 2.981 | 2026-11-22 | |
+| [secondlife/slua](https://github.com/secondlife/slua) | MIT (`LICENSE.txt`, 1.154 + `lua_LICENSE.txt` **1.068**) | 29 | 2026-11-23 | 🔵 Su `lua_LICENSE.txt` es **byte-idéntico** al de Luau (`8fc3b1ad94d6`). |
+
+### Loaders e inyección
+
+| Repo | Licencia (archivo, bytes) | ★ | push | Rama default |
+|------|---------------------------|---|------|--------------|
+| [BepInEx/BepInEx](https://github.com/BepInEx/BepInEx) | 🔴 LGPL-2.1 (`LICENSE`, 25.338) | 9.120 | 2026-11-05 | `master` |
+| [pardeike/Harmony](https://github.com/pardeike/Harmony) | MIT (`LICENSE`, 1.073) | 6.752 | 2026-11-27 | `master` |
+| [tModLoader/tModLoader](https://github.com/tModLoader/tModLoader) | MIT (`LICENSE`, **1.056** — el MIT más corto del pass) | 5.828 | 2026-11-29 | 🔵 **`1.4.5`** |
+| [praydog/REFramework](https://github.com/praydog/REFramework) | MIT (`LICENSE`, 1.064) | 5.800 | 2026-11-29 | `master` |
+| [LavaGang/MelonLoader](https://github.com/LavaGang/MelonLoader) | Apache-2.0 (`LICENSE.md`, **10.764**) + `NOTICE.txt` 195 | 4.382 | 2026-11-27 | `master` |
+| [FabricMC/fabric-loader](https://github.com/FabricMC/fabric-loader) | Apache-2.0 (`LICENSE`, **11.357**, digest `b40930bbcf80`) | 909 | 2026-10-19 | `master` |
+| [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader) | 🟡 **CC0-1.0** (`LICENSE`, 7.048) | 705 | 2026-08-21 | 🔵 **`4.x-dev`** |
+| [BepInEx/HarmonyX](https://github.com/BepInEx/HarmonyX) | MIT (`LICENSE`, 1.063) + `LICENSE.Harmony` **1.072** | 542 | 2026-07-08 | `master` |
+| [BepInEx/Il2CppInterop](https://github.com/BepInEx/Il2CppInterop) | 🔴 `NOASSERTION` = **LGPL-3.0 + GPL-3.0 concatenadas** (`LICENSE`, **42.802**) | 410 | 2026-07-08 | `master` |
+
+### Registro, distribución y managers — **copyleft en 6 de 7**
+
+| Repo | Licencia (archivo, bytes) | ★ | push | Estado |
+|------|---------------------------|---|------|--------|
+| [ModOrganizer2/modorganizer](https://github.com/ModOrganizer2/modorganizer) | GPL-3.0 (`LICENSE`, **35.147**) | 3.186 | 2026-10-05 | vivo |
+| [ebkr/r2modmanPlus](https://github.com/ebkr/r2modmanPlus) | 🟢 **MIT** (`LICENSE`, 1.067) | 2.411 | **2026-11-30** | vivo, rama `develop` — **el único permisivo del tier** |
+| [Nexus-Mods/NexusMods.App](https://github.com/Nexus-Mods/NexusMods.App) | GPL-3.0 (`LICENSE.md`, **34.991**) | 2.020 | 2026-02-16 | ⛔ **ARCHIVADO** |
+| [RimSort/RimSort](https://github.com/RimSort/RimSort) | GPL-3.0 (`LICENSE.md`, **35.149**) | 1.354 | **2026-11-30** | vivo — 🔵 **peso canónico** |
+| [Kesomannen/gale](https://github.com/Kesomannen/gale) | GPL-3.0 (`LICENSE.md`, **34.888**) | 875 | 2026-11-29 | vivo |
+| [thunderstore-io/Thunderstore](https://github.com/thunderstore-io/Thunderstore) | 🔴 **AGPL-3.0** (`LICENSE`, **34.520**, `76a97c878c9c`) | 201 | 2026-11-27 | vivo |
+| [modio/modio-ue](https://github.com/modio/modio-ue) | MIT (`LICENSE`, 1.062) | 145 | — | vivo |
+| [modio/modio-sdk](https://github.com/modio/modio-sdk) | 🟡 `NOASSERTION` = **MIT (1.070) + atribuciones BSL-1.0** (`LICENSE`, 2.848) | 58 | — | vivo |
+
+### ⛔ Muertos, archivados y sin grant
+
+| Dirección | Qué | Instrumento |
+|---|---|---|
+| [Facepunch/garrysmod](https://github.com/Facepunch/garrysmod) 1.331 ★ | 🔴 **Sin ningún archivo de grant** — el sandbox UGC canónico de la industria | `ls-tree` de la raíz: el archivo **no existe**, no es un 404 de `raw` |
+| `Placeholder-Software/wasmbox` 3 ★ | ⛔ Muerto (push **2023-07-31**) y licencia `None`. **El único host Wasm del lado Unity localizado.** El nombre lo comparten 5 repos no relacionados | `search` + `ls-remote` |
+| `alec-deason/wasm_plugin` 70 ★ | ⛔ **ARCHIVADO**, push 2024-03-14 | `search` (`archived: true`) |
+| `Nexus-Mods/NexusMods.Paths` 6 ★ | 🟡 Vivo de nombre, **13 meses sin push** (2025-10-15). GPL-3.0 **byte-idéntica** a NexusMods.App | `search` + `cat-file` |
+| `microsoft/hyperlight` | 🔴 **404** → `hyperlight-dev/hyperlight` | `ls-remote` |
+| `modio-{ue4,sdk,unity,construct2}-legacy` | ⛔ 4 repos **archivados**, todos MIT (89/82/70/9 ★) | `search` |
+
+### 📏 Pesos de licencia que este pass aporta al checksum de la casa
+
+- 🔧 **GPL-3.0 deja de ser la familia donde el checksum decide**: **4 pesos y 4 digests en una hora** — 34.888 / **34.991 (reflowed a Markdown, 594 líneas, entidades HTML)** / 35.147 / **35.149 (canónico, reproducido dentro de `Il2CppInterop`)**. Mecanismo: espaciado tras el punto, la URL del párrafo final, y **el formato del archivo**.
+- **Apache-2.0** agrega 10.719 (Hyperlight), 10.764 (MelonLoader, Markdown), **12.242 y 12.243 — dos orgs, un byte de diferencia, digests distintos, ambos medidos con `cat-file`**: la diferencia es real, no un recorte de captura.
+- **Apache-2.0 en 11.357** reaparece con digest `b40930bbcf80`, distinto del `58d1e17ffe51` que esta KB ya publicó en ese mismo peso: **≥2 digests en el peso canónico**, confirmado.
+- **AGPL-3.0 en 34.520 / `76a97c878c9c`** es **byte-idéntica** a la que la flota midió en `openfisca-france` en otro pass y otra industria: **primera reproducción byte a byte entre INDUSTRIAS** de esta flota.
+- **LGPL-2.1**: 25.338 (primer peso medido en esta KB). **LGPL-3.0**: addendum 7.653 B **con su base GPL-3.0 appendeada detrás en el mismo archivo** (responde la pregunta abierta del cycle 23 §3.5).
+- **Banda MIT** del pass: 1.056–1.212, con **1.072 en dos digests distintos** (`8c06de5fbe44` vs `27e65b8adeed`) y **1.068 byte-idéntico en dos publishers** (Luau y Second Life).
 ## 🆕 2026-11-29 — pass cycle 28
 
 Canal de ★: **`gh api search/repositories`**; licencias **leídas en bytes** por

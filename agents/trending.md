@@ -1,9 +1,46 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🆕 2026-11-30 — pass cycle 29
+
+**Tema del pass:** el **plano del invitado** — el código ajeno que el juego
+ejecuta: aislar → cargar → distribuir → **dictaminar**. La KB tenía el mod como
+*vehículo* de la AI (cycle 9: SkyrimNet; cycle 28: `universal-modder` 9.809 ★) y
+no tenía el mod como **código no confiable que hay que correr**: `wasmtime` 0,
+`wasmer` 0, `Extism` 0, `mlua` 0, `BepInEx` 0, `Thunderstore` 0, `mod loader` 0,
+`seccomp` 0 antes de este pass.
+
+🔴 **El hallazgo del pass:** existe un agente de **9.809 ★ que escribe mods** y
+**cero agentes que revisen uno**. Medición: `mod review agent stars:>5` → 15
+filas, 0 del plano; `plugin security agent stars:>5` → 89 filas, 0 del plano
+(todo el volumen está en seguridad de agentes AI genéricos). **El tier "proteger
+al agente" suma >3.600 ★; el tier "revisar el mod que el agente escribió" suma
+0.** Tercer plano consecutivo con sustrato permisivo maduro y capa agéntica
+inexistente (cycle 27 píxel, cycle 28 oído, cycle 29 invitado).
+
+### Agentes y piezas de dictamen medidos este pass
+
+| Repo | Licencia (archivo, bytes, sha256-12) | ★ | push | Qué es |
+|------|--------------------------------------|---|------|--------|
+| [AegisLua/AegisVM](https://github.com/AegisLua/AegisVM) | **MIT** (`LICENSE`, 1.072, `8c06de5fbe44`) | 3 | 2026-07-06 | Sandbox de Luau escrito en Luau. **La única pieza medida que nombra explícitamente "código generado dinámicamente" como su caso de uso.** |
+| [hordeforge/7dtd-wasm](https://github.com/hordeforge/7dtd-wasm) | **MIT** (`LICENSE`, 1.080, `7c6274830dff`) + `THIRD-PARTY-NOTICES.md` 5.775 `28e3461a4113` | **0** | 2026-11-24 | Host Wasmtime para mods no confiables de 7 Days to Die: fuel por callback, tope de memoria en load, ABI cerrado, cero Reflection. ⚠️ **Se autodeclara EXPERIMENT.** La forma canónica del plano, con 0 usuarios medibles. |
+| [ciresnave/wasm-sandbox](https://github.com/ciresnave/wasm-sandbox) | **MIT** (`LICENSE`, 1.082, `eb2c810a440c`) | 21 | 2026-11-20 | Envoltorio sobre Wasmtime **y** Wasmer; sin FS/red/proceso salvo concesión. Bus factor 1. |
+| [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | **MIT** | 1.457 | — | Escáner de vulnerabilidades de código de agentes. **Genérico** — se registra porque es el tier al que se fue la energía. |
+| [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | **Apache-2.0** | 1.133 | — | "Antivirus y firewall para agentes AI". Genérico. |
+| [SafeAI-Lab-X/ClawKeeper](https://github.com/SafeAI-Lab-X/ClawKeeper) | `None` | 1.022 | — | Protección de agentes. Genérico y **sin grant**. |
+
+⛔ **Ninguna fila es un agente de revisión de mods.** Se publica la ausencia
+porque el silencio se lee como cobertura.
+
+### Correcciones de instrumento de este pass
+
+- **979-F8** — `repos/{owner}/{repo}` da **403** en esta sesión; `search/repositories?q=repo:owner/name` devuelve **el mismo objeto de metadatos**. Sustitución de canal.
+- **979-F8b** — **WAMR se mudó de org.** `bytecodealliance/wasm-micro-runtime` → `wasm-micro-runtime/wasm-micro-runtime` (6.242 ★, Apache-2.0, push 2026-11-22). `ls-remote` **siguió el redirect** (el slug viejo lee como vivo), `search repo:slug-viejo` dio **422** ("no existe o no tiene permiso": un mensaje para tres estados) y **sólo la búsqueda libre por el nombre propio del proyecto** encontró la org real. Tercer pass consecutivo que caza un rename así. Mis bytes eran correctos **a través del redirect**: la licencia estaba bien y la dirección habría salido mal.
+- **979-F9** — `cmd | python3 - <<'PY'` deja `sys.stdin` **vacío**: el heredoc y el pipe compiten por fd 0 y gana el heredoc. **Síntoma: 27 repos reportados como "sin archivo de licencia" cuando los 27 tenían uno.** El filtro va a un archivo, nunca a `-` con heredoc.
+- **El centinela de 404 se vuelve imposible midiendo con `cat-file`**: `-s` da el tamaño del objeto git y `-p` su contenido. Reemplaza la blocklist de digest del pass de educación por una mitigación que no necesita blocklist.
 ## 🆕 2026-11-29 — pass cycle 28
 
 **Tema del pass:** el **plano del oído** — espacialización → oclusión →

@@ -1,9 +1,89 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🔴 Lo que cambió — pass cycle 29 (2026-11-30): **el plano del invitado es el primero donde el deber regulatorio y la frontera copyleft caen sobre LA MISMA PIEZA — y la pieza es la que el estudio no puede embarcar**
+
+Los cycles 19-28 midieron diez capas. En todas, el riesgo legal y el riesgo de
+licencia estaban en tiers distintos: se podía resolver uno sin tocar el otro.
+**Acá no.** El deber de 2026 (DSA, por distribuir contenido de usuarios) cae
+sobre el **registro de mods**, y el registro de referencia del ecosistema es
+**AGPL-3.0** — copyleft de red. El estudio que quiera cumplir alojando su propio
+portal toma copyleft; el que quiera evitar el copyleft usa un portal de tercero y
+hereda el expediente de ese tercero. **No hay una tercera puerta y eso es,
+exactamente, el servicio que se vende.**
+
+### El mapa del plano, por función y por licencia
+
+| Función | Quién manda | Licencia | Quién PUEDE embarcarlo |
+|---|---|---|---|
+| **Aislar** (runtime) | Bytecode Alliance, Microsoft, Roblox, Linden Lab | Apache-2.0 / MIT / BSD-3 | 🟢 el estudio, sin condiciones |
+| **Cargar** (loader) | comunidad (BepInEx, MelonLoader, Harmony, tModLoader, REFramework) | MIT / Apache-2.0 / CC0 / **LGPL-2.1** | 🟢 sí, con expediente en la familia BepInEx |
+| **Distribuir** (registro + manager) | Thunderstore, Nexus, mod.io, ModOrganizer | 🔴 **AGPL-3.0 / GPL-3.0 en 6 de 7** | 🔴 **no, salvo `r2modmanPlus` (MIT)** |
+| **Dictaminar** (revisar el mod) | — | — | ⬜ **no existe: 0 ★ medidos** |
+
+### 🔴 El hueco de mercado de esta capa, en una frase
+
+**Nadie vende el dictamen.** Hay un agente de 9.809 ★ que **escribe** mods y cero
+agentes que **revisen** uno; hay 3.600+ ★ en escáneres de seguridad para agentes
+AI genéricos y nada que mire un `.wasm` o un `.dll` de mod contra el ABI de un
+juego. Y la forma canónica de hacerlo bien está escrita, es MIT y tiene **0
+estrellas** (`hordeforge/7dtd-wasm`). El estudio que quiera esta capacidad hoy no
+la puede comprar ni adoptar: la tiene que construir, y todas las piezas para
+construirla son permisivas.
+
+## Opportunities by region
+
+### North America
+
+**El sustrato de aislamiento es institucional y norteamericano, y es la pata con
+la oferta más fuerte y la regulación más débil de las cuatro.**
+
+- Los tres runtimes de referencia los gobiernan instituciones NA: **Bytecode Alliance** (`wasmtime` 18.913 ★ Apache-2.0; WAMR 6.242 ★ Apache-2.0), **Microsoft** (`hyperlight-dev/hyperlight` 4.833 ★ Apache-2.0, push de hoy), **Roblox** (Luau, MIT) y **Linden Lab** (`secondlife/slua`, MIT). Es la misma consolidación en fundaciones que el cycle 25 midió en simulación.
+- **No hay norma federal sobre mods.** El benchmark del sector (UNLV + KPMG, *State of AI in Gaming 2026*, 83 compañías) sitúa la actividad regulatoria en NA y Europa occidental, y pone el **índice de madurez de IA en 45 sobre 100** como techo del sector, con gobernanza que *no* acompaña a la adopción. ⚠️ Ese informe mide **gambling** mucho más que videojuegos: se cita por el índice, no por el alcance.
+- **Oportunidad concreta:** vender **due diligence de licencia y de CVE** sobre el sustrato (Receta P89), porque el comprador NA es el que más lo embarca y el que menos obligado está a documentarlo. Y vender la **migración del manager**: el único manager permisivo vivo es `r2modmanPlus`; la alternativa de mayor marca (`Nexus-Mods/NexusMods.App`, GPL-3.0, 2.020 ★) está **archivada desde 2026-02-16**.
+
+### EMEA
+
+**La pata con el reloj más corto de todo el plano, y por primera vez el reloj
+cae sobre una plataforma de juego nominada.**
+
+- 🔴 **Roblox es VLOP desde el 2026-08-31** (Comisión Europea, `ip_26_1772`), por **46,6 M de usuarios medios mensuales en la UE** contra un umbral de 45 M — margen estrecho. Es **la primera plataforma de juego designada**. Plazo de cumplimiento: **cuatro meses**, es decir **fin de diciembre de 2026 o principios de enero de 2027** (las fuentes discrepan y la KB no elige). Coordinador nacional: **ACM** (Países Bajos).
+- **DSA, tier plataforma:** si el contenido de usuarios se difunde a un número potencialmente ilimitado de usuarios, el servicio **es** una plataforma en línea: reglas de moderación publicadas, canal de reporte de contenido ilícito, **declaración de motivos** por cada restricción, sistema interno de reclamaciones y deberes de transparencia. Mods, mapas y skins caen dentro como *hosting*.
+- 🔴 **CRA, y es el deber que este plano no puede esquivar:** desde el **2026-09-11** rigen las obligaciones de reporte; el **Art. 13(5)** impone **diligencia debida al integrar componentes de terceros, incluido FOSS no puesto en el mercado comercialmente** — o sea el loader y el runtime. Una vulnerabilidad activamente explotada en un componente de terceros se reporta **si es explotable en el producto propio**. Los videojuegos son categoría por defecto (autoevaluación, sin Anexo III/IV). Y quien **modifica sustancialmente** un producto y lo pone en el mercado **asume obligaciones de fabricante sobre las partes modificadas** — la frase más cercana a "el autor del mod" que hay en el texto, y **ninguna fuente la aplica todavía a contenido hecho por jugadores**.
+- ⚠️ **Hay disputa académica sobre el alcance**: un paper de KU Leuven se titula *"Digital games, a missed target of the Digital Services Act?"*. Se publica la disputa, no una resolución.
+- **Oportunidad concreta:** el **expediente DSA de un portal de mods** (Receta P88) y el **expediente CRA del sustrato** (Receta P89). Son entregables de documentación con fecha límite, no proyectos de plataforma — el tipo de trabajo que se vende en semanas.
+
+### APAC
+
+**La región que ya legisló el contenido de usuarios, y la que publica el loader
+que el fabricante no publica.**
+
+- 🔴 **China, medida de clasificación del CAC con efecto 2026-03-01:** cubre UGC y **obliga a las plataformas a dar herramientas de etiquetado a los creadores de UGC**. Lectura de firma legal: *mods, mapas UGC, interacción en directo, NPCs con IA y AIGC* ya viven dentro del juego y dentro del alcance.
+- **Borrador de reglamento del Consejo de Estado (CAC, 2026-09-18, comentarios cerrados el 2026-10-17):** exigiría **"modo menores"** para servicios de juego con usuarios de menos de 16 años. ⚠️ **No se pudo confirmar si se finalizó** — se publica como borrador con fechas.
+- Aprobaciones: **+19% interanual** a mayo de 2026; las rondas de *Notice of Modification* fallan con frecuencia por el sistema de protección de menores. (Coherente con la corrección del cycle 13: el *throttle* se afloja.)
+- 🔵 **El dato de oferta:** el loader más estrellado para el engine de un publisher japonés es **de un tercero y es MIT** — `praydog/REFramework` (5.800 ★), que cubre *todos* los juegos RE Engine de Capcom. **El fabricante no publica SDK de mods; la comunidad publicó el loader.** Y Luau, el lenguaje diseñado para ejecutar código ajeno, es MIT.
+- **Oportunidad concreta:** el **etiquetado de UGC como requisito de producto** (no como feature de confianza), que es lo que la norma del CAC pide y lo que ningún manager open source implementa.
+
+### LATAM
+
+**La región está del lado de la demanda en este plano, y el nil está medido y
+acotado — no asumido.**
+
+- Sonda acotada por idioma: `mods español` **36** filas (traducciones y guías, tope 10 ★), `mods brasil` **12** (traducciones pt-BR), `cargador de mods` **3** (tope 1 ★), `sandbox juego` **43** y **todas del género**, ninguna de aislamiento.
+- Sonda de handles: `globant` 0, `etermax` 0, `mercadolibre` 1, un handle inexistente → 422. **El 422 es un mensaje para tres estados** (ausente, renombrado, permisos) y no se lee como ausencia de código.
+- 🔴 **Hallazgo de vocabulario, nuevo:** en español **`sandbox` denota el GÉNERO, nunca el mecanismo de aislamiento.** Para medir este plano en LATAM hay que preguntar por `aislamiento`, `permisos` o `ejecución de código`. Es el mismo defecto de canal que el colapso `gaming`→`gambling`, séptima revalidación en este pass.
+- ⚠️ **Lo que la sonda NO mide:** forges autoalojados y GitLab regional, no probados. El nil es de **GitHub**, no del mundo.
+- Contexto de mercado: **335 M de jugadores** (GamesBeat/Xsolla) contra 372,3 M (Newzoo) — la KB sigue sin elegir entre las dos metodologías. Estudio PGB Latam 2026 (gamescom latam): los jugadores están **abiertos** al uso de IA, con reservas sobre despidos y pérdida de creatividad.
+- **Oportunidad concreta, y es la inversa de EMEA:** EMEA tiene el deber y necesita el expediente; **LATAM tiene la comunidad de mods —medida, en forma de localización— y no tiene la infraestructura.** La contribución regional existente es traducir mods, que es trabajo de contenido sobre una plataforma de otro. El salto vendible es pasar de localizar el mod a **alojar el mod con el dictamen incluido**, y todas las piezas para hacerlo son MIT/Apache-2.0 y legalmente transplantables.
+
+### Global
+
+- **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
+- **El dictamen falta en las cuatro regiones.** No hay un agente de revisión de mods en ningún idioma, a ningún número de estrellas, de ningún publisher — incluido el publisher del agente que escribe los mods.
+- 🔴 **`Facepunch/garrysmod`** (1.331 ★), el sandbox UGC canónico de la industria, **no tiene archivo de licencia** — verificado por `ls-tree` de la raíz, no por una escalera de 404s. Es ungranted, no indeterminado.
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
 Los cycles 19-26 midieron ocho capas. En todas, el patrón de licencia era

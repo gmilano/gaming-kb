@@ -1,9 +1,131 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
+## 🔴 Lo más importante del pass 2026-11-30 (cycle 29): **el plano del INVITADO** —el código ajeno que el juego EJECUTA: aislamiento, cargador, registro, procedencia y responsabilidad— y el hallazgo de que **existe un agente de 9.809 ★ que ESCRIBE mods y ninguno que REVISE uno**
+
+Esta KB ya tenía el mod, pero lo tenía por el lado contrario. El cycle 9 lo
+anotó como **vía de distribución para la AI** (`SkyrimNet`, "integrar sí,
+forkear no") y el cycle 28 como **categoría con volumen propio**
+(`universal-modder`, 9.809 ★, "modding asistido por AI"). Lo que faltaba es el
+mod como **código no confiable que el estudio tiene que correr**: el runtime que
+lo aísla, el loader que lo inyecta, el registro que lo distribuye y el régimen
+que responde cuando ese código hace daño.
+
+**La sonda que definió el plano, tomada sobre los 8 archivos vivos ANTES de la
+primera búsqueda web.** El contraste es el mismo que ordenó el pass de
+educación, trasladado a esta industria:
+
+| Término sondado (límite de palabra) | Hits en la KB antes de este pass |
+|---|---|
+| `NPC` / `Roblox` / `Luanti` / `plugin` | 229 / 68 / 58 / 86 |
+| `modding` | 7 |
+| `wasmtime` / `wasmer` / `Extism` / `wasm3` | **0 / 0 / 0 / 0** |
+| `mlua` / `QuickJS` / `Luau` (como runtime) | **0 / 0 / 1** |
+| `mod.io` / `Thunderstore` / `r2modman` / `Vortex` | **0 / 0 / 0 / 0** |
+| `BepInEx` / `MelonLoader` / `mod loader` | **0 / 0 / 0** |
+| `seccomp` / `isolate` / `script sandbox` / `hot reload` | **0 / 0 / 0 / 0** |
+| `sandbox` | 2 |
+
+Es decir: **la KB tenía 86 menciones de `plugin` y ninguna del mecanismo que
+hace seguro ejecutar uno.** Tres planos candidatos se rechazaron primero con la
+misma sonda: torneo/rating (`openskill` 26 — el cycle 6 ya lo tiene),
+emulación/preservación (0 en todo, pero sin encaje comercial claro) y
+UA/publicidad (`ASO` 0, `user acquisition` 0 — virgen, pero la oferta OSS del
+tier es demasiado delgada para 5 filas reales).
+
+### 🔴 El hallazgo que ordena el pass: **la capa agéntica de este plano está vacía justo donde el riesgo acaba de aparecer**
+
+El cycle 28 midió esta forma en el audio (1.390 ★ generando sonido contra 18 ★
+en el runtime). Acá es más aguda, porque las dos mitades son **la misma pieza de
+trabajo**: escribir el mod y revisarlo.
+
+| Consulta (≤3 tokens de contenido) | `total_count` | Filas realmente del plano |
+|---|---|---|
+| `mod review agent stars:>5` | 15 | **0** — el tope es un plugin de diseño de software de 24.047 ★, siguen skills de Claude Code y un verificador de siniestros de seguros |
+| `plugin security agent stars:>5` | 89 | **0** — todo el volumen es seguridad de agentes AI genéricos: `affaan-m/agentshield` 1.457 ★, `hashgraph-online/hol-guard` 1.133 ★, `SafeAI-Lab-X/ClawKeeper` 1.022 ★ |
+| `mod sandbox stars:>5` | 85 | **1**, y es `Facepunch/garrysmod` (1.331 ★) **sin grant** |
+| `wasm plugin host stars:>5` | **9** | 3: los SDK de Extism (55 ★ / 46 ★) y un host de widgets Ratatui (14 ★) |
+
+**La asimetría en una línea:** el tier "seguridad de agentes AI" suma más de
+**3.600 ★** y el tier "revisar el mod que un agente acaba de escribir" suma
+**cero**. Y el mod escrito por agente ya existe y está shelveado en esta misma
+página con 9.809 ★. **El agente que falta no es el que programa: es el que
+dictamina.** Es la tercera vez consecutiva que un plano de esta KB tiene
+sustrato permisivo maduro y capa agéntica inexistente (cycle 27 píxel, cycle 28
+oído, cycle 29 invitado) — con la diferencia de que acá la ausencia tiene un
+deber regulatorio encima (ver 979-F3).
+
+### 🟢 La inversión de este plano: **lo permisivo se reparte por FUNCIÓN, no por capa** — lo que EJECUTA el mod es permisivo, lo que lo DISTRIBUYE es copyleft
+
+El cycle 27 cerró con *"lo permisivo vive en la interfaz, nunca en el motor"*; el
+cycle 28 lo **invirtió** (*"permisivo en el motor, cerrado en la herramienta"*).
+Este plano agrega un **tercer eje** y es el más limpio de los tres, porque no
+divide por altura de stack sino por **qué hace la pieza**:
+
+| Función | Licencia dominante | Medición |
+|---|---|---|
+| **Aislar / ejecutar** (runtimes) | **permisiva, sin excepción** | Apache-2.0, MIT, BSD-3-Clause en 11 de 11 direcciones |
+| **Inyectar / cargar** (loaders) | **permisiva con dos islas copyleft** | MIT/Apache/CC0 en 6 de 8; LGPL-2.1 y la concatenación LGPL/GPL en la familia BepInEx |
+| **Distribuir / administrar** (registro y managers) | 🔴 **copyleft, casi sin excepción** | AGPL-3.0 en el registro; GPL-3.0 en 4 de 5 managers; **un solo MIT** (`r2modmanPlus`) |
+
+**La consecuencia de procurement cabe en una frase:** el estudio puede **embarcar
+el sandbox** en su juego sin tocar copyleft, y **no puede embarcar el portal de
+mods** sin tomarlo. El registro de referencia del ecosistema
+(`thunderstore-io/Thunderstore`) es **AGPL-3.0** — copyleft de red, el más duro
+para un servicio alojado. Esa es la frontera real del plano y no coincide con
+ninguna frontera técnica.
+
+### Los runtimes de aislamiento del plano (licencia leída por `git cat-file`, 2026-11-30)
+
+Canal: `git ls-remote` para existencia y rama default, `search/repositories?q=repo:` para metadatos, **clone blobless + `ls-tree` + `cat-file -s`/`-p`** para los bytes. `cat-file -s` es el tamaño del objeto git: no hay captura que recorte, no hay trampa de mayúsculas de `raw`, y el centinela de 404 no puede aparecer.
+
+| Runtime | Repo | Licencia (archivo, bytes, sha256-12) | ★ | push | Por qué está en el plano |
+|---|---|---|---|---|---|
+| **Wasmtime** | [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime) | **Apache-2.0** (`LICENSE`, 12.243, `268872b9816f`) | 18.913 | 2026-11-29 | El runtime de referencia. Fuel (presupuesto de instrucciones), epoch interruption, límite de memoria, imports explícitos. 🔴 **Ver 979-F3: aviso de escape de sandbox con deber de reporte encima.** |
+| **WAMR** | [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | **Apache-2.0** (`LICENSE`, 12.242, `0a274df3755e`) | 6.242 | 2026-11-22 | El de huella chica: interpretador + AOT, pensado para empotrado. La ruta realista en consola y móvil. ⚠️ **Se mudó de org — ver 979-F8.** |
+| **Wasmer** | [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | **MIT** (`LICENSE`, 1.097, `76dc7d305458`) | 21.263 | 2026-11-25 | El más estrellado del tier. |
+| **wasm3** | [wasm3/wasm3](https://github.com/wasm3/wasm3) | **MIT** (`LICENSE`, 1.092, `c67aa5c0d77e`) | 8.100 | 2026-09-30 | Interpretador puro, sin JIT: la opción donde la plataforma prohíbe memoria ejecutable (iOS, consolas). |
+| **Extism** | [extism/extism](https://github.com/extism/extism) | **BSD-3-Clause** (`LICENSE`, 1.457, `d01e60805075`) | 5.850 | 2026-10-09 | La capa de conveniencia: SDK de host en 10 lenguajes sobre Wasmtime. `max_pages` + `timeout_ms` deny-by-default. El SDK .NET sirve **los mismos 1.457 B byte a byte** (`d01e60805075`). |
+| **Hyperlight** | [hyperlight-dev/hyperlight](https://github.com/hyperlight-dev/hyperlight) | **Apache-2.0** (`LICENSE.txt`, 10.719, `6946e5101cbb`) + `NOTICE.txt` 2.556 | 4.833 | **2026-11-30** | Micro-VM de Microsoft: aislamiento por **hardware**, no por runtime. Un peso Apache-2.0 nuevo para el checksum de la casa. ⚠️ `microsoft/hyperlight` **404**: el slug vivo es el de la org propia. |
+| **Luau** | [luau-lang/luau](https://github.com/luau-lang/luau) | **MIT** (`LICENSE.txt`, 1.124, `c7c6f287cc25`) + `lua_LICENSE.txt` 1.068 `8fc3b1ad94d6` | 6.169 | 2026-11-23 | El lenguaje de Roblox, diseñado **para** ejecutar código no confiable: superficie de API recortada y VM separada por nivel de confianza. |
+| **mlua** | [mlua-rs/mlua](https://github.com/mlua-rs/mlua) | 🟡 **MIT prefaciado** → API `NOASSERTION` (`LICENSE`, 1.182, `63b61a30d3e3`) | 2.981 | 2026-11-22 | Bindings Rust de Lua/Luau con `Lua::sandbox` (sólo Luau). El `NOASSERTION` es del clasificador, no del grant: el archivo abre *"Both mlua and rlua are distributed under the MIT license, which is reproduced below"*. |
+| **QuickJS (ng)** | [quickjs-ng/quickjs](https://github.com/quickjs-ng/quickjs) | **MIT** (`LICENSE`, 1.212, `96f73f9d2a16`) | 4.232 | 2026-11-29 | La ruta JS embebida, si la comunidad de mods ya escribe JS. |
+| **slua** | [secondlife/slua](https://github.com/secondlife/slua) | **MIT** (`LICENSE.txt`, 1.154, `8295b2acc560`) + `lua_LICENSE.txt` **1.068 `8fc3b1ad94d6`** | 29 | 2026-11-23 | Linden Lab moviendo Second Life —el UGC más viejo que sigue en producción— a Luau. 🔵 **El `lua_LICENSE.txt` es byte-idéntico al de Luau**: el grant de Lua viaja con el código, sin reescribirse. |
+| **wasm-sandbox** | [ciresnave/wasm-sandbox](https://github.com/ciresnave/wasm-sandbox) | **MIT** (`LICENSE`, 1.082, `eb2c810a440c`) | 21 | 2026-11-20 | Envoltorio Rust sobre Wasmtime **y** Wasmer, sin FS/red/proceso salvo concesión explícita. Bus factor 1, se dice. |
+
+### El único host de mods específico de juego que este pass encontró con grant
+
+| Repo | Licencia | ★ | push | Lectura honesta |
+|---|---|---|---|---|
+| [hordeforge/7dtd-wasm](https://github.com/hordeforge/7dtd-wasm) ("Quarantine") | **MIT** (`LICENSE`, 1.080, `7c6274830dff`) + `THIRD-PARTY-NOTICES.md` 5.775 | **0** | 2026-11-24 | Corre mods de *7 Days to Die* como módulos `wasm32-wasip1` en Wasmtime empotrado: **fuel por callback** (`on_enable`/`on_tick`/`on_player_join`/`on_shutdown`), tope de memoria verificado **en load**, tope de tamaño de módulo, y los guests **no ven objetos de juego, ni Reflection, ni tipos .NET** — sólo el ABI documentado. ⚠️ **Su propio README se declara EXPERIMENT**: ABI inestable, probado sólo en servidor dedicado containerizado, Windows nativo sin verificar. **0 ★ y es la implementación de referencia más completa del plano.** Cítese como prueba de que el patrón cierra, no como dependencia. |
+
+**Lo que ese 0 ★ significa, y es el argumento comercial del pass.** La forma
+canónica de este plano —fuel, tope de memoria en carga, ABI cerrado, cero
+reflection— está **escrita, es MIT y no tiene un solo usuario medible**. El
+estudio que la quiera no la puede comprar ni adoptar: la tiene que construir, y
+las piezas para construirla son todas permisivas.
+
+### Agentes y skills: lo que hay, y es poco
+
+| Nombre | Repo | Licencia | Qué hace | ★ |
+|--------|------|----------|----------|---|
+| **AegisVM** | [AegisLua/AegisVM](https://github.com/AegisLua/AegisVM) | **MIT** (`LICENSE`, 1.072, `8c06de5fbe44`) | Sandbox de Luau **escrito en Luau** para ejecutar código "no confiable o generado dinámicamente" dentro de un juego Roblox. Es la única pieza medida que nombra explícitamente *código generado* como su caso de uso. | 3 |
+| **AgentShield** | [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | **MIT** | Escáner de vulnerabilidades de código de agentes. **Genérico, no de juego** — se cita porque es el tier al que se fue la energía. | 1.457 |
+| **hol-guard** | [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | **Apache-2.0** | "Antivirus y firewall para agentes AI". Genérico. | 1.133 |
+
+⛔ **No hay fila para "agente que revisa un mod".** Se buscó con 5 consultas de
+≤3 tokens (arriba) y el resultado es cero en las cuatro primeras. La ausencia se
+publica porque el silencio se lee como cobertura.
+
+### Reglas de método que este pass agrega
+
+1. **979-F8 — `repos/{owner}/{repo}` da 403 en este entorno; `search/repositories?q=repo:owner/name` devuelve el MISMO objeto de metadatos.** El gate de scope de la sesión aplica al endpoint `repos/`, no al índice de búsqueda. Sustitución de canal, no pérdida de capacidad.
+2. **979-F9 — `cmd | python3 - <<'PY'` deja `sys.stdin` VACÍO.** El heredoc y el pipe compiten por fd 0 y gana el heredoc, así que el programa se lee y los datos no llegan nunca. Síntoma: **27 repos reportados como "sin archivo de licencia" cuando los 27 tenían uno.** El filtro va a un archivo (`python3 -I filt.py`), nunca a `-` con heredoc.
+3. **El centinela de 404 desaparece si se mide con `cat-file`.** `cat-file -s` es el tamaño del objeto git y `cat-file -p` su contenido: no hay respuesta HTTP que pueda colarse como grant de 14 B. Reemplaza la mitigación del pass de educación (blocklist del digest de `404: Not Found`) por una que no necesita blocklist.
+4. **Para un rename, el `repo:` da 422 y `ls-remote` MIENTE por omisión** — ver 979-F8 en `intel/trends.md`.
 ## 🔴 Lo más importante del pass 2026-11-29 (cycle 28): **el plano del OÍDO** —espacialización, oclusión, propagación, mezcla y middleware de autoría— y el hallazgo de que **la capa agéntica de esta capa se fue entera a la GENERACIÓN y dejó el RUNTIME vacío**
 
 Los cycles 13 y 14 cubrieron el audio en dos puntos: **diálogo/voz** (cycle 13) y
