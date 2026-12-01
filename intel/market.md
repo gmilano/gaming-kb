@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 ## 🔴 Lo que cambió — pass cycle 30 (2026-11-30): **el plano del final es el primero donde la UE RECHAZÓ crear el deber y EEUU está considerando, en silencio, un ESCUDO para quien construya — dos jurisdicciones moviéndose en direcciones opuestas sobre el mismo hecho**
@@ -96,6 +96,40 @@ la oferta más fuerte y la regulación más débil de las cuatro.**
 - **Oportunidad concreta:** vender **due diligence de licencia y de CVE** sobre el sustrato (Receta P89), porque el comprador NA es el que más lo embarca y el que menos obligado está a documentarlo. Y vender la **migración del manager**: el único manager permisivo vivo es `r2modmanPlus`; la alternativa de mayor marca (`Nexus-Mods/NexusMods.App`, GPL-3.0, 2.020 ★) está **archivada desde 2026-02-16**.
 
 
+#### 🆕 cycle 32 — el plano del torneo: **la única región sin estatuto de esports, y por eso el deber vive en INMIGRACIÓN, IMPUESTOS y derecho de CONCURSOS**
+
+**El hallazgo regional:** se buscó legislación de esports en EEUU y **no
+existe**. Lo que un organizador norteamericano tiene que cumplir **no es derecho
+de esports**: es un trípode de tres cuerpos ajenos, y por eso es el mercado donde
+el asesoramiento se paga y el software no lo resuelve.
+
+- **La persona que viaja.** Jugadores y coaches internacionales van típicamente
+  por **visa P-1A de atleta**, y papeleo incompleto puede **dejar al jugador
+  fuera de la competencia** —exposición del club, no del jugador—. Para competir
+  **sólo por premio** se reporta una vía **B-1** de visitante de negocios
+  (consular, sin petición ante USCIS), que es una decisión de arquitectura del
+  evento, no un trámite. ⚠️ **No citable:** el precedente famoso de rechazo a un
+  jugador de Super Smash Bros. por *"no ser deporte legítimo"* es de la década
+  pasada, y la página P-1A de USCIS se reporta **sin actualizar desde 2021**;
+  **no se ubicó cambio de política 2026**.
+- **El premio.** Retención de **30%** sobre premios pagados a extranjeros,
+  modificable por tratado; y el estatus migratorio **no resuelve** el
+  tratamiento fiscal (la P-1A no es categoría de individuo exento).
+- **El concurso.** Si coinciden **premio + azar + consideración**, el torneo es
+  **lotería ilegal** — el diseño del formato es una decisión jurídica.
+- **El menor.** Contratos firmados por menores son **anulables** en muchos
+  estados: de ahí la firma del padre/tutor. 🔴 **Hueco declarado:** no se ubicó
+  fuente sobre **derecho laboral de menores** aplicado a jugadores de esports
+  (permiso de trabajo, horas), que varía por estado y **queda pendiente**.
+
+**La silla:** el **pre-chequeo de elegibilidad del participante** (Receta 93).
+Ninguna de las plataformas SaaS del sector dice si **este** jugador puede
+competir por **este** premio en **este** estado, y las cuatro piezas del trípode
+son datos estructurados (país de residencia, edad, tipo de visa, estado del
+evento, naturaleza del premio). **Y el borde del alcance se escribe en el SOW:
+el agente calcula y arma el expediente; el abogado migratorio y el contador
+firman.**
+
 #### 🆕 cycle 31 — el plano del dictamen: **el rating dejó de ser una etiqueta y pasó a ser un CAMPO DE API POR SKU que bloquea el envío**
 
 - 🔴 **Texas SB 2420 (App Store Accountability Act) está EN VIGOR** y es la única de las cuatro leyes estatales que lo está. Carga un deber **aguas arriba sobre el desarrollador**: asignar una clasificación de edad **a cada app Y a cada compra in-app**, y **entregarla a cada tienda**. 🔵 **Ésta es la frase que cambia el plano**: el rating deja de ser una etiqueta del título y pasa a ser **un atributo por SKU**, es decir **por ítem de catálogo de un juego con tienda interna**.
@@ -155,6 +189,51 @@ cae sobre una plataforma de juego nominada.**
 - ⚠️ **Hay disputa académica sobre el alcance**: un paper de KU Leuven se titula *"Digital games, a missed target of the Digital Services Act?"*. Se publica la disputa, no una resolución.
 - **Oportunidad concreta:** el **expediente DSA de un portal de mods** (Receta P88) y el **expediente CRA del sustrato** (Receta P89). Son entregables de documentación con fecha límite, no proyectos de plataforma — el tipo de trabajo que se vende en semanas.
 
+
+#### 🆕 cycle 32 — el plano del torneo: **Francia regula EL EVENTO con una declaración previa, no con una licencia — y el reloj corre antes del torneo, no durante**
+
+**El instrumento:** **Décret n° 2017-871 du 9 mai 2017** *relatif à
+l'organisation des compétitions de jeux vidéo*, bajo la **Loi n° 2016-1321
+"République numérique"** (7-oct-2016). Légifrance lo da **en vigor al
+2026-09-09**, y un panorama de 2026 confirma que **sigue siendo el marco**: **no
+hay decreto nuevo de esports en 2026**. Es el diseño más explícito de las cuatro
+regiones y **no es una licencia: es una declaración previa al Ministerio del
+Interior.**
+
+- **Menores, y es el deber más duro y más automatizable:** **prohibido el premio
+  en efectivo para menores de 12 años**; entre **12 y 16** se exige
+  **autorización del representante legal**; y el organizador debe **conservar
+  copia de la autorización parental y los datos de identidad durante 1 año**.
+  🟢 **Eso es un deber de RETENCIÓN DE EVIDENCIA con plazo**, exactamente la
+  forma que esta flota ya sabe construir.
+- **Estatus:** el esports **no es disciplina deportiva** reconocida por el
+  **CNOSF** ni por el Ministerio de Deportes en 2026 — así que **no hereda** el
+  andamiaje del derecho deportivo francés (federación, licencia federativa,
+  antidopaje).
+- ⚠️ **DOS DISCREPANCIAS QUE SE IMPRIMEN EN VEZ DE RESOLVERSE**, porque las
+  fuentes primarias no se pudieron leer en este entorno: (a) **el umbral** —una
+  guía de organizador dice que la declaración aplica a competición **física con
+  premios por encima de 10.000 €**, otra fuente la plantea como deber general;
+  (b) **el plazo** —"**entre 1 año como máximo y 30 días como mínimo** antes del
+  evento" en una fuente, "**al menos 30 días antes**" en otra. **Ninguna se cita
+  como única.**
+
+**El resto de EMEA, y el gap se declara:** no se ubicó estatuto de competición
+equivalente para Alemania, España, Italia, Países Bajos ni Reino Unido —el
+esports europeo se gobierna por **contrato privado y reglamento de liga**, no
+por norma—. 🔴 **Y la autoridad internacional que habría ordenado todo esto NO
+existe: ver el bloque de corrección sobre el COI.** La pieza transversal que sí
+corre en EMEA es el **AI Act Art. 50**, cuyo marcado legible por máquina para
+sistemas ya en mercado **vence el 2026-12-02 — mañana** respecto de este pass:
+un torneo con **comentarista sintético, resúmenes generados o árbitro asistido
+por IA** cae en esa obligación de transparencia.
+
+**La silla:** el **expediente de autorización del evento** (Receta 92): un
+servicio que, dado el evento (país, presencial/online, premio, edades
+admitidas), emite **la declaración con su plazo**, **recoge y custodia la
+autorización parental con retención de 1 año**, y **bloquea la inscripción** del
+menor de 12 cuando hay premio en efectivo. Es un deber con **fecha, formato y
+plazo de conservación** — y ninguna plataforma SaaS del plano lo hace.
 
 #### 🆕 cycle 31 — el plano del dictamen: **PEGI movió el rating del CONTENIDO al MODELO DE NEGOCIO, y eso convierte una decisión de live-ops en una decisión de mercado direccionable**
 
@@ -221,6 +300,69 @@ que el fabricante no publica.**
 - **Oportunidad concreta:** el **etiquetado de UGC como requisito de producto** (no como feature de confianza), que es lo que la norma del CAC pide y lo que ningún manager open source implementa.
 
 
+#### 🆕 cycle 32 — el plano del torneo: **tres países, tres objetos regulados distintos — el PREMIO (Japón), el CONTRATO (Corea) y la INSCRIPCIÓN EN DOS PUERTAS (India)**
+
+Es la región más densa del plano y **ninguno de los tres regula lo mismo**, así
+que un engagement regional **no tiene un componente: tiene tres expedientes**.
+
+- **JAPÓN regula EL PREMIO.** La **Ley de Primas** (景品表示法, *Act against
+  Unjustifiable Premiums and Misleading Representations*) trata la bolsa
+  financiada por el editor como **prima promocional**, con tope reportado de
+  **JPY 100.000**; la **licencia profesional de JeSU** se construyó como vía de
+  escape. El mecanismo aceptado es **caracterizar el premio como
+  contraprestación por servicios profesionales**, y JeSU recomienda tres cosas a
+  la vez: **licencia + participación por invitación + contrato individual** con
+  cada competidor. Desde **jun-2023**, titulares de **licencia junior** pueden
+  recibir premio "en rango razonable". Y una guía de 2020 sostiene que el torneo
+  **no es "negocio de entretenimiento" regulado** si la cuota de inscripción **no
+  excede el costo operativo real**. ⚠️ **DISCREPANCIA IMPRESA:** la **Consumer
+  Affairs Agency** habría indicado que **la licencia nunca fue requisito** —una
+  fuente dice "no necesariamente prerrequisito", otra que "nunca se requirió"—.
+  🔴 **Si eso es correcto, media década de arquitectura de torneos japoneses se
+  construyó sobre un requisito que el regulador no imponía**, y es el ítem más
+  valioso de re-chequear del bloque.
+- **COREA regula EL CONTRATO.** El **MCST** publicó en **sep-2020** tres
+  contratos estándar: **jugador**, **aprendiz (trainee)** y **acuerdo de
+  afiliación para jugador adolescente**. El traspaso de un jugador a otra
+  organización exige su **consentimiento escrito**; la **LCK** topea la mayoría
+  de contratos en **3 años**. ⚠️ **No se ubicó revisión 2026** ni del contrato
+  estándar ni de la *Esports Promotion Act* — buscado y vacío, que es
+  información y no silencio.
+- **INDIA regula LA INSCRIPCIÓN, Y SON DOS PUERTAS EN SERIE.** Las **Promotion
+  and Regulation of Online Gaming Rules, 2026** se notificaron el
+  **2026-04-22** y están **en vigor desde el 2026-05-01**, bajo la **PROG Act,
+  2025**. El registro es obligatorio **sólo** para juegos que buscan estatus de
+  **e-sport** (o juegos sociales que el Centro especifique), y el certificado
+  vale **hasta 10 años**. 🔴 **La puerta doble:** el juego debe **primero**
+  obtener reconocimiento bajo la **National Sports Governance Act, 2025**; con
+  esa prueba, la **Online Gaming Authority of India** tiene **90 días** para
+  registrarlo — y **el tiempo que tome el reconocimiento deportivo NO cuenta
+  dentro de esos 90 días**, es decir **el plazo acotado es el segundo tramo, no
+  el total**. Los **money games** quedan **inelegibles** para reconocimiento
+  como e-sport. Y las Rules exigen **verificación de edad, límites de tiempo,
+  controles parentales, herramientas de reporte, soporte de counselling y
+  monitoreo de juego limpio**: 🟢 **en India la puerta del cycle 22 y la
+  inscripción del torneo son EL MISMO EXPEDIENTE**, y tratarlas como dos
+  proyectos construye la integración dos veces. ⚠️ **Discrepancia:** una
+  fuente atribuye la promoción al **Ministry of Youth Affairs and Sports** y el
+  texto de la Act al **Gobierno Central**.
+- **CHINA: el deber es MUNICIPAL, no nacional.** No se ubicó regla nacional
+  **nueva** de aprobación de eventos en 2026. Una guía comparativa de ~400 días
+  reporta que **Shanghái exige aprobar todo evento de esports como evento
+  deportivo**, **Chengdu y Xi'an** sólo requieren presentación según el distrito
+  anfitrión, y **Pekín, Hangzhou, Suzhou y Wuhan no exigen aprobación ni
+  presentación especial** ante la autoridad deportiva; los eventos
+  internacionales del CSIC requieren presentación previa. Los lotes de la
+  **NPPA** (197 juegos en jul-2026, 209 en sep-2026, 1.571 acumulados) son
+  **aprobación de PUBLICACIÓN, no de evento** — no confundirlos es la mitad del
+  valor del dato. 🔴 **La geografía es el campo de alcance**: un torneo nacional
+  chino tiene **tantos regímenes como ciudades sede**.
+
+**La silla:** el **conmutador de régimen por sede** (Receta 93 y 94): el alcance
+se determina por **ciudad y país del evento**, no por país del cliente — y en
+India se presupuesta **la cola NSGA→OGAI desde el día uno**, porque el tramo no
+acotado está **antes** del plazo de 90 días.
+
 #### 🆕 cycle 31 — el plano del dictamen: **cuatro regímenes, cuatro portales, CERO APIs — y la región donde la autoclasificación ya es la norma**
 
 - 🔴 **Corea está privatizando el dictamen EN ESTE MOMENTO, y la ventana es de semanas.** La clasificación de juegos **móviles** pasa de **GRAC** al privado **GCRB** a partir del **2026-11-02**, con el traspaso **previsto para cerrar a fin de diciembre de 2026**. GRAC retiene **arcade** y los juegos con **simulación de apuestas**, y los títulos **restringidos a adultos** quedan **fuera de la autoclasificación** (Art. 21-2 de la Game Industry Promotion Act). ⚠️ Una propuesta de revisión total (crear una *Korea Game Promotion Agency* y sustituir GRAC por un *Game Management Committee*) **no se pudo confirmar como aprobada**: se publica como propuesta.
@@ -273,6 +415,60 @@ acotado — no asumido.**
 - Contexto de mercado: **335 M de jugadores** (GamesBeat/Xsolla) contra 372,3 M (Newzoo) — la KB sigue sin elegir entre las dos metodologías. Estudio PGB Latam 2026 (gamescom latam): los jugadores están **abiertos** al uso de IA, con reservas sobre despidos y pérdida de creatividad.
 - **Oportunidad concreta, y es la inversa de EMEA:** EMEA tiene el deber y necesita el expediente; **LATAM tiene la comunidad de mods —medida, en forma de localización— y no tiene la infraestructura.** La contribución regional existente es traducir mods, que es trabajo de contenido sobre una plataforma de otro. El salto vendible es pasar de localizar el mod a **alojar el mod con el dictamen incluido**, y todas las piezas para hacerlo son MIT/Apache-2.0 y legalmente transplantables.
 
+
+#### 🆕 cycle 32 — el plano del torneo: **Brasil acaba de regular la industria entera (Decreto 13.138, oct-2026) y dejó una CONTRADICCIÓN sobre el premio que el propio decreto necesita resolver**
+
+**Y acá LATAM no va detrás: va primera.** Brasil es la única de las cuatro
+regiones que en 2026 reguló **la industria** —no el evento, ni el premio, ni el
+contrato, ni la inscripción—.
+
+- **El instrumento, fresco:** **Decreto nº 13.138, de 14 de outubro de 2026**,
+  que **regulamenta la Lei nº 14.852/2024** (Marco Legal dos Jogos
+  Eletrônicos) y está **en vigor desde su publicación** en edición extra del
+  DOU.
+- **Qué dice de esports (art. 18):** define los deportes electrónicos como
+  **manifestaciones deportivas de naturaleza competitiva**, individuales o
+  colectivas, por medio de juegos electrónicos, **según reglas y criterios de
+  resultado previamente establecidos**; prevé **campeonatos, torneos y ligas**
+  respetando la legislación deportiva y la autonomía de las organizaciones; y
+  **las organizaciones pueden integrar el Sistema Nacional do Esporte**, con el
+  **Ministerio del Deporte** obligado a incluir estas modalidades en políticas
+  públicas (formación deportiva, desarrollo de atletas, apoyo a competiciones).
+- **Lo demás que crea:** la plataforma **Game Brasil** coordinada por el
+  **Ministerio de Cultura**, y el **INPI** como definidor de los procedimientos
+  de **registro de juegos electrónicos**.
+- 🔴 **LA CONTRADICCIÓN, Y ES EL HALLAZGO REGIONAL DEL PASS.** La **Lei
+  14.852**, en su **art. 5º, parágrafo único**, **excluye** de la definición de
+  juego electrónico los juegos con **apuesta**, con **premios en activos reales
+  o virtuales**, o de **resultado aleatorio o de pronóstico**. Pero el art. 18
+  del decreto reconoce como deporte a los **torneos** de esos mismos juegos. **Si
+  el premio es convertible a dinero —y el premio de un torneo lo es— el objeto
+  cae fuera de la definición que el decreto usa para reconocerlo.** Un
+  organizador brasileño necesita que esa frontera se trace antes de estructurar
+  la bolsa.
+- ⚠️ **Y no es la única grieta: la fuente más reciente la dice.** Un análisis de
+  **Conjur del 2026-11-29 —dos días antes de este pass—** sostiene que el
+  decreto **delega medidas vitales a actos secundarios futuros** y que **una
+  remisión apunta a un dispositivo inexistente en el propio texto**, lo que
+  indica redacción apresurada. 🟡 **Las fuentes también divergen en el NOMBRE**
+  ("Marco Legal dos Jogos Eletrônicos" vs "da Indústria de Jogos Eletrônicos") y
+  una menciona un "Desenvolve Gamers Brasil" **que no se pudo confirmar en
+  segunda fuente**.
+- **El resto de LATAM, declarado como hueco:** **no se ubicó** instrumento de
+  competición de esports para México, Argentina, Colombia ni Chile. El dato de
+  mercado que sí hay: **+335 millones de jugadores** en la región según el
+  informe Xsolla/GamesBeat 2026, y un estudio presentado en **gamescom latam
+  2026** que reporta jugadores latinoamericanos **más abiertos a la IA de lo
+  esperado**, con la preocupación puesta en **despidos y pérdida de
+  creatividad**.
+
+**La silla:** el **mapeador de encuadre del premio** (Receta 94 para la
+integridad, y aquí su gemelo de estructura): mientras el art. 5º y el art. 18
+no se reconcilien, el valor está en **documentar por escrito el encuadre de la
+bolsa de premios** —contraprestación por servicio profesional, no premio de
+azar— y en **versionarlo**, porque el decreto anuncia que lo esencial llega en
+actos secundarios. **El cliente que ya tiene la justificación escrita el día que
+sale el acto complementario no rehace la estructura.**
 
 #### 🆕 cycle 31 — el plano del dictamen: **Brasil ya embarcó la AUTOCLASIFICACIÓN y puso el loot box en 18+ — la región dejó de ir detrás en este plano**
 

@@ -1,8 +1,57 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## 🏆 Pass 2026-12-01 (cycle 32) — el tier de **plataforma de competencia**: una sola zona de aterrizaje creíble, y es AGPL
+
+**Cuarta vez que esta página mira "plataforma que se aloja y se personaliza", y
+la primera donde el líder abierto le gana en estrellas a casi todo el mercado
+propietario alojable** — porque el mercado propietario de este plano **no se
+aloja**: es SaaS puro.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [evroon/bracket](https://github.com/evroon/bracket) | ✅ Docker | ⚠️ **AGPL-3.0** (34.523 B · `8486a10c4393`) | **1.763** | 🟢 **La zona de aterrizaje.** Pusheado **2026-12-01**. FastAPI + Next.js, suizo/simple/round-robin. 🔴 **AGPL es más fuerte que el límite LGPL-3 que esta flota aceptó para `openeducat`, y el corte HTTP/RPC de Odoo NO salva acá: integrar POR RPC DESDE UN SERVICIO SEPARADO, nunca vendorizar fuente en un entregable propietario.** ⚠️ Le faltan **OAuth/SSO** y **stream**, que es justo lo que un torneo real pide |
+| [kilobyteno/LANMS](https://github.com/kilobyteno/LANMS) | ✅ | ✅ **Apache-2.0** (**11.357 B** · `c71d239df917`) | 9 | 🟡 **El único permisivo del tier**, y por eso el candidato cuando el entregable debe ser propietario. **Pero es gestión de LAN party**: inscripción, asientos, pagos del evento — **no la competencia**. Rama default **`develop`** |
+| [etournity/etournity](https://github.com/etournity/etournity) | ✅ | ⚠️ **GPL-3.0** (34.888 B · `f817886ee6bb`) | 31 | Plataforma de torneos online. **Sin push desde 2025-12-17** (~12 meses) |
+| [Bug38/oozturn](https://github.com/Bug38/oozturn) | ✅ | ⚠️ **AGPL-3.0** (34.523 B · byte-idéntico a `evroon/bracket`) | n/d | LAN multi-torneo. **Invisible al search API**; el homónimo `Oozturn/oozturn` es **otro repo** y **sin grant localizado** |
+
+### El mercado propietario a desplazar — y por qué este plano es distinto de los anteriores
+
+**start.gg**, **Challonge**, **Toornament**, **FACEIT**, **Battlefy**,
+**ESL/DreamHack** y **GRID** son **SaaS, no software**: no hay edición
+on-premise que un estudio pueda alojar, y la integración es **por API con
+token**. Eso cambia el argumento comercial respecto de los cycles 22-31: acá
+Globant **no compite contra un instalable**, compite contra **el lugar donde ya
+están las inscripciones**. 🔴 **Consecuencia práctica:** el valor no está en
+reimplementar el bracket (eso es MIT y está resuelto, Receta 91), está en
+**lo que esos SaaS no hacen por región** — y no lo hacen porque es jurisdiccional.
+
+### Lo que NINGUNA plataforma del tier cubre, y es la mitad facturable
+
+Las cuatro gestionan **la competencia** (entrants, llaves, reporte, standings) y
+**ninguna determina el DEBER**:
+
+1. **Si el participante puede competir** — menor de edad con autorización
+   parental válida **en su región** (Francia: prohibido premio en efectivo
+   <12 años, 12-16 con autorización del representante legal **conservada 1
+   año**; India: controles parentales exigidos por las PROG Rules).
+2. **Si el premio se puede pagar como premio** — Japón lo trata como **prima
+   promocional** salvo que se caracterice como contraprestación profesional; NA
+   retiene **30%** a extranjeros salvo tratado; y el trío premio+azar+
+   consideración convierte el torneo en **lotería ilegal**.
+3. **Si el evento se puede celebrar** — Francia exige **declaración previa al
+   Ministerio del Interior**; Shanghái aprueba el evento **como evento
+   deportivo**; India exige **doble registro** (NSGA 2025 → OGAI).
+4. **Si el resultado es defendible** — el expediente de integridad: cola,
+   revisor, motivos, apelación y rastro. **Cero oferta open source medida.**
+
+Es **la misma división que el cycle 26 encontró en soporte y el cycle 31 en el
+dictamen**: el software del sector administra **la operación** y deja sin tocar
+**la obligación**. Y acá la obligación es **cuatro obligaciones distintas**,
+porque las cuatro regiones no regulan el mismo objeto.
 
 ## 🧾 Pass 2026-11-30 (cycle 31) — el tier de **plataforma de dictamen**: seis sistemas reales que hay que ATRAVESAR y ninguno que se pueda ALOJAR
 

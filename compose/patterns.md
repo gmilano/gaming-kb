@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 ## 🆕 Receta P92: **Puesto de consulta de acervo institucional** — y vive ENTERA dentro del único perímetro que la norma estadounidense vigente ya autoriza
@@ -5505,3 +5505,225 @@ derivada (**versionar el chequeo, nunca el enunciado**). 2 repos marcados como
 **no usar** por `archived` pese a ser los más estrellados del tier. Receta 89
 reconocida como **la forma de la Receta 61 con adaptadores humanos**, y 87
 declarada dependencia de 88 y 89. 2026-11-30.*
+
+---
+
+## 🆕 Receta 91 · **El torneo compuesto: motor MIT embutido, plataforma AGPL por RPC** (Global)
+
+**El problema.** Un cliente pide "una plataforma de torneos". La respuesta
+ingenua es tomar el líder open source (`evroon/bracket`, **1.763 ★**) y
+vendorizarlo — y eso **contamina el entregable**, porque es **AGPL-3.0**
+(byte-leído, 34.523 B · `8486a10c4393`).
+
+**La composición, y la frontera de licencia es la frontera de proceso:**
+
+1. **El motor va EMBUTIDO y es MIT.** `Drarig29/brackets-manager.js` (**332 ★**,
+   MIT 1.072 B) para la lógica —round robin, simple y doble eliminación— y
+   `Drarig29/brackets-viewer.js` (231 ★, MIT 1.072 B) para la vista. Si el
+   cliente necesita **suizo, grupos, ladder, stepladder o page playoff**, el
+   motor es `maxgfr/bracketeer` (MIT 1.063 B), que trae las 8 estructuras —
+   ⚠️ **pero se instala como `bracketeer-cli`, NO como `bracketeer`**: el
+   paquete raíz es `private: true` y la versión es **0.1.0**, así que se fija la
+   versión y se cubre con tests propios.
+2. **El rating va EMBUTIDO y es `openskill`, nunca `trueskill`.**
+   `vivekjoshy/openskill.py` (378 ★, MIT) o `philihp/openskill.js` (262 ★, MIT).
+   🔴 **`sublee/trueskill` queda PROHIBIDO en el entregable** por el veto de
+   marca de su propio `LICENSE` (ver Receta 95 y T123), aunque tenga 803 ★ y
+   aunque el badge diga `NOASSERTION`.
+3. **La vista React: `MohOulabi/react-brackets`** (158 ★, MIT 1.082 B), **no**
+   `g-loot/react-tournament-brackets` — tiene más estrellas (**304**) pero es
+   **LGPL-2.1**, y el bundler **enlaza estáticamente**, así que la comodidad de
+   la LGPL en un `.so` **no se traslada a un bundle JS**.
+4. **La plataforma completa, si el cliente la quiere, va POR RPC DESDE UN
+   SERVICIO SEPARADO.** `evroon/bracket` se despliega **tal cual, en su propio
+   contenedor**, y el entregable propietario le habla por HTTP. **No se
+   vendoriza fuente AGPL en el repo del cliente.** Y se presupuesta lo que le
+   falta y el cliente va a pedir: **OAuth/SSO y integración de stream**.
+5. **Si el entregable TIENE que ser propietario de punta a punta**, la única
+   plataforma permisiva del tier es `kilobyteno/LANMS` (Apache-2.0, 11.357 B) —
+   ⚠️ **pero es gestión de LAN party, no de competencia**: gestiona el evento y
+   **no** la llave, así que se compone con el motor del punto 1 y se cuenta como
+   "evento + motor", nunca como "plataforma".
+
+**El control de entrada (Receta 20).** Las 5 licencias de esta receta se
+byte-leen antes de escribir una línea: MIT 1.072/1.063/1.082/1.068, Apache-2.0
+11.357. **`g-loot` y `trueskill` se rechazan por lectura, no por badge.**
+
+---
+
+## 🆕 Receta 92 · **El expediente de autorización del evento** (EMEA; Francia primero)
+
+**El deber es francés, tiene plazo y tiene retención** — y por eso es software,
+no asesoría. Bajo el **Décret 2017-871** (vigente al 2026-09-09):
+
+1. **Clasificar el evento** por país, presencial/online, monto de la bolsa y
+   edades admitidas. ⚠️ **El umbral está EN DISPUTA en las fuentes** (una guía
+   de organizador habla de competición **física con premios > 10.000 €**, otra lo
+   plantea como deber general) y **el plazo también** ("entre 1 año y 30 días
+   antes" vs "al menos 30 días antes"). 🔴 **El sistema NO elige una**: emite
+   **la lectura más conservadora** —declarar, y declarar con 30 días de
+   margen— y **registra la discrepancia en el expediente** para que el abogado
+   local la resuelva con el texto de Légifrance.
+2. **Bloquear la inscripción, no avisarla.** Menor de **12 años** + premio en
+   efectivo ⇒ **inscripción rechazada**. Entre **12 y 16** ⇒ inscripción
+   **suspendida** hasta cargar la autorización del representante legal.
+3. **Custodiar la evidencia con reloj.** Copia de la autorización parental y los
+   datos de identidad, **retenidos 1 año**, con **borrado programado** al
+   vencimiento. 🟢 Es el mismo patrón de *libro mayor de evidencia* que esta
+   flota ya construyó para el `.DDD` del tacógrafo: **un deber de retención con
+   fecha es un cron, no una política**.
+4. **No prometer el andamiaje deportivo.** El esports **no es disciplina
+   reconocida** por el CNOSF ni el Ministerio de Deportes francés en 2026: no
+   hay licencia federativa ni régimen antidopaje que heredar, y **decirlo por
+   escrito en el SOW** evita la expectativa.
+5. **El Art. 50 del AI Act entra si el torneo usa IA de cara al espectador.**
+   Comentarista sintético, resúmenes generados o arbitraje asistido ⇒ deber de
+   transparencia, y el **marcado legible por máquina para sistemas ya en mercado
+   vence el 2026-12-02**. Se declara en el mismo expediente.
+
+**Entregable:** no un dashboard, sino **un expediente por evento** con estado
+(declarado / pendiente / vencido), el acuse, las autorizaciones parentales y su
+fecha de borrado. **El agente arma y recuerda; el organizador firma y declara.**
+
+---
+
+## 🆕 Receta 93 · **El pre-chequeo de elegibilidad del participante** (NA primero, APAC por sede)
+
+**Es la silla de Norteamérica justamente porque allí NO hay estatuto de
+esports.** El deber vive en tres cuerpos ajenos, y los tres consumen datos
+estructurados que la plataforma ya tiene.
+
+1. **Entrada:** residencia, nacionalidad, edad, estado/ciudad del evento, tipo
+   de bolsa (efectivo / especie / convertible), y si el jugador compite por
+   contrato o sólo por premio.
+2. **Las tres puertas de NA:**
+   - **Inmigración:** jugador internacional ⇒ típicamente **P-1A**; si compite
+     **sólo por premio**, existe la vía **B-1**, que es **decisión de diseño del
+     evento**. El sistema marca **qué expediente corresponde y cuánto tarda**;
+     no lo presenta.
+   - **Fiscal:** premio a no residente ⇒ **retención del 30%** salvo tratado
+     aplicable. El sistema **calcula el neto y emite el aviso al jugador antes
+     de que compita**, que es donde se evita la disputa.
+   - **Concursos:** si el formato mezcla **premio + azar + consideración**, el
+     torneo es **lotería ilegal**: el sistema **rechaza el formato en diseño**,
+     no en producción.
+3. **El menor:** contrato firmado por menor es **anulable** en muchos estados ⇒
+   exigir firma de padre/tutor **como condición de inscripción**. 🔴 **Hueco
+   declarado:** no se ubicó fuente de **derecho laboral de menores** aplicado a
+   esports (permisos, horas), que es estatal; **se marca como pendiente y no se
+   simula**.
+4. **El conmutador APAC, porque el alcance es POR SEDE y no por país:** en China
+   la aprobación es **municipal** —Shanghái exige aprobar el evento **como
+   evento deportivo**; Chengdu y Xi'an, presentación según distrito; Pekín,
+   Hangzhou, Suzhou y Wuhan **sin aprobación especial**— así que un circuito
+   nacional tiene **tantos regímenes como ciudades**. En Japón, la bolsa dispara
+   el régimen de **primas** (ver Receta 94). En India, la inscripción del juego
+   dispara **dos puertas en serie**.
+5. **La frontera, escrita en el SOW:** el agente **calcula, arma y advierte**;
+   **el abogado migratorio y el contador firman**. Igual que en el pase 19 de
+   education: *el agente calcula, el humano responsable emite*.
+
+---
+
+## 🆕 Receta 94 · **El encuadre del premio y el expediente de integridad** (APAC/Japón + LATAM/Brasil + Global)
+
+**Dos modos de falla independientes que nadie unió, y los dos matan el mismo
+torneo.**
+
+**(A) El encuadre del premio — Japón y Brasil, por caminos opuestos.**
+
+- **Japón:** la bolsa financiada por el editor se lee como **prima promocional**
+  bajo la **Ley de Primas** (tope reportado **JPY 100.000**), salvo que el premio
+  se caracterice como **contraprestación por servicios profesionales**. El
+  paquete que JeSU recomienda es **tres cosas juntas**: licencia pro +
+  participación **por invitación** + **contrato individual** con cada
+  competidor. Desde **jun-2023** la licencia **junior** admite premio "en rango
+  razonable". Y la cuota de inscripción **no debe exceder el costo operativo
+  real** para no caer en "negocio de entretenimiento" regulado. ⚠️ **La
+  discrepancia se imprime:** la **Consumer Affairs Agency** habría indicado que
+  **la licencia nunca fue requisito**. 🔴 **El entregable no apuesta a una
+  lectura: produce el expediente de las TRES patas**, que es válido en ambas.
+- **Brasil:** el problema es **inverso y es una contradicción de texto**. El
+  **Decreto 13.138/2026** (14-oct-2026) reconoce en su **art. 18** los torneos
+  como manifestación deportiva, mientras la **Lei 14.852/2024, art. 5º,
+  parágrafo único**, **excluye** de la definición de juego electrónico aquellos
+  con **premios en activos reales o virtuales**. **Si la bolsa es convertible a
+  dinero, el objeto se cae de la definición que lo reconoce.** ⇒ **Documentar
+  por escrito el encuadre de la bolsa, versionarlo, y tenerlo listo el día que
+  salga el acto complementario** — que el propio decreto anuncia, y que Conjur
+  (**2026-11-29**) advierte que concentra lo esencial.
+
+**(B) El expediente de integridad — el tier con CERO oferta open source.**
+
+**ESIC** —asociación privada, **no** federación; recordar que **no existe
+autoridad internacional** desde que el COI y Arabia Saudí terminaron su
+cooperación en **oct-2025**— resolvió en 2026 casos con nombre y fecha: baneo
+**de por vida** a *Vintage* y **5 años** a *DarkMago* (Dota 2 del EWC, registro
+efectivo **2026-07-14**), **4 años** a *nifee* (ESL Pro League S22, abr-2026),
+**5 jugadores** de NOMERCY (**2026-10-15**), **5 años** por bajo rendimiento
+deliberado en eBasketball H2HGGL, y **6 participantes** de Team SENZA con
+órdenes de 12 meses + **USD 20.000** al equipo — éstas últimas **por no
+cooperación y SIN hallazgo de amaño**, distinción que el expediente debe poder
+expresar.
+
+**Lo que se construye, y es el hueco del plano:**
+
+1. **Cola y clasificación** del reporte (jugador, espectador, casa de apuestas,
+   detección automática), reusando la forma del **cycle 26**: cola → revisor →
+   motivos → apelación → rastro.
+2. **Instantáneas inmutables y fechadas**, porque el hecho que se discute es
+   *"este jugador estaba inelegible EN ESTA FECHA"* — igual que el
+   reconciliador del registro de dispositivos del pase 19 de automotive.
+3. **Tres veredictos distinguibles**, no dos: *hallazgo de amaño*, *sanción por
+   no cooperación* y *sin hallazgo*. 🔴 **Confundir los dos primeros es
+   difamación**, y ESIC se cuida explícitamente de distinguirlos.
+4. **Reporte de excepciones, no dashboard.**
+5. **La frontera:** el sistema **ordena el expediente y propone**; **el panel
+   disciplinario resuelve**. Ningún agente emite una sanción.
+
+**Por qué (A) y (B) van en la misma receta:** las dos son **la defensa del
+resultado**. Un torneo cuyo premio está mal encuadrado pierde dinero; uno cuyo
+expediente de integridad no se sostiene **pierde el resultado**, que es lo único
+que un torneo produce.
+
+---
+
+## 🆕 Receta 95 · **Leer el archivo de licencia HASTA EL FINAL — el canal 16, para obligaciones que no son de copyright**
+
+**Por qué hace falta un canal más.** Los 15 canales de esta KB responden
+**dónde** está el grant y **qué** dice. Ninguno responde: *¿el archivo contiene,
+además del grant, una prohibición que no proviene del derecho de autor?*
+`sublee/trueskill` demostró que sí puede (ver T123): **BSD-3 válido** + una
+sección `Caution` que limita el uso de la **marca** a **Xbox Live o proyectos no
+comerciales**, con el autor recomendando buscar otro sistema si el proyecto es
+comercial. **Badge `NOASSERTION`.**
+
+**El procedimiento, 6 pasos:**
+
+1. **Leer el archivo COMPLETO**, no las primeras 40 líneas ni la línea de
+   título. El veto de `trueskill` está **antes** del grant; el carve-out de
+   `Spatial_Audio_Framework` (cycle 28) estaba **dentro**; el de
+   `FidelityFX-SDK`, en una **lista de 943 archivos**.
+2. **Buscar vocabulario que no sea de copyright:** `trademark`, `brand`,
+   `permits only`, `Caution`, `All rights reserved` junto a un grant permisivo,
+   `endorse`, nombres de **titulares que no son el autor del repo** (en
+   `trueskill`, **Microsoft** aparece en el LICENSE de un repo de Heungsub Lee).
+3. **Separar las tres preguntas** y responderlas por separado: *(i)* ¿puedo
+   copiar y modificar? (copyright), *(ii)* ¿puedo llamarlo así? (marca),
+   *(iii)* ¿el titular permite mi caso de uso? (permiso). **Un permisivo puede
+   dar sí, no, no.**
+4. **Anclar sin `^`.** La línea de título de **Apache-2.0 va indentada con 33
+   espacios** y el canónico de `apache.org` **empieza con una línea en blanco**:
+   `grep -E '^Apache'` **nunca matchea** y produce un falso *UNKNOWN*. Usar
+   `grep -oE '(Apache License|GNU [A-Z ]+PUBLIC LICENSE|MIT License)'` sin
+   ancla.
+5. **Verificar la identidad del repo antes de tabular la URL.** `ls-remote`
+   puede responder por una dirección que el search API no indexa, y dos repos
+   homónimos pueden ser **repos distintos**: comparar **`HEAD`**
+   (`Bug38/oozturn` `519de04b` ≠ `Oozturn/oozturn` `0441540c`). **La hipótesis
+   "es una transferencia" era falsa y se descartó midiendo.**
+6. **Medir bytes sobre FICHERO y no concluir por tamaño ni por hash.** Este pass
+   midió **0 B de diferencia con hash distinto** (AGPL 34.523 B, dos variantes)
+   y **1 B de diferencia por una línea en blanco inicial** (Apache 11.357 vs
+   11.358). **El tamaño es filtro; el hash detecta cambio, no licencia; sólo la
+   lectura decide.**

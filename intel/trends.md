@@ -1,8 +1,208 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 32 (2026-12-01): **el plano del torneo**
+
+### 🔴 T123 — la 16ª lección de licencia: **un grant permisivo puede vetar el uso comercial por una vía que NO es el derecho de autor, y el veto viaja DENTRO del archivo de licencia**
+
+`sublee/trueskill` (**803 ★**, el repo más estrellado de todo el plano del
+torneo) sirve un `LICENSE` de **2.171 B** (`2641492d23dc`) cuyo cuerpo es un
+**BSD-3 impecable** — y cuya **primera sección** se titula **`Caution`** y dice:
+el proyecto está abierto bajo BSD **pero la marca TrueSkill(TM) no lo está**,
+*"Microsoft permits only Xbox Live games or non-commercial projects to use
+TrueSkill(TM)"*, y el propio autor cierra: ***"If your project is commercial,
+you should find another rating system."*** El badge de la API dice
+**`NOASSERTION`**.
+
+**Por qué es una lección nueva y no una variante de las 15 anteriores.** Las 15
+tratan de **dónde** vive el grant (raíz, rama, subdirectorio, README, puntero,
+`docs/`, lista de alcance de 943 archivos, bandera de build, ventana de fechas) o
+de **qué** dice el grant (BSL con Change Date, FCL, cláusula anticompetencia de
+FishNet, NC disfrazado). **Todas eran preguntas de derecho de autor.** Ésta no:
+el grant de copyright **es válido, permisivo y suficiente**, y la restricción
+operativa es **de MARCA y de permiso del titular del nombre**. 🔴 **Ningún canal
+de licencia de esta casa —badge, bytes, hash, enumeración, ramas, forks,
+subdirectorios— la habría detectado**; se encontró **leyendo el archivo entero
+en vez de clasificarlo**. Regla que queda: **el archivo de licencia puede
+contener obligaciones que no son licencia, y hay que leerlo hasta el final.**
+
+⚠️ **Lo que esta KB NO afirma:** el README de `openskill` dice *"Open License"*
+y **no dice "patente"**; **no se ubicó** reivindicación de patente alguna. La
+restricción medida es **de marca/permiso**, y se escribe así y no más fuerte.
+
+🟢 **El remedio existe y es permisivo de verdad:** `openskill.py` (**378 ★**, MIT
+**1.068 B**) y `openskill.js` (**262 ★**, MIT **1.100 B**, pusheado
+**2026-11-28**), ambos sobre **Weng-Lin** (JMLR 12:267-300, 2011). **La pieza
+que decide quién gana es la única del plano donde hay que mirar dos veces.**
+
+### 🔴 T124 — cuarta repetición consecutiva de la misma asimetría agéntica: **110 ★ para LEER un esport, 1 ★ para OPERARLO**
+
+Lado **consulta**: `opgg-mcp` **109 ★** (MIT) + `grid-esports-mcp` 1 +
+`vlr-stats-mcp` 0 = **110 ★**. Lado **operación** —el que escribe un resultado
+en un bracket—: `magnusquest/startgg-mcp` **1 ★** (Apache-2.0, el único que
+reporta ganadores) + `tomo789/startgg-mcp-server` 0 + `KerolosAdib/startgg-mcp`
+0 = **1 ★**.
+
+Es la **cuarta vez consecutiva** que esta KB mide la forma: cycle 28 → generación
+de audio **1.390 ★** contra runtime **18 ★** (**77:1**); cycle 29 → **9.809 ★**
+que **escriben** mods y **ninguno** que **revise** uno; cycle 30 → todo el peso
+en **desmontar** juegos y nada en **preservarlos**; cycle 32 → el agente
+**consulta** el esport y no lo **administra**. 🔴 **La generalización, y ya tiene
+cuatro puntos:** en los cuatro planos el lado con estrellas es **el que no asume
+responsabilidad por el resultado**. Leer, generar, escribir y desmontar no
+comprometen a nadie; operar, revisar, preservar y certificar sí. **La capa
+agéntica open source se concentra sistemáticamente donde el error no tiene
+consecuencia.**
+
+### 🔵 T125 — CORRECCIÓN DE PREMISA: **la autoridad internacional de esports que ordenaría este plano no existe, y la hipótesis de entrada era falsa**
+
+Este pass entró asumiendo que los **Olympic Esports Games 2027 en Riyadh** eran
+el ancla institucional del plano. **Es falso y la búsqueda lo corrigió.** El COI
+anunció en **feb-2025** la sede de Riyadh para 2027 (dentro de un acuerdo a 12
+años), y en **octubre de 2025 el COI y Arabia Saudí terminaron la cooperación de
+mutuo acuerdo**, comprometiéndose a seguir sus ambiciones de esports **por
+caminos separados**. A la fecha de este pass **no hay sede ni fecha**, y el
+reporte señala que las negociaciones con **editores**, la formación de
+**selecciones nacionales** y los programas **antidopaje** resultaron todas
+difíciles. En paralelo, el **Esports Nations Cup** inaugural se **posterga a
+noviembre de 2027**, con **KeSPA** designado *National Team Partner* de Corea en
+**mar-2026** tras una disputa con la Esports Foundation.
+
+🔴 **La consecuencia estructural, que es lo que importa:** este plano **no tiene
+federación internacional efectiva**, y por lo tanto **el árbitro de facto es
+ESIC, una asociación privada**. Eso explica el reparto medido: **sanciones
+públicas y detalladas** (baneo de por vida a *Vintage*, 5 años a *DarkMago*, 4
+años a *nifee*, 5 jugadores de NOMERCY, 6 de Team SENZA + USD 20.000) y **cero
+instrumento open source** para producirlas. **En un plano sin federación, la
+norma no la escribe un Estado: la escribe el reglamento de liga — y un
+reglamento de liga es software, no legislación.**
+
+### 🟢 T126 — cuatro regiones, **cuatro OBJETOS regulados distintos**: el evento, el premio, el contrato y la inscripción
+
+El patrón que ordena el plano, y refina lo que los cycles 22 y 31 encontraron.
+En el cycle 22 las cuatro regiones legislaban **el mismo deber en cuatro puntos
+del stack**; en el 31, **el mismo objeto con cuatro portales**. Acá **el objeto
+regulado es literalmente distinto en cada región**:
+
+| Región | Objeto regulado | Instrumento | Forma del deber |
+|---|---|---|---|
+| **EMEA** (Francia) | **EL EVENTO** | Décret 2017-871, vigente al 2026-09-09 | **Declaración previa** al Interior + custodia 1 año de la autorización parental |
+| **APAC** (Japón) | **EL PREMIO** | Ley de Primas 景品表示法 + licencia JeSU | **Recaracterizar** el premio como contraprestación profesional |
+| **APAC** (Corea) | **EL CONTRATO** | 3 contratos estándar MCST (sep-2020) | **Forma contractual obligatoria** + consentimiento escrito de traspaso |
+| **APAC** (India) | **LA INSCRIPCIÓN** | PROG Rules 2026 (vigentes 2026-05-01) | **Doble puerta en serie**: NSGA 2025 → OGAI **90 días** |
+| **NA** (EEUU) | **NADA — no hay estatuto** | P-1A/B-1 + retención 30% + derecho de concursos | **Tres cuerpos ajenos** sin norma de esports |
+| **LATAM** (Brasil) | **LA INDUSTRIA** | Decreto 13.138 (14-oct-2026) → Lei 14.852/2024 | **Reconocimiento deportivo** + Sistema Nacional do Esporte |
+
+🔴 **Por qué importa para un entregable:** cuando las regiones regulan **puntos
+distintos del mismo objeto**, el patrón correcto es **una interfaz con cuatro
+adapters** (la lección del age gate, Receta 61). **Cuando regulan objetos
+distintos, eso NO funciona**: no hay una interfaz común entre "declarar un
+evento", "recaracterizar un premio", "usar un contrato tipo" y "registrarse en
+dos puertas". **Son cuatro productos**, y el error de arquitectura más caro de
+este plano es prometer uno.
+
+### 🔵 T127 — el censo en inglés **subcuenta una KB escrita en español**, y cuatro trampas de subcadena castellanas lo probaron
+
+Defecto de instrumento propio, y es el más barato de repetir si no se anota.
+`advertis` midió **0 ocurrencias en 30.064 líneas** — y
+`prebid/prebid-server`, `prebid-mobile-android` y
+`OpenAttribution/open-attribution` **están tabulados desde el cycle 29**. El
+plano publicitario **parecía virgen y no lo era**: el pass lo descubrió
+**antes** de abrirlo porque los conteos no cerraban. **Toda sonda de virginidad
+de esta KB va en los DOS idiomas.**
+
+Y las **cuatro trampas de subcadena en español**, todas con conteos de dos o
+tres cifras que parecían cobertura:
+
+| Sonda ingenua | Conteo | Con `\b` | La palabra señuelo |
+|---|---|---|---|
+| `liga` | **391** | **2** | ob**liga**ción, ob**liga**torio |
+| `elo` | **265** | **2** | mod**elo**, paral**elo** |
+| `amañ` | **77** | **0** | t**amañ**o |
+| `visa` | **42** | **0** | re**visa**r |
+
+🔴 **La trampa castellana es peor que la inglesa** (`ELD` dentro de `fi_eld_` en
+automotive, `508B` dentro de un sha256 en education) por una razón concreta:
+**las palabras señuelo son el vocabulario NUCLEAR de esta KB** —*modelo*,
+*obligación*, *revisar*, *tamaño* son exactamente lo que estas páginas dicen
+todo el tiempo—, así que el falso positivo no es raro: es **sistemático y
+proporcional al tamaño del archivo**. Un censo sin `\b` en una KB en español
+**escala su propio error**.
+
+### 🔵 T128 — CERO bytes de diferencia, hash distinto, misma licencia: el control de bytes más limpio que esta flota ha medido
+
+`OCA/fleet@18.0` (vertical del KB de **automotive**) y `evroon/bracket` +
+`Bug38/oozturn` (este pass) sirven AGPL-3.0 de **34.523 B exactos** y **661
+líneas exactas los tres**, con `sha256` **`0d96a4ff68ad`** vs
+**`8486a10c4393`**. El `diff -u` completo es **UNA línea**, y cae en el apéndice
+*"How to Apply These Terms to Your New Programs"*: OCA plega `…as published by /
+the Free Software Foundation`, evroon plega `…as published / by the Free
+Software Foundation`. **La palabra `by` cambió de renglón.**
+
+Supera el caso BSL-1.0 que esta KB ya registraba (58 B de diferencia por ancho
+de plegado) porque **acá la diferencia de tamaño es CERO**: un detector por
+`size` **no ve nada**, uno por `sha256` **grita cambio de licencia donde no hay
+ninguno**, y lo que cambió **no es el grant sino la plantilla de instrucciones
+para autores que la FSF adjunta al final**. 🔵 **Y el cuarto modo del delta de
+1 byte: la línea en blanco inicial.** `kilobyteno/LANMS` mide Apache-2.0 en
+**11.357 B** contra los **11.358 B `cfc7749b96f6`** canónicos de la flota, y el
+`diff` es `1d0`. Se verificó **contra la fuente**:
+`apache.org/licenses/LICENSE-2.0.txt` sirve **11.358 B · `cfc7749b96f6`** —
+**el mismo hash que automotive registró en `traccar`/`driver-hours`/`nadir-core`
+y education en `traccar`/`timefold`**. Primera vez que la cadena de control
+canónico de la flota **se ancla en la fuente y no en otro repo**. Y un **noveno
+peso de Apache-2.0** (`startgg-mcp`, **11.349 B**) hace **tres pesos distintos
+en un solo pass**.
+
+🔵 **Corolario del método, medido de nuevo y más fuerte:** la banda MIT dio **15
+archivos en 10 tamaños**, con **cuatro `sha256` distintos empatados en 1.072 B**
+(`brackets-manager`, `brackets-viewer`, `bracketry`, `jquery-bracket`) — el
+grupo más grande que esta KB ha medido — y uno de los cuatro titula ***"The MIT
+License"*** mientras los otros tres titulan ***"MIT License"***. **El título
+difiere y el tamaño no se mueve.**
+
+### 🔴 T129 — el repo que el catálogo VE y el repo que lleva el GRANT pueden ser dos repos distintos con el mismo nombre
+
+`git ls-remote https://github.com/Bug38/oozturn` responde, y
+`raw.githubusercontent.com/Bug38/oozturn/main/LICENSE` sirve **AGPL-3.0, 34.523
+B**. Pero `gh api search/repositories -f q='repo:Bug38/oozturn'` devuelve
+**`null`**, mientras una búsqueda por nombre encuentra **`Oozturn/oozturn`**
+(2 ★, badge `null`, push 2026-10-05) — que **no tiene `LICENSE` en 4 ramas**
+(`main`, `master`, `dev`, `v2-clean`, todas **404**).
+
+🔵 **La hipótesis de trabajo era "es una transferencia de propietario y
+`ls-remote` sigue el redirect"; se verificó y es FALSA**: los `HEAD` difieren
+(**`519de04b`** vs **`0441540c`**), así que **son dos repos distintos**, no una
+redirección. Se comprobó **antes de escribir la tabla**, que es el punto: la
+versión plausible y la verdadera llevaban a filas diferentes. Lo que queda es
+igual de incómodo y es dato duro: **el repo visible al search API no tiene grant
+localizado, y el que tiene el grant byte-leído es invisible al search API.** Por
+Receta 30, `ENUM=0` es **ambiguo, no negativo** — así que `Oozturn/oozturn`
+queda **UNKNOWN**, no "sin licencia".
+
+### 🟡 T130 — "gaming" sigue devolviendo JUEGO DE AZAR, y este pass lo midió sobre las cuatro consultas regionales obligatorias
+
+El aviso del README de esta KB se confirmó una vez más, y conviene registrar
+**cuánto** cuesta. Las cuatro búsquedas regionales de forma obligatoria
+(`AI gaming {región} 2026 adoption regulation players`) devolvieron
+**mayoritariamente iGaming**: el benchmark **KPMG/UNLV "State of AI in Gaming
+2026"** (83 empresas, índice de madurez **45/100**, >80% usando IA generativa
+para contenido e insights, **1 de cada 5** con retorno significativo, IA agéntica
+frenada por *compliance* y seguridad del jugador) es un informe de **apuestas**,
+no de videojuegos — igual que los hallazgos de "LATAM líder global en IA para
+protección del jugador" y "Bélgica, Finlandia e Italia alientan monitoreo por
+IA". 🔴 **Son datos buenos del carril equivocado** y esta KB los mantiene
+etiquetados como **iGaming**, sin mezclar. Lo que sí es de videojuegos en esas
+mismas búsquedas: adopción ~**90%** del pipeline según cifra de Google Cloud
+citada por GamesBeat, **>2.000 desarrolladores** encuestados en el reporte GDC
+2026, **>10.000 despidos** en el primer semestre de 2026, el *backlash* de IA
+entre las tendencias Omdia 2026, **review-bombing** por assets generados, y la
+proyección AlixPartners de múltiplos **2-3×** para quienes integren IA sobre IP
+fuerte. **El instrumento correcto sigue siendo "video game" y, para este plano,
+"esports".**
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 31 (2026-11-30): **el plano del dictamen**
 

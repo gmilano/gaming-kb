@@ -1,8 +1,43 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## 🆕 2026-12-01 — pass cycle 32
+
+**Plano: el TORNEO.** De la inscripción al premio, pasando por quien certifica
+el resultado. Licencias **byte-leídas** del archivo (`wc -c` sobre FICHERO, nunca
+sobre `$(curl)`), ★ y `pushed_at` por `gh api -X GET search/repositories -f
+q='repo:owner/name'`.
+
+| Agente / MCP | ★ | Licencia (bytes · sha256-12) | `pushed_at` | Nota del pass |
+|---|---|---|---|---|
+| [opgginc/opgg-mcp](https://github.com/opgginc/opgg-mcp) | **109** | **MIT** (1.062 B · `224399f87abc`) | 2026-11-19 | El techo agéntico del plano, y es **consulta**: no toca un bracket |
+| [magnusquest/startgg-mcp](https://github.com/magnusquest/startgg-mcp) | 1 | **Apache-2.0** (**11.349 B** · `7499dbd79f7e`) | 2026-04-17 | 🔴 **El único que ESCRIBE el resultado** (reporta ganadores de un set). 1 ★ |
+| [tomo789/startgg-mcp-server](https://github.com/tomo789/startgg-mcp-server) | 0 | **MIT** (1.088 B · `ed8a74da39b6`) | 2026-09-08 | Read-only sobre el GraphQL de start.gg |
+| [okeahdavid/vlr-stats-mcp](https://github.com/okeahdavid/vlr-stats-mcp) | 0 | **MIT** (1.062 B · `bd1e1e78cb74`) | 2026-07-05 | VALORANT vía VLR.gg |
+| [resilientbeast/grid-esports-mcp](https://github.com/resilientbeast/grid-esports-mcp) | 1 | 🟡 **ENUM=0** (2 ramas × 5 nombres) | 2026-02-01 | Requiere API key de GRID: dato propietario |
+| [KerolosAdib/startgg-mcp](https://github.com/KerolosAdib/startgg-mcp) | 0 | 🟡 **ENUM=0** | 2026-10-19 | Tercer MCP de start.gg ubicado |
+| [maxgfr/bracketeer](https://github.com/maxgfr/bracketeer) | 3 | **MIT** (1.063 B · `5488915b297d`) | 2026-11-02 | 🟢 Motor + `skills/bracketeer/SKILL.md` (**7.933 B, verificado**) + MCP anunciado |
+
+**Lo que mide este pass:** **110 ★ del lado que LEE** un esport
+(109+1+0) contra **1 ★ del lado que lo OPERA** (1+0+0). **110 a 1**, y es la
+**cuarta repetición consecutiva** de la misma forma tras el 77:1 del cycle 28,
+el *"escriben mods / ninguno revisa"* del 29 y el *"desmontar / no preservar"*
+del 30.
+
+🔴 **Y la 16ª lección de licencia de esta KB, del tier de clasificación:**
+`sublee/trueskill` (**803 ★**) es **BSD-3 limpio en 2.171 B** y su **primera
+sección** (`Caution`) dice que **Microsoft sólo permite Xbox Live o proyectos no
+comerciales** usar la marca, con el autor recomendando *"find another rating
+system"* si el proyecto es comercial. **Badge `NOASSERTION`.** Primer caso medido
+donde el grant es permisivo y completo **y el mismo archivo veta el uso
+comercial por una vía que no es el derecho de autor**. Remedio permisivo real:
+`openskill.py` (378 ★, MIT 1.068 B) y `openskill.js` (262 ★, MIT 1.100 B).
+
+🔴 **404 listados como vivos:** `opgginc/esports-mcp` (en awesome.ecosyste.ms y
+glama.ai) y `VashSoftware/vash-esports`.
 
 ## 🆕 2026-11-30 — pass cycle 31
 

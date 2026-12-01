@@ -1,8 +1,80 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## 🆕 2026-12-01 — pass cycle 32
+
+**Plano: el TORNEO.** Estructura → clasificación → plataforma → integridad.
+Existencia por `git ls-remote` (**25/25 direcciones nuevas resueltas, 0 muertas**), licencia por **byte-read**,
+★/`pushed_at` por `search/repositories`.
+
+| Repo | ★ | Licencia (bytes · sha256-12) | `pushed_at` | Nota |
+|---|---|---|---|---|
+| [evroon/bracket](https://github.com/evroon/bracket) | **1.763** | **AGPL-3.0** (34.523 B · `8486a10c4393`) | **2026-12-01** | Líder del plano, **pusheado el día del pass**. Sin OAuth/SSO ni stream |
+| [sublee/trueskill](https://github.com/sublee/trueskill) | **803** | ⛔ **BSD-3 + veto de marca** (2.171 B · `2641492d23dc`) | 2023-08-30 | Ver la 16ª lección: permisivo e inentregable |
+| [teijo/jquery-bracket](https://github.com/teijo/jquery-bracket) | **500** | **MIT** (1.072 B · `271fa515ccf9`) | 2023-07-30 | Techo histórico, muerto hace ~2,4 años |
+| [vivekjoshy/openskill.py](https://github.com/vivekjoshy/openskill.py) | 378 | **MIT** (1.068 B · `8e43b4539885`) | 2026-05-12 | El rating entregable |
+| [Drarig29/brackets-manager.js](https://github.com/Drarig29/brackets-manager.js) | 332 | **MIT** (1.072 B · `499cdb406cac`) | 2026-09-20 | La lógica de referencia |
+| [g-loot/react-tournament-brackets](https://github.com/g-loot/react-tournament-brackets) | 304 | ⚠️ **LGPL-2.1** (26.526 B · `20c17d8b8c48`) | 2024-07-12 | El más estrellado de la vista y el único no permisivo |
+| [moodysalem/react-tournament-bracket](https://github.com/moodysalem/react-tournament-bracket) | 284 | **MIT** (1.084 B · `a5b6030bca88`) | 2022-12-08 | ⛔ `archived: true` |
+| [philihp/openskill.js](https://github.com/philihp/openskill.js) | 262 | **MIT** (1.100 B · `a0cd6a54de20`) | **2026-11-28** | El brazo JS, vivo |
+| [Drarig29/brackets-viewer.js](https://github.com/Drarig29/brackets-viewer.js) | 231 | **MIT** (1.072 B · `1599fa2d5e74`) | 2026-09-19 | Vista del par |
+| [MohOulabi/react-brackets](https://github.com/MohOulabi/react-brackets) | 158 | **MIT** (1.082 B · `aa6416f9ce1a`) | 2026-11-20 | Vista React viva |
+| [slashinfty/tournament-organizer](https://github.com/slashinfty/tournament-organizer) | 57 | **MIT** (1.070 B · `817f85ad28af`) | 2026-10-12 | Motor con suizo |
+| [sbachinin/bracketry](https://github.com/sbachinin/bracketry) | 41 | **MIT** (1.072 B · `a8d473c0e942`) | 2026-03-18 | Render agnóstico |
+| [etournity/etournity](https://github.com/etournity/etournity) | 31 | **GPL-3.0** (34.888 B · `f817886ee6bb`) | 2025-12-17 | Plataforma online, quieta |
+| [kilobyteno/LANMS](https://github.com/kilobyteno/LANMS) | 9 | **Apache-2.0** (**11.357 B** · `c71d239df917`) | **2026-12-01** | Único permisivo del tier plataforma. Rama default **`develop`** |
+| [JanWittler/TournamentKit](https://github.com/JanWittler/TournamentKit) | 4 | **MIT** (1.067 B · `0076062d7b81`) | 2023-10-11 | Swift, quieto |
+| [maxgfr/bracketeer](https://github.com/maxgfr/bracketeer) | 3 | **MIT** (1.063 B · `5488915b297d`) | 2026-11-02 | 8 estructuras + Elo + skill + MCP. v0.1.0 |
+| [Oozturn/oozturn](https://github.com/Oozturn/oozturn) | 2 | 🟡 **ENUM=0 en 4 ramas** | 2026-10-05 | **Distinto repo** que `Bug38/oozturn` |
+| [Aquilabot/brackets](https://github.com/Aquilabot/brackets) | 0 | **MIT** (1.082 B · `f0e8cd40ebc2`) | 2026-10-27 | Go |
+| [Bug38/oozturn](https://github.com/Bug38/oozturn) | n/d | **AGPL-3.0** (34.523 B · `8486a10c4393`) | — | Lleva el grant y **el search API no lo ve** |
+
+### Controles de bytes de este pass — el mejor par de la flota hasta ahora
+
+🔵 **CERO bytes de diferencia, hash distinto, misma licencia, y el delta está
+FUERA del grant.** `OCA/fleet@18.0` (la vertical del KB de **automotive**) y
+`evroon/bracket` + `Bug38/oozturn` sirven AGPL-3.0 de **34.523 B exactos** y
+**661 líneas exactas los tres**, con `sha256` **`0d96a4ff68ad`** vs
+**`8486a10c4393`**. El `diff -u` es **UNA línea** y cae en el apéndice *"How to
+Apply These Terms"*: OCA plega `…as published by / the Free Software
+Foundation`, evroon plega `…as published / by the Free Software Foundation`.
+**La palabra `by` cambió de renglón.** Supera el caso BSL-1.0 que esta KB ya
+tenía (58 B por plegado) porque acá la diferencia es **0 B**: un detector por
+`size` no ve nada y uno por `sha256` **grita cambio de licencia donde no hay
+ninguno** — y lo que cambió **no es el grant, es la plantilla de instrucciones
+para autores**.
+
+🔵 **Cuarto modo del delta de 1 byte, y es la LÍNEA EN BLANCO INICIAL.**
+`kilobyteno/LANMS` sirve Apache-2.0 en **11.357 B** contra los **11.358 B**
+`cfc7749b96f6` que esta flota tiene por canónico; el `diff` es `1d0`: **una
+línea vacía al principio**. Se verificó **contra la fuente**:
+`apache.org/licenses/LICENSE-2.0.txt` sirve **11.358 B · `cfc7749b96f6`**, el
+mismo hash que el KB de automotive registró en `traccar`/`driver-hours`/
+`nadir-core` y el de education en `traccar`/`timefold`. **Primera vez que la
+cadena de control canónico de la flota se ancla en la FUENTE y no en otro
+repo.** Modos del delta de 1 B ahora: el `\n` que come `$(curl …)`, el ancho de
+plegado de BSL-1.0, el **typo** de `compressonator`, y **la línea en blanco
+inicial**.
+
+🔵 **Banda MIT: 15 archivos, 10 tamaños, y divergencia de hash DENTRO del
+tamaño.** 1.062 ×2 · 1.063 · 1.067 · 1.068 · 1.070 · **1.072 ×4** · 1.082 ×2 ·
+1.084 · 1.088 · 1.100. El **cuádruple empate en 1.072 B con cuatro `sha256`
+distintos** (`brackets-manager`, `brackets-viewer`, `bracketry`,
+`jquery-bracket`) es el grupo más grande que esta KB ha medido — y
+`jquery-bracket` titula ***"The MIT License"*** mientras los otros tres titulan
+***"MIT License"***: **el título difiere y el tamaño no se mueve.** Hash
+distinto a igual tamaño también en 1.062 y 1.082. **Ni el tamaño ni el hash
+identifican un grant; el tamaño sigue siendo filtro y nunca veredicto.**
+
+🔵 **Tres pesos de Apache-2.0 en un solo pass**: `magnusquest/startgg-mcp` mide
+**11.349 B** (`7499dbd79f7e`), `LANMS` **11.357 B** y el canónico de apache.org
+**11.358 B**. ⚠️ **No se numera como "el noveno"**: esta KB registra que
+Apache-2.0 midió 8 pesos distintos en un pass anterior **pero no guardó los
+ocho valores**, así que no se puede saber si éstos son nuevos — se reporta el
+conteo del pass y no un ordinal que no se puede sostener.
 
 ## 🆕 2026-11-30 — pass cycle 31
 

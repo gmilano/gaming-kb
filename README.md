@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🎮 Gaming KB
@@ -155,7 +155,43 @@ updated: 2026-11-30
 > gasto viene apagado)—, mientras **Brasil, Indonesia y Corea** mudaron al Estado
 > **de clasificar a AUDITAR** lo que el estudio declara.
 
-> **Último pass: 2026-11-30 (cycle 31).** (Los cycles **29** —*el plano del
+> **Desde el cycle 32**, el **plano del torneo**: inscripción, siembra,
+> estructura, reporte de resultado, clasificación, premio e integridad — quién
+> autoriza **competir** y quién certifica un **resultado**. Medido virgen antes
+> de abrirlo (`tournament` 1, `bracket` 1, `seeding`/`prize`/`referee`/
+> `integrity`/`ESIC`/`JeSU`/`match-fix`/`start.gg`/`FACEIT`: **cero en 31
+> passes**), distinguiendo lo que ya estaba: `matchmaking` 39 y `openskill` 27
+> son del cycle 24, y `leaderboard` 24 es **estadística persistente, no llave de
+> eliminación**. Es la capa donde **el motor de estructura está resuelto y es
+> MIT** (`brackets-manager` 332 ★, `bracketeer` con 8 estructuras) y donde las
+> **cuatro regiones regulan OBJETOS DISTINTOS** —Francia **el evento**
+> (declaración previa + custodia parental de 1 año), Japón **el premio** (Ley de
+> Primas y la licencia JeSU, con la propia CAA diciendo que **nunca fue
+> requisito**), Corea **el contrato** (3 contratos estándar MCST), India **la
+> inscripción en dos puertas en serie** (NSGA 2025 → OGAI, **90 días** que
+> empiezan *después*), Brasil **la industria** (Decreto 13.138 del
+> **14-oct-2026**) y EEUU **nada**: allí el deber vive en inmigración, impuestos
+> y derecho de concursos—. 🔴 **Y por eso el patrón del cycle 22 NO sirve acá**:
+> cuando las regiones regulan puntos distintos del mismo objeto, se resuelve con
+> *una interfaz y cuatro adapters*; cuando regulan **objetos distintos**, son
+> **cuatro productos**, y prometer uno es el error de arquitectura más caro del
+> plano. Trae la **16ª lección** (Receta 95): **`sublee/trueskill`, 803 ★, sirve
+> un BSD-3 impecable cuya PRIMERA sección veta el uso comercial de la marca
+> —"Microsoft permits only Xbox Live games or non-commercial projects"— con el
+> autor recomendando por escrito *"find another rating system"*, y el badge dice
+> `NOASSERTION`.** Es el primer caso medido donde el grant **es permisivo,
+> completo y válido** y el archivo **igualmente prohíbe el caso de uso**, por una
+> vía que **no es el derecho de autor**: ningún canal de esta casa la detecta, y
+> se encontró **leyendo el archivo hasta el final**. Remedio permisivo real:
+> `openskill.py` (378 ★) y `openskill.js` (262 ★). La hipótesis de entrada
+> —*"los Olympic Esports Games 2027 son el ancla institucional"*— quedó
+> **refutada**: el COI y Arabia Saudí **terminaron la cooperación en oct-2025** y
+> hoy **no hay sede ni fecha**, así que el plano **no tiene federación
+> internacional** y el árbitro de facto es **ESIC, una asociación privada** — con
+> sanciones públicas y detalladas y **cero instrumento open source** para
+> producirlas.
+
+> **Último pass: 2026-12-01 (cycle 32).** (Los cycles **29** —*el plano del
 > invitado*— y **30** —*el plano del final*— están registrados en
 > `agents/trending.md`, `repos/trending.md` e `intel/trends.md`, pero **no dejaron
 > blurb en este README**.)

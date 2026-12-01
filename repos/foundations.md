@@ -1,8 +1,74 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## 🏆 Pass 2026-12-01 (cycle 32) — fundaciones del **plano del torneo**: inscripción → siembra → estructura → reporte → clasificación → premio → integridad
+
+**Virgen medido ANTES de abrir el plano**, sobre 30.064 líneas: `tournament` 1,
+`bracket` 1, `seeding` 0, `siembra` 0, `double elimination` 0, `swiss` 0,
+`round robin` 0, `prize` 0, `referee` 0, `árbitro` 0, `integrity` 0, `ESIC` 0,
+`KeSPA` 0, `JeSU` 0, `match-fix` 0, `Olympic` 0, `start.gg` 0, `challonge` 0,
+`toornament` 0, `FACEIT` 0, `brackets-manager` 0, `tournament-organizer` 0,
+`\belo\b` **2**. 🔵 **Lo que NO era virgen se declara en vez de revenderse:**
+`matchmaking` **39** y `openskill` **27** ya estaban (el emparejamiento casual y
+la métrica de habilidad entraron por el cycle 24), y `leaderboard` **24** está
+pero **es el servicio de estadística persistente de Talo, no la estructura de un
+torneo** — tabla de posiciones no es llave de eliminación.
+
+### El tier 1 — **el motor de estructura**: permisivo, abundante y el único tier sano del plano
+
+| Repo | ★ | Licencia (byte-leída) | `pushed_at` | Qué resuelve |
+|---|---|---|---|---|
+| [Drarig29/brackets-manager.js](https://github.com/Drarig29/brackets-manager.js) | **332** | ✅ **MIT** (`LICENSE` **1.072 B** · `499cdb406cac`) | 2026-09-20 | **La referencia del tier.** Sólo lógica, sin GUI: round robin, simple y doble eliminación. Es la pieza que un entregable embute |
+| [Drarig29/brackets-viewer.js](https://github.com/Drarig29/brackets-viewer.js) | 231 | ✅ **MIT** (`LICENSE` **1.072 B** · `1599fa2d5e74`) | 2026-09-19 | El par de render del anterior. Separación limpia lógica/vista |
+| [maxgfr/bracketeer](https://github.com/maxgfr/bracketeer) | 3 | ✅ **MIT** (`LICENSE` 1.063 B · `5488915b297d`) | 2026-11-02 | 🟢 **El más completo en formatos y el único con superficie de agente** (SKILL.md 7.933 B + MCP): 8 estructuras + Elo, CLI + librería ESM/CJS tipada. ⚠️ **v0.1.0 y el paquete raíz es `private: true`** — lo publicado es `bracketeer-cli`, no `bracketeer` |
+| [slashinfty/tournament-organizer](https://github.com/slashinfty/tournament-organizer) | 57 | ✅ **MIT** (`LICENSE` 1.070 B · `817f85ad28af`) | 2026-10-12 | Motor JS de torneos con emparejamiento suizo; alternativa viva y mantenida |
+| [MohOulabi/react-brackets](https://github.com/MohOulabi/react-brackets) | 158 | ✅ **MIT** (`LICENSE` **1.082 B** · `aa6416f9ce1a`) | 2026-11-20 | Componente React de bracket, vivo. La vista permisiva más usada que sigue recibiendo push |
+| [sbachinin/bracketry](https://github.com/sbachinin/bracketry) | 41 | ✅ **MIT** (`LICENSE.md` **1.072 B** · `a8d473c0e942`) | 2026-03-18 | Render de llaves agnóstico de framework. Sólo dibuja: no calcula |
+| [g-loot/react-tournament-brackets](https://github.com/g-loot/react-tournament-brackets) | **304** | ⚠️ **LGPL-2.1** (`LICENSE` **26.526 B** · `20c17d8b8c48`) | 2024-07-12 | 🔴 **El más estrellado del tier de vista y el único NO permisivo.** LGPL-2.1 en un **componente React** es una pregunta real, no formal: el bundler **enlaza estáticamente**, así que la excepción de enlace dinámico que hace cómoda a la LGPL **no aplica como en un `.so`**. Sin push desde 2024-07 |
+| [Aquilabot/brackets](https://github.com/Aquilabot/brackets) | 0 | ✅ **MIT** (`LICENSE` **1.082 B** · `f0e8cd40ebc2`) | 2026-10-27 | Librería Go de brackets. Útil si el backend del cliente es Go; sin tracción |
+| [JanWittler/TournamentKit](https://github.com/JanWittler/TournamentKit) | 4 | ✅ **MIT** (`LICENSE.txt` 1.067 B · `0076062d7b81`) | 2023-10-11 | Modelo de torneo en Swift. ⚠️ **Sin push desde 2023-10** |
+| [teijo/jquery-bracket](https://github.com/teijo/jquery-bracket) | **500** | ✅ **MIT** (`LICENSE` **1.072 B** · `271fa515ccf9`) | 2023-07-30 | 🔴 **El techo histórico de estrellas del plano y está muerto**: sin push en ~2,4 años, y es jQuery. Se tabula como **señal de demanda**, no como punto de partida |
+| [moodysalem/react-tournament-bracket](https://github.com/moodysalem/react-tournament-bracket) | 284 | ✅ **MIT** (`LICENSE` **1.084 B** · `a5b6030bca88`) | 2022-12-08 | ⛔ **`archived: true`.** 284 ★ congeladas. No se parte de acá |
+
+### El tier 2 — **la clasificación**: donde el permisivo NO alcanza
+
+| Repo | ★ | Licencia (byte-leída) | Veredicto |
+|---|---|---|---|
+| [vivekjoshy/openskill.py](https://github.com/vivekjoshy/openskill.py) | **378** | ✅ **MIT** (`LICENSE` 1.068 B · `8e43b4539885`) | 🟢 **La elección por defecto.** Weng-Lin, multi-equipo y multi-jugador asimétrico; el proyecto se posiciona como *"open license"* frente a TrueSkill |
+| [philihp/openskill.js](https://github.com/philihp/openskill.js) | **262** | ✅ **MIT** (`LICENSE` **1.100 B** · `a0cd6a54de20`) | 🟢 El original en JS del que deriva el port Python. **Pusheado 2026-11-28**: los dos brazos están vivos |
+| [sublee/trueskill](https://github.com/sublee/trueskill) | **803** | ⛔ **BSD-3 + veto de marca** (`LICENSE` **2.171 B** · `2641492d23dc`, badge `NOASSERTION`) | 🔴 **El más estrellado del plano entero y el único inentregable.** Su sección `Caution` limita el uso de la marca a **Xbox Live o proyectos no comerciales** y el autor recomienda *"find another rating system"* si el proyecto es comercial. **Un engagement de Globant es exactamente el caso excluido** |
+
+### El tier 3 — **la plataforma completa**: existe, es grande, y es copyleft
+
+| Repo | ★ | Licencia (byte-leída) | `pushed_at` | Nota |
+|---|---|---|---|---|
+| [evroon/bracket](https://github.com/evroon/bracket) | **1.763** | ⚠️ **AGPL-3.0** (`LICENSE` **34.523 B** · `8486a10c4393`) | **2026-12-01** | 🟢 **El líder absoluto del plano y está vivo HOY** (push del día de este pass, resolviendo el conflicto de los directorios, que lo daban en may-2025 y oct-2026). FastAPI + Next.js, suizo/simple/round robin, Docker. ⚠️ **Sin OAuth ni SSO** y **sin integración de stream**: las dos cosas que un torneo real necesita |
+| [Bug38/oozturn](https://github.com/Bug38/oozturn) | n/d | ⚠️ **AGPL-3.0** (`LICENSE` **34.523 B** · `8486a10c4393`, **byte-idéntico** al anterior) | — | Gestión de LAN multi-torneo. 🔴 **Invisible al search API** (`repo:Bug38/oozturn` → `null`) pese a existir: ver el defecto de canal del pass |
+| [kilobyteno/LANMS](https://github.com/kilobyteno/LANMS) | 9 | ✅ **Apache-2.0** (`LICENSE` **11.357 B** · `c71d239df917`) | **2026-12-01** | 🟢 **El único permisivo del tier y también pusheado hoy.** ⚠️ Es **LAN party management**, no liga: gestiona el evento, no la competencia. **Rama default `develop`, no `main`** — la licencia se leyó en las dos |
+| [etournity/etournity](https://github.com/etournity/etournity) | 31 | ⚠️ **GPL-3.0** (`LICENSE.md` **34.888 B** · `f817886ee6bb`) | 2025-12-17 | Plataforma de torneos online. Sin push en ~12 meses |
+| [Oozturn/oozturn](https://github.com/Oozturn/oozturn) | 2 | 🟡 **ENUM=0 en 4 ramas** (`main`, `master`, `dev`, `v2-clean`) | 2026-10-05 | 🔴 **No es el mismo repo que `Bug38/oozturn`** (HEAD `0441540c` vs `519de04b`): se verificó antes de publicar. El search API **sólo ve éste**, y **éste no tiene grant localizado** |
+
+### El tier 4 — **la integridad**: cero, y el cero se escribe
+
+**No se ubicó ninguna pieza open source** —ni de juegos ni genérica— para
+detección de amaño, instrucción de expediente de integridad o resolución de
+apelación competitiva. El árbitro de facto del sector (**ESIC**) publica
+**sanciones** pero no instrumento. Se buscó con `match-fixing`, `integrity`,
+`ESIC`, `referee`, `anti-doping` y los equivalentes en español. **Hueco
+declarado, no cobertura.**
+
+### Direcciones que un buscador devolvió y NO son hallazgos
+
+🔴 `VashSoftware/vash-esports` (*"Next-Gen Esports Platform"*) → **404** por
+`git ls-remote`. 🔴 `opgginc/esports-mcp` → **404**, y está **listado en
+awesome.ecosyste.ms y en glama.ai**. 🟡 `binary-touch/react-brackets` → existe
+(HEAD `c37c9d0c`, distinto de `MohOulabi/react-brackets` `758aec72`) pero
+**ENUM=0** y el search API lo rechaza con **422**: se deja **sin tabular como
+usable** en vez de inventarle una licencia. **Un listado de directorio no es una
+dirección viva.**
 
 ## 🧫 Pass 2026-11-30 (cycle 30) — **el plano del FINAL**: lo que queda cuando el editor apaga el servidor — y la capa entera es copyleft salvo cuatro piezas
 

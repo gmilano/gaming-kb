@@ -1,8 +1,76 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## 🔴 Lo más importante del pass 2026-12-01 (cycle 32): **el plano del TORNEO** —inscripción, siembra, estructura, reporte de resultado, clasificación, premio e integridad— y la **16ª lección: un grant permisivo puede traer, EN EL MISMO ARCHIVO, una prohibición que no es de copyright**
+
+**El hallazgo del pass, y es el que hay que leer antes de elegir un sistema de
+rating.** `sublee/trueskill` (**803 ★**) sirve un `LICENSE` de **2.171 B**
+(`sha256 2641492d23dc`) cuyo cuerpo es un **BSD-3 impecable**. Pero su **primera
+sección no es el grant: se titula `Caution`**, y dice que el proyecto está
+abierto bajo BSD **pero la marca TrueSkill(TM) no**, que *"Microsoft permits only
+Xbox Live games or non-commercial projects to use TrueSkill(TM)"* y —textual del
+propio autor— ***"If your project is commercial, you should find another rating
+system."*** El badge de la API dice **`NOASSERTION`**, así que **nadie que lea
+badges ve nunca esa frase**.
+
+Las 15 lecciones de licencia de esta KB eran todas sobre **dónde** vive el grant
+(raíz, rama, subdirectorio, README, puntero, lista de alcance, bandera de build)
+o **qué dice** el grant. Ésta es la primera donde **el grant es permisivo, está
+completo, es válido — y el archivo igualmente te dice que no lo uses**: la
+restricción es **de marca**, vive **fuera del derecho de autor**, y por eso
+ningún canal de licencia de esta casa la habría detectado. Se encontró
+**leyendo el archivo entero en vez de clasificarlo**.
+
+🟢 **Y el remedio ya existe, lo documenta el propio ecosistema y es permisivo de
+verdad**: `openskill.py` (**378 ★**, MIT **1.068 B**) y `openskill.js`
+(**262 ★**, MIT **1.100 B**) se presentan explícitamente como alternativa *"open
+license"* a TrueSkill, sobre el modelo **Weng-Lin** (JMLR 12:267-300, 2011).
+⚠️ **Lo que NO se afirma aquí:** el README de openskill dice *"Open License"*, **no
+dice "patente"**, y esta KB **no ubicó** ninguna reivindicación de patente — la
+restricción medida es **de marca y de permiso del titular**, y así se escribe.
+
+### La asimetría agéntica del plano: **110 ★ para LEER un esport, 1 ★ para CORRERLO**
+
+Mismo canal, mismo día. La capa de agentes de este plano sabe **consultar
+resultados** y no sabe **operar un torneo**:
+
+| Lado del plano | Agente / servidor MCP | ★ | Licencia (byte-leída) | Qué hace |
+|---|---|---|---|---|
+| **LEER** (consulta) | [opgginc/opgg-mcp](https://github.com/opgginc/opgg-mcp) | **109** | ✅ **MIT** (`LICENSE` 1.062 B · `224399f87abc`) | MCP de OP.GG: estadística de LoL/esports. Es **el techo de estrellas de todo el plano agéntico** y no toca un bracket |
+| **LEER** (consulta) | [resilientbeast/grid-esports-mcp](https://github.com/resilientbeast/grid-esports-mcp) | 1 | 🟡 **ENUM=0** en 2 ramas × 5 nombres (ambiguo, no negativo — Receta 30) | Puente LLM ↔ API de GRID.gg. **Requiere API key**: el dato es de un proveedor cerrado |
+| **LEER** (consulta) | [okeahdavid/vlr-stats-mcp](https://github.com/okeahdavid/vlr-stats-mcp) | 0 | ✅ **MIT** (`LICENSE` 1.062 B · `bd1e1e78cb74`) | Datos de VALORANT esports vía VLR.gg |
+| **OPERAR** (escribe el resultado) | [magnusquest/startgg-mcp](https://github.com/magnusquest/startgg-mcp) | **1** | ✅ **Apache-2.0** (`LICENSE` **11.349 B** · `7499dbd79f7e`) | 🔴 **El único medido que REPORTA GANADORES**: lee sets de un bracket y escribe el resultado. Necesita token personal |
+| **OPERAR** (sólo lectura) | [tomo789/startgg-mcp-server](https://github.com/tomo789/startgg-mcp-server) | 0 | ✅ **MIT** (`LICENSE` 1.088 B · `ed8a74da39b6`) | MCP **read-only** sobre el GraphQL de start.gg: torneos, eventos, entrants, sets, standings, streams |
+| **OPERAR** | [KerolosAdib/startgg-mcp](https://github.com/KerolosAdib/startgg-mcp) | 0 | 🟡 **ENUM=0** en 2 ramas × 5 nombres | Tercer MCP de start.gg ubicado; sin grant localizado |
+| **MOTOR con piel agéntica** | [maxgfr/bracketeer](https://github.com/maxgfr/bracketeer) | 3 | ✅ **MIT** (`LICENSE` 1.063 B · `5488915b297d`) | 🟢 **El único motor del plano que trae su propia superficie de agente**: `skills/bracketeer/SKILL.md` **verificado, 7.933 B**, más un MCP server anunciado en README. Estructuras: single/double elim, swiss, round robin, groups, ladder, stepladder, page playoff, + Elo |
+
+**La cuenta:** lado lectura **109 + 1 + 0 = 110 ★**; lado operación
+**1 + 0 + 0 = 1 ★**. **Asimetría de 110 a 1.** Es la **cuarta vez consecutiva**
+que esta KB mide la misma forma —cycle 28: generación de audio 1.390 ★ contra
+runtime 18 ★ (77:1); cycle 29: 9.809 ★ que **escriben** mods y ninguno que
+**revise**; cycle 30: todo el peso en **desmontar** y nada en **preservar**— y
+ahora el agente **consulta** el esport y no lo **administra**. 🔴 **No es
+coincidencia de catálogo: en los cuatro planos el lado con estrellas es el que
+no asume responsabilidad por el resultado.**
+
+### Lo que NO tiene capa agéntica, y es el hueco de producto del pass
+
+**La integridad.** ESIC —una asociación privada, no una federación— resolvió en
+2026 expedientes con nombre y fecha: **baneo de por vida** a *Vintage* y **cinco
+años** a *DarkMago* por intento de amaño en el Dota 2 del Esports World Cup
+(registro con fecha efectiva **2026-07-14**), **cuatro años** a *nifee* por
+manipulación y corrupción ligada a apuestas en ESL Pro League S22 (abr-2026),
+cinco jugadores de **NOMERCY** por manipulación en Roman Imperium Cup VII
+(listado **2026-10-15**), **cinco años** por bajo rendimiento deliberado en un
+partido de eBasketball de H2HGGL, y **seis participantes de Team SENZA** con
+órdenes de 12 meses más **USD 20.000** de penalidad al equipo —con ESIC
+aclarando que esas últimas se basan en **no cooperación** y **no** constituyen
+hallazgo de amaño—. **Cero herramientas open source ubicadas** para detectar
+amaño, instruir el expediente o resolver la apelación. Las sanciones son
+públicas y el instrumento no existe: ésa es la Receta 94.
 
 ## 🔴 Lo más importante del pass 2026-11-30 (cycle 30): **el plano del FINAL** —qué sobrevive al apagado de un juego— y el hallazgo de que **la capa agéntica se fue entera a DESMONTAR juegos y no hay NI UN agente que los PRESERVE**
 
