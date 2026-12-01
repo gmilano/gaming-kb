@@ -4,6 +4,213 @@ region: Global
 updated: 2026-12-01
 ---
 
+> ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
+>
+> **Este fichero contiene DOS series de IDs que COLISIONAN en el rango 87-95.**
+> Medido en este pass (cycle 33) con el orden correcto —**numérico, no de
+> fichero**:
+>
+> - **Serie llana `Receta N`:** `1`…`95`, **sin un solo duplicado interno**.
+> - **Serie prefijada `Receta PN`:** `P87`…`P95`.
+> - ⇒ **los números 87, 88, 89, 90, 91, 92, 93, 94 y 95 están OCUPADOS DOS
+>   VECES**, una en cada serie. Las `P87`-`P95` son del plano del invitado y del
+>   final (mods, DSA, CRA, EOL, emulador) y viven **arriba** del fichero; las
+>   `87`-`95` llanas son del plano del torneo y del dictamen y viven **al final**.
+>
+> **NO se renumeró nada**, y la razón es la misma que en `automotive-kb`: las
+> referencias existentes en esta KB resuelven **a los ocupantes previos** de esos
+> IDs, así que **hay que leer cada referencia para saber a cuál apunta**.
+> Renumerar a ciegas rompería citas correctas.
+>
+> 🔴 **El pass cycle 33 numeró desde el MÁXIMO REAL DE LAS DOS SERIES (95) ⇒
+> Recetas 96-99**, que están **libres en ambas** y por tanto **no son ambiguas**.
+>
+> 🔵 **La regla de instrumento, porque el error es fácil y ya se pagó:**
+> `grep -oE '^## P[0-9]+' | tail -3` **devuelve orden de FICHERO, no orden
+> numérico**, y aquí además `## P…` **no es el formato de este fichero** (es
+> `## 🆕 Receta …`). La sonda correcta es:
+> `grep -oE 'Receta P?[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n | tail -1`
+
+## 🆕 Receta 96: **El expediente DAC7 del portal de creadores** (EMEA) — el entregable NO es un cálculo, es un archivo que vive DIEZ AÑOS
+
+**Para quién:** estudio o publisher con un portal de UGC que **paga** a creadores
+residentes en la UE. **Aplica aunque el estudio sea de EEUU**: el ámbito lo fija
+la residencia del vendedor, no la del operador.
+
+**Por qué no se puede comprar hecho:** la oferta open source de reporte DAC7 es
+**cero** (ver T138). Lo que existe es el sustrato de dinero; **el expediente hay
+que construirlo**.
+
+**Piezas, todas con licencia byte-leída el 2026-12-01:**
+
+| Pieza | Repo | Licencia (bytes · `sha256`-12) | Papel |
+|---|---|---|---|
+| Marketplace + payout | [mercurjs/mercur](https://github.com/mercurjs/mercur) sobre [medusajs/medusa](https://github.com/medusajs/medusa) | **MIT** (1.062 B · `28e6cee89a90`) / **MIT** (1.075 B · `f792b19e548b`) | El vendedor y su payout. Permisivo ⇒ vendorizable. |
+| Libro mayor | [formancehq/ledger](https://github.com/formancehq/ledger) | **MIT** (1.083 B · `439125693f50`) | Asiento inmutable de cada pago. 🔴 **Usar `ledger`, NO `stack`** — ver la nota de licencia abajo. |
+| Cribado del pagado | [opensanctions/yente](https://github.com/opensanctions/yente) + [followthemoney](https://github.com/opensanctions/followthemoney) | **MIT** (1.092 B · `880bac983029`) / **MIT** (1.148 B · `1fafc45578ac`) | Gate de sanciones/PEP **antes** del payout. |
+| Factura electrónica | [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) | **Apache-2.0** (18.096 B · `ba98dd76bda1`) | ZUGFeRD/Factur-X para el tramo de autofacturación. |
+
+**Cómo se cablea, y el orden importa:**
+
+1. **Diligencia debida como PUERTA DE ALTA, no como job nocturno.** El deber es
+   tenerla **cerrada al 31-dic del año reportado**; si se recoge al momento del
+   pago, los creadores que cobraron en diciembre quedan sin cerrar. ⇒ recoger
+   identidad, residencia fiscal y TIN **en el alta del creador**, y **bloquear el
+   primer payout** si falta.
+2. **`yente` en el camino del dinero, no en un informe.** El cribado que corre
+   después del pago no es un control: es una constatación.
+3. **Asentar en `formancehq/ledger` con el ID de reporte DAC7 en el asiento.**
+   La pregunta de auditoría no es *«¿pagamos?»* sino *«¿qué declaramos sobre este
+   pago, y en qué fichero?»* — eso tiene que ser recuperable desde el asiento.
+4. 🔴 **Retención: DIEZ AÑOS** desde el 31-dic del año siguiente a la
+   declaración. **Es el plazo más largo de toda esta KB.** Una política de
+   retención de 90 días —la de telemetría por defecto en casi cualquier
+   estudio— **rompe el deber en silencio**. Separar el almacén del expediente
+   del almacén de producto.
+5. **El calendario NO es "31 de enero".** Alemania movió 2026 al **2-feb**; el
+   **31-ene-2027 cae DOMINGO**. ⇒ **tabla de vencimientos por Estado miembro,
+   configurable**, nunca una constante.
+6. **Vendedores heredados:** los registrados al **2023-01-01** pueden cerrarse
+   hasta el 31-dic del **segundo** periodo reportable. Marcar la cohorte: tiene
+   un plazo distinto.
+
+🔴 **La bifurcación de licencia que va en la propuesta ANTES de firmar:**
+`formancehq/stack` **no es MIT para el cliente** si el cliente **tiene una cuenta
+registrada en el cloud de Formance** (T135) — y muchos equipos abren una por el
+*free tier* durante la evaluación. **Preguntarlo en el kickoff**, y usar
+`formancehq/ledger` (MIT limpio) si la respuesta es sí.
+
+**Frontera:** el agente **arma el expediente y calcula el fichero**; **la
+presentación la firma el responsable fiscal del cliente.** Vale la frontera del
+pase 19 de education: **el agente calcula, arma y recomienda; el humano
+responsable emite.**
+
+---
+
+## 🆕 Receta 97: **El gate de identificador fiscal antes del PRIMER dólar** (North America) — porque cuando se cruza el umbral ya es tarde
+
+**Para quién:** estudio estadounidense que paga creadores, por plataforma propia
+(**1099-K**) o por contrato directo (**1099-NEC**).
+
+**El punto de diseño, y es contraintuitivo:** el umbral de reporte de 2026 es
+**`> 20.000 USD` Y `> 200 transacciones`**, así que la tentación es **recoger el
+W-9 cuando el creador se acerca al umbral**. **Es exactamente al revés.** Cuando
+se cruza el umbral, los pagos anteriores **ya se hicieron sin retener**, y la
+retención de respaldo del **24 %** no se puede aplicar retroactivamente a dinero
+que ya salió. ⇒ **el gate corre antes del primer pago.**
+
+**Piezas:**
+
+| Pieza | Repo | Licencia (bytes · `sha256`-12) |
+|---|---|---|
+| Orquestación del pago | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | **Apache-2.0** (11.358 B · `cfc7749b96f6`) |
+| Libro mayor con límites para agentes | [devaccuracy/ledgerforge](https://github.com/devaccuracy/ledgerforge) | **Apache-2.0** (10.749 B · `6482517c7ac2`) |
+| Monedero del creador | [apache/fineract](https://github.com/apache/fineract) | 🔴 **auditar `LICENSE_RELEASE` (12.387 B · `c86b4df35bc4`) si se embarca binario** |
+
+**Cómo se cablea:**
+
+1. **Estado del creador = máquina de estados de 3 valores**, no un booleano:
+   `sin_formulario` → `formulario_valido` → `formulario_vencido`. El payout se
+   autoriza **sólo en el estado medio**.
+2. **`ledgerforge` para que el agente no pueda pagar lo que no debe:** sus
+   **límites de gasto y aprobaciones los impone el SERVIDOR**, no el prompt. En
+   un plano donde el fallo es dinero, **la barrera no puede vivir en el agente
+   que se equivoca.**
+3. **Retención de respaldo como ASIENTO, no como resta.** El 24 % retenido es
+   **dinero de un tercero en custodia**, no un descuento: asiento separado,
+   conciliable, con el destinatario (el fisco) como contraparte explícita.
+4. 🔴 **Dos números DISPUTADOS que van a CONFIGURACIÓN y con la disputa escrita
+   al lado:** el umbral del **1099-NEC** se reporta como **2.000 USD** y como
+   **600 USD** según la fuente; y unas **regulaciones finales de retención de
+   respaldo fechadas el 2026-08-10** **no se pudieron confirmar**. **No cablear
+   ninguno de los tres como constante.**
+
+**Frontera:** el agente **marca, bloquea y asienta**; **no presenta formularios
+al IRS ni decide la posición fiscal del creador.**
+
+---
+
+## 🆕 Receta 98: **El pre-chequeo de PAN y la migración a la sección 393** (APAC / India) — el riesgo no es fiscal, es de SOFTWARE, y tiene fecha
+
+**Para quién:** plataforma que paga creadores en India.
+
+**Por qué es la receta más urgente del pass:** la tasa es **0,1 %** —la más baja
+de las cuatro regiones— y aun así **es el régimen que más caro sale implementar
+mal**, por tres razones que no son la tasa:
+
+1. 🔴 **RENUMERACIÓN FECHADA: desde el 2026-04-01** las disposiciones de
+   **194-O** viven dentro de la **sección 393 de la Income Tax Act, 2025**. Se
+   reporta como **consolidación, no cambio de tasas** ⇒ **el deber no cambia, pero
+   toda referencia `194-O` incrustada en código, plantillas de certificado,
+   informes al creador y cláusulas de contrato apunta a una numeración
+   derogada.** **Entregable concreto: un censo de referencias `194-O` en el
+   código y en los documentos del cliente, con fecha de corte 2026-04-01.**
+2. 🔴 **La exención de ₹5 lakh la aplica CADA OPERADOR por separado.** Un creador
+   en tres plataformas **tiene tres exenciones**, y **ninguna plataforma puede
+   conocer su posición real.** ⇒ **no prometer al creador un cálculo correcto de
+   su obligación: la plataforma estructuralmente no puede saberlo.** Alcance por
+   **operador**, no por creador — y dicho **por escrito en el SOW**.
+3. 🔴 **Sin PAN la tasa está en CONFLICTO A TRES BANDAS:** **5 %**, **20 %**, y
+   *«piso general 20 % con 5 % para pagos de comercio electrónico»*. **Tabla
+   configurable, con las tres lecturas anotadas.**
+
+🔴 **Y el hueco que define el presupuesto:** **las fuentes no abordan si un payout
+a un CREADOR DE UGC cae en 194-O** — la sección habla de *vendedores de bienes o
+servicios*. ⇒ **presupuestar un dictamen fiscal local DESDE EL DÍA UNO**, igual
+que el pase 19 de automotive presupuestó la dependencia de SDK comercial para
+AIS-140. **No asumir el encuadre.**
+
+---
+
+## 🆕 Receta 99: **El motor de retención con la tasa disputada EN CONFIGURACIÓN** (LATAM / México + Brasil) — y la pregunta previa no es *cuánto*, es *si*
+
+**Para quién:** estudio que paga creadores en México o Brasil.
+
+🔴 **La pregunta que va PRIMERO, y casi nadie la hace:** en México, cuando la
+plataforma **paga desde el extranjero**, las fuentes indican que **generalmente
+no hay retención mexicana** (el creador declara ingreso del extranjero). ⇒ **la
+misma plataforma, el mismo creador y el mismo importe producen DOS regímenes
+según la entidad pagadora.** Un movimiento de tesorería **crea o elimina el deber
+sin tocar el producto.** ⇒ **el primer artefacto de la receta no es código: es un
+diagrama de QUIÉN PAGA DESDE DÓNDE, firmado por el cliente.**
+
+**Después, el motor:**
+
+| Pieza | Repo | Licencia (bytes · `sha256`-12) | Papel |
+|---|---|---|---|
+| Documento fiscal electrónico BR | [nfephp-org/sped-nfe](https://github.com/nfephp-org/sped-nfe) | ⚠️ **LGPL-3.0** (8.851 B · `da0a53acb96f`) | NF-e / NFS-e. LGPL ⇒ límite ya aceptado por esta flota (precedente `openeducat`). |
+| Libro mayor | [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | **Apache-2.0** (10.749 B · `6482517c7ac2`) | Asiento de retención como pasivo. |
+| Facturación / medición | [getlago/lago](https://github.com/getlago/lago) | 🔴 **AGPL-3.0** (34.523 B · `0d96a4ff68ad`) | **SÓLO POR RPC desde un servicio separado.** AGPL es **más fuerte** que el límite LGPL-3 aceptado para `openeducat`: **el límite HTTP/RPC de Odoo NO salva aquí.** No vendorizar fuente en un entregable propietario. |
+
+**Las tasas, todas a configuración y con la disputa impresa al lado:**
+
+- **ISR venta de bienes y servicios 2026: 2,5 %** según la mayoría de las guías,
+  atribuido al **art. 25 fr. VI de la Ley de Ingresos** sustituyendo el **1 %**
+  del **art. 113-A de la LISR** — 🔴 **y una fuente sostiene que las tasas las
+  fija el propio 113-A y son del 1 %.** **Dos lecturas, ninguna elegida.**
+- Transporte y entrega **2,1 %**. Hospedaje **4 %** vs **escalonado desde 2 %**
+  — 🔴 **segundo conflicto.**
+- **IVA retenido 8 %** (= 50 % del 16 %, art. 18-J LIVA).
+- **Sin RFC: 20 % de ISR** y **100 % del IVA causado** — 🔴 una fuente dice
+  **16 %** de IVA.
+
+🔴 **Por eso la tasa va en configuración y no en código:** una tasa **cuya fuente
+legal está en disputa pública** va a cambiar. Lo que no puede cambiar con ella es
+un `0.025` incrustado en una función. **Y la configuración lleva al lado la cita
+de las dos lecturas**, para que quien la revise en 2027 sepa que la ambigüedad
+era conocida y no un descuido.
+
+**Brasil, con la inconsistencia impresa:** se reporta un **decreto del
+2026-10-14** que reglamenta el marco legal de los juegos electrónicos, **y** una
+*«fase dos»* de fiscalización **en agosto de 2026** que alcanzaría a estudios y
+publishers. 🔴 **Una fase dos en agosto no puede derivar de un decreto de
+octubre del mismo año**: o son dos instrumentos distintos, o una fecha está mal.
+**No se resolvió; se marca.** Fuente de proveedor, **no primaria**.
+
+**Frontera, igual que en las tres anteriores:** **el agente calcula, asienta y
+recomienda; el humano responsable emite.**
+
+---
 ## 🆕 Receta P92: **Puesto de consulta de acervo institucional** — y vive ENTERA dentro del único perímetro que la norma estadounidense vigente ya autoriza
 
 **Para quién:** biblioteca, archivo o museo. **No hay que convencer al comprador

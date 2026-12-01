@@ -4,6 +4,52 @@ region: Global
 updated: 2026-12-01
 ---
 
+## 🆕 2026-12-01 — pass cycle 33
+
+**Plano: el PAGO AL CREADOR.** Libro mayor → rail de payout → cribado → retención
+→ reporte. Existencia por `git ls-remote` (**21/21 direcciones nuevas resueltas,
+1 nombre canónico corregido, 0 muertas**), licencia por **byte-read**,
+★/`pushed_at` por `search/repositories`.
+
+| Repo | ★ | Licencia (bytes · sha256-12) | `pushed_at` | Nota |
+|---|---|---|---|---|
+| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 45.957 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-01 | Orquestador multi-PSP. Hash canónico. |
+| [medusajs/medusa](https://github.com/medusajs/medusa) | 37.552 | **MIT** (1.075 B · `f792b19e548b`) | 2026-12-01 | `NOASSERTION` en API; MIT limpio leído al final. |
+| [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17.549 | **Apache-2.0** (10.174 B · `0d542e0c8804`) | 2026-12-01 | Apache más corto medido en la flota. |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | 13.799 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-01 | Único ancla de gaming; economía **virtual**, no payout. |
+| [getlago/lago](https://github.com/getlago/lago) | 10.948 | **AGPL-3.0** (34.523 B · `0d96a4ff68ad`) | 2026-12-01 | Byte-idéntico al AGPL de `OCA/fleet` en automotive-kb. |
+| [polarsource/polar](https://github.com/polarsource/polar) | 10.526 | **Apache-2.0** (10.764 B · `b7520dbb665d`) | 2026-12-01 | Monetización de creador / merchant of record. |
+| [killbill/killbill](https://github.com/killbill/killbill) | 5.880 | **Apache-2.0** (11.357 B · `58d1e17ffe51`) | 2026-11-27 | Mismo tamaño que `patron`, hash distinto. |
+| [apache/fineract](https://github.com/apache/fineract) | 2.689 | 🔴 **sin `LICENSE`**; `LICENSE_SOURCE` 12.315 B vs `LICENSE_RELEASE` 12.387 B | 2026-12-01 | **Grant partido por artefacto de distribución.** |
+| [openmeterio/openmeter](https://github.com/openmeterio/openmeter) | 2.483 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-01 | Medición de uso. |
+| [mercurjs/mercur](https://github.com/mercurjs/mercur) | 1.921 | **MIT** (1.062 B · `28e6cee89a90`) | 2026-11-26 | Marketplace multi-vendedor **con módulo de payout**. |
+| [nfephp-org/sped-nfe](https://github.com/nfephp-org/sped-nfe) | 1.650 | **LGPL-3.0** (8.851 B · `da0a53acb96f`) | 2026-11-23 | Ancla LATAM: NF-e/NFS-e. `NOASSERTION` en API. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 1.497 | **MIT** (1.083 B · `439125693f50`) | 2026-12-01 | MIT limpio, a diferencia de `stack`. |
+| [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 612 | **Apache-2.0** (10.749 B · `6482517c7ac2`) | 2026-11-30 | Byte-idéntico a `ledgerforge`. |
+| [zonelessdev/zoneless](https://github.com/zonelessdev/zoneless) | 587 | **Apache-2.0** (10.758 B · `928841c63373`) | 2026-12-01 | Payouts tipo Stripe Connect. Un mantenedor. |
+| [formancehq/stack](https://github.com/formancehq/stack) | 535 | 🔴 **MIT particionado** (2.231 B · `89e3997ec257`) | 2026-11-10 | **El MIT exige no tener cuenta en su cloud.** |
+| [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) | 504 | **Apache-2.0** (18.096 B · `ba98dd76bda1`) | 2026-12-01 | Ancla EMEA: ZUGFeRD/Factur-X. Fichero compuesto. |
+| [devaccuracy/ledgerforge](https://github.com/devaccuracy/ledgerforge) | 228 | **Apache-2.0** (10.749 B · `6482517c7ac2`) | 2026-10-16 | Payouts + límites de gasto para agentes + MCP. |
+| [opensanctions/yente](https://github.com/opensanctions/yente) | 189 | **MIT** (1.092 B · `880bac983029`) | 2026-11-30 | Cribado del pagado. |
+| [patroninc/patron](https://github.com/patroninc/patron) | 166 | **Apache-2.0** (11.357 B · `c71d239df917`) | 2026-12-01 | Membresías de creador. |
+| [opensanctions/followthemoney](https://github.com/opensanctions/followthemoney) | 125 | **MIT** (1.148 B · `1fafc45578ac`) | 2026-12-01 | Modelo de entidades; dos titulares. |
+| [heroiclabs/hiro](https://github.com/heroiclabs/hiro) | 61 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-11-25 | Metajuego de Nakama. Producto comercial. |
+| [modio/modio-sdk](https://github.com/modio/modio-sdk) | 58 | **MIT + BSL-1.0 espacial** (2.848 B · `9c5cb97fc177`) | 2026-11-30 | 2,7× el MIT canónico y **benigno**. |
+
+🔴 **El control de bytes de la semana: Apache-2.0 da SIETE longitudes distintas
+en 10 repos, y la longitud canónica aloja DOS documentos.** 10.174 · 10.749
+(×2, byte-idénticos) · 10.758 · 10.763 · 10.764 · 11.344 · 11.357 (×2, **hash
+distinto**) · 11.358 (**`cfc7749b96f6` en 4 repos Y `c95bae1d1ce0` en
+`accountant24`**) · 18.096. **La banda de bytes es filtro, nunca veredicto — y
+ahora falla EN EL PUNTO QUE SE USABA COMO ANCLA.**
+
+🔵 **`sort=stars` entierra el trabajo vivo** (lección heredada de automotive, y
+aquí volvió a pagar): `devaccuracy/ledgerforge` (228 ★) y `botwallet-co/mcp`
+(4 ★) son la capa agéntica **real** del plano y quedan debajo de repos de
+infraestructura con 40.000 ★ que no tocan payouts. **Sondear también
+`sort=updated`.**
+
+---
 ## 🆕 2026-12-01 — pass cycle 32
 
 **Plano: el TORNEO.** Estructura → clasificación → plataforma → integridad.

@@ -4,6 +4,107 @@ region: Global
 updated: 2026-12-01
 ---
 
+## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
+
+**El plano.** El cycle 20 cubrió *el camino del dinero* hacia dentro (tienda,
+recibo, derecho, libro mayor de moneda virtual). El cycle 29 cubrió *el invitado*
+(mods, UGC, el host no confiable). **Nunca se cubrió el tramo que los une: PAGAR
+A LA PERSONA QUE HIZO EL CONTENIDO.** Censo de virginidad ANTES de buscar, sobre
+31.008 líneas: `payout` **0**, `DAC7` **0**, `1099` **0**, `AML` **0**,
+`withholding` **0**, `tax withholding` **0**, `invoicing` **0**, `TDS`/`194-O`
+**0**, `UEFN` **0**, `creator fund|economy|payout|program` **0**, `KYC` **1**,
+`revenue shar` **3**. 🔵 **Lo que NO era virgen se declara en vez de
+revenderse:** `loot box` 42, `PEGI` 31, `ESRB` 28, `attribution` **20 — y las 20
+son atribución DE LICENCIA, no de publicidad** (trampa semántica cazada en el
+censo), `prebid` **12 ya tabulado** desde el cycle 29, `MMP` 8, `Brasil ECA
+Digital / Lei 15.211` 18, `COPPA` 15, `CVAA` 15, `EAA` 12.
+
+🔴 **Y una segunda trampa de HOMÓNIMO DE MARCA, que `\b` no filtra:** el censo
+dio `VAST` **11** y parecía cobertura del spec publicitario del IAB. **Las 11
+son `VAST-AI-Research`**, el laboratorio de assets 3D (TripoSG, UniRig) que esta
+KB tabula desde el cycle 14. Se suma al registro de homónimos junto al `ESRB`
+del cycle 31 (*European Systemic Risk Board* vs *Entertainment Software Rating
+Board*). **La sigla no es la entidad, y en este plano tampoco lo es la MARCA.**
+
+### 🔴 El hallazgo del pass: `apache/fineract` — 2.689 ★, Apache-2.0, y **CERO ficheros de licencia encontrables**
+
+`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `LICENCE.md`, `License`,
+`license`, `COPYING`, `COPYING.txt`, `LICENSE-APACHE`, `LICENSE-MIT` y `NOTICE`
+dan **404 en `main`, `master` y `develop`** — **12 nombres × 3 ramas, ausencia
+probada** — mientras la API dice `Apache-2.0`. Lo que **sí** hay en la raíz
+(leído por `WebFetch`, que sí ve `github.com`):
+
+| Fichero en raíz | Bytes | `sha256`-12 |
+|---|---|---|
+| `APACHE_LICENSETEXT.md` | 749 | `1420334db7dc` |
+| `LICENSE_SOURCE` | **12.315** | `7e3b13f42d05` |
+| `LICENSE_RELEASE` | **12.387** | `c86b4df35bc4` |
+| `NOTICE_SOURCE` | 169 | `058cce5d20dc` |
+| `NOTICE_RELEASE` | 357 | `25ed2574396d` |
+
+**Y los dos grants DIFIEREN, exactamente donde importa.** El `diff` por bytes
+cae en la línea 217 y es literal: `*The exceptions for source release are as
+follows:` frente a `*The exceptions for binary release are as follows:` — y **la
+lista de excepciones de terceros que sigue no es la misma** (la de fuente
+enumera jQuery v1.7 y v1.7.1, MIT, empaquetadas en la documentación de API; la de
+binario no las trae). ⇒ **si el entregable de Globant EMBARCA UN BINARIO, el
+fichero operativo es `LICENSE_RELEASE`; si entrega fuente, es `LICENSE_SOURCE`.
+Una sonda que sólo lee un fichero llamado `LICENSE` no lee NINGUNO DE LOS DOS.**
+Es **convención de la Apache Software Foundation**, así que no es un caso raro:
+**generaliza a todo proyecto ASF que esta flota vaya a tabular.**
+
+Las 24+ particiones de grant catalogadas hasta el cycle 32 eran **espaciales**
+(directorio o lista de ficheros), **por versión**, **nominales**, **por bandera
+de compilación** (cycle 28, `Spatial_Audio_Framework`) y **por rango de fechas**
+(cycle 28, `wwise-godot-integration`). **Ésta es la primera por ARTEFACTO DE
+DISTRIBUCIÓN**, y el objeto auditable no es el repo ni el commit: **es lo que
+sale en el paquete.**
+
+### 🔴 `formancehq/stack`: el grant se cancela por **QUIÉN ERES COMERCIALMENTE**, no por qué código usas
+
+535 ★, API `NOASSERTION`, `LICENSE` de **2.231 B** (`89e3997ec257`). Dice MIT
+para todo **excepto** lo que viva bajo `ee/`, regido por `./ee/LICENSE`. **Pero
+la condición (b) del MIT no habla de código.** Textual: el MIT se concede si
+*"(a) you are not accessing or using the software that resides under an `ee/`
+directory ... **and (b) you have no registered account on our cloud offering**"*.
+Leído estricto, **abrir una cuenta —incluso gratuita— en el cloud de Formance
+hace fallar la condición (b) y retira la concesión MIT sobre el código
+Community**. El grant depende del **estado de tu relación comercial con el
+licenciante**, no del fichero que compilas. **Primera partición por ESTADO DE
+CUENTA DEL LICENCIATARIO** de todo el catálogo.
+
+🔵 **Y el puntero no resuelve — se marca, no se resuelve:** `ee/LICENSE`,
+`ee/LICENSE.md`, `ee/LICENSE.txt`, `ee/license` y `ee/README.md` dan **404** en
+`main`, y el listado de raíz **no muestra un directorio `ee/`** — pero ese
+listado venía **truncado**, así que **se imprimen las dos lecturas en vez de
+elegir una**: (i) **benigna** — si `ee/` no existe, ningún componente cae en la
+excepción y todo es MIT; (ii) **de riesgo** — la excepción está definida por
+referencia a un documento inlocalizable, el modo de fallo *«delegación a un
+404»* ya catalogado en la flota. **La condición (b) vale igual en las dos
+lecturas**, y es la que hay que llevar al SOW.
+
+### La capa agéntica de este plano: **la forma correcta existe y está SIN LICENCIAR**
+
+| Agente / MCP | ★ | Licencia (bytes · `sha256`-12) | `pushed_at` | Nota del pass |
+|---|---|---|---|---|
+| [devaccuracy/ledgerforge](https://github.com/devaccuracy/ledgerforge) | 228 | ✅ **Apache-2.0** (10.749 B · `6482517c7ac2`) | 2026-10-16 | Libro mayor de doble entrada para **payouts y marketplaces**: dinero en **entero**, cadena de auditoría verificable y **límites de gasto y aprobaciones impuestos POR EL SERVIDOR para agentes de IA**, con servidor MCP. **Zona de aterrizaje agéntica del plano.** Byte-idéntico a `blnk`. |
+| [opensanctions/yente](https://github.com/opensanctions/yente) | 189 | ✅ **MIT** (1.092 B · `880bac983029`) | 2026-11-30 | API de cribado de sanciones/PEP sobre FollowTheMoney. **Es el gate del PAGADOR sobre el PAGADO** — la única pieza permisiva medida que decide si un payout puede salir. |
+| [opensanctions/followthemoney](https://github.com/opensanctions/followthemoney) | 125 | ✅ **MIT** (1.148 B · `1fafc45578ac`) | 2026-12-01 | El modelo de entidades que consume `yente`. **Dos titulares en el mismo MIT** (Journalism Development Network 2017-2024 **y** OpenSanctions Datenbanken GmbH 2025) — leer el encabezado completo, no sólo la primera línea de copyright. |
+| [machulav/accountant24](https://github.com/machulav/accountant24) | 71 | ✅ **Apache-2.0** (11.358 B · `c95bae1d1ce0`) | 2026-09-25 | Agente de contabilidad sobre **hledger** (doble entrada en texto plano). 🔴 **11.358 B es la longitud canónica de esta casa y su hash NO es el canónico** — ver T132. |
+| [botwallet-co/mcp](https://github.com/botwallet-co/mcp) | 4 | ✅ **Apache-2.0** (10.763 B · `d075c67c8bfb`) | 2026-11-20 | MCP de autonomía financiera para agentes. **4 ★: se tabula como señal de que la CATEGORÍA existe, no como dependencia.** |
+| [SaiKrishnaMulukutla/payments-mcp-server](https://github.com/SaiKrishnaMulukutla/payments-mcp-server) | 0 | ⛔ **SIN FICHERO DE LICENCIA** (ausencia probada: 3 ramas × 6 nombres) | 2026-11-13 | **La forma correcta, sin licencia.** Único MCP medido que pone el libro mayor **detrás de alcances**: lecturas `read-only`, **reembolsos marcados `destructive`**, chequeo de integridad tras alcance de admin. **NO ENTREGABLE** — se nombra porque define el diseño de las Recetas 96-99, no para adoptarlo. |
+
+**6 agentes reales, y uno de los 6 se declara inservible por licencia.** No se
+rellenó la tabla: el plano tiene esta oferta y no más.
+
+🔴 **El hueco, dicho como hueco:** no existe **ningún** agente open source que
+**determine el deber fiscal de un payout** (si hay que retener, cuánto, y qué
+hay que reportar y cuándo). Se buscó `open source AI agent tax compliance
+e-invoicing github Apache 2026` y **todo el resultado es propietario**
+(Avalara *Agentic Tax and Compliance*, SAP Joule). La oferta abierta **mueve
+dinero y lo asienta; no decide el deber.** Esa es la mitad facturable.
+
+---
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 32): **el plano del TORNEO** —inscripción, siembra, estructura, reporte de resultado, clasificación, premio e integridad— y la **16ª lección: un grant permisivo puede traer, EN EL MISMO ARCHIVO, una prohibición que no es de copyright**
 
 **El hallazgo del pass, y es el que hay que leer antes de elegir un sistema de

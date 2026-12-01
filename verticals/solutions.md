@@ -4,6 +4,40 @@ region: Global
 updated: 2026-12-01
 ---
 
+## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
+
+**Quinta vez que esta página mira "plataforma que se aloja y se personaliza", y
+la primera donde el tier abierto es ABUNDANTE y aun así NO RESUELVE EL PROBLEMA**
+— porque lo que falta no es dónde asentar el dinero, es **quién decide el deber
+fiscal del pago**.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [medusajs/medusa](https://github.com/medusajs/medusa) + [mercurjs/mercur](https://github.com/mercurjs/mercur) | ✅ | **MIT** (1.075 B · `f792b19e548b`) / **MIT** (1.062 B · `28e6cee89a90`) | 37.552 / 1.921 | **La zona de aterrizaje recomendada.** Mercur añade a Medusa el **módulo de payout al vendedor** de fábrica. Permisivo de punta a punta ⇒ **se puede vendorizar en un entregable propietario**. |
+| [apache/fineract](https://github.com/apache/fineract) | ✅ | **Apache-2.0 sin fichero `LICENSE`** (`LICENSE_SOURCE` 12.315 B · `LICENSE_RELEASE` 12.387 B) | 2.689 | Core bancario real (cuentas, asientos, clientes) para el caso de **monedero del creador**. 🔴 **Auditar `LICENSE_RELEASE` si el entregable embarca binario** — los dos grants traen listas de excepciones distintas. |
+| [killbill/killbill](https://github.com/killbill/killbill) | ✅ | **Apache-2.0** (11.357 B · `58d1e17ffe51`) | 5.880 | Facturación/suscripción madura, con plugins. Permisivo. Pesado para un payout simple; justificado si hay **reparto recurrente**. |
+| [polarsource/polar](https://github.com/polarsource/polar) | ✅ | **Apache-2.0** (10.764 B · `b7520dbb665d`) | 10.526 | Monetización de creadores con *merchant of record*. **Lo más cercano al problema** en producto, pero **MoR es un rol fiscal, no una librería**: alojarlo no transfiere el rol. |
+| [getlago/lago](https://github.com/getlago/lago) | ✅ | ⚠️ **AGPL-3.0** (34.523 B · `0d96a4ff68ad`) | 10.948 | Medición y facturación. 🔴 **AGPL es MÁS FUERTE que el límite LGPL-3 que esta flota aceptó para `openeducat`**: el límite HTTP/RPC de Odoo **no salva aquí** ⇒ **integrar POR RPC desde un servicio separado, nunca vendorizar fuente**. |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) + [hiro](https://github.com/heroiclabs/hiro) | ✅ | **Apache-2.0** (11.358 B · `cfc7749b96f6`, ambos) | 13.799 / 61 | **El único alojable NATIVO de videojuegos** — y 🔴 **resuelve la economía VIRTUAL, no el pago al creador**: no criba al pagado, no retiene, no reporta. Se tabula para marcar exactamente **dónde deja de servir**. |
+| **mod.io** | ⛔ **No** | Servicio **propietario** (su SDK cliente es **MIT**, 2.848 B · `9c5cb97fc177`) | — | **El incumbente del plano y no se aloja.** Es el marketplace de UGC con monetización que los estudios compran. Lo abierto es el SDK; **el reparto de ingresos y el payout viven en su SaaS.** |
+
+### 🔴 Lo que NINGUNA vertical cubre, y es la mitad facturable
+
+Las seis alojables **mueven dinero y lo asientan**. Ninguna responde las cuatro
+preguntas que deciden si el payout es legal:
+
+1. **¿Hay que retener?** (EEUU: ¿falta el W-9 ⇒ 24 % de retención de respaldo?
+   México: ¿sin RFC ⇒ 20 % de ISR?)
+2. **¿Cuánto?** (India 0,1 % vs 5 % vs 20 % según PAN; México 2,5 % **disputado**)
+3. **¿Qué se reporta y a quién?** (DAC7 al Estado miembro; 1099-K/1099-NEC al IRS)
+4. **¿Y cuándo caduca la evidencia?** (DAC7: **retención 10 años**)
+
+**Mercado propietario a desplazar, nombrado:** mod.io (UGC), Tipalti y Trolley
+(payouts masivos a creadores), **Avalara *Agentic Tax and Compliance*** y **SAP
+Joule** (el deber fiscal, agéntico y cerrado). **No se tabuló** ningún producto
+sin dirección git verificable ni módulos de hackathon con 0 ★.
+
+---
 ## 🏆 Pass 2026-12-01 (cycle 32) — el tier de **plataforma de competencia**: una sola zona de aterrizaje creíble, y es AGPL
 
 **Cuarta vez que esta página mira "plataforma que se aloja y se personaliza", y

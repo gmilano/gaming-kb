@@ -4,6 +4,70 @@ region: Global
 updated: 2026-12-01
 ---
 
+## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
+
+**Virgen medido ANTES de abrir el plano**, sobre 31.008 líneas: `payout` **0**,
+`DAC7` **0**, `1099` **0**, `AML` **0**, `withholding` **0**, `invoicing` **0**,
+`TDS`/`194-O` **0**, `UEFN` **0**, `creator fund|economy|payout|program` **0**,
+`PSP` 4, `KYC` **1**, `revenue shar` 3. 🔵 **Lo que NO era virgen se declara:**
+`prebid` **12 — el lado de la SUBASTA ya estaba tabulado** desde el cycle 29
+(`prebid-server` 594 ★, `prebid-mobile-android` 86 ★), `MMP` 8 y
+`OpenAttribution` ya tabulado, `loot box` 42, `ECA Digital / Lei 15.211` 18,
+`COPPA` 15.
+
+🔴 **Trampa de homónimo de MARCA cazada en el censo, y `\b` no la filtra:**
+`VAST` daba **11** y parecía cobertura del spec publicitario del IAB. **Las 11
+son `VAST-AI-Research`** (TripoSG, UniRig), el laboratorio de assets 3D que esta
+KB tabula desde el cycle 14. Sólo se filtra **leyendo la descripción**.
+
+### El tier, con licencia **byte-leída** (19 ficheros leídos con `sha256` + 1 ausencia probada)
+
+| Repo | ★ | Licencia (bytes · `sha256`-12) | `pushed_at` | Papel en el plano |
+|---|---|---|---|---|
+| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 45.957 | ✅ **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-01 | Orquestador de pagos multi-PSP en Rust. **Hash canónico de la casa.** |
+| [medusajs/medusa](https://github.com/medusajs/medusa) | 37.552 | ✅ **MIT** (1.075 B · `f792b19e548b`) | 2026-12-01 | Comercio headless. 🔵 API dice `NOASSERTION`; **leído HASTA EL FINAL es MIT canónico sin addendum**. |
+| [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17.549 | ✅ **Apache-2.0** (10.174 B · `0d542e0c8804`) | 2026-12-01 | Base de datos de contabilidad financiera. **La longitud Apache más corta medida en la flota.** |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | 13.799 | ✅ **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-01 | **El único ancla de GAMING del plano.** Servidor de juego con economía virtual. 🔴 **Mueve moneda DENTRO del juego; no emite un pago a una persona ni retiene un impuesto.** |
+| [getlago/lago](https://github.com/getlago/lago) | 10.948 | ⚠️ **AGPL-3.0** (34.523 B · `0d96a4ff68ad`) | 2026-12-01 | Facturación y medición de uso. 🔴 **Byte-idéntico al AGPL que automotive-kb registró para `OCA/fleet`.** AGPL ⇒ **integrar por RPC desde un servicio separado, nunca vendorizar fuente en un entregable propietario.** |
+| [polarsource/polar](https://github.com/polarsource/polar) | 10.526 | ✅ **Apache-2.0** (10.764 B · `b7520dbb665d`) | 2026-12-01 | Monetización de creadores / *merchant of record*. **La pieza abierta más cercana al problema.** |
+| [killbill/killbill](https://github.com/killbill/killbill) | 5.880 | ✅ **Apache-2.0** (11.357 B · `58d1e17ffe51`) | 2026-11-27 | Facturación y suscripciones de grado bancario. |
+| [apache/fineract](https://github.com/apache/fineract) | 2.689 | 🔴 **Apache-2.0 SIN FICHERO `LICENSE`** — `LICENSE_SOURCE` 12.315 B · `7e3b13f42d05` **vs** `LICENSE_RELEASE` 12.387 B · `c86b4df35bc4` | 2026-12-01 | Core bancario de la ASF. **El grant está partido por ARTEFACTO: la lista de excepciones de terceros DIFIERE entre fuente y binario.** Ver la 17ª lección. |
+| [openmeterio/openmeter](https://github.com/openmeterio/openmeter) | 2.483 | ✅ **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-01 | Medición de uso para facturar. Hash canónico. |
+| [mercurjs/mercur](https://github.com/mercurjs/mercur) | 1.921 | ✅ **MIT** (1.062 B · `28e6cee89a90`) | 2026-11-26 | Marketplace multi-vendedor sobre Medusa, **con módulo de PAYOUT al vendedor de fábrica**. Titular: *Rigby*. |
+| [nfephp-org/sped-nfe](https://github.com/nfephp-org/sped-nfe) | 1.650 | ⚠️ **LGPL-3.0** (8.851 B · `da0a53acb96f`) | 2026-11-23 | **Ancla LATAM:** documentos fiscales electrónicos brasileños (NF-e/NFS-e). 🔵 API dice `NOASSERTION`; **byte-leído es LGPL-3.0**. LGPL ⇒ límite ya aceptado por esta flota (precedente `openeducat`). |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 1.497 | ✅ **MIT** (1.083 B · `439125693f50`) | 2026-12-01 | Libro mayor programable de doble entrada (DSL Numscript). **El repo del ledger SÍ es MIT limpio** — a diferencia de `stack`. |
+| [blnkfinance/blnk](https://github.com/blnkfinance/blnk) | 612 | ✅ **Apache-2.0** (10.749 B · `6482517c7ac2`) | 2026-11-30 | Libro mayor de doble entrada para fintech/wallets. **Byte-idéntico a `ledgerforge`.** |
+| [zonelessdev/zoneless](https://github.com/zonelessdev/zoneless) | 587 | ✅ **Apache-2.0** (10.758 B · `928841c63373`) | 2026-12-01 | Stack de pagos con **payouts tipo Stripe Connect** y API compatible. ⚠️ Un solo mantenedor; cifras de coste/velocidad son **marketing propio, no medidas**. |
+| [formancehq/stack](https://github.com/formancehq/stack) | 535 | 🔴 **MIT con partición open-core** (2.231 B · `89e3997ec257`) | 2026-11-10 | 🔴 **MIT salvo `ee/`, Y el MIT exige además NO TENER CUENTA en su cloud.** Primera partición por **estado de cuenta del licenciatario**. `ee/LICENSE` da 404. |
+| [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) | 504 | ✅ **Apache-2.0** (18.096 B · `ba98dd76bda1`, **compuesto**) | 2026-12-01 | **Ancla EMEA:** factura electrónica ZUGFeRD/Factur-X (UBL/CII). El grant operativo es el Apache de arriba; desde la línea 206 son **avisos de dependencias** (PDFBox, Adobe, Atos Worldline). 🔴 **El nombre canónico NO es `mustangproject/mustangproject`.** |
+| [opensanctions/yente](https://github.com/opensanctions/yente) | 189 | ✅ **MIT** (1.092 B · `880bac983029`) | 2026-11-30 | Cribado de sanciones/PEP del **pagado**. |
+| [patroninc/patron](https://github.com/patroninc/patron) | 166 | ✅ **Apache-2.0** (11.357 B · `c71d239df917`) | 2026-12-01 | Membresías/suscripción de creador. 🔴 **Mismo tamaño que `killbill` (11.357 B) y hash DISTINTO.** |
+| [opensanctions/followthemoney](https://github.com/opensanctions/followthemoney) | 125 | ✅ **MIT** (1.148 B · `1fafc45578ac`) | 2026-12-01 | Modelo de entidades. Dos titulares en un mismo MIT. |
+| [modio/modio-sdk](https://github.com/modio/modio-sdk) | 58 | ✅ **MIT + BSL-1.0 espacial** (2.848 B · `9c5cb97fc177`) | 2026-11-30 | SDK cliente del incumbente de UGC. **2,7× el MIT canónico y el final es BENIGNO:** dos regiones bajo **Boost Software License 1.0** (`modio/modio/detail/compression/zlib`, y `cmake/GetGitRevisionDescription.cmake[.in]`). BSL-1.0 es permisiva ⇒ **cero exclusión**. |
+| [heroiclabs/hiro](https://github.com/heroiclabs/hiro) | 61 | ✅ **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-11-25 | Metajuego de Nakama: economía, retención, progresión. ⚠️ Producto comercial de Heroic Labs: **lo Apache es este repo, no por ello todo el producto** — verificar alcance antes de prometerlo. |
+
+**21 repos con estado de licencia establecido por byte-read** (20 ficheros
+leídos con `sha256` + **1 ausencia probada** sobre 3 ramas × 12 nombres en
+`apache/fineract`). **Muy por encima del mínimo de 5, y sin una sola fila de
+relleno.**
+
+### 🔴 El reparto que decide la propuesta: **lo abundante no es de gaming, y lo de gaming no paga**
+
+- **El tier de dinero es abundante y permisivo**: 45.957 ★ + 37.552 ★ + 17.549 ★
+  + 10.526 ★ + 5.880 ★ … y **nada de eso es específico de videojuegos**.
+- **Lo específico de videojuegos no paga al creador**: `nakama` (13.799 ★) y
+  `hiro` (61 ★) **gestionan la economía VIRTUAL dentro del juego**. No emiten un
+  pago a una persona física, no criban al pagado, no retienen y no reportan.
+- **El incumbente del plano no se aloja**: **mod.io** es SaaS propietario; lo
+  abierto es su **SDK cliente** (MIT). Se buscó `open source UGC game creator
+  economy marketplace virtual economy github MIT 2026` y **no apareció ningún
+  marketplace de UGC con payout, abierto y permisivo**. **Hueco declarado, no
+  cobertura.**
+- ⇒ **la misma división que la flota encontró en education y automotive: lo
+  abierto OPERA, y NO DETERMINA EL DEBER.** La mitad facturable es la
+  determinación: *¿hay que retener? ¿cuánto? ¿qué se reporta y cuándo?*
+
+---
 ## 🏆 Pass 2026-12-01 (cycle 32) — fundaciones del **plano del torneo**: inscripción → siembra → estructura → reporte → clasificación → premio → integridad
 
 **Virgen medido ANTES de abrir el plano**, sobre 30.064 líneas: `tournament` 1,

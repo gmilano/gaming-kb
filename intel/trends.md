@@ -4,6 +4,178 @@ region: Global
 updated: 2026-12-01
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 33 (2026-12-01): **el plano del pago al creador**
+
+### 🔴 T131 — la 17ª lección de licencia: **el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el objeto auditable es LO QUE SALE EN EL PAQUETE, no el repo**
+
+`apache/fineract` (**2.689 ★**) es Apache-2.0 según la API y **no tiene fichero
+`LICENSE`**: 12 nombres (`LICENSE`, `.md`, `.txt`, `LICENCE`, `License`,
+`license`, `COPYING`, `COPYING.txt`, `LICENSE-APACHE`, `LICENSE-MIT`, `NOTICE`)
+× 3 ramas (`main`, `master`, `develop`) = **ausencia probada, 404 en los 36**.
+Lo que hay en la raíz son **dos grants paralelos**: `LICENSE_SOURCE` (**12.315 B**
+· `7e3b13f42d05`) y `LICENSE_RELEASE` (**12.387 B** · `c86b4df35bc4`), más
+`APACHE_LICENSETEXT.md` (749 B), `NOTICE_SOURCE` (169 B) y `NOTICE_RELEASE`
+(357 B).
+
+**Y DIFIEREN.** El `diff` por bytes cae en la línea 217 y es textual:
+`*The exceptions for source release are as follows:` frente a
+`*The exceptions for binary release are as follows:` — y **la lista de
+excepciones de terceros que sigue no es la misma** (la de fuente enumera jQuery
+v1.7 y v1.7.1, MIT, empaquetadas en la documentación de API; la de binario no).
+
+⇒ **si el entregable embarca un BINARIO, el fichero operativo es
+`LICENSE_RELEASE`; si entrega FUENTE, es `LICENSE_SOURCE`. Una sonda que busca
+un fichero llamado `LICENSE` no lee NINGUNO.** Las particiones catalogadas hasta
+el cycle 32 eran **espaciales**, **por versión**, **nominales**, **por bandera de
+compilación** (cycle 28) y **por rango de fechas** (cycle 28); **ésta es la
+primera por ARTEFACTO**. Y como es **convención de la Apache Software
+Foundation**, **generaliza a todo proyecto ASF que esta flota tabule.**
+
+### 🔴 T132 — el contador de bytes muere como veredicto, y esta vez muere **EN LA LONGITUD CANÓNICA**
+
+Apache-2.0 **byte-leída** en 10 repos de este pass da **SIETE longitudes
+distintas**:
+
+| Bytes | `sha256`-12 | Repos |
+|---|---|---|
+| 10.174 | `0d542e0c8804` | `tigerbeetle` |
+| **10.749** | `6482517c7ac2` | `blnk` **y** `ledgerforge` — **byte-idénticos** |
+| 10.758 | `928841c63373` | `zoneless` |
+| 10.763 | `d075c67c8bfb` | `botwallet-co/mcp` |
+| 10.764 | `b7520dbb665d` | `polar` |
+| 11.344 | `98e8cdf25ea7` | `open-attribution` |
+| **11.357** | `58d1e17ffe51` / `c71d239df917` | `killbill` / `patron` — **MISMO TAMAÑO, HASH DISTINTO** |
+| **11.358** | `cfc7749b96f6` / **`c95bae1d1ce0`** | `hyperswitch`, `openmeter`, `nakama`, `hiro` / **`accountant24`** |
+| 18.096 | `ba98dd76bda1` | `mustangproject` (**compuesto**) |
+
+🔴 **Lo nuevo es la última fila: en 11.358 B —la longitud canónica de esta
+casa— hay DOS documentos distintos.** Hasta el cycle 28 la banda de bytes había
+fallado **por arriba** (T101) y había **alojado otra familia entera**
+(`FAudio`/zlib en 1.053 B, dentro de la banda MIT). **Ahora falla en el PUNTO
+EXACTO que se usaba como ancla.** **Filtro, nunca veredicto — y ya tampoco
+ancla.**
+
+### 🔵 T133 — la cadena de control canónico **ya cruza TRES industrias**, y hay un segundo control cruzado en AGPL
+
+- **Apache-2.0 `11.358 B` / `cfc7749b96f6`** es byte-idéntico en
+  `heroiclabs/nakama`, `heroiclabs/hiro`, `juspay/hyperswitch` y
+  `openmeterio/openmeter` **(este pass)** — y es **el mismo hash que
+  `automotive-kb` registró para `rucinpk/driver-hours`, `traccar/traccar` y
+  `nadirnet/nadir-core`, y que `education-kb` registró para `traccar` y
+  `timefold`**. ⇒ **9 repos, 3 industrias, un documento.**
+- **AGPL-3.0 `34.523 B` / `0d96a4ff68ad`** de `getlago/lago` **es byte-idéntico
+  al que `automotive-kb` registró para `OCA/fleet`.** ⇒ **el control cruzado ya
+  no es sólo de Apache.**
+
+**Para qué sirve:** un hash que ya aparece en tres KB es un **control positivo**
+— si una lectura futura da ese hash, el fichero es canónico y la discusión se
+acaba. Es la única pieza del instrumental de licencias de esta flota que **gana
+poder con cada pass**.
+
+### 🔴 T134 — `NOASSERTION` **invierte su signo entre industrias**, y así pierde su último uso
+
+En este pass la etiqueta dio **tres respuestas, y las tres son software libre o
+parcialmente libre**:
+
+| Repo | Etiqueta API | Byte-read real |
+|---|---|---|
+| `medusajs/medusa` | `NOASSERTION` | **MIT canónico**, 1.075 B · `f792b19e548b`, **leído HASTA EL FINAL, sin addendum** |
+| `nfephp-org/sped-nfe` | `NOASSERTION` | **LGPL-3.0**, 8.851 B · `da0a53acb96f` |
+| `formancehq/stack` | `NOASSERTION` | **MIT con partición open-core**, 2.231 B · `89e3997ec257` |
+| `modio/modio-sdk` | `NOASSERTION` | **MIT + BSL-1.0 espacial**, 2.848 B · `9c5cb97fc177` |
+
+**En `automotive-kb` la MISMA etiqueta, en una sola ventana, dio BSL-1.1,
+"All rights reserved" y una licencia propietaria de proveedor — ninguna libre.**
+En `education-kb` dio MIT y LGPL. ⇒ automotive concluyó que la etiqueta *«ni
+siquiera engaña de forma consistente»*. **Este pass lo prueba en la otra
+dirección: su sesgo CAMBIA DE SIGNO según la industria, así que no sirve ni como
+prior NEGATIVO.** `NOASSERTION` significa exactamente una cosa: **hay que leer el
+fichero.**
+
+### 🔴 T135 — la partición de grant por **ESTADO DE CUENTA DEL LICENCIATARIO**: el MIT que se cae por abrir una cuenta gratuita
+
+`formancehq/stack` (**535 ★**) concede MIT bajo **dos** condiciones, y **la
+segunda no habla de código**: *"(a) you are not accessing or using the software
+that resides under an `ee/` directory ... **and (b) you have no registered
+account on our cloud offering**"*. Leído estricto, **registrar una cuenta —aunque
+sea gratuita y aunque no se toque una línea de `ee/`— hace fallar (b) y retira la
+concesión MIT sobre el código Community.** El grant depende del **estado de la
+relación comercial del licenciatario**, no del artefacto ni del fichero.
+**Primera de su clase en todo el catálogo.**
+
+🔵 **Y el puntero no resuelve — se marca, no se resuelve:** `ee/LICENSE`,
+`ee/LICENSE.md`, `ee/LICENSE.txt`, `ee/license` y `ee/README.md` dan **404** en
+`main`, y el listado de raíz (vía `WebFetch`) **no muestra `ee/`** — **pero venía
+truncado**. **Dos lecturas, las dos impresas:** (i) benigna — sin `ee/`, nada cae
+en la excepción y todo es MIT; (ii) de riesgo — excepción definida por referencia
+a un documento inlocalizable (*«delegación a un 404»*, ya catalogado).
+**La condición (b) vale igual en ambas.**
+
+### 🔵 T136 — segunda trampa de **homónimo de MARCA** del catálogo, y `\b` no la filtra
+
+El censo de virginidad dio `VAST` **11** y parecía cobertura del spec
+publicitario del IAB (VAST/VPAID). **Las 11 ocurrencias son
+`VAST-AI-Research`**, el laboratorio de assets 3D (`TripoSG`, `UniRig`) que esta
+KB tabula desde el **cycle 14**. Se suma al `ESRB` del cycle 31 (*European
+Systemic Risk Board* vs *Entertainment Software Rating Board*). ⇒ **el cycle 31
+aprendió que «la sigla no es la entidad»; el cycle 33 añade que TAMPOCO LO ES LA
+MARCA**, y que esta clase **no se filtra con `\b`: sólo leyendo la descripción.**
+
+🔵 **La trampa hermana, cazada igual:** `attribution` daba **20** y parecía
+cobertura de atribución publicitaria. **Las 20 son atribución DE LICENCIA**
+(cláusula MIT, `CC-BY`, `open-attribution`). Y `prebid` **12 era cobertura
+real** — el lado de la **subasta** ya estaba tabulado desde el cycle 29, así que
+**se declaró en vez de re-venderse.**
+
+### 🔵 T137 — correcciones de instrumento de este pass
+
+1. 🔴 **`mustangproject/mustangproject` NO EXISTE.** `git ls-remote` responde
+   `fatal: could not read Username for 'https://github.com'` — que en este canal
+   es **cómo se ve un 404**, no un problema de credenciales. **El nombre canónico
+   es `ZUGFeRD/mustangproject`** (504 ★). Cazado por la **Receta 78**; es el
+   cuarto nombre canónico corregido por esa receta en la flota.
+2. 🔴 **Un barrido de existencia que devuelve «todo muerto» es un fallo del
+   instrumento, nunca un dato.** La primera corrida declaró **20/20 repos
+   `DEAD`** porque el `while read` escribía su temporal a una ruta inexistente.
+   **Los 20 estaban vivos.** Regla: **si el resultado es sospechosamente redondo
+   (0 % o 100 %), revisar el script ANTES de escribir el hallazgo.**
+3. 🔵 **`ZUGFeRD/mustangproject` confirma en una SEGUNDA industria la regla del
+   fichero compuesto:** 18.096 B de "Apache", con el grant operativo en las
+   primeras líneas y **desde la línea 206 avisos de dependencias empaquetadas**
+   (Apache PDFBox, materiales de **Adobe**, `PaDaF PDF/A preflight` de **Atos
+   Worldline**). Automotive aprendió la regla con 155 KB y siete licencias; **aquí
+   vale con 18 KB y una sola familia**: en un fichero compuesto la concesión es
+   **la que cuelga del titular de copyright de ARRIBA**, no el cuerpo más largo
+   ni el último.
+4. 🔵 **Actualización del defecto de canal del cycle 24:** `curl` contra
+   `github.com` dio **HTTP 400** aquí (el cycle 24 midió **403**), mientras
+   **`WebFetch` dio 200** y fue **el único canal capaz de listar la raíz** de
+   `apache/fineract` y `formancehq/stack` — **sin ese canal, T131 y T135 no
+   existen.** La asimetría se confirma por tercera vez **con un código
+   distinto**: no declarar un host política-muerto sin probar los dos canales.
+5. 🔵 **`modio/modio-sdk` es el contraejemplo útil de "leer hasta el final":**
+   2.848 B = **2,7× el MIT canónico**, y el final es **BENIGNO** — dos regiones
+   talladas espacialmente bajo **Boost Software License 1.0** (permisiva) ⇒ **cero
+   exclusión**. **Un fichero largo no implica restricción**, igual que uno corto no
+   implica permisividad (cycle 23).
+
+### 🔵 T138 — refinamiento de la lección de automotive: **un formato publicado genera oferta abierta sólo cuando el CONSUMIDOR del formato es MUCHOS**
+
+`automotive-kb` (pase 19) concluyó que *«lo que hay que publicar para que exista
+oferta abierta no es la regla, es el FORMATO DE FICHERO»*: EMEA publica el `.DDD`
+y aparecen 8 repos permisivos; EEUU publica un **registro** y aparece nada.
+
+**Este plano añade el límite de esa regla.** EMEA **publica un esquema de reporte
+DAC7** —un formato, con campos, plazos y validaciones— y la oferta abierta de
+reporte DAC7 es **CERO**. ¿Por qué? Porque **el consumidor del `.DDD` es
+cualquiera** (un taller, un inspector, un transportista, un hobbyista), mientras
+**el consumidor del fichero DAC7 es UNA administración tributaria** que además
+**sanciona el error**. ⇒ **la condición no es que el regulador publique un
+formato: es que el formato tenga MUCHOS lectores.** Cuando el lector es único y
+punitivo, **el formato genera CONSULTORÍA, no repos** — y eso es precisamente el
+hueco facturable de este plano.
+
+---
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 32 (2026-12-01): **el plano del torneo**
 
 ### 🔴 T123 — la 16ª lección de licencia: **un grant permisivo puede vetar el uso comercial por una vía que NO es el derecho de autor, y el veto viaja DENTRO del archivo de licencia**

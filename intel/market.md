@@ -4,6 +4,69 @@ region: Global
 updated: 2026-12-01
 ---
 
+> ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
+>
+> **No se leyó NI UN SOLO texto regulatorio primario en este pass.** Medido, host
+> por host, con `curl` desde este entorno:
+>
+> | Host primario | Resultado |
+> |---|---|
+> | `eur-lex.europa.eu` | **HTTP 000** |
+> | `taxation-customs.ec.europa.eu` | **HTTP 000** |
+> | `www.irs.gov` | **HTTP 000** |
+> | `www.incometaxindia.gov.in` | **HTTP 000** |
+> | `www.sat.gob.mx` | **HTTP 000** |
+> | `www.gov.br` | **HTTP 000** |
+> | `www.in.gov.br` | **HTTP 000** |
+>
+> ⇒ **TODA fecha, tasa, umbral y plazo legal de este pass es de GRADO
+> SECUNDARIO** (guías de consultoras, blogs fiscales y notas de proveedor).
+> **Donde las fuentes discrepan, se IMPRIME LA DISCREPANCIA en vez de
+> resolverla.** Los ítems marcados `🔴 NO CITABLE` no deben entrar en un SOW sin
+> verificación primaria.
+>
+> **Lo que SÍ es de primera mano:** `github.com` y `raw.githubusercontent.com`
+> resuelven, así que **licencias (byte-leídas con `sha256`), ★, forks y
+> `pushed_at` son medidos, no citados.**
+>
+> 🔵 **Actualización del defecto de canal del cycle 24:** `curl` contra
+> `github.com` devolvió **HTTP 400** en este pass (el cycle 24 midió 403),
+> mientras **`WebFetch` contra el mismo host devolvió 200** y fue el único canal
+> que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
+> asimetría de canal se confirma por tercera vez, con un código distinto: no
+> declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 33 (2026-12-01): **el plano del pago al creador es el primero donde las cuatro regiones imponen CUATRO DEBERES DE NATURALEZA DISTINTA sobre el mismo hecho — y sólo uno de los cuatro es "retener"**
+
+**El hecho es uno:** un estudio paga dinero a una persona que hizo contenido para
+su juego. **Los cuatro deberes no se parecen:**
+
+| | North America | EMEA | APAC (India) | LATAM (México) |
+|---|---|---|---|---|
+| **Naturaleza del deber** | **Retener** si falta el formulario | **DELATAR** (reportar al Estado) | **Retener** a tasa mínima | **Retener** — *si estás establecido allí* |
+| **Qué lo dispara** | Un **W-9 ausente** | Ser operador con vendedores UE | El pago mismo | **Dónde paga la plataforma** |
+| **Tasa / plazo** | **24 %** de respaldo | **0 %** — pero **10 años** de retención de datos | **0,1 %** (5 % o 20 % sin PAN, *disputado*) | **2,5 %** *(disputado)* + 8 % IVA; **20 %** sin RFC |
+| **El entregable real** | Un **gate de formulario** | Un **expediente** | Una **migración de numeración** (s. 393, 2026-04-01) | Un **motor de tasas configurable** |
+
+**La lección del plano, y refina lo que la flota ya sabía:** automotive (pase 19)
+concluyó que *«lo que hay que publicar para que exista oferta abierta no es la
+regla, es el FORMATO DE FICHERO»*. **Aquí se ve el otro lado de la misma
+moneda:** EMEA publica un **esquema de reporte** y aun así **la oferta abierta de
+reporte DAC7 es cero** — porque el artefacto que el regulador publica no es
+consumido por un jugador ni por un desarrollador, **sino por una administración
+tributaria**, y **nadie escribe software libre para un destinatario único que
+además te sanciona si te equivocas**. ⇒ **un formato publicado genera oferta
+abierta sólo cuando el CONSUMIDOR del formato es muchos. Cuando el consumidor es
+el Estado, el formato genera CONSULTORÍA, no repos.** Eso es exactamente el hueco
+facturable de este plano.
+
+**Y el reparto de oferta medido lo confirma:** el tier de dinero tiene
+**45.957 ★ + 37.552 ★ + 17.549 ★ + 10.526 ★ + 5.880 ★** de software permisivo
+que **asienta y mueve** — y **cero** que **determine el deber**. Lo que
+determina el deber es **propietario sin excepción medida**: Avalara *Agentic Tax
+and Compliance*, SAP Joule.
+
+---
 ## 🔴 Lo que cambió — pass cycle 30 (2026-11-30): **el plano del final es el primero donde la UE RECHAZÓ crear el deber y EEUU está considerando, en silencio, un ESCUDO para quien construya — dos jurisdicciones moviéndose en direcciones opuestas sobre el mismo hecho**
 
 **El hecho:** un juego en línea se apaga y deja de ser jugable. 1.294.188
@@ -95,6 +158,41 @@ la oferta más fuerte y la regulación más débil de las cuatro.**
 - **No hay norma federal sobre mods.** El benchmark del sector (UNLV + KPMG, *State of AI in Gaming 2026*, 83 compañías) sitúa la actividad regulatoria en NA y Europa occidental, y pone el **índice de madurez de IA en 45 sobre 100** como techo del sector, con gobernanza que *no* acompaña a la adopción. ⚠️ Ese informe mide **gambling** mucho más que videojuegos: se cita por el índice, no por el alcance.
 - **Oportunidad concreta:** vender **due diligence de licencia y de CVE** sobre el sustrato (Receta P89), porque el comprador NA es el que más lo embarca y el que menos obligado está a documentarlo. Y vender la **migración del manager**: el único manager permisivo vivo es `r2modmanPlus`; la alternativa de mayor marca (`Nexus-Mods/NexusMods.App`, GPL-3.0, 2.020 ★) está **archivada desde 2026-02-16**.
 
+
+#### 🆕 cycle 33 — el plano del pago al creador: **el deber se dispara por un FORMULARIO QUE FALTA, no por una posición fiscal — y el umbral volvió atrás**
+
+**El hallazgo regional:** en EEUU el pagador no decide *cuánto impuesto debe el
+creador*; decide **si tiene en mano un identificador fiscal válido**. Si no lo
+tiene, **retiene el 24 %**. El deber no nace de una interpretación tributaria:
+nace de **un W-9 que nadie pidió a tiempo**.
+
+- **El umbral del 1099-K volvió a `> 20.000 USD` **Y** `> 200 transacciones`**
+  para los años naturales **2025 y 2026** — la rebaja escalonada hacia 600 USD
+  **fue revertida** por la ley fiscal de 2025. ⚠️ **Secundario** (blogs
+  fiscales); `irs.gov` **no resuelve desde este entorno** (HTTP 000).
+- **Retención de respaldo: 24 %** cuando el pagado carece de identificador
+  fiscal válido. Una fuente precisa que **sólo se activa cuando se superan AMBOS
+  umbrales** (dólares *y* transacciones) — lo cual, si es exacto, significa que
+  **el creador pequeño sin W-9 no dispara retención pero tampoco queda
+  documentado**, y es el peor de los dos mundos para una auditoría.
+- 🔴 **DISPUTA IMPRESA, NO RESUELTA:** el umbral del **1099-NEC** (pago directo
+  del estudio al creador, fuera de plataforma) se reporta como **2.000 USD para
+  2026** en una fuente y **600 USD** en otra. **No se cita ninguna como única.**
+- 🔴 **NO CITABLE:** una fuente fecha las **regulaciones finales de retención de
+  respaldo el 2026-08-10**. No se pudo confirmar contra IRS ni Federal Register.
+  **Es el ítem más valioso de re-chequear del bloque NA: si es real, es un deber
+  fechado y vigente.**
+
+**Por qué le importa a un estudio y no sólo a su contable:** el modo de fallo es
+**silencioso y retroactivo**. Se paga al creador **el 100 %**, el creador cobra
+y se va, y **la obligación de haber retenido se queda en el estudio** — sin
+contraparte a quien reclamar. No hay error visible en el producto: la plataforma
+funcionó perfectamente.
+
+**La silla:** el **gate de identificador fiscal antes del primer pago**
+(Receta 97) — y el punto de diseño es que el gate corre **antes del primer
+dólar, no antes del umbral**, porque cuando se cruza el umbral ya es tarde para
+pedir el formulario de los pagos anteriores.
 
 #### 🆕 cycle 32 — el plano del torneo: **la única región sin estatuto de esports, y por eso el deber vive en INMIGRACIÓN, IMPUESTOS y derecho de CONCURSOS**
 
@@ -189,6 +287,49 @@ cae sobre una plataforma de juego nominada.**
 - ⚠️ **Hay disputa académica sobre el alcance**: un paper de KU Leuven se titula *"Digital games, a missed target of the Digital Services Act?"*. Se publica la disputa, no una resolución.
 - **Oportunidad concreta:** el **expediente DSA de un portal de mods** (Receta P88) y el **expediente CRA del sustrato** (Receta P89). Son entregables de documentación con fecha límite, no proyectos de plataforma — el tipo de trabajo que se vende en semanas.
 
+
+#### 🆕 cycle 33 — el plano del pago al creador: **la UE no te pide retener: te pide DELATAR, y la evidencia vive DIEZ AÑOS**
+
+**El hallazgo regional, y es el que invierte la intuición:** DAC7 **no es una
+retención**. Es un **deber de reporte**: el operador de plataforma identifica a
+sus vendedores —y un creador de UGC que cobra **es un vendedor**— y **los
+declara al Estado miembro**. El entregable no es un cálculo: **es un
+expediente**.
+
+- **Calendario medido:** la **diligencia debida** del vendedor debe estar
+  **cerrada al 31 de diciembre del año reportado**; el **reporte del año 2026
+  vence el 31 de enero de 2027**. (El de 2024 venció el 2025-01-31 y el de 2025
+  el 2026-01-31.)
+- **Vendedores heredados** (ya registrados al **2023-01-01**, o a la fecha en
+  que la entidad pasa a ser operador reportante) pueden completar procedimientos
+  hasta el **31 de diciembre del SEGUNDO periodo reportable**.
+- 🔴 **Retención de datos: DIEZ AÑOS** desde el 31 de diciembre del año
+  siguiente a la declaración. **Es el plazo de evidencia más largo medido en
+  toda esta KB** — más que cualquier deber de moderación o de clasificación.
+- **Plataformas no-UE en ámbito:** cualquier plataforma con vendedores
+  residentes en la UE, **EEUU incluido**; se registran en **un** Estado miembro y
+  reportan allí.
+- **El plazo se mueve por FIN DE SEMANA, y eso rompe un cron:** Alemania movió
+  el vencimiento de 2026 del **sábado 31-ene** al **2-feb-2026**. 🔴 **El
+  31-ene-2027 cae DOMINGO** ⇒ **habrá variación nacional otra vez**. Un
+  calendario de conformidad que codifique "31 de enero" **falla en Alemania ya**.
+- **DAC8 aplica desde el 2026-01-01**, e introduce para DAC7 la opción de
+  reportar **un identificador del Servicio de Identificación** en lugar de los
+  datos de identidad del vendedor.
+- 🔴 **NO CITABLE:** un anuncio de la Comisión del **2026-06-24** que elevaría el
+  umbral de reporte para ventas de bienes en línea. **No confirmado contra
+  fuente primaria**; `eur-lex.europa.eu` y `taxation-customs.ec.europa.eu`
+  **no resuelven desde este entorno** (HTTP 000).
+
+**Y el solape con lo que esta KB ya sigue:** el **AI Act Art. 50** aplica desde
+el **2026-08-02**, y la Comisión ha citado como práctica **prohibida** los *NPC
+generados por IA diseñados para empujar al jugador a gastar más*. El borrador de
+**Digital Fairness Act** se espera en el **Q4 2026** (diseño adictivo, mecánicas
+aleatorizadas). ⇒ **en EMEA el plano del pago y el plano de la decisión
+(cycle 19) convergen en el mismo expediente**: quién empuja a gastar y quién
+cobra por ello.
+
+**La silla:** el **expediente DAC7 del portal de creadores** (Receta 96).
 
 #### 🆕 cycle 32 — el plano del torneo: **Francia regula EL EVENTO con una declaración previa, no con una licencia — y el reloj corre antes del torneo, no durante**
 
@@ -299,6 +440,49 @@ que el fabricante no publica.**
 - 🔵 **El dato de oferta:** el loader más estrellado para el engine de un publisher japonés es **de un tercero y es MIT** — `praydog/REFramework` (5.800 ★), que cubre *todos* los juegos RE Engine de Capcom. **El fabricante no publica SDK de mods; la comunidad publicó el loader.** Y Luau, el lenguaje diseñado para ejecutar código ajeno, es MIT.
 - **Oportunidad concreta:** el **etiquetado de UGC como requisito de producto** (no como feature de confianza), que es lo que la norma del CAC pide y lo que ningún manager open source implementa.
 
+
+#### 🆕 cycle 33 — el plano del pago al creador: **la tasa india es la más baja medida (0,1 %) y aun así es el régimen más peligroso, porque el 1-abr-2026 RENUMERA TODO**
+
+**El hallazgo regional:** India retiene **0,1 %** —la tasa más baja de las cuatro
+regiones— y es, con diferencia, **el régimen que más caro sale implementar mal**,
+por tres razones que no son la tasa.
+
+- **Sección 194-O: 0,1 %** sobre pagos del operador de comercio electrónico al
+  participante, **rebajada desde el 1 %** con efecto **2024-10-01**. ⚠️ Varias
+  guías **siguen publicando el 1 %**: están desactualizadas.
+- **Exención de ₹5 lakh** para vendedores **individuales y HUF**, y —el detalle
+  que rompe una arquitectura— **la aplica CADA OPERADOR de forma independiente**,
+  sobre las ventas que **él** facilita. ⇒ **un creador en tres plataformas tiene
+  tres exenciones**, y **ninguna plataforma puede calcular la posición real del
+  creador.** Prometer un cálculo "correcto" al creador es prometer algo que la
+  plataforma estructuralmente no puede saber.
+- 🔴 **RENUMERACIÓN FECHADA, Y ES EL DEBER MÁS CONCRETO DEL BLOQUE APAC:** desde
+  el **2026-04-01** estas disposiciones viven dentro de la **sección 393 de la
+  Income Tax Act, 2025**. Se reporta como **consolidación y renumeración, no
+  cambio de tasas** — lo que significa que **el riesgo no es fiscal, es de
+  software**: toda referencia `194-O` incrustada en código, plantillas de
+  certificado, informes y contratos **apunta a una numeración derogada**.
+- 🔴 **CONFLICTO A TRES BANDAS, IMPRESO:** sin PAN, la tasa se reporta como
+  **5 %** (una fuente), **20 %** (otra) y **"el piso general del Acta 2025 es
+  20 %, con 5 % en lugar de 20 % para pagos de comercio electrónico"** (una
+  tercera). **No se eligió ninguna.**
+- 🔴 **HUECO DECLARADO, NO COBERTURA:** **las fuentes no abordan si un payout a
+  un CREADOR DE UGC cae en 194-O.** La sección habla de *vendedores de bienes o
+  servicios* en una plataforma. **El alcance para creadores quedó sin resolver**,
+  y por eso la Receta 98 **presupuesta un dictamen fiscal local desde el día uno
+  en vez de asumir el encuadre.**
+
+**Adopción (no es el plano, pero es el contexto de la venta):** el **JOGA Online
+Game Market Research Report 2026** reporta **adopción de IA generativa del
+100 %** entre las empresas japonesas de juego en línea encuestadas, con **Gemini
+en el 94 %**. ⚠️ Secundario (cobertura de prensa del informe).
+
+🔴 **No se ubicó instrumento de retención/reporte sobre pagos a creadores para
+Japón, Corea, China, Australia ni ASEAN.** Se buscó y salió vacío. **Hueco
+declarado.**
+
+**La silla:** el **pre-chequeo de PAN y la migración a la sección 393**
+(Receta 98) — con **alcance por operador, no por creador**.
 
 #### 🆕 cycle 32 — el plano del torneo: **tres países, tres objetos regulados distintos — el PREMIO (Japón), el CONTRATO (Corea) y la INSCRIPCIÓN EN DOS PUERTAS (India)**
 
@@ -415,6 +599,55 @@ acotado — no asumido.**
 - Contexto de mercado: **335 M de jugadores** (GamesBeat/Xsolla) contra 372,3 M (Newzoo) — la KB sigue sin elegir entre las dos metodologías. Estudio PGB Latam 2026 (gamescom latam): los jugadores están **abiertos** al uso de IA, con reservas sobre despidos y pérdida de creatividad.
 - **Oportunidad concreta, y es la inversa de EMEA:** EMEA tiene el deber y necesita el expediente; **LATAM tiene la comunidad de mods —medida, en forma de localización— y no tiene la infraestructura.** La contribución regional existente es traducir mods, que es trabajo de contenido sobre una plataforma de otro. El salto vendible es pasar de localizar el mod a **alojar el mod con el dictamen incluido**, y todas las piezas para hacerlo son MIT/Apache-2.0 y legalmente transplantables.
 
+
+#### 🆕 cycle 33 — el plano del pago al creador: **en México el deber existe o no EXISTE según dónde esté establecida la plataforma, y la tasa de 2026 está DISPUTADA entre dos leyes**
+
+**El hallazgo regional, y es el más accionable de LATAM:** en México la pregunta
+operativa **no es cuánto retener**. Es **si hay que retener en absoluto** — y eso
+lo decide **dónde paga la plataforma**, no quién es el creador.
+
+- **Régimen:** el **art. 113-A de la LISR** obliga a las plataformas digitales a
+  **retener ISR** al prestador; el **art. 18-J de la Ley del IVA** añade la
+  **retención del 8 % de IVA** (= 50 % de la tasa general del 16 %).
+- 🔴 **DISPUTA DE FUENTE DE LA TASA, IMPRESA Y NO RESUELTA:** para **2026**, la
+  retención de ISR por **venta de bienes y servicios** se reporta como **2,5 %**,
+  y la mayoría de las guías lo atribuye al **art. 25, fracción VI, de la Ley de
+  Ingresos**, que **sustituiría el 1 % del 113-A**. **Otra fuente sostiene lo
+  contrario**: que las tasas las fija el propio 113-A y son del 1 %. **Las dos
+  lecturas se imprimen.** Transporte y entrega **2,1 %**. Hospedaje: **4 %** en
+  varias guías frente a **tasas escalonadas desde 2 %** en otra — **segundo
+  conflicto**.
+- **Sin RFC: 20 % de ISR** (coinciden casi todas las fuentes) **y 100 % del IVA
+  causado** — con una fuente discrepante que dice 16 %. Se reporta además que el
+  esquema **se extendió a personas morales** con 2,5 % de ISR **sin deducción**.
+- 🔴 **LA ASIMETRÍA QUE DECIDE LA ARQUITECTURA:** cuando la plataforma **paga
+  desde el extranjero**, las fuentes indican que **generalmente NO hay retención
+  mexicana**, y el creador declara como ingreso del extranjero. ⇒ **la misma
+  plataforma, el mismo creador y el mismo importe producen DOS regímenes según la
+  entidad pagadora.** Un estudio que mueve su pagador de país **cambia su deber
+  fiscal sin cambiar una línea de producto** — y al revés: una optimización de
+  tesorería puede **crear** el deber.
+- **Brasil:** se reporta un **decreto firmado el 2026-10-14** por el presidente
+  Lula que **reglamenta el marco legal de los juegos electrónicos**, con alcance
+  que **incluye la IA en el desarrollo**. Se reporta también una **orden judicial
+  de junio** por **R$ 333 millones** en daños colectivos por *loot boxes* pagadas
+  ofrecidas a menores. ⚠️ **Fuente de proveedor (página de marketing).**
+- 🔴 **INCONSISTENCIA INTERNA DE LA FUENTE BRASILEÑA, IMPRESA:** el mismo resumen
+  sitúa una **"fase dos" de fiscalización en agosto de 2026** que extendería la
+  exigencia a estudios y publishers — **una fase dos en agosto NO puede derivar
+  de un decreto de octubre del mismo año**. O las fechas pertenecen a dos
+  instrumentos distintos, o una de las dos está mal. **No se resolvió: se marca.**
+  (El material brasileño de protección de menores —ECA Digital / Lei 15.211— ya
+  está tabulado en esta KB con 18 ocurrencias y **no se re-vende aquí**.)
+
+🔴 **No se ubicó instrumento de retención/reporte sobre pagos a creadores para
+Argentina, Chile, Colombia ni Uruguay.** Se buscó y salió vacío. **Hueco
+declarado, no cobertura.**
+
+**La silla:** el **motor de retención con la tasa disputada EN CONFIGURACIÓN, no
+en código** (Receta 99) — porque una tasa cuya fuente legal está en disputa
+pública **va a cambiar**, y lo que no puede cambiar con ella es un `0.025`
+incrustado en una función.
 
 #### 🆕 cycle 32 — el plano del torneo: **Brasil acaba de regular la industria entera (Decreto 13.138, oct-2026) y dejó una CONTRADICCIÓN sobre el premio que el propio decreto necesita resolver**
 

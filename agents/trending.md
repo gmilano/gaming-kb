@@ -4,6 +4,40 @@ region: Global
 updated: 2026-12-01
 ---
 
+## 🆕 2026-12-01 — pass cycle 33
+
+**Plano: el PAGO AL CREADOR.** El dinero que **sale** hacia quien hizo el
+contenido: libro mayor, rail de payout, cribado del pagado, retención y reporte.
+Licencias **byte-leídas** del fichero (`wc -c` sobre FICHERO, nunca sobre
+`$(curl)`), ★ y `pushed_at` por `gh api -X GET search/repositories -f
+q='repo:owner/name'`.
+
+| Agente / MCP | ★ | Licencia (bytes · sha256-12) | `pushed_at` | Nota del pass |
+|---|---|---|---|---|
+| [devaccuracy/ledgerforge](https://github.com/devaccuracy/ledgerforge) | 228 | **Apache-2.0** (10.749 B · `6482517c7ac2`) | 2026-10-16 | Libro mayor de payouts con **límites de gasto y aprobaciones impuestos por el servidor para agentes** + MCP. Byte-idéntico a `blnk`. |
+| [opensanctions/yente](https://github.com/opensanctions/yente) | 189 | **MIT** (1.092 B · `880bac983029`) | 2026-11-30 | Cribado sanciones/PEP: el gate del pagador sobre el pagado. |
+| [opensanctions/followthemoney](https://github.com/opensanctions/followthemoney) | 125 | **MIT** (1.148 B · `1fafc45578ac`) | 2026-12-01 | Modelo de entidades de `yente`. Dos titulares en el mismo MIT. |
+| [machulav/accountant24](https://github.com/machulav/accountant24) | 71 | **Apache-2.0** (11.358 B · `c95bae1d1ce0`) | 2026-09-25 | Agente contable sobre `hledger`. **Longitud canónica, hash NO canónico.** |
+| [botwallet-co/mcp](https://github.com/botwallet-co/mcp) | 4 | **Apache-2.0** (10.763 B · `d075c67c8bfb`) | 2026-11-20 | Autonomía financiera para agentes. Señal de categoría, no dependencia. |
+| [SaiKrishnaMulukutla/payments-mcp-server](https://github.com/SaiKrishnaMulukutla/payments-mcp-server) | 0 | ⛔ **SIN LICENCIA** (ausencia probada 3×6) | 2026-11-13 | Reembolsos marcados `destructive`, alcances read-only. **La forma correcta, no entregable.** |
+
+**Lo nuevo de la semana, en una línea:** la capa agéntica de pagos **existe y es
+permisiva**, pero **ninguna pieza determina el deber fiscal**; lo que lo
+determina (Avalara *Agentic Tax and Compliance*, SAP Joule) **es propietario sin
+excepción medida**.
+
+🔴 **Dos defectos de instrumento anotados para no pagarlos dos veces:**
+1. `mustangproject/mustangproject` **no existe** — `git ls-remote` responde
+   `could not read Username`, que en este canal es **como se ve un 404**, no un
+   problema de credenciales. El repo es **`ZUGFeRD/mustangproject`** (504 ★).
+   Cazado con el gate de nombre canónico (Receta 78).
+2. Un `while read` que escribía su temporal a una ruta **inexistente** declaró
+   **20/20 repos DEAD** en la primera corrida. **Todos los 20 estaban vivos.**
+   Un barrido de existencia que devuelve *todo muerto* es un fallo del
+   instrumento, nunca un dato: **si el `0%` es sospechosamente redondo, revisar
+   el script antes de escribir el hallazgo.**
+
+---
 ## 🆕 2026-12-01 — pass cycle 32
 
 **Plano: el TORNEO.** De la inscripción al premio, pasando por quien certifica

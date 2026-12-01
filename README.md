@@ -191,7 +191,56 @@ updated: 2026-12-01
 > sanciones públicas y detalladas y **cero instrumento open source** para
 > producirlas.
 
-> **Último pass: 2026-12-01 (cycle 32).** (Los cycles **29** —*el plano del
+> **Desde el cycle 33**, el **plano del PAGO AL CREADOR**: el dinero que **sale**
+> hacia quien hizo el contenido — libro mayor, rail de payout, cribado del
+> pagado, retención y reporte. Cierra el tramo que faltaba entre el *camino del
+> dinero* (cycle 20, el dinero que entra) y *el invitado* (cycle 29, el UGC):
+> esta KB sabía cobrar y sabía alojar mods, y **nunca supo PAGAR al modder**.
+> Es el **primer plano donde las cuatro regiones imponen cuatro deberes de
+> NATURALEZA DISTINTA** sobre un mismo hecho, y **sólo uno de los cuatro es
+> "retener"**: NA retiene **24 %** y lo dispara **un formulario ausente**; EMEA
+> **no retiene nada** y en cambio obliga a **DELATAR** con **retención de datos a
+> DIEZ AÑOS** (el plazo más largo de toda esta KB); India retiene **0,1 %** —la
+> tasa más baja— y aun así es el régimen más caro de implementar mal, porque el
+> **2026-04-01 renumera 194-O dentro de la sección 393** y el riesgo es **de
+> software, no fiscal**; y México decide **si el deber EXISTE** según **dónde
+> está establecida la plataforma que paga**. El reparto de oferta es el hallazgo
+> de mercado: el tier de dinero es **abundante y permisivo** (45.957 ★
+> `hyperswitch`, 37.552 ★ `medusa`, 17.549 ★ `tigerbeetle`) y **nada de eso es de
+> videojuegos**; lo que **sí** es de videojuegos —`nakama` 13.799 ★, `hiro`—
+> gestiona la economía **virtual** y **no paga a una persona ni retiene un
+> impuesto**; y el incumbente del plano, **mod.io, no se aloja**. ⇒ **lo abierto
+> OPERA y NO DETERMINA EL DEBER**, y lo que determina el deber (Avalara *Agentic
+> Tax and Compliance*, SAP Joule) **es propietario sin excepción medida**.
+> 🔴 **La 17ª lección de licencia, y es la mejor de su clase:** el grant puede
+> estar partido **por ARTEFACTO DE DISTRIBUCIÓN**. `apache/fineract` (**2.689 ★**)
+> **no tiene fichero `LICENSE`** —ausencia probada, 12 nombres × 3 ramas, 404 en
+> los 36— y sirve **dos grants paralelos**: `LICENSE_SOURCE` (12.315 B ·
+> `7e3b13f42d05`) y `LICENSE_RELEASE` (12.387 B · `c86b4df35bc4`), **que difieren
+> exactamente en `*The exceptions for source release*` vs `*...binary release*`**
+> y traen **listas de excepciones de terceros distintas**. ⇒ **el objeto
+> auditable no es el repo ni el commit: es LO QUE SALE EN EL PAQUETE** — y es
+> **convención de la ASF**, así que **generaliza a todo proyecto Apache**.
+> 🔴 **Y la decimoctava: el grant puede caerse por QUIÉN ERES COMERCIALMENTE.**
+> `formancehq/stack` concede MIT sólo si *"(a) no usas `ee/` **y (b) no tienes
+> cuenta registrada en nuestra oferta cloud**"*: **abrir una cuenta gratuita
+> retira la concesión MIT sobre el código Community.** Primera partición por
+> **estado de cuenta del licenciatario** del catálogo (las previas eran
+> espaciales, por versión, nominales, por bandera de compilación y por rango de
+> fechas). Usar **`formancehq/ledger`** (MIT limpio, 1.083 B · `439125693f50`),
+> **no `stack`**.
+> 🔴 **El contador de bytes muere EN LA LONGITUD CANÓNICA:** Apache-2.0
+> byte-leída en 10 repos da **siete longitudes**, y en **11.358 B** —el ancla de
+> esta casa— **hay DOS documentos**: `cfc7749b96f6` (`hyperswitch`, `openmeter`,
+> `nakama`, `hiro`) y **`c95bae1d1ce0`** (`accountant24`). **Filtro, nunca
+> veredicto, y ya tampoco ancla.**
+> 🔵 **La cadena de control canónico ya cruza TRES industrias:** ese
+> `cfc7749b96f6` es el mismo que `automotive-kb` registró para `driver-hours`,
+> `traccar` y `nadir-core` y `education-kb` para `traccar` y `timefold` ⇒ **9
+> repos / 3 industrias / un documento**. Y el AGPL `34.523 B · 0d96a4ff68ad` de
+> `getlago/lago` **es byte-idéntico al de `OCA/fleet`** en automotive.
+
+> **Último pass: 2026-12-01 (cycle 33).** (Los cycles **29** —*el plano del
 > invitado*— y **30** —*el plano del final*— están registrados en
 > `agents/trending.md`, `repos/trending.md` e `intel/trends.md`, pero **no dejaron
 > blurb en este README**.)
