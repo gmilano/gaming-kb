@@ -1,8 +1,165 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 34 (2026-12-02): **el plano del glifo**
+
+Los cycles 19-33 midieron la capa de **cadenas** de la localización (`i18next`
+MIT en runtime, Weblate GPL aparte: Receta 11). **Este plano mide la capa que
+convierte la cadena en píxeles** — y es la primera de la KB donde la restricción
+de licencia no cae sobre distribuir ni sobre usar, sino sobre **transformar**.
+
+### 🔴 T139 — la 18ª lección de licencia, y es una CLASE DE MECANISMO NUEVA: **el grant puede restringir una TRANSFORMACIÓN del activo, no su distribución ni su uso — y el pipeline normal de un juego ES esa transformación**
+
+Las 17 lecciones anteriores describen restricciones sobre **actos de
+distribución** (copyleft), **de uso** (BUSL, no comercial), **de nombre**
+(atribución) o **de concesión partida por artefacto** (cycle 33). La OFL-1.1
+introduce una cuarta forma: **la cláusula Reserved Font Name se dispara al
+MODIFICAR la fuente**, y SIL trata **el subsetting como modificación** y **el
+cambio de formato como modificación**. Si el RFN está declarado, el subset debe
+**renombrarse**.
+
+**Por qué esto es gaming y no tipografía:** ningún juego embarca un TTF
+completo. El pipeline canónico es `pyftsubset` → `msdfgen`/`msdf-atlas-gen` →
+atlas en textura. Eso es **subsetear y convertir de formato**: las dos
+operaciones que SIL cuenta como modificación. **El acto rutinario del motor es
+exactamente el acto que la licencia condiciona**, y por eso el defecto no
+aparece en el repo del juego sino en el build.
+
+Medido sobre los ficheros, no afirmado: `IBM/plex` (4.456 B `7e6b2818edbd`)
+declara el RFN **en su primera línea** (`with Reserved Font Name "Plex"`), y
+`adobe-fonts/source-han-sans` (4.463 B `fcac737e761e`) también. **Un pipeline
+que subsetea Plex o Source Han Sans y conserva el nombre de familia está
+incumpliendo una condición que se lee en la línea 1 del fichero.**
+
+⚠️ **Límite de verificación, dicho como límite:** `openfontlicense.org` **no
+resuelve** en esta sesión (política de red), así que la FAQ canónica de SIL
+**no se leyó de primera mano**. La cláusula se leyó **de los bytes de los
+ficheros OFL de los repos** (seis ficheros, seis sha distintos) y la doctrina de
+*subsetting = modificación* viene de **fuentes secundarias concordantes**, no
+del texto de SIL. **No se reclama como verificada contra la fuente primaria.**
+
+### 🔴 T140 — el verificador EXISTE y apunta al revés: mismo check, dirección opuesta
+
+Me corregí antes de publicar: primero leí el README de `googlefonts/fontbakery`
+(714 ★, Apache-2.0, 10.851 B `b04c8850fdf6`), **que no menciona OFL ni RFN**, y
+estuve a punto de declarar el hueco. La comprobación dirigida mostró lo
+contrario: **el perfil `googlefonts` SÍ tiene checks de Reserved Font Name** —
+uno sobre la tabla `name` y otro sobre el `copyright` de `METADATA.pb`, más
+checks del campo de licencia y del cuerpo del texto OFL.
+
+**Pero la semántica está invertida, y eso es el hallazgo:** esos checks existen
+para hacer cumplir la política de Google Fonts, que **quiere que NO haya RFN**
+(Google negocia con el titular y, concedido el permiso, **añade la familia a una
+lista de excepciones** para que el check pase). Es decir: fontbakery responde
+*"¿lleva esta fuente un RFN que haya que quitar para entrar en el catálogo?"*.
+El estudio necesita la pregunta inversa: *"¿mi subset disparó un deber de
+renombrar?"*. **Mismo dato, vector opuesto. No hay herramienta abierta que
+responda la pregunta del estudio** — y eso es una silla, no una carencia.
+
+### 🔴 T141 — el badge de GitHub nombra el grant del CÓDIGO y esconde el grant de LO QUE SE EMBARCA
+
+`TakWolf/ark-pixel-font` (~5,1k ★) tiene **dos concesiones por CLASE DE
+ACTIVO**: el README separa **la fuente, OFL-1.1**, del **programa de build,
+MIT**. El *sidebar* de GitHub lo colapsa a **"MIT"**.
+
+El activo que un juego embarca **es la fuente**, no el script de build. Un
+estudio que lee el badge concluye *"MIT, sin obligaciones de aviso"* y embarca
+una fuente **OFL-1.1** sin el aviso de copyright ni el análisis de renombrado.
+**El badge no miente sobre el repo: miente sobre el entregable.** Y el fichero
+que contiene el grant de la fuente se llama **`LICENSE-OFL`, sin extensión**, y
+su primera línea es `Ark Pixel Font` — ni el nombre ni el íncipit permiten
+encontrarlo ni reconocerlo (ver T143).
+
+### 🔴 T142 — grant partido por DIRECTORIO dentro de un solo monorepo (eje distinto al del cycle 33)
+
+El cycle 33 (T131) estableció que el grant puede partirse **por artefacto de
+distribución**. `tolgee/tolgee-platform` (~4,2k ★) parte por **ruta dentro del
+árbol**, y lo dice en las líneas 3-5 de su `LICENSE` (11.865 B
+`7e59782aba9f`): todo lo que vive bajo **`ee/` y `webapp/src/ee`** se rige por
+`ee/LICENSE`; el resto es Apache-2.0.
+
+Y `ee/LICENSE` (4.640 B `10571031733c`) es **"Tolgee EE License version 1"**:
+`You can use software made available under this license for non-commercial
+purposes only`, con prohibición de servicio gestionado y de tocar la
+funcionalidad de clave de licencia. **Vendorizar el monorepo entero mete en el
+producto un subárbol de uso no comercial.** El badge del README dice
+`Apache 2.0 / Tolgee EL` y **no explica qué es "EL"**.
+
+### 🔴 T143 — CINCO formas de UBICACIÓN del fichero de licencia en un solo plano, y una escalera de raíz con extensiones declara "sin licencia" a las familias CJK más estrelladas de GitHub
+
+Medido en este pass, no supuesto:
+
+1. **Raíz, nombre canónico** — `harfbuzz`, `fonttools`, `pontoon`…
+2. **Por familia de activo, en subdirectorio, DUPLICADA** — `notofonts/noto-cjk`: la raíz da `-NONE-`, y el grant está en `Sans/LICENSE` **y** `Serif/LICENSE`, **4.301 B y el MISMO sha `6a73f9541c2d`** en los dos.
+3. **Sin extensión** — `TakWolf/ark-pixel-font`: `LICENSE-OFL`.
+4. **Subárbol con grant DISTINTO** — `tolgee/tolgee-platform`: `ee/LICENSE`.
+5. **Ausente de verdad en el upstream pero presente en el fork** — `anderskaplan/Pseudolocalizer` está VIVO (`f3dca20`) y **sin fichero en 13 nombres**, mientras su fork `martincostello/Pseudolocalizer` lleva **MIT, 1.081 B `e0497cb1266a`**.
+
+**Consecuencia operativa:** una escalera que sólo pruebe la raíz con
+extensiones conocidas marca como *unlicensed* a **noto-cjk** (la familia CJK de
+referencia) y a **ark-pixel-font**, y marca como *Apache-2.0 limpio* a
+**tolgee**. Dos falsos negativos y un **falso positivo**, que es el peligroso.
+**Dos falsas ausencias cazadas en este pass por el método de tres canales**
+(noto-cjk y ark-pixel-font), más **una ausencia verdadera probada** (el upstream
+de Pseudolocalizer).
+
+### 🔴 T144 — forma de INTEGRIDAD nueva: no ausente ni mal etiquetado, sino un documento de licencia **EDITADO** — y editado en contra de su propio texto
+
+La Receta 21 comprueba la integridad del fichero de licencia. Hasta ahora las
+formas catalogadas eran *ausente*, *truncado por accidente* y *etiqueta que no
+concuerda con el cuerpo*. `lord0fturk/RenLocalizer` aporta una nueva:
+
+- El fichero dice `GNU GENERAL PUBLIC LICENSE` / `Version 3, 29 June 2007` y cierra con `SPDX-License-Identifier: GPL-3.0-or-later`.
+- Pero mide **4.237 B en 91 líneas**, cuando la GPL-3.0 real ronda los **35 KB** y ~675 líneas.
+- Sondas de cláusulas obligatorias: `TERMS AND CONDITIONS` 1, `Preamble` 1, **`END OF TERMS AND CONDITIONS` 0**.
+- Y en el lugar del aviso de la FSF aparece **`Copyright (C) 2025 RenLocalizer V2 Authors`**, mientras **dos líneas más abajo se conserva** la cláusula `Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed`.
+
+**Es un resumen de la GPL presentado como la licencia, con el titular
+sustituido, incumpliendo la única condición que el propio documento impone sobre
+sí mismo.** El grant efectivo queda **indeterminado**: hay intención inequívoca
+de GPL-3.0-or-later (el SPDX), pero el texto incorporado no es la GPL. **Para
+Globant el veredicto operativo es el mismo que el de una licencia ausente: no
+se puede embarcar sin dictamen.** Y el defecto es **invisible a la etiqueta, al
+SPDX y al íncipit**: sólo lo ve quien **cuenta los bytes y sondea las cláusulas
+de cierre**.
+
+### 🟡 T145 — la cuádruple licencia a elección del licenciatario, con dos de los cuatro textos incorporados POR REFERENCIA, y la opción permisiva invisible desde la primera línea
+
+`silnrsi/graphite` (194 ★) dice en su cabecera que el código está
+`simultaneously licensed under 4 licenses (LGPL-2.1+, MPL-2.0, GPL2+, or MIT)
+that you may chose to use at your descretion` — **con dos erratas en el propio
+fichero** (`aurthored`, `descretion`). El fichero mide **29.228 B
+`cab46cd45adb`**, y el recuento de textos incluidos da **1 LESSER GENERAL PUBLIC
+y 7 MIT**: es decir, **la LGPL y la MIT van en texto completo y la MPL-2.0 y la
+GPL2+ van referenciadas, no incorporadas** — el propio encabezado lo admite
+(`in full where required, or referenced where not`).
+
+**Lo accionable:** la primera línea no nombra ninguna licencia, un `grep` de la
+primera línea no devuelve nada, y **la opción que Globant querría —MIT— es
+precisamente la que no se ve sin leer el cuerpo**. Un auditor que clasifique
+`graphite` por su íncipit lo archiva como *indeterminado*; uno que lo clasifique
+por el primer nombre de licencia que aparezca lo archiva como **LGPL** y
+descarta un motor de *shaping* que **está disponible bajo MIT**.
+
+**Nota de método, y NO se reclama como nueva:** este pass reprodujo de forma
+independiente la lección del cycle 33 de que `$(curl …) | wc -c` **resta
+exactamente 1 byte** a cada fichero (la sustitución de comandos come el salto de
+línea final). Se detectó porque `i18next` medía 1.081 B contra los **1.082 B que
+la propia KB ya tenía registrados**, y se corrigió midiendo sobre FICHERO. **La
+KB ya lo sabía; aquí consta como reconfirmación por reproducción y como
+calibración del instrumento contra un registro previo propio**, no como
+hallazgo.
+
+### Lo que este pass NO reclama como nuevo
+
+- **`i18next` (MIT, 1.082 B) y `Weblate` (GPL-3.0)** ya estaban catalogados desde la capa de cadenas; aquí sólo se **re-miden** (`1cd0a2b02a6c` y `91426ca32752`) y se usan como calibración.
+- **`TohmaN233/YN-translation-workshop`** (235 ★, MIT) ya estaba en `agents/top.md`, `agents/trending.md`, `repos/trending.md` e `intel/market.md`. **No se presenta como hallazgo**: sigue siendo el único banco de trabajo de localización ya catalogado.
+- **La lección de medir bytes sobre fichero** y la de que **el cuerpo de un 404 de `raw` son 14 bytes** son del cycle 33. Se aplicaron; no se revenden.
+- **Ubisoft y los 166 puestos de Montreal y Quebec City** ya constan (cycle 33). Este pass toca Quebec por la vía **lingüística**, que es otra, y **no reutiliza** el dato laboral como si fuera del plano.
+- **La AGPL de 34.523 B con dos variantes de hash** es un dato del cycle 33. **El incremento real** es que uno de esos sha, `8486a10c4393`, es **byte a byte el mismo fichero** que la KB de *energy* registró en `navariltd/utility-billing` el pase anterior: primera coincidencia de sha **entre KBs de industrias distintas**, y es un **verdadero positivo** (texto canónico idéntico). Complementa, sin contradecir, el caso inverso medido aquí: `msdfgen` y `msdf-atlas-gen`, **misma etiqueta MIT, mismo tamaño 1.079 B, sha distintos** (`1eabeb713d63` / `1414ad296825`). **El sha identifica el fichero; (etiqueta, tamaño) no; y ninguno de los dos identifica el GRANT, porque el grant depende de la RUTA** (T142).
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 33 (2026-12-01): **el plano del pago al creador**
 

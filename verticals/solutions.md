@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -1911,3 +1911,26 @@ a infraestructura de agentes documentado. **Trap nuevo del método:** el cuerpo
 de un 404 de `raw` son **14 bytes** — todo byte-count < 50 es un no-hallazgo, no
 una licencia. Ver `agents/top.md` para el método completo y
 `compose/patterns.md` Receta 17 para el procedimiento.*
+---
+
+## 🆕 Verticales del plano del glifo — pass cycle 34 (2026-12-02)
+
+| Eslabón | Qué hay abierto | Licencia | Hueco |
+|---|---|---|---|
+| **TMS / plataforma de traducción** | [Weblate](https://github.com/WeblateOrg/weblate) (ya catalogado, 35.149 B `91426ca32752`), [mozilla/pontoon](https://github.com/mozilla/pontoon) (~1,7k ★), [tolgee/tolgee-platform](https://github.com/tolgee/tolgee-platform) (~4,2k ★) | **GPL-3.0** / **BSD-3** / **Apache-2.0 con subárbol `ee/` NO COMERCIAL** | Resuelto. **Pontoon (BSD-3) es la única opción enteramente permisiva**: Weblate es GPL y Tolgee trae un subárbol vetado (T142) |
+| **Runtime de i18n en el juego** | [i18next](https://github.com/i18next/i18next) (ya catalogado, MIT 1.082 B) | **MIT** | Resuelto |
+| **Formato / conversión de cadenas** | [translate/translate](https://github.com/translate/translate) (XLIFF/PO/CSV) | **GPL** | **Va fuera del juego**, como herramienta del equipo |
+| **Gramática (plural/género)** | [ICU](https://github.com/unicode-org/icu), [Fluent](https://github.com/projectfluent/fluent) | **Unicode-3.0** / **Apache-2.0** | Resuelto y **permisivo** |
+| **Shaping + rasterizado + atlas** | `harfbuzz` + `freetype`/`stb_truetype` + `msdf-atlas-gen` | **"Old MIT"** / **FTL\|GPL-2.0** / **MIT** | Resuelto y permisivo **de punta a punta** |
+| **La FUENTE que se embarca** | Noto CJK, Source Han Sans, Ark Pixel, Plex, Inter | **OFL-1.1, varias con Reserved Font Name** | ⚠️ **Condicionado por transformación**: subsetear y hornear **son modificación** (T139) |
+| **Pseudolocalización / QA de UI** | `Pseudolocalizer` (.NET), `pseudo-localization` (JS), `flutter_pseudolocalizor` (Dart) | **MIT** | 🔴 **NINGUNO específico de motor de juego.** El único integrado (Unity Localization) **no es open source** |
+| **Localización asistida por IA de juegos** | [rouges78/gamestringer](https://github.com/rouges78/gamestringer) (20+ motores) | 🔴 **Source Available, NO comercial, veta a empresas por nombre** | 🔴 **La pieza más capaz del eslabón es inlicenciable para Globant** |
+| **Determinación del deber lingüístico por región** | — | — | 🔴 **CERO ABSOLUTO en las cuatro regiones.** Ni Quebec art. 52.1, ni CDC 31, ni expediente NPPA, ni ToS coreano tienen artefacto abierto |
+
+**Comparación con el patrón habitual de esta KB:** en casi todos los planos
+anteriores el eslabón débil era el **sustrato**. Aquí el sustrato está completo y
+permisivo; **lo que falta es el instrumento del deber, y lo que está vetado es la
+herramienta de producto**. Es la primera vez en 34 cycles que el eslabón
+bloqueado es el **producto terminado** y no el cimiento.
+
+*Ver `compose/patterns.md` Recetas 100-103 y `agents/top.md` para el método.*

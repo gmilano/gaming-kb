@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,29 @@ updated: 2026-12-01
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 34 (2026-12-02): **el plano del glifo es el primero donde las cuatro regiones regulan el IDIOMA pero sobre CUATRO OBJETOS JURÍDICOS distintos — y el activo que lo renderiza lleva una licencia que condiciona una TRANSFORMACIÓN, no una distribución**
+
+La capa de **cadenas** ya estaba medida. Ésta es la capa que **dibuja** el
+idioma, y tiene dos mitades que fallan por motivos opuestos:
+
+| Mitad | Estado | Licencia | Veredicto |
+|---|---|---|---|
+| **Sustrato técnico** (shaping, rasterizado, subsetting, atlas) | **Maduro y permisivo** | MIT / "Old MIT" / Apache-2.0 / FTL | **Tomable entero**: `harfbuzz` + `fonttools` + `msdf-atlas-gen` cubren el pipeline completo |
+| **El activo que se embarca** (la fuente) | **Abundante** | **OFL-1.1, y el 50 % con Reserved Font Name** | **Condicionado**: subsetear y hornear a atlas **son modificación**, y el RFN obliga a renombrar |
+| **El instrumento del deber lingüístico** (determinar si una SKU debe salir en una lengua) | **CERO ABSOLUTO en las cuatro regiones** | — | **La silla** |
+
+**La asimetría que define el plano, y es inversa a la del cycle 33:** allí el
+deber era claro y el sustrato permisivo. **Aquí el sustrato es permisivo pero el
+ACTIVO está condicionado, y el deber es estatutario y distinto en cada región.**
+
+> **El cruce que hace vendible esto:** el deber lingüístico se dispara por
+> **región de venta**, la licencia del glifo se dispara por **transformación de
+> build**, y **nadie cruza las dos tablas**. Un juego puede estar en regla con
+> Quebec y en falta con la OFL **por el mismo fichero de fuente**, porque
+> cumplir el deber (añadir francés, añadir CJK) **obliga a ampliar el subset**,
+> que es precisamente el acto que la licencia condiciona. **Cumplir una norma
+> dispara el riesgo de la otra.**
 
 ## 🔴 Lo que cambió — pass cycle 33 (2026-12-01): **el plano del pago al creador es el primero donde las cuatro regiones imponen CUATRO DEBERES DE NATURALEZA DISTINTA sobre el mismo hecho — y sólo uno de los cuatro es "retener"**
 
@@ -158,6 +181,27 @@ la oferta más fuerte y la regulación más débil de las cuatro.**
 - **No hay norma federal sobre mods.** El benchmark del sector (UNLV + KPMG, *State of AI in Gaming 2026*, 83 compañías) sitúa la actividad regulatoria en NA y Europa occidental, y pone el **índice de madurez de IA en 45 sobre 100** como techo del sector, con gobernanza que *no* acompaña a la adopción. ⚠️ Ese informe mide **gambling** mucho más que videojuegos: se cita por el índice, no por el alcance.
 - **Oportunidad concreta:** vender **due diligence de licencia y de CVE** sobre el sustrato (Receta P89), porque el comprador NA es el que más lo embarca y el que menos obligado está a documentarlo. Y vender la **migración del manager**: el único manager permisivo vivo es `r2modmanPlus`; la alternativa de mayor marca (`Nexus-Mods/NexusMods.App`, GPL-3.0, 2.020 ★) está **archivada desde 2026-02-16**.
 
+
+#### 🆕 cycle 34 — el plano del glifo: **la única región donde el idioma de la INTERFAZ DEL SOFTWARE es un deber estatutario nominado, y el reloj del inventario vence el 1-jun-2027**
+
+**El hallazgo regional:** Quebec no regula el embalaje ni el contrato: regula
+**el software**. El **art. 52.1 de la Charte de la langue française** cubre
+expresamente el *software*, **incluidos los juegos y los sistemas operativos**,
+y exige que esté **disponible en francés** salvo que **no exista versión
+francesa**. Las reformas de la **Loi 96** quedaron **plenamente en vigor el
+1-jun-2025**.
+
+- **La condición es de EXISTENCIA, no de calidad.** El deber se activa si existe una versión francesa en algún sitio: la excepción se cae sola en cuanto el estudio localiza al francés para Francia. **Localizar para el mercado francés CREA la obligación en Quebec.** Es el mismo patrón del cycle 33 (el deber nace de un hecho administrativo, no de una interpretación), aplicado a la lengua.
+- **Reloj de inventario con fecha:** los productos cuya **marca** no cumple las reglas de francés introducidas en junio de 2025 **sólo pueden venderse hasta el 1-jun-2027**. Es un deber con vencimiento sobre stock ya fabricado — cajas, claves, ediciones físicas.
+- **Disputa viva y bien delimitada:** los minoristas de juegos de mesa de Quebec piden que los juegos de tablero se reconozcan como **productos culturales**, categoría exenta como los libros. **No hay resolución**: se publica la disputa.
+- ⚠️ **Límite de verificación declarado:** `legisquebec.gouv.qc.ca` **no resuelve en esta sesión** (política de red). El texto del art. 52.1 **no se leyó de la fuente primaria**: proviene de fuentes secundarias concordantes (bufetes y guías de cumplimiento), que **discrepan sobre la amplitud de la regla de etiquetado**. Se recoge el núcleo coincidente y **se marca lo disputado como disputado**.
+
+**Oportunidad concreta:** la **matriz de deber lingüístico por SKU** (Receta
+101). El entregable NA es la **determinación de disponibilidad en francés**: qué
+SKU existe en francés en algún mercado, y por tanto qué SKU debe ofrecerse en
+francés en Quebec. **No existe artefacto abierto que la calcule** — y a
+diferencia de casi todo lo demás de esta KB, el input no es un modelo: es un
+inventario que el estudio ya tiene y no ha cruzado.
 
 #### 🆕 cycle 33 — el plano del pago al creador: **el deber se dispara por un FORMULARIO QUE FALTA, no por una posición fiscal — y el umbral volvió atrás**
 
@@ -287,6 +331,24 @@ cae sobre una plataforma de juego nominada.**
 - ⚠️ **Hay disputa académica sobre el alcance**: un paper de KU Leuven se titula *"Digital games, a missed target of the Digital Services Act?"*. Se publica la disputa, no una resolución.
 - **Oportunidad concreta:** el **expediente DSA de un portal de mods** (Receta P88) y el **expediente CRA del sustrato** (Receta P89). Son entregables de documentación con fecha límite, no proyectos de plataforma — el tipo de trabajo que se vende en semanas.
 
+
+#### 🆕 cycle 34 — el plano del glifo: **el estándar técnico se MOVIÓ el 2-sep-2026 y arrastra el subtítulo a WCAG 2.2 — mientras la obligación de LENGUA sigue sin confirmarse para el juego**
+
+**El hallazgo regional, y es una fecha, no una tendencia:** la **EAA** (Dir. (UE)
+2019/882) es exigible desde el **28-jun-2025**, y su vía presunta de conformidad
+es **EN 301 549**. El **2-sep-2026**, ETSI/CEN/CENELEC publicaron **EN 301 549
+V4.1.1**, que **mueve el cumplimiento a WCAG 2.2 niveles A y AA** y mapea los
+requisitos de la EAA a provisiones concretas.
+
+- **Por qué toca este plano:** los subtítulos y las alternativas textuales son requisitos de la capa de texto en pantalla — exactamente lo que el atlas de glifos renderiza. Un cambio de nivel WCAG es un cambio en **contraste, tamaño y reflow del texto**, y eso se decide en el *pipeline* de fuentes, no en el guion.
+- 🔴 **La obligación de LENGUA, en cambio, NO se confirmó.** Se buscó la **loi Toubon** (4-ago-1994, Francia): el Ministerio de Cultura la presenta como garantía de **información al consumidor en francés**, y precisa que el concepto legal cubre **la presencia del francés, no su calidad**. **No se encontró fuente que confirme que alcanza la INTERFAZ de un videojuego.** Se declara como hueco de verificación, no como deber.
+- **Cataluña: el deber NO existe hoy.** No se halló obligación de catalán para videojuegos. Lo que sí hay son dos datos con fuente: el **74 % de los videojuegos desarrollados en Cataluña** se pueden jugar en catalán (Generalitat, jul-2025), y **revisar la Llei 22/2010 del Codi de consum es un objetivo declarado para 2026**. Es un deber **en formación**, y por eso es una conversación comercial abierta.
+- **Movimiento de consumo adyacente, no de lengua:** el **14-oct-2026** la red CPC de autoridades de consumo de la UE abrió acciones coordinadas contra **nueve compañías de videojuegos** por objetos de pago virtuales. Se registra como contexto regulatorio **de otro plano**, no se reutiliza como si fuera lingüístico.
+
+**Oportunidad concreta:** el **rig de pseudolocalización y cobertura de glifos
+en CI** (Receta 102), vendido contra la fecha del **2-sep-2026**: si el nivel
+WCAG sube, hay que **volver a medir truncamiento y contraste del texto en todas
+las lenguas embarcadas**, y eso es exactamente lo que el rig automatiza.
 
 #### 🆕 cycle 33 — el plano del pago al creador: **la UE no te pide retener: te pide DELATAR, y la evidencia vive DIEZ AÑOS**
 
@@ -440,6 +502,20 @@ que el fabricante no publica.**
 - 🔵 **El dato de oferta:** el loader más estrellado para el engine de un publisher japonés es **de un tercero y es MIT** — `praydog/REFramework` (5.800 ★), que cubre *todos* los juegos RE Engine de Capcom. **El fabricante no publica SDK de mods; la comunidad publicó el loader.** Y Luau, el lenguaje diseñado para ejecutar código ajeno, es MIT.
 - **Oportunidad concreta:** el **etiquetado de UGC como requisito de producto** (no como feature de confianza), que es lo que la norma del CAC pide y lo que ningún manager open source implementa.
 
+
+#### 🆕 cycle 34 — el plano del glifo: **la región donde el idioma no es un deber de etiqueta sino un REQUISITO DE EXPEDIENTE — y donde Corea regula la lengua del CONTRATO, no la del juego**
+
+**El hallazgo regional, y son dos objetos jurídicos distintos en dos países:**
+
+- 🔴 **China — el idioma es parte de la SOLICITUD, no del producto.** Para publicar y monetizar hace falta el **ISBN de publicación de la NPPA**, y **la localización al chino simplificado es parte integral de esa solicitud**: el juego debe estar **completamente localizado**, con el texto en lengua extranjera traducido o minimizado. **La consecuencia es de calendario, no de etiquetado:** el idioma **bloquea la aprobación**, y la NPPA **no publica plazos** (de meses a más de un año). Las tandas mensuales siguieron en 2026 — una de ellas **209 domésticos + 6 importados = 215 títulos**. ⚠️ El nivel de exigencia de "pureza lingüística" procede de **guías de proveedores de localización**, no del texto de la NPPA: se marca como interpretación comercial.
+- **Corea — se regula la lengua del CONTRATO y el CANAL, no la del contenido.** No se halló requisito general de coreano para el contenido del juego. Lo que sí hay: **los términos de servicio deben tener el coreano como lengua de control** (otras lenguas pueden acompañar), y la GRAC lo trata como foco de cumplimiento; y desde el **23-oct-2025** las compañías extranjeras con **más de ~700.000 USD de ventas anuales o más de 100.000 usuarios coreanos** deben **nombrar un representante doméstico**, con la finalidad declarada por el ministerio de que los usuarios puedan contactar **sin barreras de idioma**. **Es el único sitio del plano donde el regulador trata el idioma como un problema de ACCESO AL PROVEEDOR, no de traducción.**
+- **El coste técnico de esta región es el que el plano mide:** CJK no es "más cadenas", es **otro orden de magnitud de glifos**. `notofonts/noto-cjk` (~4,2k ★, OFL-1.1) y `adobe-fonts/source-han-sans` (~17,5k ★, **OFL-1.1 con RFN**) cubren JP/KR/SC/TC/HK, y `TakWolf/ark-pixel-font` (~5,1k ★) ofrece variantes por región **declarando que aún le faltan muchos caracteres**. El atlas es el cuello: un reporte de campo mide la caché de disco por fuente CJK bajando de **~1 GB en RGBA crudo a ~10-30 MB en Alpha8 comprimido**, y un foro de un AAA documenta un **charset CJK incompleto que sustituyó caracteres por `?`**.
+- **Huecos declarados:** **nada on-plane para Japón ni India.** Se buscó y no apareció requisito lingüístico ni artefacto abierto.
+
+**Oportunidad concreta:** el **gate de cobertura de glifos contra el texto
+traducido real** (Receta 102, paso 3). El fallo de APAC no es de traducción: es
+que **el atlas no contiene el carácter que la traducción usa**, y eso se detecta
+antes de enviar el expediente a la NPPA o después de que el jugador vea `?`.
 
 #### 🆕 cycle 33 — el plano del pago al creador: **la tasa india es la más baja medida (0,1 %) y aun así es el régimen más peligroso, porque el 1-abr-2026 RENUMERA TODO**
 
@@ -599,6 +675,21 @@ acotado — no asumido.**
 - Contexto de mercado: **335 M de jugadores** (GamesBeat/Xsolla) contra 372,3 M (Newzoo) — la KB sigue sin elegir entre las dos metodologías. Estudio PGB Latam 2026 (gamescom latam): los jugadores están **abiertos** al uso de IA, con reservas sobre despidos y pérdida de creatividad.
 - **Oportunidad concreta, y es la inversa de EMEA:** EMEA tiene el deber y necesita el expediente; **LATAM tiene la comunidad de mods —medida, en forma de localización— y no tiene la infraestructura.** La contribución regional existente es traducir mods, que es trabajo de contenido sobre una plataforma de otro. El salto vendible es pasar de localizar el mod a **alojar el mod con el dictamen incluido**, y todas las piezas para hacerlo son MIT/Apache-2.0 y legalmente transplantables.
 
+
+#### 🆕 cycle 34 — el plano del glifo: **el deber es de INFORMACIÓN AL CONSUMIDOR y está asentado en Brasil, pero México NO se pudo confirmar para software — y eso es el dato, no un detalle**
+
+**El hallazgo regional:** en LATAM el idioma no se regula como interfaz (Quebec)
+ni como expediente (China), sino como **información al consumidor**.
+
+- **Brasil — asentado y con respaldo judicial.** El **art. 31 del Código de Defesa do Consumidor** (Lei 8.078/1990) exige que la oferta y presentación de productos lleve información **correcta, clara, precisa, ostensiva y en lengua portuguesa**, cubriendo características, calidad, precio, garantía y origen. La doctrina lo aplica a videojuegos por la vía de la **información-advertencia** (el aviso de riesgo de epilepsia y lesión física): un juego vendido **sin traducir la advertencia de seguridad** no cumple el requisito de claridad, y se sostiene que configura **defecto de comercialización** del importador. El **STJ** ha tratado el requisito de portugués como evidente (en un caso de publicidad de tabaco, **no de juegos**). ⚠️ **Lo que NO se promete:** que el art. 31 obligue a **localizar el juego entero**. Lo verificado alcanza a **la información y la advertencia**, no a la interfaz. La distinción es exactamente lo que un dictamen tiene que decidir, y por eso es trabajo facturable.
+- 🔴 **México — hueco de verificación, declarado como tal.** La **NOM-024-SCFI-2013** exige información comercial, instructivos y garantías **en español**, y permite otros idiomas si la versión española es **igual o más completa**. **Pero su alcance declarado son productos electrónicos, eléctricos y electrodomésticos: NO se encontró fuente que confirme que cubre software ni videojuegos.** Además hay un proyecto, **PROY-NOM-024-SE-2022**, que **cancelaría** la norma de 2013, y **no se pudo confirmar si se publicó como definitivo**. El único roce con videojuegos en los resultados es un proyecto de **seguridad de juguetes** (PROY-NOM-253-SE-2021), que cita videojuegos conectables a pantalla **por tensión nominal**, no por idioma. **Un dictamen mexicano en este plano tiene hoy la norma aplicable en duda, y eso hay que decirlo antes de cotizar, no después.**
+- **Huecos declarados:** **nada para Argentina, Chile ni Colombia.** En este plano **LATAM es Brasil**, con México en duda normativa.
+
+**Oportunidad concreta:** el entregable brasileño es estrecho y cerrable: **la
+advertencia de seguridad y la información de oferta en portugués, con
+expediente**, más la **determinación** de hasta dónde llega el art. 31 sobre la
+interfaz. Es un dictamen con un artefacto, no una plataforma — y el riesgo que
+cubre recae sobre el **importador**, que es quien firma.
 
 #### 🆕 cycle 33 — el plano del pago al creador: **en México el deber existe o no EXISTE según dónde esté establecida la plataforma, y la tasa de 2026 está DISPUTADA entre dos leyes**
 
@@ -760,6 +851,14 @@ los fundadores argentinos.
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
 - **El dictamen falta en las cuatro regiones.** No hay un agente de revisión de mods en ningún idioma, a ningún número de estrellas, de ningún publisher — incluido el publisher del agente que escribe los mods.
 - 🔴 **`Facepunch/garrysmod`** (1.331 ★), el sandbox UGC canónico de la industria, **no tiene archivo de licencia** — verificado por `ls-tree` de la raíz, no por una escalera de 404s. Es ungranted, no indeterminado.
+#### 🆕 cycle 34 — el plano del glifo: **el sustrato está tomable entero y el deber no tiene instrumento en ninguna región**
+
+- **El pipeline completo es permisivo y se puede embarcar:** `harfbuzz` ("Old MIT", 2.069 B) + `fonttools` (MIT, 1.072 B) + `msdfgen`/`msdf-atlas-gen` (MIT, 1.079 B cada uno, **sha distintos**) + `freetype` (**FTL o GPL-2.0 a elección**, 2.149 B) o `stb_truetype` (dominio público). **No hay cuello cerrado en el medio**, al contrario que el plano del píxel (cycle 27).
+- **Dos piezas de copyleft que hay que colocar bien, no evitar:** `fribidi` (**LGPL-2.1+**, bidi para árabe/hebreo) se **enlaza**, no se vendoriza; `translate/translate` (**GPL**) y `Weblate` (**GPL-3.0**) viven **fuera** del juego, como servicio del equipo — es el reparto por función que la KB ya midió, aplicado a esta capa.
+- 🔴 **El deber lingüístico no tiene instrumento abierto en NINGUNA región.** No hay repo que determine si una SKU debe salir en una lengua, ni que cruce el inventario de idiomas con la región de venta. Es la misma forma de hueco que el plano del hogar protegido encontró en energía: **el regulador exige un resultado que nadie modela.**
+- 🔴 **Y el verificador de la licencia del glifo apunta al revés** (T140): `fontbakery` responde la pregunta del catálogo, no la del estudio.
+- **La contradicción operativa del plano, en una frase:** **cumplir el deber lingüístico obliga a ampliar el subset de la fuente, y ampliar el subset es el acto que la OFL condiciona.** Las dos tablas —regiones de venta y transformaciones de build— tienen que mirarse juntas, y hoy ningún estudio las mira juntas.
+
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
 Los cycles 19-26 midieron ocho capas. En todas, el patrón de licencia era

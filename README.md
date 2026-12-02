@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🎮 Gaming KB
@@ -461,3 +461,13 @@ gaming-kb/
 
 ---
 *Red de KBs Globant AI Studios → [globant-kb](../globant-kb/)*
+## Pass cycle 34 (2026-12-02) — el plano del glifo
+
+La capa que **dibuja** el idioma: cobertura de caracteres, *shaping*, subsetting
+y horneado de atlas. La capa de **cadenas** ya estaba medida (cycles ≤ 33); ésta
+estaba virgen por censo (`font` 0, `OFL` 0, `glyph` 0, `CJK` 0, `RTL` 0).
+
+- **Clase de mecanismo de licencia NUEVA (T139):** la OFL-1.1 condiciona una **transformación del activo** (subsetear, convertir de formato), no su distribución ni su uso — y **el pipeline normal de cualquier juego ES esa transformación**.
+- **El sustrato técnico es permisivo de punta a punta** y Globant puede embarcarlo entero; lo que está **vetado** es la herramienta de producto (`gamestringer`: *Source Available*, excluye a cualquier empresa **por nombre**).
+- **Cuatro regiones, cuatro objetos jurídicos:** la **interfaz** (Quebec art. 52.1), la **información al consumidor** (Brasil CDC 31), el **expediente de aprobación** (China/NPPA) y la **lengua del contrato** (Corea).
+- **Recetas 100-103.** Tendencias **T139-T145**.

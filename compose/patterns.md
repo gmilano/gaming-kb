@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -5934,3 +5934,173 @@ comercial. **Badge `NOASSERTION`.**
    y **1 B de diferencia por una línea en blanco inicial** (Apache 11.357 vs
    11.358). **El tamaño es filtro; el hash detecta cambio, no licencia; sólo la
    lectura decide.**
+---
+
+## 🆕 Receta 100 · **El gate del glifo: decidir el deber de renombrado ANTES de hornear el atlas** (Global)
+
+**El problema, en una frase:** el pipeline estándar de fuentes de un juego
+—subsetear y convertir a atlas— **es jurídicamente una modificación de la
+fuente**, y si la fuente declara un *Reserved Font Name*, el resultado **debe
+renombrarse**. El defecto no vive en el repo del juego: vive en el build, y no
+lo ve ningún auditor que mire sólo el `LICENSE` de la raíz.
+
+**Piezas concretas (todas verificadas por bytes en el cycle 34):**
+
+- [fonttools/fonttools](https://github.com/fonttools/fonttools) — MIT, 1.072 B `6787208f83f6` — `pyftsubset`
+- [Chlumsky/msdf-atlas-gen](https://github.com/Chlumsky/msdf-atlas-gen) — MIT, 1.079 B `1414ad296825` — horneado
+- [googlefonts/fontbakery](https://github.com/googlefonts/fontbakery) — Apache-2.0, 10.851 B `b04c8850fdf6` — **checks de RFN, leídos al revés**
+
+**El cableado, y el paso 2 es el que nadie hace:**
+
+```
+  TTF/OTF de origen
+        │
+        ├─► 1. ESCALERA DE GRANT a cualquier profundidad, no sólo la raíz:
+        │      LICENSE, LICENSE.txt, OFL.txt, LICENSE-OFL (SIN extensión),
+        │      <Familia>/LICENSE, ee/LICENSE, docs/LICENSE.md
+        │      → y COMPARAR sha entre subdirectorios: si Sans/ y Serif/
+        │        traen el MISMO sha, es un grant, no dos
+        │
+        ├─► 2. ¿DECLARA Reserved Font Name?  ◄── EL PASO QUE FALTA
+        │      grep -i "Reserved Font Name" sobre el FICHERO COMPLETO,
+        │      nunca sobre la primera línea (en Plex y Source Han Sans
+        │      está en la línea 1; en Noto CJK NO)
+        │      │
+        │      ├── SÍ ─► el subset DEBE renombrarse. Fijar el nombre
+        │      │         de familia derivado AQUÍ, antes del atlas,
+        │      │         porque luego está en los binarios
+        │      └── NO ─► subset libre, pero el AVISO DE COPYRIGHT
+        │                sigue siendo obligatorio
+        │
+        ├─► 3. pyftsubset  (= MODIFICACIÓN a efectos de licencia)
+        ├─► 4. msdf-atlas-gen  (= CAMBIO DE FORMATO, también modificación)
+        │
+        └─► 5. fontbakery EN SENTIDO INVERSO: sus checks de RFN marcan
+               "problema" lo que para el estudio es "deber de renombrar
+               cumplido". Se usa como DETECTOR, y se INVIERTE el veredicto
+               en el informe. No se acepta su semántica tal cual.
+```
+
+**Lo que NO se promete:** que esto sustituya un dictamen. La FAQ canónica de SIL
+**no se pudo leer de primera mano en este pass** (`openfontlicense.org` no
+resuelve en la sesión): la doctrina de *subsetting = modificación* viene de
+fuentes secundarias concordantes. **La receta produce el expediente y la
+pregunta bien planteada; el dictamen lo firma un abogado.**
+
+---
+
+## 🆕 Receta 101 · **La matriz de deber lingüístico por SKU y por región** (NA primero; Quebec es el caso duro)
+
+**El problema:** cuatro regiones regulan el idioma sobre **cuatro objetos
+jurídicos distintos**, y ningún estudio tiene una tabla que los cruce con su
+inventario de SKUs.
+
+| Región | Objeto regulado | Disparador | Fuente |
+|---|---|---|---|
+| **NA / Quebec** | **La INTERFAZ del software** | Art. 52.1 de la Charte: software **incl. juegos y SO** debe estar **disponible en francés** salvo que **no exista versión francesa**. Loi 96 plena desde **1-jun-2025**; stock con marca no conforme vendible **hasta 1-jun-2027** | secundaria ⚠️ |
+| **EMEA / Francia** | La **información al consumidor** | Loi Toubon (4-ago-1994); el concepto cubre **presencia** del francés, no calidad. **Alcance a la interfaz de un videojuego: NO CONFIRMADO** | secundaria, **hueco** |
+| **APAC / China** | El **EXPEDIENTE de aprobación** | La localización completa a chino simplificado es **parte integral de la solicitud del ISBN** de la NPPA ⇒ **bloquea el lanzamiento**, sin plazo publicado | secundaria |
+| **APAC / Corea** | La lengua **del CONTRATO** y el **canal** | ToS con **coreano como lengua de control**; **representante doméstico** obligatorio desde **23-oct-2025** (>~700 k USD o >100 k usuarios) | secundaria |
+| **LATAM / Brasil** | La **información y la ADVERTENCIA** | Art. 31 del CDC (Lei 8.078/1990): información **en lengua portuguesa**; doctrina lo aplica a la advertencia de seguridad del videojuego, con posible **defecto de comercialización** del importador | secundaria + STJ (caso ajeno) |
+| **LATAM / México** | — | **NORMA APLICABLE EN DUDA.** NOM-024-SCFI-2013 exige español pero su alcance declarado son electrónicos/electrodomésticos; **cobertura de software no confirmada**; PROY-NOM-024-SE-2022 la cancelaría, **estado sin confirmar** | **hueco** |
+
+**El algoritmo, y su entrada ya existe en el estudio:**
+
+```
+  para cada SKU × cada región de venta:
+     1. ¿en qué idiomas EXISTE hoy esta SKU?      (inventario propio)
+     2. ¿la región exige alguno que falte?        (tabla de arriba)
+     3. Quebec, caso especial e INVERTIDO:
+        el deber nace de que EXISTA una versión francesa EN CUALQUIER
+        MERCADO. Localizar para Francia CREA la obligación en Quebec.
+        ⇒ la columna "FR existe" es un disparador, no una exención
+     4. salida: lista de SKUs en falta + fecha límite por región
+        (1-jun-2027 para el stock de marca no conforme en Quebec)
+```
+
+**Por qué es vendible y acotado:** no hay nada que predecir. El derecho está
+determinado por la norma y los idiomas están determinados por el inventario:
+**es un cruce de dos tablas que el estudio ya posee.** El error de alcance que
+hay que evitar es vender un "motor de decisión regulatoria": lo que falta es
+**la tabla cruzada y el expediente que la justifica**.
+
+---
+
+## 🆕 Receta 102 · **Rig de pseudolocalización y cobertura de glifos en CI** (EMEA por el reloj de EN 301 549; APAC por CJK)
+
+**El problema:** dos fallos distintos que se detectan en el mismo sitio y hoy no
+se detectan en ninguno — **truncamiento** (el texto traducido no cabe) y
+**carácter ausente del atlas** (el jugador ve `?`). Un AAA tiene documentado en
+foro público un charset CJK incompleto sustituyendo caracteres por `?`.
+
+**Piezas:**
+
+- [martincostello/Pseudolocalizer](https://github.com/martincostello/Pseudolocalizer) — **MIT**, 1.081 B `e0497cb1266a` — `.resx`/XLIFF/PO → `qps-Ploc`, **+30 % de longitud**, corchetes, espejo RTL
+- [tryggvigy/pseudo-localization](https://github.com/tryggvigy/pseudo-localization) — MIT, 1.073 B — para UI web/Electron
+- [fonttools/fonttools](https://github.com/fonttools/fonttools) — MIT — `pyftsubset` y lectura de `cmap`
+- [harfbuzz/harfbuzz](https://github.com/harfbuzz/harfbuzz) — "Old MIT" — shaping real, no aproximado
+- [fribidi/fribidi](https://github.com/fribidi/fribidi) — **LGPL-2.1+, enlazar** — bidi para árabe/hebreo
+
+**El cableado:**
+
+```
+  strings traducidos (XLIFF/PO)
+        │
+        ├─► A. PSEUDOLOCALE qps-Ploc (+30 %, corchetes, acentos)
+        │      → render de la UI → ¿truncamiento? ¿solape? ¿clipping?
+        │      Los corchetes delatan además CONCATENACIÓN y texto HARDCODEADO
+        │
+        ├─► B. COBERTURA DE GLIFOS, el gate que falta:
+        │      conjunto de code points USADOS por las traducciones reales
+        │        ∖ conjunto de code points PRESENTES en el cmap del subset
+        │      = lista de caracteres que saldrán como "?"
+        │      ⇒ FALLA EL BUILD. No es un warning: es texto ilegible
+        │
+        ├─► C. BIDI: espejo RTL con fribidi enlazado + shaping con harfbuzz
+        │
+        └─► D. reflow/contraste contra WCAG 2.2 A/AA
+               ◄── EN 301 549 V4.1.1, publicada 2-sep-2026, subió el nivel.
+                   Lo ya certificado contra la versión anterior hay que
+                   VOLVER A MEDIR
+```
+
+**El hueco que esta receta ocupa, dicho con precisión:** no existe rig de
+pseudolocalización específico de motor de juego en GitHub. Los cuatro
+disponibles son .NET, JS, Dart y Ruby, y el único integrado en un motor (Unity
+Localization) **no es open source**. **El paso B no existe en ninguno de los
+cuatro** — es la pieza propia.
+
+---
+
+## 🆕 Receta 103 · **El stack de localización que Globant SÍ puede embarcar** (Global)
+
+**Por qué hace falta esta receta:** la herramienta más capaz del eslabón,
+[rouges78/gamestringer](https://github.com/rouges78/gamestringer) (146 ★, 20+
+motores, 12 parsers), **define `Commercial Use` incluyendo `use by any company
+or commercial entity`**. Globant está excluida **por naturaleza, no por
+propósito**: no hay forma de usarla, ni internamente. Esta receta es la
+**reconstrucción permisiva** de lo que esa herramienta hace.
+
+| Función que gamestringer cubre | Sustituto permisivo | Licencia | Hueco real |
+|---|---|---|---|
+| Bucle de traducción con crítica | [andrewyng/translation-agent](https://github.com/andrewyng/translation-agent) | **MIT** 1.066 B `7d5351e06f58` | **No sabe de juegos**: hay que añadir placeholders y límites de UI |
+| Extracción/reinyección por motor | **nada permisivo y genérico** | — | 🔴 **Pieza propia por motor.** Es el trabajo real: `.locres` de Unreal, recursos de Godot, `.rpy` de Ren'Py |
+| Memoria de traducción y revisión humana | [mozilla/pontoon](https://github.com/mozilla/pontoon) | **BSD-3** 1.525 B | Resuelto, y **es la única opción enteramente permisiva** (Weblate es GPL; Tolgee trae subárbol no comercial) |
+| Conversión de formatos | [translate/translate](https://github.com/translate/translate) | **GPL** | **Fuera del juego**, herramienta de equipo |
+| Gramática plural/género | [Fluent](https://github.com/projectfluent/fluent) / [ICU](https://github.com/unicode-org/icu) | **Apache-2.0** / **Unicode-3.0** | Resuelto |
+| Runtime en el juego | [i18next](https://github.com/i18next/i18next) | **MIT** 1.082 B | Resuelto (ya catalogado) |
+| Render del idioma | Receta 100 | **MIT** en todo el pipeline | **El RFN hay que resolverlo** |
+| QA de UI y glifos | Receta 102 | **MIT** | **El gate de cobertura es pieza propia** |
+
+**Las tres reglas de licencia de este stack, cada una con su motivo medido:**
+
+1. **Dentro del juego, sólo permisivo.** `i18next` (MIT), `harfbuzz` ("Old MIT"), `msdf-atlas-gen` (MIT), `stb_truetype` (dominio público). **`fribidi` es LGPL: se enlaza dinámicamente, no se vendoriza.**
+2. **Fuera del juego puede ir copyleft.** Weblate (GPL-3.0) y `translate/translate` (GPL) son servicios del equipo: el reparto por función que esta KB ya midió.
+3. **Nunca vendorizar un monorepo sin mirar sus subárboles.** `tolgee/tolgee-platform` es Apache-2.0 **excepto `ee/` y `webapp/src/ee`**, que son **uso no comercial** (T142). Y **nunca clasificar por el badge**: `ark-pixel-font` muestra "MIT" y **la fuente que se embarca es OFL-1.1** (T141).
+
+**Y la regla de integridad, por el caso de este pass:** antes de aceptar una
+etiqueta, **contar los bytes y sondear las cláusulas de cierre**.
+`lord0fturk/RenLocalizer` declara GPL-3.0-or-later por SPDX sobre un fichero de
+**4.237 B en 91 líneas sin `END OF TERMS AND CONDITIONS`** y con el titular de la
+FSF sustituido (T144). **Etiqueta, SPDX e íncipit coinciden en decir GPL; sólo el
+recuento de bytes revela que el texto no está.**

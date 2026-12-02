@@ -1,8 +1,54 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
+
+## 🆕 2026-12-02 — pass cycle 34
+
+**Plano: el GLIFO.** Cadena → *shaping* → rasterizado → subset → atlas. La capa
+de cadenas ya estaba en la KB; **la capa que la dibuja no**.
+
+**El hallazgo central de licencia, y es una CLASE DE MECANISMO NUEVA en 34
+cycles:** la OFL-1.1 restringe una **TRANSFORMACIÓN del activo** (subsetear,
+convertir de formato), no su distribución ni su uso. Y el *pipeline* normal de
+cualquier juego **es exactamente esa transformación**: nadie embarca un TTF
+completo, se subsetea y se hornea a atlas MSDF. **El acto rutinario del motor es
+el acto que la licencia condiciona.** Ver T139.
+
+| Repo | ★ (red.) | Licencia **leída por bytes** | Papel en la capa |
+|---|---|---|---|
+| [harfbuzz/harfbuzz](https://github.com/harfbuzz/harfbuzz) | ~6,3k | **"Old MIT"** — 2.069 B `4bd8beed1fd1` | *Shaping*: qué glifo y en qué posición. Su primera línea **se autodescribe** `the so-called "Old MIT" license` |
+| [fonttools/fonttools](https://github.com/fonttools/fonttools) | ~5,3k | **MIT** — 1.072 B `6787208f83f6` | `pyftsubset`: **la herramienta que ejecuta la transformación restringida** |
+| [Chlumsky/msdfgen](https://github.com/Chlumsky/msdfgen) | ~5,0k | **MIT** — 1.079 B `1eabeb713d63` | MSDF desde glifos vectoriales |
+| [Chlumsky/msdf-atlas-gen](https://github.com/Chlumsky/msdf-atlas-gen) | ~1,4k | **MIT** — 1.079 B `1414ad296825` | Hornea el atlas compacto. **MISMO tamaño y MISMA etiqueta que `msdfgen`, sha DISTINTO** |
+| [freetype/freetype](https://github.com/freetype/freetype) | 939 | **FTL o GPL-2.0 a elección** — 2.149 B `bd36c8b47485`, primera línea `FREETYPE LICENSES` | Rasterizador. La FTL exige **crédito en la documentación** |
+| [silnrsi/graphite](https://github.com/silnrsi/graphite) | 194 | **CUÁDRUPLE a elección del licenciatario: LGPL-2.1+ / MPL-2.0 / GPL2+ / MIT** — 29.228 B `cab46cd45adb` | *Smart fonts* (shaping contextual, reordenamiento, bidi) para lenguas minoritarias. **La opción MIT es la vía de Globant** — ver T145 |
+| [googlefonts/fontbakery](https://github.com/googlefonts/fontbakery) | 714 | **Apache-2.0** — 10.851 B `b04c8850fdf6` | QA de fuentes. **Tiene checks de Reserved Font Name** (perfil `googlefonts`), pero orientados al revés — T140 |
+| [notofonts/noto-cjk](https://github.com/notofonts/noto-cjk) | ~4,2k | **OFL-1.1** — `Sans/LICENSE` 4.301 B `6a73f9541c2d`; `Serif/LICENSE` **mismo sha** | CJK: JP, KR, SC, TC, HK. **La licencia NO está en la raíz: está por familia** y duplicada |
+| [adobe-fonts/source-han-sans](https://github.com/adobe-fonts/source-han-sans) | ~17,5k | **OFL-1.1 con Reserved Font Name** — 4.463 B `fcac737e761e` | Pan-CJK de referencia. El RFN está **en la primera línea** |
+| [TakWolf/ark-pixel-font](https://github.com/TakWolf/ark-pixel-font) | ~5,1k | 🔴 **DOS grants por CLASE DE ACTIVO: la FUENTE es OFL-1.1 (`LICENSE-OFL`, SIN extensión, 4.412 B `3ab41567e68e`); el PROGRAMA de build es MIT** | Pixel pan-latina/CJK con variantes SC/TC/HK/TW/JP/KR. **El badge de GitHub dice sólo "MIT"** — T141 |
+| [IBM/plex](https://github.com/IBM/plex) | n/v | **OFL-1.1, RFN "Plex"** — 4.456 B `7e6b2818edbd` | UI. RFN **nombrado en la primera línea** |
+| [rsms/inter](https://github.com/rsms/inter) | n/v | **OFL-1.1** — 4.380 B `262481e84452` | UI latina |
+| [googlefonts/noto-fonts](https://github.com/googlefonts/noto-fonts) | n/v | **OFL-1.1** — 4.377 B `0dab92d0544f` | Cobertura de scripts global |
+| [unicode-org/icu](https://github.com/unicode-org/icu) | n/v | **Unicode-3.0** — 27.718 B `e09827667e0b` | Plurales, género, `MessageFormat`: la gramática que un `printf` rompe |
+| [unicode-org/cldr](https://github.com/unicode-org/cldr) | n/v | **Unicode** (`COPYRIGHT AND PERMISSION NOTICE`) — 3.193 B `65eb33419e22` | Datos locales |
+| [fribidi/fribidi](https://github.com/fribidi/fribidi) | n/v | **LGPL-2.1+** — 26.419 B `20e50fe7aae3` | Bidi para árabe/hebreo. **Copyleft: enlazar dinámicamente, no vendorizar** |
+| [nothings/stb](https://github.com/nothings/stb) | n/v | **dominio público o MIT** — 2.588 B `eb36e45c704d` | `stb_truetype`: la vía mínima sin FreeType |
+| [tolgee/tolgee-platform](https://github.com/tolgee/tolgee-platform) | ~4,2k | 🔴 **Apache-2.0 EXCEPTO el subárbol `ee/` y `webapp/src/ee`, que son "Tolgee EE License version 1" — USO NO COMERCIAL** — raíz 11.865 B `7e59782aba9f`, `ee/LICENSE` 4.640 B `10571031733c` | TMS alternativo a Crowdin/Phrase/Lokalise. **Vendorizar el monorepo entero mete un subárbol no comercial** — T142 |
+| [mozilla/pontoon](https://github.com/mozilla/pontoon) | ~1,7k | **BSD-3** — 1.525 B `9c36dde08691` | TMS de Mozilla, traducciones en control de versiones |
+| [translate/translate](https://github.com/translate/translate) | n/v | **GPL** — 34.674 B `fb981668c18a` | `translate-toolkit`: XLIFF/PO/CSV. ⚠️ **`translate/translate-toolkit` NO EXISTE** (DEAD por `ls-remote`) — la URL que uno adivina del nombre del paquete es un 404 |
+| [projectfluent/fluent](https://github.com/projectfluent/fluent) | n/v | **Apache-2.0, texto completo** — 11.358 B `cfc7749b96f6` | Sintaxis Fluent: género y plurales sin concatenar |
+| [projectfluent/python-fluent](https://github.com/projectfluent/python-fluent) | n/v | **Apache-2.0 POR REFERENCIA** — 559 B `c82f3180026e` | **Mismo grant, 20× menos bytes, misma organización**: el fichero es el aviso corto que apunta a una URL, no el texto |
+
+**Fuera de GitHub, declarado como tal:** `Games-by-Mason/FontAtlas` y
+`Games-by-Mason/mr_font` (empaquetador SDF/bitmap offline, Zig) viven en
+**Codeberg**, no en GitHub, y por eso **no se tabulan** aquí.
+
+*25 direcciones nuevas introducidas por este diff, **todas re-resueltas con
+`git ls-remote` en el momento de publicar**, 0 muertas, con control negativo
+DEAD real. 23 licencias leídas por bytes (tamaño + sha256-12 + primera línea no
+vacía). 2026-12-02.*
 
 ## 🆕 2026-12-01 — pass cycle 33
 

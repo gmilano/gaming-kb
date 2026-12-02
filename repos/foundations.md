@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -2506,3 +2506,42 @@ red y declarados. 2026-11-30.*
 *Ver también: `verticals/solutions.md` para plataformas verticales completas y
 `agents/top.md` para el método de verificación, el checksum de bytes y los grants
 bloqueantes.*
+---
+
+## 🆕 Fundacionales del plano del glifo — pass cycle 34 (2026-12-02)
+
+**El pipeline que convierte una cadena traducida en píxeles. Es permisivo de
+punta a punta y Globant puede embarcarlo entero** — con dos piezas de copyleft
+que se colocan fuera o se enlazan, y un activo (la fuente) cuyo grant condiciona
+el build.
+
+| Repo | ★ (red.) | Licencia **por bytes** | Papel |
+|---|---|---|---|
+| [harfbuzz/harfbuzz](https://github.com/harfbuzz/harfbuzz) | ~6,3k | **"Old MIT"** · 2.069 B `4bd8beed1fd1` | *Shaping*: qué glifo y dónde. Imprescindible para árabe, índicas y CJK |
+| [fonttools/fonttools](https://github.com/fonttools/fonttools) | ~5,3k | **MIT** · 1.072 B `6787208f83f6` | `pyftsubset`: **ejecuta la transformación que la OFL condiciona** |
+| [Chlumsky/msdfgen](https://github.com/Chlumsky/msdfgen) | ~5,0k | **MIT** · 1.079 B `1eabeb713d63` | Campos de distancia multicanal desde glifos |
+| [Chlumsky/msdf-atlas-gen](https://github.com/Chlumsky/msdf-atlas-gen) | ~1,4k | **MIT** · 1.079 B `1414ad296825` | Hornea el atlas. **Mismo tamaño y etiqueta que `msdfgen`, sha distinto** |
+| [freetype/freetype](https://github.com/freetype/freetype) | 939 | **FTL o GPL-2.0 a elección** · 2.149 B `bd36c8b47485` | Rasterizador. **La FTL exige crédito en la documentación**: es una obligación de aviso, no de código |
+| [nothings/stb](https://github.com/nothings/stb) | n/v | **dominio público / MIT** · 2.588 B `eb36e45c704d` | `stb_truetype`: la vía mínima sin FreeType ni sus avisos |
+| [silnrsi/graphite](https://github.com/silnrsi/graphite) | 194 | **LGPL-2.1+ / MPL-2.0 / GPL2+ / MIT, a elección** · 29.228 B `cab46cd45adb` | *Smart fonts* para lenguas minoritarias. **Tomar la opción MIT y dejarlo escrito en el expediente** |
+| [unicode-org/icu](https://github.com/unicode-org/icu) | n/v | **Unicode-3.0** · 27.718 B `e09827667e0b` | Plurales y género: lo que un `printf` concatenado rompe en ruso, árabe y polaco |
+| [unicode-org/cldr](https://github.com/unicode-org/cldr) | n/v | **Unicode** · 3.193 B `65eb33419e22` | Datos locales (formatos, orden, plurales) |
+| [projectfluent/fluent](https://github.com/projectfluent/fluent) | n/v | **Apache-2.0** · 11.358 B `cfc7749b96f6` | Gramática por mensaje sin concatenar: la alternativa correcta a `"Has matado " + n + " enemigos"` |
+| [fribidi/fribidi](https://github.com/fribidi/fribidi) | n/v | **LGPL-2.1+** · 26.419 B `20e50fe7aae3` | Bidi para árabe y hebreo. **Enlazar dinámicamente, nunca vendorizar** |
+| [googlefonts/fontbakery](https://github.com/googlefonts/fontbakery) | 714 | **Apache-2.0** · 10.851 B `b04c8850fdf6` | QA de fuentes **con checks de Reserved Font Name** — útil leyéndolo al revés (T140) |
+| [notofonts/noto-cjk](https://github.com/notofonts/noto-cjk) | ~4,2k | **OFL-1.1** · `Sans/LICENSE` 4.301 B `6a73f9541c2d` | CJK: JP/KR/SC/TC/HK. **Grant por familia, no en raíz** |
+| [adobe-fonts/source-han-sans](https://github.com/adobe-fonts/source-han-sans) | ~17,5k | **OFL-1.1 con RFN** · 4.463 B `fcac737e761e` | Pan-CJK de referencia. **RFN en la primera línea** |
+| [TakWolf/ark-pixel-font](https://github.com/TakWolf/ark-pixel-font) | ~5,1k | **fuente OFL-1.1 (`LICENSE-OFL`, sin extensión) 4.412 B `3ab41567e68e` + programa MIT** | Pixel pan-latina/CJK. **El badge de GitHub dice sólo "MIT"** (T141) |
+| [IBM/plex](https://github.com/IBM/plex) | n/v | **OFL-1.1, RFN "Plex"** · 4.456 B `7e6b2818edbd` | UI |
+| [rsms/inter](https://github.com/rsms/inter) | n/v | **OFL-1.1** · 4.380 B `262481e84452` | UI latina |
+| [googlefonts/noto-fonts](https://github.com/googlefonts/noto-fonts) | n/v | **OFL-1.1** · 4.377 B `0dab92d0544f` | Cobertura de scripts global |
+
+**Trampa de URL de este pass, con control negativo:** `translate/translate-toolkit`
+**NO EXISTE** (DEAD por `ls-remote`). El `translate-toolkit` vive en
+**[translate/translate](https://github.com/translate/translate)** (GPL, 34.674 B
+`fb981668c18a`). **La URL que se adivina del nombre del paquete es un 404** — y
+`curl` no lo habría distinguido, porque devuelve 403 para todo.
+
+*Ver también `agents/top.md` para el método completo, `intel/trends.md` T139-T145
+para las cinco formas de ubicación del grant y el documento de licencia alterado,
+y `compose/patterns.md` Recetas 100-103.*

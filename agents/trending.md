@@ -1,8 +1,46 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
+
+## 🆕 2026-12-02 — pass cycle 34
+
+**Plano: el GLIFO.** La capa que *dibuja* el idioma: cobertura de caracteres,
+*shaping*, subsetting y horneado de atlas. El cycle anterior dejó catalogada la
+capa de CADENAS (`i18next` MIT en runtime, Weblate GPL aparte); **esta capa, la
+que convierte la cadena en píxeles, estaba virgen** (censo *case-sensitive* con
+límite de palabra sobre los 9 ficheros: `font` 0, `OFL` 0, `glyph` 0, `Noto` 0,
+`CJK` 0, `subsetting` 0, `XLIFF` 0, `gettext` 0, `ICU` 0, `LQA` 0, `RTL` 0,
+`bidi` 0, `pseudolocalization` 0, `Bill 96` 0).
+
+**El hallazgo de la capa agéntica, y es la asimetría del pass:** la herramienta
+de localización de juegos **más capaz que existe** reconoce 20+ motores y tiene
+12 parsers dedicados — y **no es open source, y veta a Globant por su propio
+texto**. Lo único permisivo es un agente genérico que no sabe nada de juegos.
+
+| Agente | ★ (red.) | Licencia **leída por bytes** | Qué hace / por qué importa |
+|---|---|---|---|
+| [rouges78/gamestringer](https://github.com/rouges78/gamestringer) | 146 | 🔴 **"GameStringer Source Available License" v1.1 (ene-2026)** — 4.419 B `feeadcc4c3cd`. **NO es open source** | 20+ motores reconocidos, 12 con parser dedicado (Unity/BepInEx, Unreal `.locres`+`_P.pak`, Godot, RPG Maker, Ren'Py, GameMaker, Kirikiri, TyranoScript, Bethesda, CRI). **Su propia definición de "Commercial Use" incluye `use by any company or commercial entity`** ⇒ vetado a Globant por nombre, no por interpretación |
+| [andrewyng/translation-agent](https://github.com/andrewyng/translation-agent) | ~5,8k | **MIT** — 1.066 B `7d5351e06f58` | Traducir → criticar → revisar (reflexión). **Lo único permisivo y vivo de esta capa, y no sabe nada de juegos**: ni placeholders, ni límites de UI, ni glifos |
+| [lord0fturk/RenLocalizer](https://github.com/lord0fturk/RenLocalizer) | n/v | ⚠️ **GPL-3.0-or-later DECLARADO sobre un fichero ALTERADO** — 4.237 B / 91 líneas `36d93c5eb1aa` | Ren'Py. El grant real queda **indeterminado**: ver T144 |
+| [martincostello/Pseudolocalizer](https://github.com/martincostello/Pseudolocalizer) | 18 | **MIT** — 1.081 B `e0497cb1266a` | .NET global tool: `.resx`/XLIFF/PO → pseudolocale `qps-Ploc`, +30 % de longitud, acentos, corchetes, espejo RTL. **Es un FORK**: el upstream `anderskaplan/Pseudolocalizer` está VIVO (`f3dca20`) pero **sin fichero de licencia en una escalera de 13 nombres** ⇒ citar el fork, no el origen |
+| [tryggvigy/pseudo-localization](https://github.com/tryggvigy/pseudo-localization) | n/v | **MIT** — 1.073 B `223d56238055` | Pseudolocalización en JS (runtime DOM) |
+| [zipnosis/pseudolocalization](https://github.com/zipnosis/pseudolocalization) | n/v | **MIT** — 1.061 B `2a33d250fb58` | Primera línea del fichero: `Copyright (c) 2012-2013 Shopify Inc.` — **el titular no es el owner del repo** |
+
+**Hueco agéntico declarado (buscado y vacío):** ningún agente open source que
+responda la pregunta del estudio — *¿mi subset dispara el deber de renombrar?*
+`fontbakery` sí tiene checks de Reserved Font Name, **pero apuntan al revés**
+(ver T140). Y **ningún** rig de pseudolocalización específico de motor de juego
+en GitHub: los cuatro que existen son .NET, JS, Dart y Ruby, y el único
+integrado en un motor (Unity Localization) **no es open source**.
+
+*Método: existencia por `git ls-remote` (control negativo DEAD obtenido de
+verdad: `translate/translate-toolkit` NO EXISTE). Licencias por **bytes del
+fichero** (`wc -c` sobre FICHERO, nunca sobre `$(curl)` — lección del cycle 33
+**reconfirmada por reproducción**, ver T145-nota). ★ **redondeadas**: el canal
+exacto (`gh api`) está denegado para repos fuera de la sesión; se marca `n/v`
+donde no se midió, en vez de inventar precisión. 2026-12-02.*
 
 ## 🆕 2026-12-01 — pass cycle 33
 

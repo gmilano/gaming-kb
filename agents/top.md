@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -5978,3 +5978,35 @@ control en 0). 18/18 direcciones vivas por `ls-remote` con control negativo DEAD
 **1 tier declarado estructuralmente imposible para open source por NDA sobre el
 requisito** — el primero en 31 passes. 1 homónimo de sigla catalogado y 1
 afirmación vieja explicada sin darla por verificada. 2026-11-30.*
+---
+
+## 🆕 Agentes del plano del glifo — pass cycle 34 (2026-12-02)
+
+**La capa agéntica de la localización de juegos es la más desequilibrada medida
+en 34 cycles: la herramienta más capaz está vetada a Globant por el texto de su
+propia licencia, y lo único permisivo no sabe nada de juegos.**
+
+| Agente | ★ (red.) | Licencia **leída por bytes** (tamaño + `sha256`-12 + 1ª línea) | Veredicto para Globant |
+|---|---|---|---|
+| [rouges78/gamestringer](https://github.com/rouges78/gamestringer) | 146 | 🔴 4.419 B `feeadcc4c3cd` · `# GameStringer Source Available License` (v1.1, enero 2026) | ❌ **NO USABLE.** Define `Commercial Use` como cualquier uso dirigido a ventaja comercial **incluyendo `use by any company or commercial entity`**. Una consultora está excluida **por su naturaleza**, no por su propósito. 20+ motores, 12 parsers dedicados — **es la pérdida más grande del plano** |
+| [andrewyng/translation-agent](https://github.com/andrewyng/translation-agent) | ~5,8k | **MIT** · 1.066 B `7d5351e06f58` · `MIT License` | ✅ **Usable, y es la base real.** Bucle traducir → criticar → revisar. **No sabe de juegos**: hay que añadirle placeholders, límites de UI y cobertura de glifos (Receta 103) |
+| [martincostello/Pseudolocalizer](https://github.com/martincostello/Pseudolocalizer) | 18 | **MIT** · 1.081 B `e0497cb1266a` · `The MIT License (MIT)` | ✅ **Usable.** `.resx`/XLIFF/PO → `qps-Ploc`: acentos, **+30 % de longitud**, corchetes, espejo RTL, subrayados. **Citar el FORK**: el upstream `anderskaplan/Pseudolocalizer` está vivo (`f3dca20`) y **sin fichero de licencia en 13 nombres** |
+| [tryggvigy/pseudo-localization](https://github.com/tryggvigy/pseudo-localization) | n/v | **MIT** · 1.073 B `223d56238055` · `MIT License` | ✅ Usable. Pseudolocalización en JS sobre el DOM — sirve para UI de juego en Electron/web |
+| [zipnosis/pseudolocalization](https://github.com/zipnosis/pseudolocalization) | n/v | **MIT** · 1.061 B `2a33d250fb58` · `Copyright (c) 2012-2013 Shopify Inc.` | ✅ Usable. **El titular del copyright es Shopify, no el owner del repo**: la atribución que hay que reproducir no es la que el nombre del repo sugiere |
+| [lord0fturk/RenLocalizer](https://github.com/lord0fturk/RenLocalizer) | n/v | ⚠️ 4.237 B / 91 líneas `36d93c5eb1aa` · `GNU GENERAL PUBLIC LICENSE` + `SPDX-License-Identifier: GPL-3.0-or-later` | ⛔ **Bloqueado pendiente de dictamen.** El fichero es una **GPL-3.0 abreviada y con el titular sustituido** (la real ronda 35 KB; falta `END OF TERMS AND CONDITIONS`). Ver T144 |
+
+### Lo que se buscó en la capa agéntica y NO existe
+
+- **Ningún agente que responda la pregunta del estudio sobre el glifo:** *¿mi subset disparó el deber de renombrar de la OFL?* `fontbakery` (Apache-2.0, 714 ★) **sí tiene checks de Reserved Font Name**, pero en el perfil `googlefonts` y **orientados a quitar el RFN para entrar en el catálogo de Google**, con lista de excepciones negociada. **Mismo check, dirección opuesta** (T140).
+- **Ningún rig de pseudolocalización específico de motor de juego en GitHub.** Los cuatro que existen son .NET, JS, Dart y Ruby. El único integrado en un motor es **Unity Localization**, que **no es open source**.
+- **Ningún agente que determine el deber lingüístico por región** (Quebec art. 52.1, CDC 31, expediente NPPA, ToS coreano). Cero en las cuatro regiones.
+
+*Método de este pass: existencia por `git ls-remote` con **control negativo DEAD
+real** (`translate/translate-toolkit` no existe). Licencias por **bytes del
+FICHERO** — `curl -sI` es **inutilizable** aquí: devuelve `200 Connection
+Established` del proxy y, medido con `-w '%{http_code}'`, **403 tanto para un
+repo real como para uno inexistente**, de modo que no discrimina. `gh api` está
+**denegado** para repos fuera de la sesión, de donde ★ **redondeadas** por
+página y `n/v` donde no se midió. **2 falsas ausencias cazadas** (noto-cjk,
+ark-pixel-font) y **1 ausencia verdadera probada** (upstream de Pseudolocalizer).
+2026-12-02.*
