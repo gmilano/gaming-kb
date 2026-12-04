@@ -4,6 +4,51 @@ region: Global
 updated: 2026-12-04
 ---
 
+## 🆕 2026-12-04 — pass cycle 36: **el plano del VATIO** — quién mide el consumo, con qué instrumento y hacia qué documento
+
+**Frontera con el cycle 27, declarada antes de enumerar.** El cycle 27 (plano del
+píxel) vendió el reescalado como trabajo de *FPS* con el ahorro de vatios como
+**justificación documental secundaria**, y sólo en EMEA. Este pass es el objeto
+distinto: **el instrumento de medida y el documento que lo recibe.** Censo
+bilingüe anclado antes de buscar: **14 de 20 sondas en cero exacto**
+(`Ecodesign` 0, `standby` 0, `EED/2024/1364` 0, `CSRD/ESRS/scope 3` 0,
+`SCI/ISO 21031` 0, `CodeCarbon` 0, `Scaphandre/PowerAPI` 0, `co2.js` 0,
+`Green Software Foundation` 0, `RGESN/REEN/ARCEP` 0, `Energy Star` 0,
+`TEC` 0, `DPP` 0, `data centre reporting` 0).
+
+### Lo medido hoy, 16/16 URLs verificadas con `ls-remote`, 0 muertas
+
+| Repo | ★ | Licencia (medida) | `pushed_at` | Qué hace, y el límite |
+|---|---|---|---|---|
+| [hubblo-org/scaphandre](https://github.com/hubblo-org/scaphandre) | 2.020 | `Apache-2.0` | 2026-07-19 | Agente de métricas de potencia por proceso. **Sin commits desde julio.** |
+| [mlco2/codecarbon](https://github.com/mlco2/codecarbon) | 1.960 | `MIT` | 2026-12-02 | El estándar de facto para huella de cómputo. Origen **ML-ops, no gaming**. |
+| [thegreenwebfoundation/co2.js](https://github.com/thegreenwebfoundation/co2.js) | 500 | ⚠️ `NOASSERTION` → **Apache-2.0 (código) + ODbL (datos)** | 2026-11-17 | Intensidad de red eléctrica. **Ver T152: el copyleft está en los DATOS.** |
+| [Green-Software-Foundation/sci](https://github.com/Green-Software-Foundation/sci) | 298 | ⛔ `NOASSERTION` → `LICENCE.md` = **"All rights reserved"** | 2026-01-05 | La especificación SCI, base de **ISO/IEC 21031**. **NO redistribuible: ver T151.** |
+| [powerapi-ng/powerapi](https://github.com/powerapi-ng/powerapi) | 255 | `BSD-3-Clause` | 2026-12-01 | Toolkit de medición por software. Vivo. |
+| [Green-Software-Foundation/if](https://github.com/Green-Software-Foundation/if) | 184 | `MIT` | 2026-10-24 | Impact Framework: motor de cálculo declarativo. **El único permisivo de la GSF.** |
+| [joular/powerjoular](https://github.com/joular/powerjoular) | 128 | ⛔ `GPL-3.0` | 2026-12-03 | Multiplataforma, por proceso. **Vivo ayer — y NO empotrable en un juego propietario.** |
+| [tdurieux/EnergiBridge](https://github.com/tdurieux/EnergiBridge) | 42 | `MIT` | 2026-10-01 | Wrapper CLI a CSV, con GPU. **El calibrador permisivo del plano.** |
+| [wtfoliver/UnityEnergySaver](https://github.com/wtfoliver/UnityEnergySaver) | 36 | `MIT` | 2026-08-14 | ★ **Perfiles de energía por inactividad DENTRO de un juego Unity.** El mejor activo del plano: ver T153. |
+| [maufadel/EnergyMeter](https://github.com/maufadel/EnergyMeter) | 16 | `MIT` | 2026-11-24 | Estimación CPU/mem/GPU/disco en Linux. |
+| [NatLabRockies/WattAMeter](https://github.com/NatLabRockies/WattAMeter) | 5 | `BSD-3-Clause` | 2026-11-11 | RAPL + `nvidia-ml-py`, orientado a experimentos/SLURM. |
+| [nsfcac/gpupowermodel](https://github.com/nsfcac/gpupowermodel) | 5 | ⛔ **SIN FICHERO DE LICENCIA** | 2022-08-02 | ☠️ **Muerto hace 4 años.** Referencia, no dependencia. |
+| [HLE-C0DE/PowerCost-Tracker](https://github.com/HLE-C0DE/PowerCost-Tracker) | 1 | `MIT` | 2026-02-06 | App Rust/Tauri de coste eléctrico. NVIDIA/AMD/RAPL. |
+| [MattiaWasFound/watts](https://github.com/MattiaWasFound/watts) | 0 | `MIT` | 2026-10-05 | ★ **El único medidor en-juego (Unity/.NET).** Su propio README prohíbe publicar su cifra: ver T154. |
+| [NicolasREV/gpu-power-monitor](https://github.com/NicolasREV/gpu-power-monitor) | 0 | ⛔ **SIN FICHERO DE LICENCIA** | 2026-11-10 | NVML en vatios durante benchmarks de juego. Vivo pero **sin grant**. |
+| [esteban-stafford/sauna](https://github.com/esteban-stafford/sauna) | 0 | ⛔ `GPL-3.0` | 2021-02-04 | ☠️ **Muerto hace 5 años.** |
+
+**Honestidad de conteo: 16 filas porque hay 16 repos reales. Ni 5 ni 20.**
+
+### 🔴 La forma de la oferta, en una frase
+
+**Lo mantenido-y-permisivo es TODO de origen cloud/ML (codecarbon, scaphandre,
+powerapi); lo de origen gaming son SINGLETONS de 0–36 ★.** Los dos únicos
+activos que corren dentro de un juego embarcado (`UnityEnergySaver`, `watts`)
+suman **36 estrellas entre ambos** y los dos son de **autor individual**.
+**Cero repos implementan el SGA Standard, la calculadora de Playing for the
+Planet o el reporte GCVA** (medido: `sustainable games alliance` devuelve **1**
+resultado y es de criptomonedas).
+
 ## 🆕 2026-12-04 — pass cycle 35
 
 **Plano: la MÚSICA.** La capa de **derechos sobre el sonido** — identificar la obra,

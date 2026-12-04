@@ -2612,3 +2612,56 @@ cruzada con `ls-remote` **y** `repo:` (T149).
 | [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | 24.001 | **MIT** (1.088 B) | 🔴 **CC BY-NC 4.0** (`LICENSE_weights` 19.332 B · `1d8ca66080a2`) | 2026-03-03 | ⭐⭐ **EL DATO OPERATIVO DEL PLANO: el repo de generación musical más estrellado del mundo tiene código MIT y PESOS NO COMERCIALES.** El grant está **partido por artefacto** y el segundo fichero se llama `LICENSE_weights` — se encuentra listando el árbol, no mirando el badge (que dice *MIT* a secas). ⇒ **no se puede embarcar música generada con audiocraft en un juego comercial.** ⚠️ sin commits desde mar-2026. |
 | [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | 3.924 | **MIT** (1.068 B · `512253f7b27e`) | ⚠️ **no verificables** | 2026-11-01 | MIT en la raíz **y un directorio `LICENSES/` con NUEVE grants de terceros** (ADP, AEIOU, AURALOSS, CLAP, DESCRIPT, META, NVIDIA, OPEN_CLIP, XTRANSFORMERS). Mismo mecanismo que T146 pero **por directorio en vez de por prosa**. **Los pesos viven en Hugging Face, denegado por el proxy ⇒ gap declarado, no fila.** |
 | [spotify/pedalboard](https://github.com/spotify/pedalboard) | 6.533 | **GPL-3.0** | — | 2026-11-09 | Procesado de audio de Spotify. 🔵 **Nótese que la pieza publicada por el actor comercial más grande del tier es la MÁS restrictiva de todas: GPL-3.0.** |
+
+---
+
+## 🔴 Los fundacionales del plano del vatio — pass cycle 36 (2026-12-04): **cinco repos, y los cinco son de otra industria**
+
+El plano del **vatio** (medida y declaración del consumo de un juego) tiene una
+capa fundacional sólida, mantenida y permisiva — **y ni uno de sus cinco repos
+nació para videojuegos.** Esto no es un defecto del barrido: es el hallazgo, y su
+causa está en `intel/market.md` (**quien paga los kWh construye el medidor**).
+
+| Repo | ★ | Licencia (medida) | Bytes / `sha256` | `pushed_at` | Por qué es fundacional, y su límite |
+|---|---|---|---|---|---|
+| [hubblo-org/scaphandre](https://github.com/hubblo-org/scaphandre) | 2.020 | `Apache-2.0` | **11.357 B** `c71d239df917` | 2026-07-19 | Agente de potencia por proceso; exportadores Prometheus/JSON. ⚠️ **Sin commits desde julio: 5 meses.** |
+| [mlco2/codecarbon](https://github.com/mlco2/codecarbon) | 1.960 | `MIT` | 1.135 B `6a2e9da66edc` | 2026-12-02 | Huella de cómputo con factores de red por país. **La referencia del nicho.** Pensado para entrenamiento, no para un build. |
+| [thegreenwebfoundation/co2.js](https://github.com/thegreenwebfoundation/co2.js) | 500 | ⚠️ **Apache-2.0 + ODbL (datos)** | 12.678 B `e109b3e89ecf` | 2026-11-17 | Convierte bytes/kWh en gramos de CO₂. ⛔ **El dataset es share-alike y trae cláusula de DRM: no empotrar en el build.** |
+| [powerapi-ng/powerapi](https://github.com/powerapi-ng/powerapi) | 255 | `BSD-3-Clause` | — | 2026-12-01 | Toolkit para construir medidores por software (modelos RAPL). **La licencia más permisiva de los cinco.** |
+| [tdurieux/EnergiBridge](https://github.com/tdurieux/EnergiBridge) | 42 | `MIT` | 1.071 B `786f058cb414` | 2026-10-01 | Envuelve **cualquier** comando y saca CSV de potencia con GPU. **El calibrador de banco: es el que convierte una estimación en un dato defendible.** |
+
+**5/5 URLs verificadas con `ls-remote` el 2026-12-04, 0 muertas.**
+
+### 🔴 El defecto de licencia de esta capa, y es el nº 1 de este plano: **el copyleft está en los DATOS, no en el código**
+
+`co2.js` sirve un `LICENSE` de **12.678 B** contra los **11.357 B** del Apache-2.0
+canónico: **+1.321 B** que **no** son el `APPENDIX` rellenado (medido: 0
+coincidencias de `APPENDIX`/`[yyyy]`), sino **una segunda sección de licencia con
+cabecera propia en la línea 185 — `Data Licences`** — que somete los datos de
+intensidad de red de **Electricity Maps** a la **ODbL**, con *"Share-Alike: keep
+derivative works under the same license"* y ⛔ *"**Keep open: provide
+unrestricted versions if using DRM**"*.
+
+**Un juego comercial es el artefacto con DRM por antonomasia.** ⇒ El código se
+usa; **el dataset se consulta en servidor y no viaja en el paquete.** Detalle y
+líneas exactas en `intel/trends.md` → **T152**; receta de aislamiento en
+`compose/patterns.md` → **Receta 110**.
+
+### ⛔ Lo que NO es fundacional, y hay que decirlo para que nadie lo adopte por su estrella
+
+[`Green-Software-Foundation/sci`](https://github.com/Green-Software-Foundation/sci)
+(**298 ★**) parece el fundacional obvio —es la especificación detrás de
+**ISO/IEC 21031**— y **no se puede usar como dependencia**: su único fichero de
+licencia, `LICENCE.md` (2.347 B `886045978307`, **con C británica, en la raíz**),
+cubre *"materials in this repository **other than source code**"* y dice **"All
+rights reserved"**, mientras su README afirma **CC-BY-4.0** en un sitio y **MIT**
+en otro, **con el enlace al fichero MIT roto (404)**. Se implementa el **método**;
+**no se embarca el documento.** Ver **T151**.
+
+### 🟡 Hueco de cobertura declarado de esta capa
+
+**No se buscaron en profundidad:** los wrappers de **NVML/RAPL** de bajo nivel,
+las herramientas de **carbono incorporado** (LCA de hardware), ni
+`Green-Software-Foundation/if` como *runtime* real de pipeline (está medido en
+`agents/top.md`, pero **no se probó**). Y **no se localizó ningún repo
+fundacional de origen LATAM ni APAC en este plano**.

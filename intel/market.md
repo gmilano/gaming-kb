@@ -36,6 +36,80 @@ updated: 2026-12-04
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 36 (2026-12-04): **el plano del vatio es el primero de esta KB donde la obligación es VOLUNTARIA EN LAS CUATRO REGIONES — y el primero donde la oferta open source permisiva viene ENTERA de otra industria**
+
+**El plano.** La capa de **medida y declaración del consumo**: qué instrumento
+produce el número de vatios o de CO₂, con qué margen, y a qué documento va. **No
+es el plano del píxel (cycle 27)**, que vendía el reescalado como trabajo de FPS
+con el vatio como justificación secundaria y sólo en EMEA. Censo bilingüe antes
+de buscar: **14 de 20 sondas en cero exacto.**
+
+**La geografía de la obligación, medida y uniforme en su debilidad:**
+
+| Región | Instrumento | Naturaleza | Reloj |
+|---|---|---|---|
+| **EMEA** | **GCVA 5.1** (mar-2025), reconocido 22-abr-2015 | **Autorregulación reconocida** (SRI) | ⚠️ re-reconocimiento bajo **ESPR diferido a v6.0**, que vencía **2026** y no consta publicada |
+| **North America** | *EPA Voluntary Criteria for Energy Efficient Game Consoles* v1.0 | **Voluntaria**; la CEC dice que **no hay estándar obligatorio** | docket **17-AAER-12** apuntaba a *mid-2026*, sin confirmar |
+| **APAC** | **ninguno localizado** para consolas (CN catálogo 2026 de 37 categorías: consolas no nombradas) | — | — |
+| **LATAM** | Acuerdo **CONUEE 11-sep-2026**, 40 categorías, reporte + etiqueta | Obligatoria **si las consolas están en el listado** | **en vigor 12-sep-2026**; ámbito **sin verificar** |
+
+### ★★★ El hallazgo central del pass, y es una REGLA UNIFICADA que cierra una curva de tres puntos de la flota
+
+Las dos formulaciones previas de la flota:
+
+- **`retail` 23:** *una prohibición no produce artefacto; un deber que exige un
+  artefacto escrito, sí produce código.*
+- **`enterprise` 36:** *el artefacto obligatorio recluta a la parte que debe
+  PROCESARLO, no a la que debe presentarlo* (HMRC: 10 repos Apache-2.0).
+
+**Este pass aporta el tercer punto, y es el caso de control que faltaba: un
+artefacto VOLUNTARIO no recluta a NADIE.** Medido, no supuesto: **cero repos
+implementan el SGA Standard, la calculadora de Playing for the Planet o el
+reporte GCVA**, y los dos únicos activos que corren dentro de un juego
+embarcado suman **36 ★ entre ambos** y son de autor individual. Mientras tanto,
+lo permisivo-y-mantenido del plano —`codecarbon` 1.960★ MIT, `scaphandre` 2.020★
+Apache-2.0, `powerapi` 255★ BSD-3— **viene ENTERO del mundo cloud/ML-ops**.
+
+> ### 🔴 **REGLA PARA LA FLOTA: el instrumento de medida lo construye quien PAGA la factura, no quien CAUSA el consumo.**
+>
+> En cloud/HPC/ML **el operador paga los kWh** → existen cuatro medidores
+> permisivos, mantenidos y con tracción. En juegos de consola y PC **los kWh los
+> paga EL JUGADOR** → el sector no ha construido medidor. Y el GCVA pone el deber
+> en el **fabricante de la consola**, que tampoco paga la factura: de ahí que sea
+> un acuerdo **voluntario y autorreportado** en vez de un mercado de herramientas.
+>
+> **Formulación unificada de los tres puntos: aparece código cuando coexisten
+> (a) una obligación, (b) una contraparte externa que rinde cuentas y (c) una
+> factura que alguien paga. Quita cualquiera de las tres y la oferta es cero.**
+> Este plano quita dos —voluntariedad y factura ajena— y da **el cero más limpio
+> de esta KB**.
+>
+> **FALSADOR REGISTRADO:** un repo permisivo (MIT/Apache/BSD), mantenido y con
+> **>50 ★** que implemente el SGA Standard, la calculadora de P4P o el reporte
+> GCVA, **publicado por un estudio, editor, fabricante de consolas o vendedor de
+> motor**. Si aparece, la pata de "voluntario ⇒ cero" cae.
+
+### ★★ Gate nº 6 para el catálogo de la flota: **EL GATE DE LA AUTORREGULACIÓN RECONOCIDA**
+
+Tras (1) acreditación (DSA art. 40), (2) incorporación/nacionalidad (CAC),
+(3) certificación/lista de dispositivos aprobados (DPP/AMWA), (4) incumbente a
+éxito (`retail` 23) y (5) artefacto de esquema controlado por un tercero
+(`enterprise` 36), este plano trae uno distinto de los cinco:
+
+**la norma la escriben, la vigilan y la autorreportan LAS MISMAS TRES EMPRESAS
+OBLIGADAS; el regulador sólo la "reconoce"; y el reconocimiento ha caído en
+LIMBO durante un cambio de base jurídica.** No hay barrera de licencia, ni de
+certificación, ni de lista aprobada: **la barrera es que no existe CONTRAPARTE
+a la que certificarse, ni registro público de conformidad contra el que competir.**
+Un estudio no puede firmar el GCVA porque no es signatario.
+
+**Cómo se disloda, y es lo contrario que en los otros cinco:** no con una
+licencia mejor ni con vigilancia del esquema, sino **entrando por el lado del
+jugador y del editor** —consumo del título, factura eléctrica, duración de
+batería— que es donde el instrumento permisivo sí existe (`UnityEnergySaver`,
+MIT, 36★) y donde **nadie tiene que reconocer nada para comprar.** Es también el
+único de los seis gates donde **el obligado y el normalizador son la misma
+persona jurídica**.
 ## 🔴 Lo que cambió — pass cycle 35 (2026-12-04): **el plano de la música es el primero donde las cuatro regiones tienen el MISMO artefacto (la declaración de uso) y CUATRO procesadores PRIVADOS — y el único donde la región latinoamericana va delante por tener una categoría que nombra *games***
 
 **El plano.** La capa de **derechos sobre el sonido**: identificar la obra, aclarar la
@@ -414,6 +488,39 @@ de que la Class 10 se conceda, con la arquitectura lista y la decisión de
 licencia tomada de antemano; (c) **capa de acceso on-premises** para biblioteca,
 archivo o museo, que es el único perímetro que la norma vigente ya autoriza.
 **Lo que NO se vende: eludir controles hoy, ni acceso remoto.**
+
+#### 🆕 cycle 36 (2026-12-04) — el plano del vatio: **Norteamérica es VOLUNTARIA EN LOS DOS LADOS, y por eso la exposición no es de conformidad sino de AFIRMACIÓN**
+
+**Confianza: media-baja. Sólo canal de búsqueda, y los dos canales están
+muertos** (`www.energystar.gov` → `curl` **000** y `WebFetch` **ENOTFOUND**).
+**Nada de este bloque entra en un SOW sin verificación primaria.**
+
+**Lo medido, y es un negativo:** los expedientes de la **California Energy
+Commission** alcanzados dicen que **no existe estándar obligatorio de eficiencia
+energética para consolas de videojuego**. La EPA sí tiene un documento titulado
+*"Final Version 1.0 EPA Voluntary Criteria for Energy Efficient Game Consoles"*
+—es decir, **criterios VOLUNTARIOS de reconocimiento**, no una especificación
+Energy Star obligatoria— y un borrador anterior admite que *"EPA is currently
+re-evaluating previous proposed ES levels for Game Consoles"*.
+
+- 🔴 **Expediente abierto, sin confirmar:** el docket **17-AAER-12** de la CEC
+  (*Low-Power Mode*, electrónica de consumo) apuntaba a *"final update to this
+  standard is mid-2026"* y **no se pudo confirmar si se adoptó**. Un comentarista
+  del propio docket argumenta que las consolas *"have one primary function: to
+  play video games"* y merecen trato separado. **VERIFICAR EN LA PÁGINA DE
+  TÍTULO 20 DE LA CEC: es el único reloj norteamericano del plano.**
+- **Dónde está el dinero, y es distinto al de EMEA:** si la conformidad es
+  voluntaria, **el riesgo no es el incumplimiento sino la AFIRMACIÓN pública**.
+  Un título o un editor que publique una cifra de consumo o de CO₂ está haciendo
+  una declaración comercial sustanciable, y lo hace con instrumentos que —medido
+  en `agents/top.md`— **se autodescalifican para publicar** (T154). ⇒ **El
+  entregable vendible en NA es el expediente de SUSTANCIACIÓN de la cifra
+  (instrumento, banco de pruebas, margen de error declarado), no un certificado.**
+- ⛔ **Hueco declarado de cobertura, no ausencia probada:** **no se buscaron** las
+  *FTC Green Guides* ni su revisión, ni la ley estatal de California sobre
+  afirmaciones climáticas (AB 1305 / SB 253 / SB 261), **ni DOE**. Si la hipótesis
+  de "sustanciación" va a venderse, **ése es el trabajo del próximo pase** y está
+  sin hacer.
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -639,6 +746,64 @@ depositaria; LATAM, según lo medido en este pass, no.
 documentado, export de datos del jugador) como entregable de producto, no como
 cumplimiento; y asiento en la mesa del código voluntario para quien quiera
 fijar el estándar antes de que se lo fijen.
+
+#### 🆕 cycle 36 (2026-12-04) — el plano del vatio: ★★★ **CORRIGE el dato del cycle 27 y encuentra el GCVA en LIMBO JURÍDICO — un acuerdo reconocido bajo una directiva que su sucesora todavía no ha re-reconocido**
+
+**Confianza: media. GCVA 5.1 confirmado por TRES fuentes convergentes del canal
+de búsqueda** (la página de producto de la Comisión, la página del propio VA y
+las minutas del 16º Comité Directivo). ⚠️ **Los hosts primarios siguen muertos
+en LOS DOS CANALES** —`energy-efficient-products.ec.europa.eu`,
+`efficientgaming.info`, `videogameseurope.eu`, `cprc-clasp.ngo` y
+`eur-lex.europa.eu`: `curl` **000** y `WebFetch` **ENOTFOUND** en los cinco—
+**así que no hay texto primario. Duodécimo pase consecutivo de la flota sin él.**
+🔵 **Y a diferencia del cycle 24 y del 33, aquí NO hay asimetría de canal: los dos
+fallan igual. La asimetría es propiedad del host, no de la red.**
+
+**1. ✅ Deuda del cycle 27 PAGADA: la versión es 5.1.** El cycle 27 dejó escrito
+que *"las fuentes se contradicen entre VA 4.1 (2022) y GCVA 5.1 (2025)"* y que
+*"confirmarlo es tarea del próximo pase"* — **y pasaron ocho passes sin que nadie
+lo hiciera.** La página de la Comisión y la del VA coinciden: **GCVA 5.1, de
+marzo de 2025**, y las minutas del 21-ene-2025 registran *"the update to the EU
+SRI v.5.1 — as presented by the Signatories — is approved"*. Reconocimiento
+original de la Comisión: **22-abr-2015**.
+
+**2. 🔴 CORRECCIÓN: el umbral de 20 W que esta KB publicó como EXCLUSIÓN VIGENTE
+lleva cinco años derogado.** El cycle 27 escribió que el acuerdo *"excluye… a las
+consolas de menos de 20 W en juego activo"*. **El Report on the 2023 Review of
+the GCVA registra que las consolas por debajo de 20 W fueron INCORPORADAS, con
+el cambio listado como "Implemented as of 2021".** El >20 W era el **ámbito
+ORIGINAL** del esquema, no el actual. ⇒ **Donde el cycle 27 decía "fuera de
+ámbito", hoy hay que decir "dentro".** El que sí sigue en pie es el trato aparte
+de las **portátiles**, y ése no se pudo re-verificar.
+
+**3. ★★★ El hallazgo jurídico, y es el que vale: el GCVA está entre dos
+regímenes.** Verbatim de las minutas del 16º Comité Directivo (21-ene-2025):
+
+> *"The official process, as foreseen under the new Ecodesign Regulation (ESPR),
+> **is not taking place yet**, and **it will be done in the next review v.6.0**.
+> Under the ESPR, the European Commission **will have to adopt an implementing
+> act listing the recognised SRIs**. In the meantime, the update to the EU SRI
+> v.5.1 is approved."*
+
+Y en paralelo: **ningún acto delegado específico de producto bajo ESPR estaba
+adoptado a 26-sep-2026**, con las consolas dentro del estudio preparatorio de
+**electrónica de consumo**. Las minutas sitúan la revisión **v6.0 en 2026** y
+**no se localizó confirmación de que se haya publicado** — a cuatro semanas de
+cerrar el año.
+
+⇒ **La frase para la propuesta: el GCVA está reconocido bajo la Directiva
+2009/125, su re-reconocimiento bajo ESPR 2024/1781 está DIFERIDO a una versión
+6.0 que vencía este año y no consta publicada, y el acto de ejecución que
+listaría las SRI reconocidas no consta adoptado.** Un cliente que pregunte *"¿a
+qué me tengo que certificar en la UE?"* tiene por respuesta, hoy, **"a un
+acuerdo que se está re-fundando"**, y eso es exactamente el momento de entrar
+—ver el gate nuevo abajo.
+
+**4. ⛔ Lo que NO se pudo hacer, dicho sin adornos:** no se leyó el texto del
+GCVA 5.1, ni el Review Report de 2023, ni las minutas completas: **todo viene de
+fragmentos del canal de búsqueda sobre PDFs alojados en un host inalcanzable.**
+Los límites de potencia concretos en modo navegación y reproducción **no se
+pudieron re-medir**, y el conteo de signatarios tampoco.
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -865,6 +1030,43 @@ una medida técnica de protección, en ningún grado.**
 **China y Corea NO se buscaron para este plano**; **las fuentes primarias
 (JPO/METI, Japanese Law Translation) NO se leyeron**; y no se midió oferta local
 de preservación en CN/JP/KR. Quien retome este plano debe empezar por ahí.
+
+#### 🆕 cycle 36 (2026-12-04) — el plano del vatio: **el hueco CN/JP/KR que esta KB declaró en el cycle 27 queda CERRADO CON UN NEGATIVO MEDIDO, no con silencio**
+
+**Confianza: media-baja (canal de búsqueda, hosts primarios no probados por
+falta de alcance de red).** El cycle 27 dejó escrito que no tenía nada *"de
+consumo energético de consolas en CN/JP/KR"*. Este pass buscó y **el resultado es
+un negativo informado: no se localizó NINGUNA norma de eficiencia energética
+específica para consolas de videojuego en China, Japón ni Corea.**
+
+**China — hay maquinaria reglamentaria activa, y las consolas no aparecen en ella:**
+
+- **30-abr-2026:** NDRC y SAMR emiten la **edición 2026 del catálogo de etiquetado
+  de eficiencia energética**, que cubre **37 categorías de producto**, actualiza
+  reglas de implementación de varias y fija arreglos transitorios para
+  existencias. **Las fuentes alcanzadas NO nombran consolas entre las 37.**
+- **20-mar-2026:** consulta pública sobre **28 proyectos de norma nacional
+  obligatoria**, de los cuales **cinco** son de eficiencia energética. **Ninguna
+  nombra consolas.**
+
+**Japón y Corea: cero resultados pertinentes.** No se localizó nada del régimen
+*Top Runner* de METI ni de la etiqueta coreana aplicado a consolas.
+
+🔴 **Por qué el negativo es información y no una búsqueda fallida:** las tres
+jurisdicciones **fabrican** el hardware del sector —Sony, Nintendo y las cadenas
+de montaje chinas— y **ninguna lo regula por consumo en su propio mercado**,
+mientras la UE sí lo hace (vía autorregulación reconocida). ⇒ **El vatio de una
+consola es, hoy, un objeto REGULATORIO EUROPEO y un objeto VOLUNTARIO
+norteamericano, y en APAC no es un objeto regulatorio en absoluto.** Para un
+encargo APAC, **el driver no es el cumplimiento: es el coste térmico y de batería
+del hardware portátil**, que es donde el sector asiático sí compite.
+
+⛔ **Huecos declarados, explícitos:** no se verificó si las 37 categorías chinas
+incluyen electrónica de consumo capaz de alcanzar consolas; **no se leyó el
+catálogo** (host no alcanzado); **METI y MOTIE no se consultaron en primaria**; y
+el dato de **carbono incorporado de consolas portátiles** que apareció en el
+barrido (`climatecost.org`, *Handheld Game Console Embodied Carbon*)
+**no se verificó ni se le midió licencia: NO CITAR.**
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -1105,6 +1307,58 @@ tanto **un no-hallazgo de búsqueda, no una ausencia probada**, y así debe cita
 en la capa, pero **sí en el motor que la distribuye** — `godotengine/godot`
 acredita en su `COPYRIGHT.txt` a *"2007-2014, Juan Linietsky, Ariel Manzur"*,
 los fundadores argentinos.
+
+#### 🆕 cycle 36 (2026-12-04) — el plano del vatio: **LATAM regula ELECTRODOMÉSTICOS, no hardware de juego — y el único instrumento que podría alcanzar una consola es mexicano, de septiembre de 2026, y su ámbito está SIN VERIFICAR**
+
+**Confianza: media-baja (canal de búsqueda; ningún diario oficial alcanzado).**
+Este pass buscó etiquetado de eficiencia y consumo en reposo en Brasil y México
+y **no encontró ninguna norma que nombre consolas ni electrónica de
+entretenimiento.** Lo que hay es un programa de electrodomésticos, activo y con
+fechas:
+
+**Brasil (INMETRO) — todo electrodoméstico, nada de juego:**
+
+- **1-ene-2026:** entra en vigor la nueva etiqueta de **refrigeradores**, que
+  retira las subclases A+/A++/A+++ en favor de **A, B y C**, alineada con los
+  niveles mínimos del **CGIEE**. Se reporta que **retira del mercado las clases
+  D, E y F**.
+- **25-abr-2026:** consulta pública para etiqueta obligatoria en **expositores
+  refrigerados comerciales, lavavajillas y generadores de vapor**, con etiqueta
+  **en portugués** (A–E) exigible a importados desde **1-ene-2027**.
+- **29-jul-2026:** **Portaria 112/2026**, etiqueta en portugués para equipos de
+  limpieza de módulos fotovoltaicos desde **1-dic-2026** (NBR 16822:2026).
+
+**México (CONUEE) — ★ el único instrumento del plano que podría alcanzar una consola:**
+
+- **11-sep-2026** se publica un acuerdo de la CONUEE que exige **registro
+  pre-mercado y reporte de consumo energético para 40 categorías de equipos y
+  aparatos** (vehículos incluidos), y que el consumo **se muestre en el empaque o
+  la etiqueta**. **En vigor desde el 12-sep-2026.**
+- 🔴 **LA PREGUNTA QUE DECIDE EL PLANO EN LATAM, Y ESTE PASS NO LA PUDO
+  RESPONDER: ¿está la electrónica de consumo —y con ella una consola— entre esas
+  40 categorías?** No se localizó el listado. **Si lo está, México tiene la ÚNICA
+  obligación de REPORTE DE CONSUMO con etiqueta de la región aplicable a hardware
+  de juego, y es de hace tres meses.** Verificarlo es la tarea más accionable que
+  este pass deja abierta en cualquier región.
+- Contexto: **NOM-035-ENER-2025** (aire acondicionado) y **NOM-016-ENER-2025**
+  (motores eléctricos) con efecto en **feb-2026**; y
+  **PROY-NOM-038-ENER-2025** (microondas) **en borrador**, que sí fija límites de
+  **consumo en espera** — la única mención de *standby* localizada en la región.
+
+**Lo que esto significa para un encargo LATAM, sin inflarlo:** el plano del vatio
+**no es hoy una palanca regulatoria en la región**, y decirlo así vale más que
+fabricar una. Donde sí hay negocio es en el **coste eléctrico del jugador**, que
+en varios mercados de la región es una fracción del ingreso disponible muy
+superior a la europea, y que es exactamente lo que
+[`HLE-C0DE/PowerCost-Tracker`](https://github.com/HLE-C0DE/PowerCost-Tracker)
+(MIT) y `UnityEnergySaver` (MIT) atacan. **El argumento es de factura del
+jugador, no de cumplimiento del estudio.**
+
+⛔ **Huecos declarados:** el listado de las 40 categorías de la CONUEE **no
+leído**; **Argentina, Chile, Colombia y Perú NO BUSCADOS** en este plano; ningún
+diario oficial alcanzado; y **ninguna autoridad latinoamericana publica código ni
+esquema de este plano**, a diferencia de lo que `enterprise` 36 encontró en HMRC
+y Skatteetaten para su plano fiscal.
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.

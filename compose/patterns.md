@@ -6301,3 +6301,156 @@ skills copyleft que ningún gate de build veía.
 🔴 **Regla corta para el estudio: la licencia del MODELO no es la licencia de la
 MÚSICA que produce, y la del repo no es la de los PESOS. Son tres grants y hay que
 leer los tres.**
+
+---
+
+## 🆕 Receta 108: **El dossier de posición GCVA/ESPR** (EMEA) — el entregable es un AVISO DE RIESGO con fecha, no un certificado
+
+**Para quién:** editor o estudio que vende consola o título en la UE y pregunta
+*"¿a qué me tengo que certificar?"*. **La respuesta honesta hoy es "a un acuerdo
+que se está re-fundando", y eso es el producto.**
+
+**Lo que se entrega, cuatro folios:**
+
+1. **Estado del instrumento.** GCVA **v5.1 de mar-2025**, SRI reconocida por la
+   Comisión el **22-abr-2015** bajo la Directiva 2009/125. Deber material:
+   **auto-power-down** y límites de potencia en navegación y reproducción.
+2. **El riesgo con fecha, y es el núcleo.** Minutas del 16º Comité Directivo
+   (21-ene-2025), verbatim: *"The official process, as foreseen under the new
+   Ecodesign Regulation (ESPR), is not taking place yet, and it will be done in
+   the next review v.6.0. Under the ESPR, the European Commission will have to
+   adopt an implementing act listing the recognised SRIs."* ⇒ **el
+   re-reconocimiento está diferido a una v6.0 que las minutas sitúan en 2026 y
+   que no consta publicada**, y **ningún acto delegado de producto bajo ESPR
+   constaba adoptado a 26-sep-2026**.
+3. **La corrección de ámbito que el cliente probablemente tiene mal.** Si su
+   equipo cree que **por debajo de 20 W está fuera**, está usando el ámbito
+   **original**: el *Report on the 2023 Review of the GCVA* registra las consolas
+   `<20 W` como **incorporadas, "Implemented as of 2021"**.
+4. **Lo que no se promete.** Firmar el GCVA **no es una opción** para quien no
+   fabrica consolas. El entregable es de **vigilancia y posicionamiento**, no de
+   conformidad.
+
+⚠️ **Advertencia de procedencia obligatoria en la portada del dossier:** todo lo
+anterior es de **grado secundario**. `energy-efficient-products.ec.europa.eu` y
+`efficientgaming.info` dan **`curl` 000 y `WebFetch` ENOTFOUND**. **Antes de
+facturar esto hay que leer el GCVA 5.1 y el Review Report en primaria.**
+
+**Trabajo recurrente vendible:** comprobar trimestralmente (a) si se publicó la
+v6.0, (b) si salió el acto de ejecución que lista las SRI reconocidas, (c) si el
+acto delegado de electrónica de consumo alcanza a las consolas.
+
+---
+
+## 🆕 Receta 109: **El banco de calibración del vatio** (Global) — cómo convertir una estimación del ±20–40 % en un número defendible, y qué sigue sin poderse publicar
+
+**El problema, medido:** el único instrumento que da vatios **desde dentro de un
+juego** es [`MattiaWasFound/watts`](https://github.com/MattiaWasFound/watts)
+(MIT, 0★) y **su propio README lo descalifica**: *"an estimate, not a meter"*,
+desvío *"10–15 % on an Apple Silicon Mac"* y *"20–40 % on a Windows or Linux
+desktop"*, *"not been checked against a wall meter yet"*, y la frase que cierra:
+*"**If you need watts you can bill or publish, put a meter at the socket.**"*
+
+**El cableado, tres piezas y todas permisivas:**
+
+| Pieza | Licencia | Dónde corre | Función exacta |
+|---|---|---|---|
+| [`MattiaWasFound/watts`](https://github.com/MattiaWasFound/watts) | `MIT` 1.063 B | **dentro del juego** (Unity/.NET), `WattsMeter.Watts` | Serie temporal **relativa** por escena/efecto |
+| [`tdurieux/EnergiBridge`](https://github.com/tdurieux/EnergiBridge) | `MIT` 1.071 B | banco de pruebas, envuelve el ejecutable | **Verdad de referencia** en CSV, con GPU |
+| [`hubblo-org/scaphandre`](https://github.com/hubblo-org/scaphandre) | `Apache-2.0` | banco, por proceso | Segunda opinión y atribución por proceso |
+
+**Procedimiento:**
+
+1. En un **rig de referencia fijo** (CPU/GPU/SO anotados), correr el título bajo
+   `EnergiBridge` y, en paralelo, registrar `WattsMeter.Watts`.
+2. Ajustar el **factor de corrección por plataforma** — y mantenerlo separado
+   para Apple Silicon y para Windows/Linux, **porque el autor da dos desvíos
+   distintos**.
+3. Publicar **sólo deltas** ("el preset bajo consume un 22 % menos que el alto en
+   este rig"), **nunca un absoluto**.
+4. ⛔ **Lo que no se hace jamás:** meter la cifra de `watts` en un expediente
+   GCVA, en la hoja del SGA Standard ni en un reporte CSRD. **Para un absoluto
+   publicable hace falta medidor físico en el enchufe**, y eso es hardware, no
+   repo.
+
+🔴 **Si el cliente exige GPL cero, `powerjoular` (GPL-3.0, 128★, vivo
+2026-12-03) queda FUERA** aunque sea el mejor mantenido: se usa en banco interno,
+nunca en el entregable.
+
+---
+
+## 🆕 Receta 110: **Aislar el dataset ODbL del build** (Global) — la cláusula de DRM de `co2.js` apunta exactamente a un videojuego
+
+**El hallazgo que la fuerza:** el `LICENSE` de
+[`thegreenwebfoundation/co2.js`](https://github.com/thegreenwebfoundation/co2.js)
+mide **12.678 B** frente a **11.357 B** del Apache-2.0 canónico, y el excedente
+**no es el `APPENDIX`**: es una sección propia, **`Data Licences` en la línea
+185**, que somete los datos de intensidad de red de **Electricity Maps** a la
+**ODbL** con *"Share-Alike: Keep derivative works under the same license"* y
+⛔ *"**Keep open: Provide unrestricted versions if using DRM**"*.
+
+**La frontera, en una frase: el CÓDIGO es Apache-2.0 y se puede embarcar; los
+DATOS son ODbL y un juego con DRM activaría la obligación de ofrecer una versión
+sin restricciones.**
+
+**El cableado:**
+
+1. **El build NO contiene el dataset.** Nada de `npm install co2` dentro del
+   cliente del juego.
+2. El cliente envía **bytes/kWh en bruto** a un **servicio propio**; ese servicio
+   —fuera del paquete con DRM— usa `co2.js` y devuelve **gramos de CO₂**.
+3. En el servicio se conserva el `NOTICE` (562 B `336bb89525dd`) y **se acredita
+   Electricity Maps** por nombre, que es la obligación de atribución.
+4. Si el producto **necesita** la cifra offline, se usa **otro** factor de red
+   cuya licencia permita el empotrado, **documentando la sustitución**; no se
+   copia el de `co2.js`.
+
+**Sondas de licencia obligatorias antes de firmar, y las dos primeras son las que
+esta KB ha visto fallar:**
+
+| Sonda | Por qué |
+|---|---|
+| `wc -c LICENSE` contra **11.357 B** (Apache) y **1.057 + len(titular)** (MIT) | Un excedente **es** contenido añadido, no ruido |
+| Leer el `LICENSE` **hasta el final** | La sección de datos estaba en la **línea 185 de 225** |
+| `NOTICE` siempre | Puede **sumar** obligación (retail nº 11) o **restar** ámbito (enterprise nº 13) |
+| Matcher `^(licen[cs]e\|copying\|unlicense\|notice)[^/]*$` con **C británica** | Es lo que cazó el `LICENCE.md` de la spec SCI |
+
+---
+
+## 🆕 Receta 111: **El alimentador de la hoja "dispositivo del usuario final" del SGA Standard** (Global) — el hueco más limpio de este plano, y lo que NO se puede prometer
+
+**El hueco, medido:** el **SGA Standard** pide por componente una **hoja de
+entrada de datos**, y uno de sus ejes es el **consumo energético del dispositivo
+del usuario final**. **No existe —ni abierto ni propietario localizado— ningún
+componente que alimente ese eje desde telemetría real de un juego embarcado.** Y
+**cero repos implementan el estándar** (`sustainable games alliance` → 1
+resultado, de criptomonedas).
+
+**Lo que se construye, con piezas que ya están medidas y son MIT:**
+
+1. **Captura en cliente:** [`watts`](https://github.com/MattiaWasFound/watts)
+   (MIT) para la serie de potencia estimada + horas de sesión por SKU y por
+   plataforma.
+2. **Reducción activa, y es la pieza que además mejora el producto:**
+   [`wtfoliver/UnityEnergySaver`](https://github.com/wtfoliver/UnityEnergySaver)
+   (**MIT, 36★, 2026-08-14**) conmuta perfiles de energía **cuando no hay input
+   del jugador** — es, literalmente, el mecanismo de **auto-power-down que el
+   GCVA exige al fabricante**, implementado en el motor.
+3. **Calibración:** Receta 109, en rig de referencia con `EnergiBridge`.
+4. **Agregación:** [`Green-Software-Foundation/if`](https://github.com/Green-Software-Foundation/if)
+   (MIT, 184★) como motor declarativo de cálculo, y factor de red vía servicio
+   (Receta 110, **nunca empotrado**).
+5. **Salida:** la hoja del componente correspondiente del SGA Standard, con
+   **margen de error declarado por plataforma** junto a cada cifra.
+
+🔴 **Lo que NO se promete, y va por escrito en la propuesta:**
+
+- **No es conformidad.** El SGA Standard es *"open-access"* **sin licencia
+  nombrada**: su texto y sus hojas **no se redistribuyen** dentro del entregable
+  sin autorización, y **nadie certifica** contra él.
+- **No se publica un absoluto** salido de `watts` (Receta 109).
+- **No se empotra el texto de la especificación SCI** aunque el cliente la cite:
+  su `LICENCE.md` dice **"All rights reserved"** para todo lo que no es código
+  fuente (**T151**). Se implementa el método; se compra la norma a ISO.
+- **El `UnityEnergySaver` es de autor individual y 36 ★**: se forkea y se asume
+  mantenimiento propio, no se trata como dependencia viva.

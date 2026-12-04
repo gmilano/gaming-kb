@@ -4,6 +4,170 @@ region: Global
 updated: 2026-12-04
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 36 (2026-12-04): **el plano del VATIO — quién mide el consumo y hacia qué documento**
+
+**Frontera declarada con el cycle 27.** Aquel pass vendió el reescalado como
+trabajo de FPS con el vatio como *justificación documental secundaria*, y sólo en
+EMEA. **Este pass es el instrumento y el documento, no la optimización.** Cero
+solape de vocabulario: 14 de 20 sondas del plano en cero exacto antes de buscar.
+
+### 🔴 T151 — ★★★ **La especificación que se convirtió en ISO/IEC 21031 dice "All rights reserved" en su único fichero de licencia, y su README afirma DOS licencias distintas, ninguna de las cuales es la correcta**
+
+**Confianza: alta — fichero clonado y leído byte a byte.**
+[`Green-Software-Foundation/sci`](https://github.com/Green-Software-Foundation/sci)
+(298 ★, `pushed_at` 2026-01-05) es el repo de la **Software Carbon Intensity
+Specification**, base de **ISO/IEC 21031**. Tres afirmaciones **mutuamente
+incompatibles** en el mismo repo:
+
+| Fuente dentro del repo | Qué dice | ¿Es el grant? |
+|---|---|---|
+| `README.md` línea 38 (§Copyright) | *"Standard WG projects are copyrighted under **Creative Commons Attribution 4.0**"* | ⛔ no |
+| `README.md` línea 41 (§License) | *"licensed under the **MIT License** — see the [LICENSE.md](Software_Carbon_Intensity/License.md) file"* | ⛔ **el enlace es 404** |
+| `LICENCE.md` (2.347 B, `sha256` `886045978307`) — **el único fichero de licencia que existe** | *"Materials in this repository **other than source code** are provided as follows: Copyright (c) 2021 Joint Development Foundation Projects, LLC, GSF Series… **All rights reserved.** THESE MATERIALS ARE PROVIDED "AS IS.""* | ✅ **sí** |
+
+**Los dos errores del enlace del README, medidos:** apunta a
+`Software_Carbon_Intensity/License.md` y (a) **ese directorio no existe** en el
+árbol clonado, y (b) el fichero real se llama **`LICENCE.md`, con C británica, en
+la RAÍZ**. Las tres casings probadas por URL cruda (`License.md`, `LICENSE.md`,
+`license.md`) dieron **404/404/404**.
+
+🔴 **La consecuencia que entra en un SOW:** `SPEC.md` **es** "materials other than
+source code", así que **el texto de la especificación SCI está "All rights
+reserved" y NO se puede redistribuir ni empotrar.** Se puede implementar el
+*método* (no es materia de copyright) y se puede citar la norma; **no se puede
+embarcar el documento.** Quien necesite el texto normativo lo compra a ISO.
+
+> ⚠️ **Y el veredicto de GitHub es, por una vez, EL MÁS HONESTO DE LOS CUATRO.**
+> La API dice `NOASSERTION`, que es literalmente correcto: no hay aserción
+> coherente que hacer. **Esto REFINA la regla de `enterprise` 36** (*"`NOASSERTION`
+> invierte su signo entre industrias y pierde su último uso"*): `NOASSERTION`
+> sigue siendo **inútil como veredicto sobre la licencia**, pero es un
+> **detector fiable de INCONSISTENCIA INTERNA del repo**. Donde aparece en un
+> repo grande y cuidado, hay que ir a leer los ficheros, no descartarlo.
+
+### 🔴 T152 — **El copyleft de este plano no está en el código: está en los DATOS, dentro del MISMO fichero de licencia — y su cláusula de DRM apunta justo a un videojuego**
+
+**Confianza: alta — fichero leído y diffeado contra el canónico.**
+[`thegreenwebfoundation/co2.js`](https://github.com/thegreenwebfoundation/co2.js)
+(500 ★) sirve un `LICENSE` de **12.678 B** frente a los **11.357 B** del
+Apache-2.0 canónico (`sha256` `c71d239df917`): **+1.321 B / +24 líneas**, y el
+`APPENDIX` canónico **no está rellenado** (medido: 0 coincidencias de `APPENDIX`
+o `[yyyy]`). El excedente es una **segunda sección de licencia explícita**:
+
+- **línea 4:** `Licening for the CO2.js library Apache License` — un título propio
+  **con una errata** (*"Licening"*) fusionado con el título canónico en la misma
+  línea; es lo que rompe el matcher y produce el `NOASSERTION`.
+- **línea 185:** `Data Licences` + subrayado `===` — **cabecera de un régimen distinto.**
+- **línea 218, verbatim:** *"Electricity Maps Grid Intensity Data — The annual
+  grid intensity data is republished from Electricity Maps under the **Open
+  Database License (ODbL)**. Users of this data through CO2.js must: **Attribute**…
+  **Share-Alike: Keep derivative works under the same license**… **Keep open:
+  Provide unrestricted versions if using DRM**."*
+
+★★★ **Eje de partición NUEVO para el catálogo de esta KB.** Ya teníamos grant
+partido por **artefacto de distribución** (cycle 33 / T131), por **directorio**
+(T142), por **flag de compilación** (T146) y la cuádruple licencia a elección
+(T145). Éste se parte **CÓDIGO vs DATOS dentro de un solo fichero**, y **el lado
+copyleft es el de los datos**.
+
+🔴 **Y la cláusula de DRM es específicamente hostil a este sector:** *"provide
+unrestricted versions if using DRM"*. **Un juego comercial es el artefacto
+con DRM por antonomasia.** Un título que empotre el dataset de intensidad de red
+de `co2.js` para mostrar una cifra de CO₂ al jugador queda, por el texto citado,
+debiendo **una versión sin restricciones del dataset** y **share-alike sobre las
+obras derivadas de éste**. ⇒ **El código de `co2.js` se usa; el dataset se
+consulta en servidor y NO se empotra en el build.** (Receta 110.)
+
+### 🔴 T153 — El mejor activo del plano implementa el deber del GCVA **en el lado donde no hay deber**, y nadie lo vende así
+
+**Confianza: alta — README y licencia leídos.** El GCVA obliga a
+**auto-power-down (APD)** y a límites de potencia en navegación… **al fabricante
+de la consola.** Mientras tanto
+[`wtfoliver/UnityEnergySaver`](https://github.com/wtfoliver/UnityEnergySaver)
+(**36 ★, `MIT` 1.069 B `559f82efea61`, `pushed_at` 2026-08-14**) hace exactamente
+el mecanismo del APD **dentro del juego**: *"listens to player input. If no input
+is registered, it switches between energy profiles"*.
+
+**La asimetría es el argumento comercial:** el deber está en el hardware, la
+implementación permisiva y mantenida está en el **motor**. Un estudio no puede
+firmar el GCVA —no es signatario— pero **sí puede llevar al editor y al
+fabricante una pieza que reduce el consumo del título**, con un grant que permite
+embarcarla. Es el **único** activo del plano que es a la vez permisivo,
+mantenido, en-juego y **no autodescalificado** (contrástese con T154).
+
+### 🔴 T154 — ★ **El único medidor en-juego del plano PROHÍBE, en su propio README, publicar su cifra — y eso lo descalifica para el único uso que los estándares piden**
+
+**Confianza: alta — README leído, no citado de buscador.**
+[`MattiaWasFound/watts`](https://github.com/MattiaWasFound/watts) (**0 ★, `MIT`
+1.063 B `7e5777c6d957`, 2026-10-05**) es el único instrumento localizado que
+reporta vatios de pared **desde dentro de un juego** (Unity/.NET,
+`WattsMeter.Watts`). Su propio aviso, verbatim:
+
+> *"**Work in progress, and an estimate, not a meter.**"* … *"by **10–15 % on an
+> Apple Silicon Mac** and by **20–40 % on a Windows or Linux desktop**"* … *"has
+> **not been checked against a wall meter** yet. **If you need watts you can bill
+> or publish, put a meter at the socket.**"*
+
+⚠️ **Corrección del canal de búsqueda, medida:** el buscador resumió esto como
+*"±25–40 %"*. **El fichero dice 10–15 % en Apple Silicon y 20–40 % en
+Windows/Linux** — dos cifras distintas por plataforma, no un rango único.
+**Leer el fichero cambió el dato.**
+
+🔴 **La frase que decide la venta: ningún estándar de este plano (SGA, P4P, GCVA,
+SCI) acepta una cifra que su propio autor dice que no se puede publicar.** ⇒ el
+número en-juego sirve para **telemetría relativa y para regulación dinámica**
+(apagar efectos cuando sube el consumo), **nunca para el expediente**. El
+expediente exige medida en el enchufe o un calibrador de referencia
+(`EnergiBridge` MIT / `powerjoular` GPL-3.0 en banco). **Receta 109.**
+
+### 🔵 T155 — Cuarta trampa de homónimo consecutiva de la flota, y la primera en que **el sujeto y el instrumento están intercambiados**
+
+**Confianza: alta — consultas y aciertos muestreados uno a uno.** La serie de la
+flota era: `tenan` → multi-tenant (retail 23), `egress` → egreso de red
+(enterprise 35), `GloBE` → el icono *globe* (enterprise 36). Este pass añade
+**dos formas nuevas**:
+
+1. **`game carbon footprint` devuelve 6 repos y los 6 son JUEGOS EDUCATIVOS
+   SOBRE la huella de carbono** — ninguno mide el consumo de un juego. Igual con
+   `green game development` (6/6) y `game sustainability energy` (6/6). **El
+   vocabulario del nicho tiene el sujeto y el instrumento invertidos.**
+2. ★ **`ESPR` en modo insensible a mayúsculas devolvió 5 aciertos en esta KB y
+   los 5 eran palabras ESPAÑOLAS** que contienen la cadena: *"de**spr**ende"*,
+   *"de**spr**oporcionado"*, *"de**spr**oporcionadamente"*. **Un acrónimo de 4
+   letras NO es una sonda segura en una KB bilingüe: es un morfema de la otra
+   lengua.** ⇒ **REGLA: los acrónimos se sondean con `\b…\b` Y sensibles a
+   mayúsculas; los términos de plano, con una sonda de control no ambigua** (aquí
+   `kWh`, `standby`, `Energy Star`, todas limpias).
+
+### 🟡 T156 — **La regla MIT de `enterprise` 36 queda confirmada con una constante ajustada, y en otra industria**
+
+`enterprise` 36 formuló que *"lo único variable en MIT es la línea de copyright,
+así que el tamaño es función de la longitud del nombre del titular"*. **Cuatro
+puntos independientes medidos hoy la ajustan a aritmética exacta:**
+
+| Repo | Titular (longitud) | Bytes medidos | `1057 + len` |
+|---|---|---|---|
+| `MattiaWasFound/watts` | `Mattia` (6) | **1.063** | 1.063 ✅ |
+| `wtfoliver/UnityEnergySaver` | `Oliver Stock` (12) | **1.069** | 1.069 ✅ |
+| `tdurieux/EnergiBridge` | `Thomas Durieux` (14) | **1.071** | 1.071 ✅ |
+| `Green-Software-Foundation/if` | `Green Software Foundation` (25) | **1.082** | 1.082 ✅ |
+
+**4/4 exactos.** ⇒ **El contador de bytes en MIT no discrimina NADA sobre los
+términos: sólo revela la longitud del nombre del titular. Hash o nada.** Y
+calibración positiva en el otro sentido: el Apache-2.0 canónico
+**`c71d239df917` / 11.357 B** se rederivó hoy en `scaphandre`, **decimocuarta
+aparición en la flota y primera en `gaming`**.
+
+### Lo que este pass NO reclama como nuevo
+
+- Que *"gaming"* es un homónimo y el informe-faro de 2026 es de **apuestas**: ya
+  es la tendencia **nº 25** de este archivo. **Se confirma por segunda vez y de
+  forma independiente**: las cuatro búsquedas regionales de este pass devolvieron
+  mayoritariamente iGaming, y el *State of AI in Gaming 2026* (UNLV/KPMG, 83
+  empresas) **es del otro rubro**. Confirmación, no hallazgo.
+- El GCVA como palanca: lo abrió el cycle 27. **Lo que es nuevo aquí es la
+  corrección de su dato y su estado jurídico** (ver `intel/market.md`, EMEA).
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 35 (2026-12-04): **el plano de la MÚSICA — quién posee el sonido y qué lo libera**
 
 El cycle 34 midió el **glifo** (la cadena convertida en píxeles). La capa de audio

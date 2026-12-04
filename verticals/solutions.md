@@ -1999,3 +1999,65 @@ reutiliza la **mecánica** (catálogo → conteo de ejecución → informe), no 
 - **Ninguna plataforma de las cinco declara ámbito LATAM ni soporte de ECAD**, que es
   el único régimen localizado que nombra **games** de forma explícita (ver
   `intel/market.md` → LATAM). **Ese es el hueco de producto más concreto del plano.**
+
+---
+
+## 🆕 Capa vertical nueva (2026-12-04, cycle 36): **los estándares de sostenibilidad del propio sector — la primera vertical de esta página en que las CUATRO piezas son DOCUMENTOS y NINGUNA es software**
+
+Las verticales anteriores de esta página eran sistemas: un motor, una tienda, un
+portal de mods. **Esta capa no tiene sistema.** El plano del vatio se "implementa"
+con **hojas de cálculo y PDF** publicados por consorcios del sector, y **ninguno
+tiene implementación de referencia abierta** (medido: `sustainable games alliance`
+devuelve **1** resultado en GitHub y es de criptomonedas).
+
+| Plataforma / estándar | Quién lo publica | Qué entrega realmente | Licencia | Estado medido |
+|---|---|---|---|---|
+| **SGA Standard** ([sustainablegamesalliance.org/standard](https://sustainablegamesalliance.org/standard/)) | Sustainable Games Alliance | Componentes temáticos: **hoja de entrada de datos + PDF de especificación** por componente (Scope 1 y 2, etc.). Cubre instalaciones y actualizaciones de juego, cloud/datacenter y **consumo del dispositivo del usuario final** | ⚠️ **"open-access"; NINGUNA licencia nombrada** | Lanzado **oct-2025**; se describe como *"living standard"*. **Sin versión 2026 ni changelog localizados.** **0 repos** |
+| **Carbon Calculator de Playing for the Planet** ([playing4theplanet.org/carboncalculator](https://www.playing4theplanet.org/carboncalculator)) | Playing for the Planet Alliance + Carbon Trust | Calculadora de contabilidad de carbono **hecha a medida para estudios**, alineada a GHG Protocol **Scope 2 y 3**; sus salidas se usan para reporte tipo **CSRD** | ⚠️ **No consta abierta** | Activa. **Metodología no verificada como publicable** |
+| **GCVA 5.1** (Games Consoles Voluntary Agreement) | **Los propios fabricantes de consolas** (SRI reconocida por la Comisión el 22-abr-2015) | Auto-power-down, límites de potencia en navegación y reproducción, repuestos y reparación | n/a (acuerdo) | **v5.1 de mar-2025**. ⚠️ **Re-reconocimiento bajo ESPR DIFERIDO a v6.0**, que vencía 2026 y **no consta publicada** |
+| **The carbon footprint of video games** ([ukie.org.uk](https://ukie.org.uk/publications/the-carbon-footprint-of-video-games)) | **Ukie** (patronal británica) | Publicación sectorial de huella | ⚠️ no verificada | Material de referencia, **no instrumento** |
+
+### 🔴 Lo que el barrido de plataformas de negocio devolvió, y es un cero limpio
+
+La consulta obligada del barrido (`open source platform gaming ERP CRM MIT
+Apache`) **no devolvió ninguna plataforma vertical de gaming**: lo que hay es el
+catálogo horizontal de siempre —**Apache OFBiz** (ERP/CRM, Apache-2.0),
+**Dolibarr**, **Odoo** (doble edición, la comunitaria LGPL-3.0)— y **ninguno
+tiene módulo de sostenibilidad ni de consumo energético aplicable a un estudio o
+a un título**. ⇒ **Quinta capa de esta KB donde el ERP abierto no produce el dato
+que la norma pide**, y la quinta con la misma causa que registró el cycle 8: **no
+hay dataset público que envolver.**
+
+- ⛔ **No sirve para:** prometer a un cliente una conformidad certificable. **El
+  SGA Standard es "open-access" pero sin licencia nombrada**, así que su texto y
+  sus hojas **no se pueden redistribuir dentro de un entregable** sin preguntar;
+  y **el GCVA no admite firmantes nuevos que no sean fabricantes de consolas.**
+- ✅ **Sí sirve para:** construir el **recolector de datos** que estas hojas
+  piden. Las cuatro piezas son documentos que **esperan un número por título**:
+  consumo del dispositivo del usuario final, energía de instalaciones y parches,
+  cloud. **El dato no lo produce ninguna de las cuatro; lo tiene que producir un
+  instrumento**, y los instrumentos permisivos están medidos en `agents/top.md`.
+- 🔴 **El hueco de producto más concreto de esta capa:** **un componente que
+  alimente la hoja de "consumo del dispositivo del usuario final" del SGA
+  Standard desde telemetría real de un juego embarcado.** Hoy no existe —ni
+  abierto ni propietario localizado— y las dos piezas con que se construiría
+  (`UnityEnergySaver` MIT 36★ y `watts` MIT 0★) **ya están identificadas y son
+  permisivas**. Receta **111**.
+
+### ⛔ Huecos declarados de esta capa
+
+**No se pudo leer ninguna de las cuatro fuentes en primaria, y está MEDIDO host
+por host, no supuesto** — `curl -sI` desde este entorno, 2026-12-04:
+
+| Host de la fuente | `curl` |
+|---|---|
+| `sustainablegamesalliance.org` | **000** |
+| `www.playing4theplanet.org` | **000** |
+| `ukie.org.uk` | **000** |
+| `efficientgaming.info` (sede de los PDF del GCVA) | **000** (y `WebFetch` **ENOTFOUND**) |
+
+**4/4 inalcanzables.** Las URL de la tabla de arriba se publican como
+**referencia documental**, no como fuente leída. Todo el contenido de la tabla viene del **canal de búsqueda**.
+**Número de componentes del SGA Standard, su versión vigente y las condiciones
+exactas de su "open-access": SIN VERIFICAR.** Es la lectura obligada del próximo
+pase que retome este plano.

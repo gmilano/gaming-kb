@@ -6067,3 +6067,79 @@ medidos con `search/repositories` el **2026-12-04**; existencia cruzada con
    IA — y vive en un comentario de pull request.** Ilustra T148 con precisión: las
    sociedades no publican código, así que la comunidad documenta sus reglas en el
    único sitio que tiene.
+
+---
+
+## 🔴 Lo más importante del pass cycle 36 (2026-12-04): **el plano del VATIO — el instrumento de medida existe, es permisivo y es de OTRA INDUSTRIA; el del propio sector son dos singletons de autor individual**
+
+**Frontera con el cycle 27, declarada antes de enumerar:** aquel pass vendió el
+**reescalado** como trabajo de FPS con el ahorro de vatios como *justificación
+documental secundaria*, y sólo en EMEA. **Este pass es el instrumento y el
+documento.** Censo bilingüe anclado antes de buscar: **14 de 20 sondas del plano
+en cero exacto** (`CodeCarbon` 0, `Scaphandre/PowerAPI` 0, `SCI/ISO 21031` 0,
+`Green Software Foundation` 0, `Energy Star` 0, `standby` 0, `CSRD/ESRS` 0…).
+
+⚠️ **Antes de la tabla, la corrección de instrumento que afecta a cómo se leen
+TODAS las tablas de esta KB:** `gh api repos/{owner}/{repo}` devuelve hoy **HTTP
+403** para cualquier repo no adjuntado a la sesión. Las ★ y licencias de abajo
+están medidas por **`gh api search/repositories` con el calificador `repo:`**, que
+sí devuelve `stargazers_count`, `license.spdx_id` y `pushed_at`, más
+`raw.githubusercontent.com` para los bytes de licencia. Detalle del mapa de
+canales en `repos/trending.md`.
+
+### Los 16 agentes/instrumentos del plano, medidos hoy — 16/16 URLs verificadas con `ls-remote`, 0 muertas
+
+| # | Repo | ★ | Licencia (medida) | `pushed_at` | Rol en el plano |
+|---|---|---|---|---|---|
+| 1 | [hubblo-org/scaphandre](https://github.com/hubblo-org/scaphandre) | 2.020 | `Apache-2.0` (11.357 B `c71d239df917`, canónico) | 2026-07-19 | Métricas de potencia por proceso. **Sin commits desde julio.** |
+| 2 | [mlco2/codecarbon](https://github.com/mlco2/codecarbon) | 1.960 | `MIT` | 2026-12-02 | Estándar de facto de huella de cómputo. **Origen ML-ops.** |
+| 3 | [thegreenwebfoundation/co2.js](https://github.com/thegreenwebfoundation/co2.js) | 500 | ⚠️ `NOASSERTION` → **Apache-2.0 (código) + ODbL (datos)** | 2026-11-17 | Intensidad de red eléctrica → CO₂. **Datos con share-alike + cláusula DRM.** |
+| 4 | [Green-Software-Foundation/sci](https://github.com/Green-Software-Foundation/sci) | 298 | ⛔ `NOASSERTION` → `LICENCE.md` **"All rights reserved"** | 2026-01-05 | La spec SCI, base de **ISO/IEC 21031**. **No redistribuible.** |
+| 5 | [powerapi-ng/powerapi](https://github.com/powerapi-ng/powerapi) | 255 | `BSD-3-Clause` | 2026-12-01 | Toolkit de medición por software. Vivo. |
+| 6 | [Green-Software-Foundation/if](https://github.com/Green-Software-Foundation/if) | 184 | `MIT` (1.082 B `73d83f3016f2`) | 2026-10-24 | Impact Framework: cálculo declarativo. **El único permisivo de la GSF.** |
+| 7 | [joular/powerjoular](https://github.com/joular/powerjoular) | 128 | ⛔ `GPL-3.0` | 2026-12-03 | Por proceso, multiplataforma. **Vivo ayer; NO empotrable en juego propietario.** |
+| 8 | [tdurieux/EnergiBridge](https://github.com/tdurieux/EnergiBridge) | 42 | `MIT` (1.071 B `786f058cb414`) | 2026-10-01 | Wrapper CLI → CSV, con GPU. **El CALIBRADOR permisivo del plano.** |
+| 9 | [wtfoliver/UnityEnergySaver](https://github.com/wtfoliver/UnityEnergySaver) | 36 | `MIT` (1.069 B `559f82efea61`) | 2026-08-14 | ★ **Perfiles de energía por inactividad DENTRO del juego (Unity).** Mejor activo del plano. |
+| 10 | [maufadel/EnergyMeter](https://github.com/maufadel/EnergyMeter) | 16 | `MIT` | 2026-11-24 | Estimación CPU/mem/GPU/disco en Linux. |
+| 11 | [NatLabRockies/WattAMeter](https://github.com/NatLabRockies/WattAMeter) | 5 | `BSD-3-Clause` | 2026-11-11 | RAPL + `nvidia-ml-py`; orientado a experimentos/SLURM. |
+| 12 | [nsfcac/gpupowermodel](https://github.com/nsfcac/gpupowermodel) | 5 | ⛔ **SIN FICHERO DE LICENCIA** | 2022-08-02 | ☠️ **Muerto hace 4 años.** Referencia, nunca dependencia. |
+| 13 | [HLE-C0DE/PowerCost-Tracker](https://github.com/HLE-C0DE/PowerCost-Tracker) | 1 | `MIT` | 2026-02-06 | Coste eléctrico en vivo (Rust/Tauri). **El ángulo "factura del jugador".** |
+| 14 | [MattiaWasFound/watts](https://github.com/MattiaWasFound/watts) | 0 | `MIT` (1.063 B `7e5777c6d957`) | 2026-10-05 | ★ **El único medidor EN-JUEGO.** Su README prohíbe publicar su cifra. |
+| 15 | [NicolasREV/gpu-power-monitor](https://github.com/NicolasREV/gpu-power-monitor) | 0 | ⛔ **SIN FICHERO DE LICENCIA** | 2026-11-10 | NVML en vatios durante benchmarks de juego. Vivo, **sin grant**. |
+| 16 | [esteban-stafford/sauna](https://github.com/esteban-stafford/sauna) | 0 | ⛔ `GPL-3.0` | 2021-02-04 | ☠️ **Muerto hace 5 años.** |
+
+**Honestidad de conteo: 16 filas porque hay 16 repos reales y verificados. Ni 5 ni 20.**
+
+### 🔴 Hallazgo nº1 — **la cifra que decide la venta: TRES repos son a la vez permisivos, mantenidos y capaces de correr en el lado del juego**
+
+De 16: **5 no son permisivos o no tienen grant** (`sci` all-rights-reserved,
+`powerjoular` y `sauna` GPL-3.0, `gpupowermodel` y `gpu-power-monitor` sin
+fichero de licencia) y **2 están muertos** hace 4 y 5 años. Lo embarcable y vivo
+del lado del juego se reduce a **`UnityEnergySaver` (MIT, 36★)**,
+**`watts` (MIT, 0★)** y **`EnergiBridge` (MIT, 42★)** como calibrador de banco.
+**`codecarbon` y `scaphandre` concentran 3.980 ★ entre los dos y NINGUNO está
+pensado para un juego embarcado: son de cloud/ML-ops.**
+
+### 🔴 Hallazgo nº2 — **el único medidor en-juego del sector se autodescalifica, por escrito, para el único uso que los estándares piden**
+
+`MattiaWasFound/watts` expone `WattsMeter.Watts` desde dentro de un juego
+Unity/.NET. Y su README dice, verbatim: *"**Work in progress, and an estimate,
+not a meter**"*, con desvío *"by **10–15 %** on an Apple Silicon Mac and by
+**20–40 %** on a Windows or Linux desktop"*, *"has **not been checked against a
+wall meter** yet"* y la frase que cierra el asunto: *"**If you need watts you can
+bill or publish, put a meter at the socket.**"*
+
+⚠️ **El buscador resumió esto como "±25–40 %"; el fichero dice dos cifras
+distintas según plataforma. Leer el fichero cambió el dato.** ⇒ La cifra
+en-juego vale para **telemetría relativa y regulación dinámica**, nunca para el
+expediente. Ver `compose/patterns.md` → **Receta 109**, que es precisamente el
+banco de calibración que falta.
+
+### 🔴 Hallazgo nº3 — **no existe NINGÚN agente que implemente un estándar de sostenibilidad del propio sector, y está medido con las consultas escritas**
+
+`sustainable games alliance` → **1** resultado (criptomonedas, sin relación).
+`game carbon footprint` → **6**, y **los 6 son juegos educativos SOBRE la huella
+de carbono**, ninguno mide un juego. ⇒ **El SGA Standard, la calculadora de
+Playing for the Planet y el reporte GCVA tienen CERO implementaciones abiertas.**
+No es una búsqueda fallida: es el resultado, y su causa económica está en
+`intel/market.md` (la regla de quién paga la factura).
