@@ -1,8 +1,47 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
+
+## 🆕 2026-12-04 — pass cycle 35
+
+**Plano: la MÚSICA.** La capa de **derechos sobre el sonido** — identificar la obra,
+aclarar quién la posee, declarar su uso, liquidar. **No** es la capa de audio técnica
+(`Wwise`/`FMOD`/TTS, cubierta desde hace cycles) ni el glifo (cycle 34). Censo
+bilingüe previo: **18 de 19 sondas en cero exacto**.
+
+**El hallazgo agéntico central, y es una ausencia con forma:** **NINGUNO de los 11
+agentes localizados es de videojuegos.** Sirven **BGM de tienda** y **producción
+audiovisual**. Repite el patrón del cycle 30 (la capa agéntica se fue a *desmontar*
+juegos y ninguno los *preserva*): aquí se fue a la música de retail y **ninguno
+aclara derechos de banda sonora de un juego**.
+
+**Lo nuevo de método, y ahorra inflar censos (T150): el *tell* del ID de catálogo.**
+Tres repos MIT de 0★ y tres dueños distintos parecían tres hallazgos. La primera línea
+de sus READMEs dice `RET-C2-307` y `RET-C2-341` — **misma serie numerada, entregas de
+un catálogo de ejercicios.** `sha256` distintos (no son copias byte a byte) pero
+**cuentan como UNO**. Regla: lee la primera línea del README antes de contar un 0★.
+
+**Nuevos esta semana (medido 2026-12-04):**
+
+| Agente | Licencia | ★ | Señal |
+|---|---|---|---|
+| [ghchen99/mcp-musescore](https://github.com/ghchen99/mcp-musescore) | MIT | 163 | **El más vivo del tier** (2026-12-02). Partitura como dato para agentes. |
+| [23f1002033/ClearFrame](https://github.com/23f1002033/ClearFrame) | MIT | 3 | *Script clearance* de cine: el único que **aclara derechos**, y no es de juegos. |
+| [jamilhouston/ai-music-metadata-agent](https://github.com/jamilhouston/ai-music-metadata-agent) | MIT | 0 | Catalogación con **revisión humana en el diseño**. |
+| [irvrobbi/APRA-AMCOS-Production-Music-Quote-Agent](https://github.com/irvrobbi/APRA-AMCOS-Production-Music-Quote-Agent) | 🔴 sin licencia | 0 | El único atado a una **sociedad real** (Australia/NZ). No redistribuible. |
+
+**Techo del tier: 163★. Ocho de once filas en ≤3★.** Y `audio identification agent MCP`
+devuelve **total=0**: no hay agentes de identificación acústica, porque eso vive en
+librerías copyleft.
+
+🔵 **El mejor artefacto del pass no es un agente: es un PULL REQUEST.**
+`AndrewDongminYoo/sing_bridge` (★1) registra por escrito la **respuesta de JASRAC**
+del 2026-10-30 — que no gestiona derechos de publicación fuera de Japón y que remite
+visualización, transliteración **y procesado por IA** al editor de cada obra. **La
+mejor documentación pública localizada de la postura de una sociedad sobre IA vive en
+un comentario de PR**, porque las sociedades no publican nada (T148).
 
 ## 🆕 2026-12-02 — pass cycle 34
 

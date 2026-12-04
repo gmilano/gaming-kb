@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -6010,3 +6010,60 @@ repo real como para uno inexistente**, de modo que no discrimina. `gh api` está
 página y `n/v` donde no se midió. **2 falsas ausencias cazadas** (noto-cjk,
 ark-pixel-font) y **1 ausencia verdadera probada** (upstream de Pseudolocalizer).
 2026-12-02.*
+
+## 🆕 Agentes del plano de la MÚSICA — pass cycle 35 (2026-12-04)
+
+**El plano:** la capa de **derechos sobre el sonido** — identificar la obra, aclarar
+quién la posee, declarar su uso y liquidar. Distinta de la capa de audio *técnica*
+(`Wwise`/`FMOD`/TTS/Audio2Face), que esta KB ya cubría, y distinta del glifo (cycle 34).
+Censo bilingüe previo: **18 de 19 sondas en cero exacto** (ver T146-T150 en
+`intel/trends.md`).
+
+🔴 **El hallazgo que hay que leer antes de la tabla, porque cambia cómo se cuenta:**
+**NINGUNO de los agentes de este plano es de videojuegos.** Los que existen sirven
+**BGM de tienda y producción audiovisual**. Es el mismo patrón que el cycle 30
+encontró en el plano del final (*la capa agéntica se fue a DESMONTAR juegos y no hay
+ni un agente que los PRESERVE*): aquí la capa agéntica se fue a **la música de
+retail**, y **no hay ni un agente que aclare derechos de banda sonora de un juego**.
+
+🔵 **Y tres de las filas NO son tres hallazgos.** `agentic-star-*` es una serie de
+**ejercicios asignados de un catálogo numerado** (`RET-C2-307`, `RET-C2-341` en la
+primera línea del README; ver **T150**). Se publican porque existen y porque la
+honestidad del censo lo exige, **marcadas**, y **cuentan como UNO**.
+
+**Son 11 filas porque hay 11 agentes reales localizados, ni 5 ni 15.** Metadatos
+medidos con `search/repositories` el **2026-12-04**; existencia cruzada con
+`ls-remote` (ver T149 sobre por qué hacen falta los dos canales).
+
+| Agente | Repo | ★ | Licencia | `pushed_at` | Qué hace, y para qué sector |
+|---|---|---|---|---|---|
+| mcp-musescore | [ghchen99/mcp-musescore](https://github.com/ghchen99/mcp-musescore) | 163 | **MIT** | 2026-12-02 | Servidor MCP con control programático de MuseScore. **La pieza más viva y permisiva del tier**: partitura como dato manipulable por agente. |
+| Mureka-mcp | [SkyworkAI/Mureka-mcp](https://github.com/SkyworkAI/Mureka-mcp) | 127 | **MIT** | 2025-05-13 | Servidor MCP que genera letra, canción y música instrumental. ⚠️ **sin commits desde may-2025**: no presentar como proyecto en desarrollo. |
+| ClearFrame | [23f1002033/ClearFrame](https://github.com/23f1002033/ClearFrame) | 3 | **MIT** | 2026-09-09 | Agente de *script clearance* para cine: extrae de un guion cada elemento que exige permiso y busca evidencia. **El más cercano a "aclarar derechos", y es de cine, no de juegos.** |
+| music-manager-agent | [westkevin12/music-manager-agent](https://github.com/westkevin12/music-manager-agent) | 3 | **Apache-2.0** | 2025-12-18 | Automatiza metadatos, letra y publicación de contenido musical en YouTube. Único Apache-2.0 del tier. |
+| Hermes-Suno-Music-Agent | [vivar/Hermes-Suno-Music-Agent](https://github.com/vivar/Hermes-Suno-Music-Agent) | 3 | ⚠️ `NOASSERTION` | 2026-05-23 | Flujos estructurados para proyectos de vídeo musical con Suno. **Licencia no resuelta ⇒ referencia, no reutilización.** |
+| APRA AMCOS Quote Agent | [irvrobbi/APRA-AMCOS-Production-Music-Quote-Agent](https://github.com/irvrobbi/APRA-AMCOS-Production-Music-Quote-Agent) | 0 | 🔴 **SIN LICENCIA** | 2025-11-25 | Calculadora de coste de licencia sobre los *rate cards* 2025 de Australia/NZ. **El único agente del plano atado a una sociedad real (APAC).** Sin licencia ⇒ no redistribuible. |
+| ai-music-metadata-agent | [jamilhouston/ai-music-metadata-agent](https://github.com/jamilhouston/ai-music-metadata-agent) | 0 | **MIT** | 2026-10-12 | Analiza audio, propone etiquetas descriptivas y soporta catalogación **revisada por humano**. El *human-in-the-loop* está en el diseño, no añadido. |
+| musictag-cli | [yujiangqaq/musictag-cli](https://github.com/yujiangqaq/musictag-cli) | 0 | **MIT** | 2026-05-24 | CLI de metadatos de audio **escrito para que lo usen agentes** (Rust). Herramienta, no agente: útil como *tool* de un agente propio. |
+| in-store licensing agent ⚠️ | [Anlexis/agentic-star-in-store-music-licensing-compliance-agent](https://github.com/Anlexis/agentic-star-in-store-music-licensing-compliance-agent) | 0 | **MIT** | 2026-10-06 | Comprueba licencia y cumplimiento de música ambiental en tienda. ⚠️ **Ejercicio de catálogo `agentic-star` (T150).** |
+| retail licensing QA agent ⚠️ | [TAKUYA0608-dev/agentic-star-retail-music-licensing-compliance-qa-agent](https://github.com/TAKUYA0608-dev/agentic-star-retail-music-licensing-compliance-qa-agent) | 0 | **MIT** | 2026-09-25 | Q&A de cumplimiento de música en retail. ⚠️ **`RET-C2-307` del mismo catálogo (T150).** |
+| retail BGM JASRAC/NexTone ⚠️ | [TienXuanLam/agentic-star-retail-bgm-music-licensing-compliance-qa-jasrac-nex-tone-agent](https://github.com/TienXuanLam/agentic-star-retail-bgm-music-licensing-compliance-qa-jasrac-nex-tone-agent) | 0 | **MIT** | 2026-09-25 | Q&A de BGM de retail **nombrando JASRAC y NexTone**. ⚠️ **`RET-C2-341` del mismo catálogo (T150).** Valor residual: es el único artefacto del plano que modela dos sociedades japonesas. |
+
+### 🔴 Lo que esta tabla dice de verdad
+
+1. **El techo del tier son 163★.** Comparado con el plano del glifo o del píxel, esto
+   es un nicho sin consolidar. **Ocho de once filas tienen 3★ o menos.**
+2. **Sólo UNA fila toca el problema real** (aclarar derechos: `ClearFrame`) **y es de
+   cine.** Las demás generan, etiquetan u orquestan.
+3. **Cero agentes de identificación acústica.** `audio identification agent MCP`
+   devuelve **total=0**. La identificación vive en librerías copyleft (T147), no en
+   agentes.
+4. 🔵 **El activo agéntico más valioso del plano NO es un agente: es un PR.**
+   `AndrewDongminYoo/sing_bridge` (★1, `NOASSERTION`, Kotlin, 2026-12-03) tiene un
+   PR que **registra por escrito la respuesta de JASRAC** (2026-10-30): que **no
+   gestiona derechos de publicación fuera de Japón** y que remite las preguntas de
+   visualización, transliteración **y procesado por IA** al editor de cada obra.
+   **Es la mejor documentación pública localizada de la postura de una sociedad sobre
+   IA — y vive en un comentario de pull request.** Ilustra T148 con precisión: las
+   sociedades no publican código, así que la comunidad documenta sus reglas en el
+   único sitio que tiene.

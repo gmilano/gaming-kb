@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -6104,3 +6104,200 @@ etiqueta, **contar los bytes y sondear las cláusulas de cierre**.
 **4.237 B en 91 líneas sin `END OF TERMS AND CONDITIONS`** y con el titular de la
 FSF sustituido (T144). **Etiqueta, SPDX e íncipit coinciden en decir GPL; sólo el
 recuento de bytes revela que el texto no está.**
+
+## 🆕 Receta 104: **El emisor de cue sheet AVR+ para la banda sonora de un juego** (Global) — el hueco más limpio que ha encontrado esta KB, y lo que NO se puede prometer
+
+**Para quién:** estudio o publisher que quiere que la música de su juego genere
+regalías identificables para sus compositores, y que hoy no declara nada porque nadie
+le ha dado un formulario.
+
+**Por qué es el hueco más limpio:** CISAC publicó el **18-jun-2026** el esquema
+**AVR+** (JSON Schema con documentación y ejemplos de implementación, en
+`formats.cisac.org/avr`) y **no existe NI UNA implementación abierta**: cuatro
+consultas independientes a `search/repositories` dan `total=0`. **Formato fijado por
+un tercero + documentado + sin incumbente OSS.**
+
+⚠️ **LO QUE HAY QUE DECIRLE AL CLIENTE EN LA PRIMERA REUNIÓN, Y VA ANTES DE LA
+ARQUITECTURA:** AVR+ y el *Global Cue Sheet Standard 2.0* están **redactados para el
+sector audiovisual (cine y TV)**. **No se localizó ninguna fuente que acredite que los
+videojuegos estén en su ámbito**, y se buscó a propósito. ⇒ **esto se vende como
+"adoptar el formato de la industria para que tus datos sean legibles por las
+sociedades", NO como cumplimiento de un deber del estudio.** Vender lo segundo sería
+falso. El deber acreditado, cuando existe, es regional (Receta 105).
+
+**Piezas, todas con licencia verificada el 2026-12-04:**
+
+| Pieza | Repo | Licencia | Papel |
+|---|---|---|---|
+| Identidad de la obra | [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | **GPL-2.0-or-later** (`COPYING.md`) | Resuelve obra/grabación/intérprete e **ISRC/ISWC**. Se **aloja**, no se empotra. |
+| Catálogo y orquestación | [beetbox/beets](https://github.com/beetbox/beets) | **MIT** | ⭐ El permisivo vivo más fuerte: vendorizable. Lleva el inventario de pistas del juego. |
+| Formato de intercambio | [miqwit/dedex](https://github.com/miqwit/dedex) | **MIT** | Parser DDEX ERN para ingerir lo que ya mandan sellos y distribuidores. |
+| Validación del envío | [wavbee/ddex-ern-validate](https://github.com/wavbee/ddex-ern-validate) | **MIT** | Cierra el par *parse/validate*. |
+| Precedente a portar | [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | **AGPL-3.0** | 🔴 **Se LEE, no se copia.** `backend/src/Controller/Api/Stations/Reports/SoundExchangeAction.php` es la única implementación abierta de un informe de uso estatutario: **es el modelo de la mecánica, y su AGPL contamina si se copia.** |
+
+**Cómo se cablea, y el orden importa:**
+
+1. **La identidad primero, el informe después.** Sin `ISRC` (grabación) e `ISWC` (obra)
+   resueltos, el AVR+ sale con huecos y la sociedad no puede casar: es exactamente el
+   fallo que CISAC dice que el formato viene a corregir. ⇒ **alojar
+   `musicbrainz-server` y resolver identificadores en el ALTA de cada pista**, no al
+   emitir.
+2. **`beets` como registro de verdad del juego**, con un campo propio por pista:
+   origen (encargo / librería / generada), contrato, y **licencia de los pesos si es
+   generada** (ver Receta 107).
+3. **El emisor AVR+ se escribe desde cero y es el entregable propietario.** Es
+   legítimo: el esquema es público y **no hay OSS que reutilizar**. Leer
+   `SoundExchangeAction.php` para la **mecánica** (catálogo → ventana de conteo →
+   agregación → fichero), **no para el código**.
+4. **Validar contra el JSON Schema publicado, y versionarlo.** El formato es de
+   jun-2026 y su dueño no es el cliente ni Globant: **vigilancia del esquema como
+   servicio**, que es como se dislodga este tipo de gate.
+
+🔴 **Gate de licencia del entregable:** `musicbrainz-server` (GPL) y `AzuraCast`
+(AGPL) **se alojan o se leen**; lo que se embarca es `beets` + `dedex` +
+`ddex-ern-validate` (**los tres MIT**) + código propio. **Si alguien enlaza
+`chromaprint`, el entregable se vuelve LGPL: ver Receta 106.**
+
+## 🆕 Receta 105: **El gate de ejecución pública de ECAD para una plataforma de juegos con UGC** (LATAM / Brasil) — el único régimen localizado que nombra *games* de forma explícita, y la obligación recae en LA PLATAFORMA
+
+**Para quién:** operador de una plataforma de juegos, o de un juego con contenido
+subido por usuarios, con jugadores en Brasil. **Aplica aunque el estudio no sea
+brasileño**: el hecho imponible es la ejecución pública en Brasil.
+
+**Por qué este sí es un deber y no una analogía — y por qué LATAM va DELANTE aquí:**
+el **Regulamento de Arrecadação** de ECAD, en su revisión de **17-abr-2026**, tiene
+**una categoría propia de "Games / Plataformas de jogos online"**. Y la doctrina de
+ECAD, tal como la publica, tiene tres filos que cambian el diseño del software:
+
+1. **El uso de obras musicales en sitios, apps o plataformas es ejecución pública
+   *independientemente de que haya ingreso o lucro*.** ⇒ un juego gratuito, una demo
+   o una beta **no quedan fuera**.
+2. **ECAD es la única entidad que concede la licencia de ejecución pública musical en
+   Brasil.** ⇒ no hay ruta de "negociar directo con el titular" que evite el trámite.
+3. 🔴 **En contenido publicado por terceros, la obligación recae sobre LA PLATAFORMA
+   QUE TRANSMITE, no sobre quien lo subió.** ⇒ **el riesgo del UGC musical es del
+   operador.** Esto conecta directamente con el plano del invitado (cycle 29) y con el
+   del pago al creador (cycle 33): **la misma pista subida por un jugador es
+   responsabilidad de quien la sirve.**
+
+⚠️ **Procedencia, dicha con precisión: NO se pudo leer el texto primario.**
+`www4.ecad.org.br` da **`ENOTFOUND`** por WebFetch y **000** por `curl` desde este
+entorno (mismo defecto de red que arrastra la flota). Lo anterior viene de fuentes
+secundarias concordantes más las propias páginas de ECAD citadas por ellas. **Las
+tarifas exactas de la categoría de games NO se obtuvieron** (los fragmentos salen
+truncados); el valor de la **UDA** se reporta en **R$ 107,31** vigente hasta dic-2026 y
+las bandas se calculan sobre **receita bruta** con mínimos en UDAs. 🔴 **VERIFICAR LA
+TABLA VIGENTE Y LA REVISIÓN APLICABLE ANTES DE COTIZAR** — las fuentes discrepan entre
+una revisión de 17-abr-2026 y otra de 10-ago-2026.
+
+**Cómo se cablea:**
+
+| Paso | Pieza | Licencia | Qué hace |
+|---|---|---|---|
+| 1. Identificar en la PUERTA | [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) autoalojado | **MIT** | Huella de toda pista subida **antes de publicarla**, no en un job nocturno. |
+| 2. Resolver la obra | [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | GPL-2.0+ (alojado) | De huella a obra/ISRC/ISWC/titular. |
+| 3. Contar la ejecución | [metabrainz/listenbrainz-server](https://github.com/metabrainz/listenbrainz-server) | GPL-2.0 (alojado) | **Qué sonó, cuántas veces, en qué ventana** — la base de cualquier liquidación. |
+| 4. Declarar y liquidar | código propio | — | Informe por categoría ECAD sobre receita bruta. **No hay OSS que lo haga.** |
+
+**Las dos decisiones de diseño que la regla 3 obliga:**
+
+- **El gate va en el ALTA del contenido, no en el reporte.** Si se identifica al
+  liquidar, la plataforma ya transmitió material no licenciado y el deber ya se
+  incumplió. Es el mismo error que la Receta 96 evita en DAC7 (diligencia como puerta
+  de alta, no como job nocturno).
+- **Bloquear la publicación cuando la huella no resuelve** es una decisión de producto,
+  no técnica: hay que decidirlo con el cliente, porque convierte "subir una pista" en
+  un flujo que puede fallar. **La alternativa —publicar y declarar después— deja el
+  riesgo en el operador, que es justo donde la regla 3 lo pone.**
+
+🟡 **Hueco de producto, y es el más concreto del plano: ninguna de las cinco
+plataformas abiertas medidas declara ámbito LATAM ni soporte de ECAD.** El informe que
+`AzuraCast` sí emite es el de **SoundExchange (EE.UU.)**. **La mecánica se porta, el
+formulario no existe en abierto.**
+
+## 🆕 Receta 106: **Identificar música SIN contaminar el entregable** (Global) — el aislamiento por PROCESO, porque el enlace estático no es negociable
+
+**Para quién:** cualquier equipo de las Recetas 104/105 que tenga que embarcar algo
+propietario y necesite huella acústica.
+
+**El problema, medido:** `acoustid/chromaprint` es **LGPL-2.1 de hecho** — su propio
+`LICENSE.md` (1.800 B · `489f6821aef5`) dice *"As a whole, Chromaprint should be
+therefore considered to be licensed under the LGPL 2.1 license"* **aunque su primera
+línea diga MIT** — y, peor, **su licencia en binario depende del FFT con que se
+compile** (T146). No hay alternativa permisiva viva: `dejavu` (MIT, 6.791★) **murió en
+2024-04-22** y el resto del tier es AGPL/GPL (T147).
+
+**La solución es de arquitectura, no de licencia, y es la parte vendible:**
+
+1. 🔴 **NO enlazar `chromaprint` (ni `pyacoustid`, que lo envuelve) dentro del binario
+   propietario.** Con LGPL, el enlace estático arrastra obligaciones sobre el
+   resultado.
+2. ✅ **Ejecutarlo como PROCESO SEPARADO detrás de una frontera de red o de CLI**: el
+   servicio de huella es un contenedor propio que expone HTTP; el entregable
+   propietario habla con él. La LGPL se cumple sobre **ese** componente, que se
+   entrega aparte y sin modificar.
+3. ✅ **El servidor de casamiento sí es MIT**: `acoustid/acoustid-server` (93★,
+   2026-12-02) se aloja y se adapta sin arrastre. **Es la única pieza permisiva viva
+   del tier y por eso es el centro del diseño.**
+4. 🔴 **Pero el MIT del código NO compra los DATOS.** El corpus de huellas y metadatos
+   de AcoustID es **CC BY-SA 3.0**. ⇒ **se puede consultar y alojar; redistribuir el
+   corpus (o un derivado) arrastra ShareAlike.** Si el cliente quiere un corpus
+   propio, hay que **construirlo con su propio catálogo**, que para un estudio es
+   factible: su banda sonora es suya.
+5. ⚠️ **Fijar el FFT y documentarlo en el SBOM.** Es la única forma de que la licencia
+   del binario sea una afirmación y no una conjetura, y **es un dato que no está en el
+   repositorio**.
+
+**Qué queda en cada lado de la frontera:**
+
+| Lado propietario (embarcable) | Lado alojado/separado (copyleft) |
+|---|---|
+| [beets](https://github.com/beetbox/beets) **MIT**, [dedex](https://github.com/miqwit/dedex) **MIT**, [ddex-ern-validate](https://github.com/wavbee/ddex-ern-validate) **MIT**, [musictag-cli](https://github.com/yujiangqaq/musictag-cli) **MIT**, emisor AVR+/ECAD propio | [chromaprint](https://github.com/acoustid/chromaprint) **LGPL-2.1**, [musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) **GPL-2.0+**, [listenbrainz-server](https://github.com/metabrainz/listenbrainz-server) **GPL-2.0**, [essentia](https://github.com/MTG/essentia) **AGPL-3.0** |
+
+🔵 **Y la advertencia de AGPL para la propuesta, no para la integración:** si se opera
+`AzuraCast` o `essentia` **como servicio** para el cliente, la AGPL activa la
+obligación de fuente **frente al usuario del servicio**. Eso se decide y se cotiza
+antes, no después.
+
+## 🆕 Receta 107: **El gate de procedencia de la música generada por IA** (Global, con reloj en EMEA) — porque el repo más estrellado del nicho tiene los PESOS no comerciales
+
+**Para quién:** cualquier estudio que esté generando música o ambiente con IA y piense
+embarcarlo.
+
+**El hecho que detiene el envío, medido en bytes:**
+`facebookresearch/audiocraft` (**24.001★**) tiene **código MIT** (1.088 B) y **pesos
+CC BY-NC 4.0** (`LICENSE_weights`, **19.332 B · `1d8ca66080a2`**). **El badge del repo
+dice `MIT` a secas y el segundo fichero sólo aparece si listas el árbol.** ⇒ **la
+música generada con los pesos publicados de audiocraft NO se puede embarcar en un
+juego comercial.** Es el *grant partido por artefacto* del cycle 33, en su forma más
+caro de descubrir tarde.
+
+**El reloj regulatorio que lo vuelve urgente, y es de EMEA:** el **Tribunal Regional
+de Múnich falló el 31-jul-2026 a favor de GEMA contra Suno**, resolviendo que entrenar
+con obras protegidas y reproducirlas en la salida infringe derechos, con **cese,
+derecho de información y daños**, y rechazando el argumento de *fair use*; se reporta
+que el conjunto de entrenamiento contenía **seis obras del repertorio de GEMA**.
+⚠️ **No es firme** (Suno declaró evaluar recurso) y **el texto de la sentencia no se
+leyó**: `eur-lex` y los hosts de las sociedades no son alcanzables desde este entorno.
+🔵 **Lo que sí se puede afirmar: el riesgo de la música generada dejó de ser
+reputacional y pasó a tener una resolución judicial europea detrás.**
+
+**El gate, que es de BUILD y no de política:**
+
+| Paso | Pieza | Licencia | Qué hace |
+|---|---|---|---|
+| 1. Campo obligatorio de procedencia | [beets](https://github.com/beetbox/beets) | **MIT** | Cada pista lleva: origen, modelo, **licencia de los PESOS**, y contrato si es encargo. Sin el campo, no entra al catálogo. |
+| 2. Etiqueta legible por máquina | [musictag-cli](https://github.com/yujiangqaq/musictag-cli) | **MIT** | Escribe la procedencia **en el fichero**, no sólo en una base de datos que se queda atrás. |
+| 3. Rechazo en CI | código propio | — | **El build de release falla si alguna pista tiene pesos NC o licencia no resuelta.** |
+| 4. Verificación acústica | [Panako](https://github.com/JorenSix/Panako) **AGPL**, alojado aparte | AGPL-3.0 | Huella **robusta a cambios de tono y tempo**: detecta la pista de terceros reproducida alterada, que es como llega el material no licenciado. |
+
+**Por qué el paso 3 va en CI y no en una política escrita:** la licencia de los pesos
+**no está en el badge del repo** y a menudo **no está en GitHub en absoluto** (los de
+`Stability-AI/stable-audio-tools` viven en Hugging Face, **que este entorno no puede
+leer** ⇒ gap declarado). Una política pide que alguien se acuerde; **un gate de build
+lo impide.** Mismo razonamiento que el cycle 6 registró para el `cp -r` de packs de
+skills copyleft que ningún gate de build veía.
+
+🔴 **Regla corta para el estudio: la licencia del MODELO no es la licencia de la
+MÚSICA que produce, y la del repo no es la de los PESOS. Son tres grants y hay que
+leer los tres.**

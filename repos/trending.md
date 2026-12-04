@@ -1,8 +1,60 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
+
+## 🆕 2026-12-04 — pass cycle 35
+
+**Plano: la MÚSICA.** Identificar → describir → declarar → liquidar → generar. La capa
+de audio **técnica** ya estaba en la KB; **la capa de DERECHOS sobre el sonido no**
+(18 de 19 sondas en cero exacto antes de buscar).
+
+**El hallazgo central de licencia, y es una CLASE DE MECANISMO NUEVA (T146): el
+fichero que es MIT en su primera línea y LGPL-2.1 en la tercera.**
+`acoustid/chromaprint` (1.440★), `LICENSE.md` leído en bytes (**1.800 B ·
+`489f6821aef5`**): declara su código propio **MIT**, admite incluir partes de
+**FFmpeg LGPL-2.1**, y concluye *"**As a whole, Chromaprint should be therefore
+considered to be licensed under the LGPL 2.1 license**"*. Y una tercera capa que
+ningún índice captura: **la licencia del binario depende del FFT con que compiles** —
+una decisión de *build* que el repo no registra. Por eso la API dice `NOASSERTION`.
+🔴 **Tratarlo como LGPL-2.1; no enlazarlo estáticamente en un juego propietario.**
+
+**El segundo, y es el que decide si se puede vender música generada:**
+`facebookresearch/audiocraft` (**24.001★**) tiene **código MIT (1.088 B)** y
+**PESOS CC BY-NC 4.0** (`LICENSE_weights`, **19.332 B · `1d8ca66080a2`**). El badge
+dice *MIT* a secas; el segundo fichero **sólo se encuentra listando el árbol**. ⇒ **no
+se puede embarcar música generada con audiocraft en un juego comercial.**
+Hermano por directorio: `Stability-AI/stable-audio-tools` es MIT en la raíz **y trae
+`LICENSES/` con NUEVE grants de terceros**.
+
+**La cifra que resume el tier: NO EXISTE UN IDENTIFICADOR DE MÚSICA ABIERTO,
+MANTENIDO Y PERMISIVO.** Seis de las siete piezas con tracción son copyleft
+(LGPL-2.1 / AGPL-3.0 ×3 / GPL-3.0 / GPL-2.0); la única permisiva viva tiene **93★**
+(`acoustid/acoustid-server`); y la permisiva estrellada (`worldveil/dejavu`, 6.791★)
+**lleva desde 2024-04-22 sin un commit**.
+
+**Trending real de la semana (medido 2026-12-04, no heredado):**
+
+| Repo | ★ | Licencia | `pushed_at` | Por qué está aquí |
+|---|---|---|---|---|
+| [beetbox/beets](https://github.com/beetbox/beets) | 16.028 | **MIT** | 2026-12-03 | El permisivo más estrellado y vivo del plano. Orquesta la catalogación; no identifica solo. |
+| [metabrainz/listenbrainz-server](https://github.com/metabrainz/listenbrainz-server) | 1.094 | GPL-2.0 | **2026-12-04** | Empujado **el día del pass**. El sustrato de conteo de ejecución. |
+| [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | 4.130 | AGPL-3.0 | 2026-12-01 | ⭐ **La única implementación abierta de un informe de uso estatutario** (SoundExchange), verificada en el árbol. |
+| [miqwit/dedex](https://github.com/miqwit/dedex) | 30 | **MIT** | 2026-11-02 | **El único parser DDEX ERN permisivo y vivo.** 30★ para el único de su clase. |
+| [MTG/essentia](https://github.com/MTG/essentia) | 3.831 | AGPL-3.0 | 2026-11-18 | La caja de herramientas de análisis más completa. AGPL. |
+
+**El hueco explotable, con fecha: `AVR+`** — esquema JSON de cue sheet publicado por
+CISAC el **18-jun-2026** con documentación y ejemplos, y **CERO implementaciones
+abiertas** (cuatro consultas, `total=0` en todas). ⚠️ **Ámbito: redactado para
+audiovisual (cine/TV); NO se acreditó que cubra videojuegos.** Analogía de formato,
+no deber del estudio.
+
+🔵 **Dos avisos de instrumento que ahorran errores (T149):** `search/code` con
+`"AVR+"` devuelve **2.008** aciertos de ruido porque **`AVR` es la familia de
+microcontroladores Atmel**; y `git ls-remote` LIVE con `repo:` en 0 significa
+**RENOMBRADO**, no muerto — publica el slug canónico (aquí:
+`Strezless-Nexus/...` → **`Sin-Estres-Orrantia/Strezless-Nexus-Music-Metadata`**).
 
 ## 🆕 2026-12-02 — pass cycle 34
 

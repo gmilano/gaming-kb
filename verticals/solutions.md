@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -1934,3 +1934,68 @@ herramienta de producto**. Es la primera vez en 34 cycles que el eslabón
 bloqueado es el **producto terminado** y no el cimiento.
 
 *Ver `compose/patterns.md` Recetas 100-103 y `agents/top.md` para el método.*
+
+## 🆕 Verticales del plano de la MÚSICA — pass cycle 35 (2026-12-04): **el tier que SÍ emite el informe obligatorio — y es AGPL entero**
+
+**Sexta vez que esta página mira "plataforma que se aloja y se personaliza", y la
+primera en que el tier abierto NO SÓLO existe sino que YA IMPLEMENTA EL ARTEFACTO
+REGULATORIO** — y aun así no sirve tal cual, por dos razones concretas: **la licencia
+y el régimen.**
+
+### El hallazgo: hay UNA implementación abierta de un informe de uso musical estatutario, y está medida en el árbol
+
+🔴 **`AzuraCast` implementa el informe de SoundExchange, con código, no con
+documentación.** Verificado listando el árbol (no leyendo el README):
+
+| Fichero en `AzuraCast/AzuraCast` | Qué es |
+|---|---|
+| `backend/src/Controller/Api/Stations/Reports/SoundExchangeAction.php` | El endpoint que **genera** el informe |
+| `frontend/components/Stations/Reports/SoundExchange.vue` | La vista desde la que se descarga |
+
+**SoundExchange es la entidad estadounidense que recauda por la ejecución digital de
+grabaciones sonoras**, y su informe de uso es el análogo funcional de la cue sheet
+para *webcasting*. ⇒ **existe precedente abierto de "sistema que emite el documento
+que exige el recaudador". No hay que inventar la categoría, hay que portarla.**
+
+🔵 **Y el contraste, medido en el mismo barrido, porque es la diferencia entre
+documentar y hacer:** `libretime/libretime` tiene **`docs/appendix/rights-royalties.md`
+y NADA de código** — **0** apariciones de *royalty*/*SoundExchange* en su README.
+**LibreTime explica el deber; AzuraCast lo ejecuta.** Dos AGPL-3.0, dos niveles de
+madurez distintos, y la diferencia sólo se ve listando ficheros.
+
+### El tier completo, medido el 2026-12-04
+
+| Plataforma | Repo | ★ | Licencia | `pushed_at` | Zona de aterrizaje | ¿Emite informe de uso? |
+|---|---|---|---|---|---|---|
+| AzuraCast | [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | 4.130 | **AGPL-3.0** | 2026-12-01 | Radio/streaming autoalojado completo | ✅ **SÍ — SoundExchange, en código** |
+| LibreTime | [libretime/libretime](https://github.com/libretime/libretime) | 944 | **AGPL-3.0** | 2026-12-03 | Automatización de radio (fork de Airtime) | ⚠️ sólo **documentación** (`docs/appendix/rights-royalties.md`) |
+| Navidrome | [navidrome/navidrome](https://github.com/navidrome/navidrome) | 25.150 | **GPL-3.0** | 2026-12-03 | Servidor de música personal/multiusuario | ❌ no |
+| ListenBrainz | [metabrainz/listenbrainz-server](https://github.com/metabrainz/listenbrainz-server) | 1.094 | **GPL-2.0** | 2026-12-04 | Registro de escuchas a escala, con API | ❌ no, pero **es el sustrato de conteo**: el *qué sonó y cuántas veces* |
+| MusicBrainz | [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | 1.123 | **GPL-2.0-or-later** | 2026-12-03 | Base de metadatos e identificadores autoalojable | ❌ no, pero resuelve **la identidad de la obra** |
+
+### 🔴 Las dos razones por las que este tier no se entrega tal cual
+
+**1. El tier entero es copyleft. CINCO de cinco.** AGPL-3.0 × 2, GPL-3.0, GPL-2.0 × 2.
+**Cero permisivos.** Sumado a la capa de identificación (T147, seis de siete copyleft),
+**este es el plano más saturado de copyleft de toda la KB.** 🔵 **La consecuencia
+operativa, dicha sin rodeos: Globant puede OPERAR este stack para un cliente y
+alojarlo; NO puede EMPOTRARLO en un entregable propietario.** Y con AGPL, "operarlo
+como servicio" ya dispara la obligación de fuente frente al usuario del servicio:
+hay que decidirlo en la propuesta, no en la integración.
+
+**2. El régimen no coincide con el problema.** Las cinco son plataformas de **radio y
+biblioteca musical**. El informe que AzuraCast emite es el de **webcasting
+estadounidense**. **Ninguna es de videojuegos y ninguna modela el hecho imponible de
+un juego** (música en una sesión interactiva, a menudo con UGC de terceros). ⇒ se
+reutiliza la **mecánica** (catálogo → conteo de ejecución → informe), no el
+**formulario**.
+
+### 🟡 Huecos declarados de este tier
+
+- **`funkwhale` no está en GitHub** y por tanto no entró en la medición: es el sesgo
+  **T66** de esta KB. Hueco de cobertura, **no** ausencia.
+- **No se buscaron en profundidad** plataformas de gestión editorial/*publishing*
+  autoalojables; el barrido fue del lado de la ejecución y el catálogo.
+- **Ninguna plataforma de las cinco declara ámbito LATAM ni soporte de ECAD**, que es
+  el único régimen localizado que nombra **games** de forma explícita (ver
+  `intel/market.md` → LATAM). **Ese es el hueco de producto más concreto del plano.**

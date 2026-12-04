@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,57 @@ updated: 2026-12-02
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 35 (2026-12-04): **el plano de la música es el primero donde las cuatro regiones tienen el MISMO artefacto (la declaración de uso) y CUATRO procesadores PRIVADOS — y el único donde la región latinoamericana va delante por tener una categoría que nombra *games***
+
+**El plano.** La capa de **derechos sobre el sonido**: identificar la obra, aclarar la
+titularidad, **declarar el uso** y liquidar. No es la capa de audio técnica
+(`Wwise`/`FMOD`/TTS, en esta KB desde hace cycles) ni el glifo (cycle 34). Censo
+bilingüe antes de buscar: **18 de 19 sondas en cero exacto**.
+
+**Lo que hace a este plano distinto de los diez anteriores de esta KB:** en todos los
+demás, el que exige el artefacto era **un poder público** (una agencia de rating, una
+autoridad fiscal, un regulador de producto). **Aquí el que lo exige y lo procesa es un
+MONOPOLIO PRIVADO** — una sociedad de gestión. Y eso cambia el resultado de forma
+medible:
+
+| | Procesador público (`enterprise` 36, HMRC) | Procesador privado (este plano, CISAC/GEMA/JASRAC/ECAD) |
+|---|---|---|
+| Publica **el formato** | ✅ esquema + guías | ✅ **AVR+ JSON Schema, 18-jun-2026**, con ejemplos |
+| Publica **la implementación** | ✅ **10 repos Apache-2.0** | ❌ **CERO** (4 consultas, `total=0`) |
+| Por qué | rendición de cuentas pública, *coding in the open* | 🔴 **el motor de casamiento ES la renta** |
+
+⇒ **corrección acotada de la regla central de la flota** (detalle en T148): *todo
+artefacto obligatorio recluta a su procesador a publicar **el formato**; que publique
+además **la implementación** depende de si rinde cuentas en público.*
+
+**Las cuatro patas, cada una con su naturaleza, y NO son la misma obligación:**
+
+| Región | Qué exige, exactamente | Estado del artefacto |
+|---|---|---|
+| **North America** | **Nada que declarar para sync**: el sync en juegos es **mercado libre**, sin licencia obligatoria. Lo que hay es cue sheet de ASCAP/BMI y el informe de **SoundExchange** para ejecución digital. | ✅ **La única región con el informe IMPLEMENTADO en abierto** (`AzuraCast`, AGPL-3.0). **NO FAKES Act NO es ley.** |
+| **EMEA** | **Riesgo judicial, no formulario**: Múnich falló para **GEMA contra Suno el 31-jul-2026** (primera resolución europea de música con IA). | 🔴 **No firme.** Y aquí nació **AVR+**, el formato **sin ninguna implementación abierta**. |
+| **APAC** | **Tarifa específica de juegos**: JASRAC tiene categoría de ***reproduction for games*** — la única del mundo localizada. | 🔴 **DOS sociedades (JASRAC + NexTone)**: el clearance es estructuralmente doble. |
+| **LATAM** | ★ **El único deber acreditado que nombra *games***: ECAD, categoría **"Games / Plataformas de jogos online"**, y **la obligación recae en la PLATAFORMA** para contenido de terceros, **haya ingreso o no**. | 🔴 **Ninguna plataforma abierta soporta ECAD.** Tarifas exactas no obtenidas. |
+
+🔴 **La inversión del patrón, y merece decirse:** en la mayoría de los planos de esta
+KB, LATAM es donde se declara el hueco. **En este plano LATAM es la región con el
+instrumento más accionable de las cuatro**, y NA —que suele llevar la delantera
+regulatoria— es la que **no tiene nada que declarar** en la parte que más dinero mueve.
+
+**La cifra, con su alcance nombrado, y lo que NO se puede decir:** CISAC reporta
+**€15.500 M** de recaudación de creadores y **€762 M (+8,0%)** en la pata audiovisual
+para 2025. 🔴 **Ninguna de las dos aísla videojuegos: no presentar ninguna como "el
+mercado de música en juegos".** No existe dimensionamiento específico en las fuentes
+alcanzadas. Si el cliente pide tamaño, se mide **su** universo: pistas en catálogo ×
+jurisdicciones con sociedad × ventanas de ejecución.
+
+**Y la restricción que decide si Globant puede entregar:** 🔴 **es el plano más
+saturado de copyleft de toda la KB.** La capa de identificación es **6 de 7 copyleft**
+y el tier de plataforma es **5 de 5** (AGPL-3.0 ×2, GPL-3.0, GPL-2.0 ×2). **No existe
+un identificador de música abierto, mantenido y permisivo.** ⇒ se **opera y se aloja**;
+**no se empotra** (Receta 106). Y la música **generada** añade su propio freno: los
+pesos de `audiocraft` (24.001★) son **CC BY-NC 4.0** (Receta 107).
 
 ## 🔴 Lo que cambió — pass cycle 34 (2026-12-02): **el plano del glifo es el primero donde las cuatro regiones regulan el IDIOMA pero sobre CUATRO OBJETOS JURÍDICOS distintos — y el activo que lo renderiza lleva una licencia que condiciona una TRANSFORMACIÓN, no una distribución**
 
@@ -182,6 +233,49 @@ la oferta más fuerte y la regulación más débil de las cuatro.**
 - **Oportunidad concreta:** vender **due diligence de licencia y de CVE** sobre el sustrato (Receta P89), porque el comprador NA es el que más lo embarca y el que menos obligado está a documentarlo. Y vender la **migración del manager**: el único manager permisivo vivo es `r2modmanPlus`; la alternativa de mayor marca (`Nexus-Mods/NexusMods.App`, GPL-3.0, 2.020 ★) está **archivada desde 2026-02-16**.
 
 
+
+#### 🆕 Plano de la MÚSICA — pass cycle 35 (2026-12-04): **la región cuyo informe obligatorio SÍ tiene implementación abierta, y la única palanca federal sigue sin ser ley**
+
+**Lo que distingue a NA en este plano:** es la única de las cuatro regiones cuyo
+artefacto de declaración musical **existe implementado en código abierto**.
+`AzuraCast/AzuraCast` (**AGPL-3.0**, 4.130★) trae
+`backend/src/Controller/Api/Stations/Reports/SoundExchangeAction.php` y su vista Vue:
+**el informe de uso de SoundExchange**, la entidad estadounidense que recauda por
+ejecución digital de grabaciones sonoras. ⇒ **la mecánica catálogo → ventana de conteo
+→ agregación → fichero ya está escrita y se puede leer.** Es el precedente que la
+Receta 104 porta (sin copiar, por la AGPL).
+
+**Dónde NO hay artefacto, y es la mitad del mercado:** el *sync* de música en
+videojuegos en EE.UU. es **mercado libre** — no hay licencia obligatoria ni fórmula
+estatutaria para incorporar una obra a un juego. La licencia general en bloque de la
+*Music Modernization Act* que administra **The MLC** cubre la reproducción mecánica en
+*streams* interactivos, y **no se localizó que alcance el sync de videojuegos**. ⇒
+**en NA el estudio negocia, no declara**, y por eso no hay formulario que automatizar.
+El trabajo vendible aquí es **el expediente de lo negociado**, no el cálculo.
+
+**Las cue sheets sí existen y su herramienta es un repo de 0★ sin licencia:**
+[Manas103/music-cue-sheet-clearance-gate](https://github.com/Manas103/music-cue-sheet-clearance-gate)
+(Python + SQLite, 2026-10-02, 🔴 **SIN FICHERO DE LICENCIA**) contrasta cada *cue*
+contra su registro de licencia y **exporta el formulario de cue sheet de ASCAP/BMI**.
+Es lo más cercano a una herramienta de clearance del plano **y no es redistribuible**.
+
+⚠️ **La palanca federal que todo el mundo cita NO ES LEY.** El **NO FAKES Act**
+(derecho federal sobre réplicas digitales de voz e imagen) se reporta aprobado por el
+**Comité Judicial del Senado el 18-jun-2026 por voto de viva voz unánime**, con
+**votación en pleno NO programada** y dos refundiciones (abr-2025 y may-2026).
+🔴 **No citarlo como derecho vigente.** Si se promulga, el efecto directo sobre juegos
+es la voz sintética de personajes y las versiones con voz clonada, no la banda sonora.
+
+🔵 **Nota de encuadre que esta KB ya traía y se reconfirma:** el informe
+**KPMG/UNLV *State of AI in Gaming 2026*** (83 empresas; gobernanza **30/100**;
+**58,1%** de reguladores en desacuerdo con que la industria se autogestione) es un
+**benchmark de *gambling*, no de videojuegos**, y sitúa la actividad regulatoria en
+**NA y Europa occidental**. Sigue siendo válido como contexto de apetito regulatorio y
+**no** como dato de videojuegos.
+
+**Oportunidad, en una frase:** NA es donde **se porta la mecánica** (hay precedente
+abierto) y donde **se vende expediente** en lugar de cálculo, porque el sync es
+negociado.
 #### 🆕 cycle 34 — el plano del glifo: **la única región donde el idioma de la INTERFAZ DEL SOFTWARE es un deber estatutario nominado, y el reloj del inventario vence el 1-jun-2027**
 
 **El hallazgo regional:** Quebec no regula el embalaje ni el contrato: regula
@@ -332,6 +426,60 @@ cae sobre una plataforma de juego nominada.**
 - **Oportunidad concreta:** el **expediente DSA de un portal de mods** (Receta P88) y el **expediente CRA del sustrato** (Receta P89). Son entregables de documentación con fecha límite, no proyectos de plataforma — el tipo de trabajo que se vende en semanas.
 
 
+
+#### 🆕 Plano de la MÚSICA — pass cycle 35 (2026-12-04): **la región que puso una SENTENCIA detrás del riesgo de la música generada — y la que publicó el formato que nadie ha implementado**
+
+**El hecho de 2026, y cambia la conversación con el cliente:** el **Tribunal Regional
+de Múnich falló el 31-jul-2026 a favor de GEMA contra Suno** — se reporta como **la
+primera resolución europea sobre música generada por IA**. El tribunal resolvió que
+entrenar con obras protegidas **y reproducirlas en la salida** infringe derechos,
+concedió **cese, derecho de información y daños** (Suno deberá revelar ingresos
+derivados de los usos discutidos), **rechazó el argumento de *fair use***, y se
+reporta que la cámara 42ª constató **seis obras del repertorio de GEMA** en el
+conjunto de entrenamiento. Se afirma competencia **también sobre el entrenamiento
+realizado en EE.UU.**, por la reproducción en el modelo y la comunicación al público
+en Alemania.
+
+🔴 **Y las dos advertencias que van con el dato:** **(a) NO ES FIRME** — Suno declaró
+estar evaluando opciones, incluido recurso, y a la fecha de este pass no se localizó
+recurso presentado; **(b) el texto de la sentencia NO SE LEYÓ** (ver abajo). ⇒ se cita
+como **riesgo acreditado judicialmente**, no como doctrina consolidada. El uso práctico
+es el de la **Receta 107**: justifica un gate de procedencia en CI.
+
+**La región que publicó el formato:** **CISAC**, con sede en París, publicó el
+**18-jun-2026** el esquema **AVR+** (JSON Schema con documentación y ejemplos, en
+`formats.cisac.org/avr`), sucesor de AVR e incorporación del *Global Cue Sheet
+Standard 2.0* (desarrollado con IFPI y el Society Publisher Forum, que **añade
+metadatos de grabación y por tanto soporta derechos conexos además de derechos de
+autor**). **CERO implementaciones abiertas** (T148). ⚠️ **Las fuentes discrepan sobre
+la fecha del Standard 2.0** (sep-2024 frente a una nota sin año): la fecha firme es la
+de **AVR+, 18-jun-2026**. ⚠️ **Y el ámbito está redactado para audiovisual (cine/TV);
+no se acreditó que cubra videojuegos.**
+
+**Contexto de volumen, con su alcance nombrado:** CISAC reporta en su *Global
+Collections Report 2026* recaudación de creadores de **€15.500 M** y la pata
+**audiovisual en €762 M (+8,0%)** para 2025. 🔴 **Ninguna de las dos cifras aísla
+videojuegos**, así que **no presentar ninguna como "el mercado de música en juegos"**.
+Es la misma disciplina que esta KB aplica desde el cycle 8: **rango con el alcance
+nombrado, o declarar la ausencia de cifra.**
+
+**Lo que ya estaba y sigue aplicando:** el **Art. 50 del EU AI Act** (el NPC
+conversacional debe revelar que es artificial salvo que sea obvio por contexto) y el
+**Digital Omnibus publicado el 24-jul-2026**, que refundió parte del Act y desplazó
+parte a 2027. Las prioridades 2026 de **EGDF** (IA dirigida por humanos, mercados
+justos, soberanía europea) encuadran el apetito del sector.
+
+⚠️ **PROCEDENCIA — DECIMOTERCER PASS CONSECUTIVO DE LA FLOTA SIN TEXTO REGULATORIO
+PRIMARIO.** Medido de nuevo este pass con **dos herramientas distintas**, como manda
+la regla de reintentar canales muertos: `eur-lex.europa.eu` → **`curl` 000**;
+`formats.cisac.org` → **`ENOTFOUND` por WebFetch y 000 por `curl`**. ⇒ **la Directiva
+(UE) 2022/2523 y la Directiva CRM 2014/26/UE siguen sin leerse**, y **el esquema AVR+
+no se ha visto**: todo lo anterior procede de comentario secundario concordante.
+**VERIFICAR CONTRA FUENTE OFICIAL ANTES DE CUALQUIER ENTREGABLE FIRMADO.**
+
+**Oportunidad, en una frase:** EMEA es donde **el riesgo ya tiene sentencia** (se
+vende el gate de procedencia) y donde **está el formato sin implementar** (se vende el
+emisor AVR+).
 #### 🆕 cycle 34 — el plano del glifo: **el estándar técnico se MOVIÓ el 2-sep-2026 y arrastra el subtítulo a WCAG 2.2 — mientras la obligación de LENGUA sigue sin confirmarse para el juego**
 
 **El hallazgo regional, y es una fecha, no una tendencia:** la **EAA** (Dir. (UE)
@@ -503,6 +651,60 @@ que el fabricante no publica.**
 - **Oportunidad concreta:** el **etiquetado de UGC como requisito de producto** (no como feature de confianza), que es lo que la norma del CAC pide y lo que ningún manager open source implementa.
 
 
+
+#### 🆕 Plano de la MÚSICA — pass cycle 35 (2026-12-04): **la única región con una categoría de licencia de música ESPECÍFICA DE JUEGOS — y la única con DOS sociedades que hay que aclarar a la vez**
+
+**El hallazgo de APAC, y es el más concreto de los cuatro planos regionales:**
+**JASRAC tiene una categoría de licencia en bloque de *reproducción para juegos*** —
+su informe de ejercicio 2025 (fechado **20-may-2026**) lista entre sus licenciatarios
+en bloque a **grandes productoras de software de vídeo** bajo *reproduction for games*.
+⇒ **Japón es la única jurisdicción localizada donde la música de videojuego tiene
+tratamiento tarifario propio y nombrado.**
+
+⚠️ **Y la cifra que NO hay que citar todavía:** el mismo informe menciona un cambio de
+tarifa **del 1% al 1,5% con efecto 1-abr-2026**, pero **el fragmento no permite
+determinar si esa tarifa es la de reproducción para juegos u otra**. 🔴 **No atribuirla
+a juegos sin leer el PDF completo de JASRAC.**
+
+🔴 **La trampa estructural de Japón, y es de diseño de software: hay DOS sociedades.**
+Junto a JASRAC opera **NexTone**, y el único artefacto del plano que lo modela es un
+ejercicio de catálogo de 0★
+([TienXuanLam/...-jasrac-nex-tone-agent](https://github.com/TienXuanLam/agentic-star-retail-bgm-music-licensing-compliance-qa-jasrac-nex-tone-agent),
+MIT, `RET-C2-341`, ver T150). ⇒ **un sistema de clearance para Japón no puede asumir
+una sola sociedad: el repertorio está repartido y la consulta es doble.**
+
+🔵 **La postura de JASRAC sobre IA, por escrito, y vive en un pull request.** El PR de
+[AndrewDongminYoo/sing_bridge](https://github.com/AndrewDongminYoo/sing_bridge) (★1)
+registra la respuesta de JASRAC del **2026-10-30**: **no gestiona derechos de
+publicación fuera de Japón**, y remite las preguntas de **visualización,
+transliteración y procesado por IA** **al editor de cada obra**. ⇒ **para IA, la
+sociedad NO es la ventanilla: el deber de aclarar vuelve al editor obra por obra**, que
+es el escenario más caro posible para un catálogo grande. ⚠️ **Fuente: comentario de
+PR, no publicación oficial de JASRAC. Tratarlo como indicio bien documentado, no como
+política citable.**
+
+**El resto del mapa regional, con lo que se pudo y no se pudo acreditar:**
+**Corea** — KOMCA es la sociedad principal, con acuerdo recíproco con JASRAC (JASRAC
+gestiona el repertorio de KOMCA en Japón y KOMCA el de JASRAC en Corea), y JASRAC
+cerró además un acuerdo de representación unilateral con **KOSCAP** (nota de
+ene-2025). **China** — se reporta que **MCSC** cerró acuerdos con **Tencent Music y
+NetEase Cloud Music en feb-2026**; **nada específico de música de juegos localizado**.
+**Australia/NZ** — **APRA AMCOS** publica *rate cards*, y es la única sociedad del
+mundo con una herramienta agéntica que los modela
+([irvrobbi/APRA-AMCOS-Production-Music-Quote-Agent](https://github.com/irvrobbi/APRA-AMCOS-Production-Music-Quote-Agent),
+0★, 🔴 **sin licencia**).
+
+🟡 **Huecos declarados de APAC en este plano, que son reales y se nombran:** **no se
+localizó** si MCSC cubre música de juegos; **no se leyó** el PDF de JASRAC en su
+integridad; **no se localizó** tarifa de juegos para KOMCA ni para MCSC; y el material
+de aprobaciones **NPPA/ISBN** que apareció en la búsqueda es de **licencia de
+publicación de juegos, no de derechos musicales** — se descarta explícitamente para
+que no contamine este plano.
+
+**Oportunidad, en una frase:** APAC es la única región donde **ya existe la categoría
+tarifaria de juegos** (Japón) y donde el clearance es **estructuralmente doble**
+(JASRAC + NexTone): el entregable es un resolutor de repertorio por sociedad, y no lo
+tiene nadie.
 #### 🆕 cycle 34 — el plano del glifo: **la región donde el idioma no es un deber de etiqueta sino un REQUISITO DE EXPEDIENTE — y donde Corea regula la lengua del CONTRATO, no la del juego**
 
 **El hallazgo regional, y son dos objetos jurídicos distintos en dos países:**
@@ -676,6 +878,63 @@ acotado — no asumido.**
 - **Oportunidad concreta, y es la inversa de EMEA:** EMEA tiene el deber y necesita el expediente; **LATAM tiene la comunidad de mods —medida, en forma de localización— y no tiene la infraestructura.** La contribución regional existente es traducir mods, que es trabajo de contenido sobre una plataforma de otro. El salto vendible es pasar de localizar el mod a **alojar el mod con el dictamen incluido**, y todas las piezas para hacerlo son MIT/Apache-2.0 y legalmente transplantables.
 
 
+
+#### 🆕 Plano de la MÚSICA — pass cycle 35 (2026-12-04): ★★★ **ROMPE EL PATRÓN: LATAM es la ÚNICA región con una categoría regulatoria que nombra *GAMES* de forma explícita, y pone la obligación en LA PLATAFORMA**
+
+🔴 **Este plano invierte el patrón habitual de la KB.** En la mayoría de los planos
+LATAM va detrás y se declara el hueco. **Aquí LATAM va DELANTE y con el instrumento
+más accionable de las cuatro regiones**, porque Brasil es la única jurisdicción
+localizada cuyo regulador de recaudación musical tiene **una categoría propia para
+juegos**.
+
+**Brasil / ECAD, y los tres filos que cambian el diseño del software:** el
+**Regulamento de Arrecadação** de ECAD, revisión de **17-abr-2026**, incluye la
+categoría **"Games / Plataformas de jogos online"**, y la doctrina publicada de ECAD
+establece:
+
+1. **El uso de obras musicales y fonogramas en sitios, apps, plataformas de streaming
+   o cualquier otro medio es EJECUCIÓN PÚBLICA, *independientemente de que haya
+   ingreso o lucro*.** ⇒ **un juego gratuito, una demo o una beta NO quedan fuera.**
+2. **ECAD es la única entidad responsable en Brasil de conceder la licencia de
+   ejecución pública musical.** ⇒ no existe ruta de negociación directa con el titular
+   que evite el trámite.
+3. ★ **En contenido publicado por terceros, la obligación recae sobre LA PLATAFORMA QUE
+   TRANSMITE, no sobre quien lo subió.** ⇒ **el riesgo del UGC musical es del
+   operador.** Conecta directo con el plano del invitado (cycle 29) y con el del pago
+   al creador (cycle 33): **la misma pista subida por un jugador es responsabilidad de
+   quien la sirve.**
+
+Base legal de respaldo: **Lei 9.610/98** trata la ejecución pública como uso sujeto a
+licencia previa, y se cita jurisprudencia que considera **el streaming como ejecución
+pública**. Hay además literatura brasileña específica sobre **protección de bandas
+sonoras insertadas en juegos electrónicos** (artículo de Conjur, may-2025).
+
+⚠️ **LO QUE NO SE PUDO ACREDITAR, Y NO SE RELLENA:** **(a)** las **tarifas exactas de
+la categoría de games NO se obtuvieron** — los fragmentos recuperados salen truncados;
+**(b)** las fuentes **discrepan sobre la revisión vigente** (17-abr-2026 frente a
+10-ago-2026); **(c)** el valor de la **UDA se reporta en R$ 107,31** vigente hasta
+dic-2026, con bandas calculadas sobre **receita bruta** y mínimos en UDAs, **sin
+confirmar para la banda de games**; **(d)** 🔴 **el texto primario NO SE LEYÓ**:
+`www4.ecad.org.br` da **`ENOTFOUND`** por WebFetch y **000** por `curl` desde este
+entorno. **VERIFICAR TABLA Y REVISIÓN VIGENTES ANTES DE COTIZAR.**
+
+🟡 **Huecos declarados del resto de LATAM, medidos como ausencia de búsqueda y no como
+ausencia de derecho:** **no se investigaron** las sociedades de **Argentina (SADAIC)**,
+**México (SACM)**, **Colombia (SAYCO)**, **Chile (SCD)** ni Centroamérica en relación
+con juegos; **no se localizó** ninguna otra categoría tarifaria regional que nombre
+videojuegos; y **ninguna sociedad latinoamericana publica código ni esquema** —
+consistente con T148 y con lo medido para CISAC, GEMA y JASRAC (`ECAD royalties` →
+`total=0` en `search/repositories`).
+
+🔴 **El hueco de producto más concreto del plano entero:** **ninguna de las cinco
+plataformas abiertas medidas declara ámbito LATAM ni soporte de ECAD.** El único
+informe estatutario implementado en abierto es el de **SoundExchange (EE.UU.)** en
+`AzuraCast`. ⇒ **la mecánica se porta; el formulario brasileño no existe en código
+abierto.** Es la **Receta 105**.
+
+**Oportunidad, en una frase:** LATAM es la única región donde **se vende cumplimiento
+acreditado y no analogía** — y el comprador natural es el operador de plataforma, que
+es quien la regla 3 deja expuesto.
 #### 🆕 cycle 34 — el plano del glifo: **el deber es de INFORMACIÓN AL CONSUMIDOR y está asentado en Brasil, pero México NO se pudo confirmar para software — y eso es el dato, no un detalle**
 
 **El hallazgo regional:** en LATAM el idioma no se regula como interfaz (Quebec)

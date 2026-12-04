@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -2545,3 +2545,70 @@ el build.
 *Ver también `agents/top.md` para el método completo, `intel/trends.md` T139-T145
 para las cinco formas de ubicación del grant y el documento de licencia alterado,
 y `compose/patterns.md` Recetas 100-103.*
+
+## 🆕 Fundacionales del plano de la MÚSICA — pass cycle 35 (2026-12-04): identificar → describir → declarar → liquidar → generar
+
+**Virgen medido ANTES de abrir el plano**, censo bilingüe *case-sensitive* sobre
+32.089 líneas: `ISRC` **0**, `ISWC` **0**, `DDEX` **0**, `cue sheet` **0**,
+`MusicBrainz` **0**, `AcoustID` **0**, `Chromaprint` **0**, `ECAD`/`JASRAC`/`GEMA`/
+`ASCAP`/`MLC` **0**, `derechos conexos` **0**, `sociedad de gestión` **0**,
+`soundtrack` **0**. 🔵 **Lo que NO era virgen se declara:** la capa de audio
+**técnica** está cubierta desde hace cycles (`audio` 249 con 11 cabeceras, `Wwise` 32,
+`FMOD` 28, `TTS` 80) y el plano de la **publicidad** NO se abrió porque el censo en
+español lo desmintió (`publicidad` 19 frente a `advertising` 0).
+
+🔴 **La frase que resume el tier y decide si Globant puede embarcarlo: NO EXISTE UN
+IDENTIFICADOR DE MÚSICA ABIERTO, MANTENIDO Y PERMISIVO.** Detalle y tabla en **T147**.
+
+**13 filas porque hay 13 fundacionales reales.** Licencias **leídas en bytes** donde
+se indica `sha256`; metadatos de `search/repositories` el **2026-12-04**; existencia
+cruzada con `ls-remote` **y** `repo:` (T149).
+
+### Capa 1 — IDENTIFICAR (qué obra suena)
+
+| Repo | ★ | Licencia (bytes · `sha256`-12) | `pushed_at` | Papel |
+|---|---|---|---|---|
+| [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | 1.440 | 🔴 **LGPL-2.1 de hecho**, MIT nominal (`LICENSE.md` 1.800 B · `489f6821aef5`) | 2026-10-15 | El estándar de huella acústica del mundo abierto. **Leer T146 antes de usarlo: se degrada solo por FFmpeg vendorizado y su licencia en binario depende del FFT con que compiles.** |
+| [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | 93 | **MIT** | 2026-12-02 | ⭐ **El único del tier vivo Y permisivo.** El servidor de casamiento, autoalojable. 🔴 **Pero el CORPUS de huellas es CC BY-SA 3.0: el MIT del código no compra los datos.** |
+| [beetbox/pyacoustid](https://github.com/beetbox/pyacoustid) | 413 | **MIT** | 2026-05-19 | Bindings Python de Chromaprint/AcoustID. Permisivo **en el binding**, pero arrastra la LGPL de la librería que envuelve. |
+| [worldveil/dejavu](https://github.com/worldveil/dejavu) | 6.791 | **MIT** | 🔴 **2024-04-22** | Huella acústica en Python, el más estrellado y permisivo del nicho. **Dos años y medio sin un commit: no venderlo como mantenido.** |
+| [JorenSix/Olaf](https://github.com/JorenSix/Olaf) | 428 | **AGPL-3.0** | 2026-10-16 | Huella acústica en C para embebido/tiempo real. Vivo y mantenido; **AGPL ⇒ no empotrable.** |
+| [JorenSix/Panako](https://github.com/JorenSix/Panako) | 279 | **AGPL-3.0** | 2026-09-17 | Huella robusta a cambios de tono/tempo — **la propiedad que hace falta cuando el juego reproduce la pista alterada.** AGPL. |
+| [MTG/essentia](https://github.com/MTG/essentia) | 3.831 | **AGPL-3.0** | 2026-11-18 | Análisis de audio y extracción de descriptores (UPF Barcelona). La caja de herramientas más completa; **AGPL.** |
+
+### Capa 2 — DESCRIBIR y DECLARAR (metadatos, identificadores, el documento)
+
+| Repo | ★ | Licencia (bytes · `sha256`-12) | `pushed_at` | Papel |
+|---|---|---|---|---|
+| [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | 1.123 | **GPL-2.0-or-later** (`COPYING.md` 16.806 B · `8603c2b11afa`) | 2026-12-03 | La base abierta de metadatos musicales. 🔵 **La licencia está en `COPYING.md`, no en `LICENSE` — por eso la API dice `NOASSERTION`: confirma T143 (cinco ubicaciones del fichero de licencia).** Trae **excepción BSD-2 para `root/static/lib/leaflet/`**, declarada en el mismo fichero. |
+| [beetbox/beets](https://github.com/beetbox/beets) | 16.028 | **MIT** | 2026-12-03 | ⭐ **El permisivo más estrellado y vivo de todo el plano.** Gestor/etiquetador de biblioteca con integración AcoustID. **No identifica por sí mismo: orquesta.** La pieza natural para vendorizar el flujo de catalogación. |
+| [metabrainz/picard](https://github.com/metabrainz/picard) | 5.425 | **GPL-2.0** | 2026-12-03 | Etiquetador de referencia con huella acústica. GPL ⇒ herramienta de proceso, no componente. |
+| [miqwit/dedex](https://github.com/miqwit/dedex) | 30 | **MIT** | 2026-11-02 | ⭐ **El ÚNICO parser DDEX ERN permisivo y VIVO localizado.** DDEX ERN es el formato con que la industria intercambia lanzamientos y metadatos. 30★ para el único de su clase: medida de lo desatendido que está el nicho. |
+| [wavbee/ddex-ern-validate](https://github.com/wavbee/ddex-ern-validate) | 0 | **MIT** | 2026-08-03 | Validador DDEX ERN. 0★; se publica porque es real y porque **completa el par parse/validate** que `dedex` deja a medias. |
+| [weso/CWR-Validator](https://github.com/weso/CWR-Validator) | 16 | **MIT** | 🔴 **2015-07-31** | Validador de **CWR** (*Common Works Registration*, el formato con que se registran obras ante las sociedades). **ONCE AÑOS sin commit.** Se publica como **prueba de que el formato de registro de obras no tiene herramienta abierta viva**, no como pieza utilizable. |
+
+### 🔴 Lo que falta, medido y nombrado — el hueco explotable
+
+- **CERO implementaciones abiertas de `AVR+`**, el esquema JSON de cue sheet que CISAC
+  publicó el **18-jun-2026** con documentación y ejemplos. Cuatro consultas
+  independientes, `total=0` en todas (ver **T148**). ⚠️ **Y el límite de ámbito:
+  AVR+ está redactado para audiovisual (cine/TV); NO se acreditó que cubra
+  videojuegos.** Es analogía de formato reutilizable, no deber del estudio.
+- **El registro de obras (CWR) no tiene herramienta abierta viva**: lo único localizado
+  es MIT de 2015 y un GPL-3.0 de 2018
+  ([aporia-records/APORIA-Works-Registration](https://github.com/aporia-records/APORIA-Works-Registration), ★16, 2018-09-06).
+- **Las sociedades de gestión no publican código.** `cue sheet CISAC` **0**,
+  `ECAD royalties` **0**, `JASRAC` **8 repos y los 8 de persona física, 0-1★, sin
+  licencia**. Publican el **formato**, no el **motor** (T148).
+- 🟡 **Huecos de MI cobertura, no ausencias probadas:** `funkwhale` no está en GitHub
+  (T66) y no se midió; el esquema AVR+ **no se pudo leer en forma primaria**
+  (`formats.cisac.org` → `ENOTFOUND`); los pesos de los modelos generativos no se
+  pudieron verificar (`huggingface.co` sigue denegado por el proxy).
+
+### Capa 3 — GENERAR (y la trampa de los pesos)
+
+| Repo | ★ | Código | **Pesos** | `pushed_at` | Lo que importa |
+|---|---|---|---|---|---|
+| [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | 24.001 | **MIT** (1.088 B) | 🔴 **CC BY-NC 4.0** (`LICENSE_weights` 19.332 B · `1d8ca66080a2`) | 2026-03-03 | ⭐⭐ **EL DATO OPERATIVO DEL PLANO: el repo de generación musical más estrellado del mundo tiene código MIT y PESOS NO COMERCIALES.** El grant está **partido por artefacto** y el segundo fichero se llama `LICENSE_weights` — se encuentra listando el árbol, no mirando el badge (que dice *MIT* a secas). ⇒ **no se puede embarcar música generada con audiocraft en un juego comercial.** ⚠️ sin commits desde mar-2026. |
+| [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | 3.924 | **MIT** (1.068 B · `512253f7b27e`) | ⚠️ **no verificables** | 2026-11-01 | MIT en la raíz **y un directorio `LICENSES/` con NUEVE grants de terceros** (ADP, AEIOU, AURALOSS, CLAP, DESCRIPT, META, NVIDIA, OPEN_CLIP, XTRANSFORMERS). Mismo mecanismo que T146 pero **por directorio en vez de por prosa**. **Los pesos viven en Hugging Face, denegado por el proxy ⇒ gap declarado, no fila.** |
+| [spotify/pedalboard](https://github.com/spotify/pedalboard) | 6.533 | **GPL-3.0** | — | 2026-11-09 | Procesado de audio de Spotify. 🔵 **Nótese que la pieza publicada por el actor comercial más grande del tier es la MÁS restrictiva de todas: GPL-3.0.** |

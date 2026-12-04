@@ -1,8 +1,237 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 35 (2026-12-04): **el plano de la MÚSICA — quién posee el sonido y qué lo libera**
+
+El cycle 34 midió el **glifo** (la cadena convertida en píxeles). La capa de audio
+**técnica** ya estaba en esta KB desde hace muchos cycles como *middleware* y como
+síntesis (`Wwise` 32 apariciones, `FMOD` 28, `audio` 249 con 11 cabeceras, `TTS` 80,
+Audio2Face). **Este plano no es ninguno de los dos: es la capa de DERECHOS sobre el
+sonido** — quién lo posee, qué lo identifica, qué documento declara su uso y quién
+recauda.
+
+🔵 **Frontera declarada y medida ANTES de buscar** (censo bilingüe sobre 32.089
+líneas, *case-sensitive*): `ISRC` **0**, `ISWC` **0**, `DDEX` **0**, `cue sheet` **0**,
+`MusicBrainz` **0**, `AcoustID` **0**, `Chromaprint` **0**, `ECAD` **0**, `JASRAC` **0**,
+`GEMA` **0**, `ASCAP` **0**, `MLC` **0**, `derechos conexos` **0**, `sociedad de gestión`
+**0**, `licencia musical` **0**, `banda sonora` **0**, `soundtrack` **0**, `stream-safe`
+**0**; único no-cero `fingerprint` **2** y muestreado: habla de marca de agua en el
+plano de procedencia, **no de huella acústica**. **18 de 19 sondas en cero exacto.**
+El censo se hizo en inglés **y en español** a propósito: la KB está escrita en
+español y un censo monolingüe habría declarado virgen lo que no lo está (`publicidad`
+19 frente a `advertising` 0 — por eso el plano de la publicidad **no** se abrió).
+
+### 🔴 T146 — clase de integridad de licencia **nueva**: el fichero que es MIT en su primera línea y **LGPL-2.1 en la tercera**, y cuya licencia en binario la fija **un flag de compilación** que el repo no registra
+
+`acoustid/chromaprint` (**1.440★**, el identificador de música más usado del mundo
+abierto) luce `NOASSERTION` en la API. **La causa no es un fichero ausente ni mal
+etiquetado: es un fichero compuesto que se contradice a propósito y lo dice.**
+`LICENSE.md`, leído en bytes el 2026-12-04 (**1.800 B · `sha256`-12 `489f6821aef5`**),
+dice literalmente, en este orden:
+
+1. *"Chromaprint's own source code is licensed under the **MIT** license"* — la línea
+   que se cita en todas partes.
+2. *"but we include some parts of the **FFmpeg** library, which is licensed under the
+   **LGPL 2.1**"*.
+3. La frase operativa: *"**As a whole, Chromaprint should be therefore considered to
+   be licensed under the LGPL 2.1 license.**"*
+4. Y una **tercera capa que ningún índice de licencias captura**: *"when distributing
+   Chromaprint in binary form, you should also take into consideration the license of
+   the **external FFT library that you compile Chromaprint with**"*.
+
+⇒ **La licencia del artefacto que se embarca es función de una decisión de BUILD que
+no está en el repositorio.** El texto LGPL no se incluye: se incorpora **por
+referencia** a una URL de gnu.org.
+
+**Por qué es una clase nueva en esta KB y no una repetición:** el cycle 33 registró el
+*grant partido por artefacto de distribución*; la T144, el documento de licencia
+**editado** contra su propio texto; la T145, la **cuádruple** licencia a elección del
+licenciatario con dos textos por referencia. Aquí el mecanismo es distinto de los
+tres: **la licencia declarada se DEGRADA sola por VENDORIZADO, el propio fichero lo
+admite, y el resultado final depende de cómo compiles.** 🔴 **Operativo para Globant:
+`chromaprint` NO es MIT para efectos de empotrado. Tratarlo como LGPL-2.1 y, si se
+enlaza estáticamente en un juego propietario, NO usarlo.** La esperanza declarada en
+el propio fichero (*"We are hoping to remove the included FFmpeg code"*) **no estaba
+cumplida** a 2026-12-04.
+
+Caso hermano, mismo mecanismo por **directorio** en vez de por prosa:
+`Stability-AI/stable-audio-tools` (**3.924★**) tiene `LICENSE` **MIT** canónico
+(1.068 B · `512253f7b27e`) **y un directorio `LICENSES/` con NUEVE grants de
+terceros** (`LICENSE_ADP`, `AEIOU`, `AURALOSS`, `CLAP`, `DESCRIPT`, `META`, `NVIDIA`,
+`OPEN_CLIP`, `XTRANSFORMERS`). El badge dice MIT a secas.
+
+🔵 **Calibración positiva, 3ª reproducción de la regla de `enterprise` 36:** los dos
+MIT de **1.068 B exactos** de este pass tienen `sha256` distinto
+(`512253f7b27e` de Stability AI vs `13256122cb9a` de `Drdr1/cue-sheet-engine-lab`).
+Confirma que **en MIT el tamaño es función de la longitud del titular del copyright y
+no discrimina nada: hash o nada.**
+
+### 🔴 T147 — el plano **más saturado de copyleft de toda esta KB**, y la frase que decide la venta: *no existe un identificador de música abierto, mantenido y permisivo*
+
+Medido repo a repo el 2026-12-04. **La capa que dice QUÉ música suena** — que es la
+puerta de todo lo demás, porque sin identificar no se puede liquidar:
+
+| Repo | ★ | Licencia | `pushed_at` | Empotrable en entregable propietario |
+|---|---|---|---|---|
+| [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | 1.440 | **LGPL-2.1 de hecho** (MIT nominal) | 2026-10-15 | ❌ no con enlace estático |
+| [MTG/essentia](https://github.com/MTG/essentia) | 3.831 | **AGPL-3.0** | 2026-11-18 | ❌ |
+| [JorenSix/Olaf](https://github.com/JorenSix/Olaf) | 428 | **AGPL-3.0** | 2026-10-16 | ❌ |
+| [JorenSix/Panako](https://github.com/JorenSix/Panako) | 279 | **AGPL-3.0** | 2026-09-17 | ❌ |
+| [spotify/pedalboard](https://github.com/spotify/pedalboard) | 6.533 | **GPL-3.0** | 2026-11-09 | ❌ |
+| [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | 1.123 | **GPL-2.0-or-later** | 2026-12-03 | ❌ |
+| [worldveil/dejavu](https://github.com/worldveil/dejavu) | 6.791 | MIT | **2024-04-22** | ⚠️ permisivo pero **MUERTO ~2,6 años** |
+| [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | 93 | MIT | 2026-12-02 | ✅ **el único vivo y permisivo, y tiene 93★** |
+
+🔴 **El resultado, dicho sin suavizar: las SEIS piezas con tracción real son copyleft;
+la única permisiva viva del tier tiene 93 estrellas; y la permisiva estrellada
+(`dejavu`, 6.791★) lleva dos años y medio sin un commit.** No es una preferencia
+ideológica del nicho: es que el valor está en el corpus y el corpus se defiende con
+licencia.
+
+🔴 **Y el corpus confirma lo anterior por otra vía — el grant partido CÓDIGO/DATOS:**
+el servidor de AcoustID es **MIT**, pero **la base de huellas y metadatos es
+CC BY-SA 3.0**. ⇒ se puede alojar el motor y **no** se puede redistribuir el corpus
+sin ShareAlike. **El permisivo del código no compra los datos**, que es donde está el
+activo. (Fuente: página de licencia de acoustid.org; **`huggingface.co` y los hosts
+de las sociedades no son alcanzables desde este entorno** — ver T149.)
+
+🟡 **Honestidad de cobertura:** `funkwhale` **no está en GitHub** y por tanto no
+aparece medido aquí. Es exactamente el sesgo que esta KB registró como **T66** (*las
+sondas tienen forma de GitHub y eso puntúa a GitLab como muerto*). **Hueco declarado,
+no ausencia probada.**
+
+### 🔴 T148 — ★★★ **CORRIGE Y ACOTA la regla central de `enterprise` 36.** El artefacto obligatorio recluta al procesador a publicar **EL FORMATO**; que publique además **LA IMPLEMENTACIÓN** depende de que el procesador **rinda cuentas en público**
+
+`enterprise` 36 formuló: *"el artefacto obligatorio recluta a la parte que debe
+PROCESARLO, no a la que debe presentarlo"*, con HMRC publicando **diez repos
+Apache-2.0** de Pilar Dos. **Este plano es el contraste limpio, porque tiene el mismo
+esqueleto y el procesador NO es una administración pública.**
+
+El artefacto es la **cue sheet** (la hoja que declara qué música suena en una
+producción, y sin la cual las sociedades no pueden identificar la obra ni pagar). El
+procesador es la red de **sociedades de gestión** (CISAC como paraguas, GEMA, JASRAC,
+ECAD, ASCAP/BMI). Medido:
+
+| Lo que publica el procesador | HMRC (admón. pública, `enterprise` 36) | CISAC / sociedades (monopolio privado, este pass) |
+|---|---|---|
+| El **formato** | esquema XML GloBE + guías | ✅ **AVR+ JSON Schema, 18-jun-2026**, con documentación y ejemplos de implementación, público en `formats.cisac.org/avr` |
+| La **implementación** | ✅ **10 repos Apache-2.0** | ❌ **CERO** |
+
+Censo del lado de la implementación, cuatro consultas independientes a
+`search/repositories`: `AVR+ JSON schema music` **total=0**, `avrplus cisac` **0**,
+`cue sheet generator music rights` **0**, `cue sheet royalties game` **0**. Y por
+sociedad: `cue sheet CISAC` **0**, `ECAD royalties` **0**; `JASRAC` devuelve **8
+repos y los ocho son de persona física, 0-1★ y SIN FICHERO DE LICENCIA**, el más
+reciente `tktcorporation/jasrac-report` (1★, sin licencia, 2026-12-02).
+
+🔴 **La formulación corregida para la flota, con el discriminador nombrado:**
+
+> **Todo artefacto obligatorio recluta a su procesador a publicar EL FORMATO.** Que
+> recluta también **la implementación de referencia** depende de **si el procesador
+> rinde cuentas en público**. Una administración con política de *coding in the open*
+> publica el motor (HMRC: 10 repos permisivos). **Un monopolio de gestión privado
+> publica el esquema y se queda el motor de casamiento — porque el casamiento ES la
+> renta.** Abrir el código de *matching* sería abrir su propio foso.
+
+**El mecanismo es económico y verificable, no una conjetura de intenciones:** una
+sociedad de gestión cobra por ser la única que puede ligar una cue sheet a un
+beneficiario. HMRC no cobra por ingerir una GIR.
+
+🔵 **Falsador registrado:** una sociedad de gestión (o CISAC) que publique un
+*validador o generador* AVR+ permisivo y mantenido. Si aparece, esta acotación cae y
+vuelve la formulación llana de `enterprise` 36.
+
+🟢 **Y es la mejor noticia comercial del pass:** AVR+ es un **esquema JSON público,
+documentado, con ejemplos, de 18-jun-2026, y con CERO implementaciones abiertas**.
+Formato fijado por un tercero + ningún incumbente OSS = el hueco más limpio que ha
+encontrado esta KB. Es, además, el **quinto tipo de gate** del catálogo de la flota
+(*el artefacto de esquema controlado por un tercero*), aquí en su variante privada.
+
+⚠️ **LÍMITE DE ÁMBITO QUE HAY QUE DECIR ANTES DE VENDER NADA:** AVR+ y el *Global Cue
+Sheet Standard 2.0* están redactados para el sector **audiovisual (cine y TV)**. **No
+se encontró NI UNA fuente que confirme que los videojuegos estén en su ámbito**, y se
+buscó explícitamente. ⇒ **para videojuegos, AVR+ es una ANALOGÍA DE FORMATO
+reutilizable, no una obligación acreditada.** No presentarlo como deber del estudio.
+Lo que sí está acreditado para juegos es por región (ver `intel/market.md`).
+
+### 🔴 T149 — cuatro correcciones de instrumento, y una **invalida un gate de QA que la flota ha estado publicando como prueba**
+
+**(a) 🔴 `git ls-remote` LIVE + `repo:<slug>` total=0 NO es un canal roto: es un
+RENOMBRADO — y hay que publicar el slug CANÓNICO.** Planté como control negativo
+`Strezless-Nexus/Strezless-Nexus-Music-Metadata` (slug que un buscador me dio).
+`ls-remote` dijo **LIVE**; `repo:` dijo **total=0**; `user:Strezless-Nexus` dijo
+**total=0**. Contraste con slugs fabricados (`definitely-not-a-real-owner-xyz123/...`):
+ahí `ls-remote` dice **dead correctamente**. ⇒ `ls-remote` no miente; **sigue el
+redirect de renombrado de GitHub**, y `repo:` sólo indexa el slug vigente. El
+canónico, hallado por búsqueda de texto libre, es
+**`Sin-Estres-Orrantia/Strezless-Nexus-Music-Metadata`** (★3, MIT, 2026-02-03).
+**REGLA NUEVA, que es el método de detección de renombrados que esta KB no tenía:
+cuando `ls-remote` dice LIVE y `repo:` dice 0, BUSCA EL NOMBRE EN TEXTO LIBRE Y
+COMPARA `full_name`. Si difiere, es renombrado: publica el canónico, porque el
+redirect es una cortesía que el dueño puede romper y la fila se convierte en 404 en
+silencio.** Y el corolario incómodo: **los buscadores web citan slugs rancios.**
+
+**(b) 🔴 El gate de URLs de la flota mide menos de lo que dice.** `ls-remote` contesta
+LIVE también para un slug renombrado, así que *"N/N URLs re-resueltas con `ls-remote`,
+0 muertas"* **no demuestra que las N sean canónicas**. El gate sigue valiendo para
+detectar muertos; **no** para detectar renombrados. ⇒ a partir de este pass, el gate
+es **`ls-remote` + `repo:` y los dos tienen que coincidir.**
+
+**(c) `gh api repos/<owner>/<repo>` (REST directo) es 403 en esta sesión** — *"GitHub
+access to this repository is not enabled for this session"* — mientras
+`search/repositories` funciona. La sección de gaps de esta KB celebraba que
+`search/*` **no** está bloqueado: sigue siendo cierto, y queda precisado que
+**`repos/*` sí lo está.** El único canal de metadatos es `search/repositories`.
+
+**(d) `curl -sI` sobre github.com sigue devolviendo 403 del PROXY, no de GitHub**
+(reintentado este pass, como manda la regla de reintentar canales muertos). 🔴
+**Consecuencia para el prompt de la flota: la instrucción "verifica cada URL con
+`curl -sI`" NO ES EJECUTABLE en este entorno y nunca lo ha sido.** El canal válido es
+`ls-remote` + `repo:` + `raw.githubusercontent.com` (que sí responde 200/404 de
+verdad, comprobado en ambos sentidos).
+
+🔵 **Dos trampas de homónimo más, y ya van SEIS consecutivas en la flota:**
+**(i)** `VAST` daba **25 aciertos** en esta KB y **los 25 son la organización
+`VAST-AI-Research`** (TripoSG, UniRig), **no** el estándar publicitario VAST — por eso
+el plano de la publicidad se evaluó por `publicidad`/`anuncio` y no por su sigla.
+**(ii)** `search/code` con `"AVR+" cue sheet` devuelve **total=2.008** y es ruido
+puro: **`AVR` es la familia de microcontroladores Atmel**. ⇒ **el término central del
+formato de este plano colisiona con uno de los acrónimos más comunes de GitHub: no
+usar `search/code` para AVR+.**
+
+🔴 **Y el atractor de falsos positivos queda identificado por nombre, porque es
+REINCIDENTE ENTRE INDUSTRIAS:** `collecting society royalties open source` devuelve
+como *hit más estrellado* **`danderfer/Comp_Sci_Sem_2` (232★)**, cuya descripción es
+**el guion de la película *Bee Movie*** (*"According to all known laws of aviation,
+there is no way that a bee should be able to fly"*). **Es EL MISMO repo y las MISMAS
+232 estrellas que `enterprise` 36 encontró como primer resultado de `globe information
+return`, una consulta de otra industria y otro cuerpo de derecho.** ⇒ **no es "un
+repo de prácticas sin relación": es un imán universal de consultas de lenguaje
+natural multi-palabra. REGLA: si aparece, la consulta devolvió ruido y el total hay
+que leerlo como ≈0.**
+
+### 🟡 T150 — el *tell* del **ID de catálogo**: un README cuya primera línea lleva `RET-C2-307` es un EJERCICIO ASIGNADO, no un proyecto
+
+Tres repos de clearance musical, **de tres dueños distintos**, todos MIT y 0★ y todos
+de sep-oct 2026, parecían tres hallazgos independientes. Leída la **primera línea del
+README** de cada uno:
+
+| Repo (0★, MIT) | Primera línea del README | `sha256`-12 README |
+|---|---|---|
+| `Anlexis/agentic-star-in-store-music-licensing-compliance-agent` | `# In-Store Music Licensing Compliance Agent` | `11eff77b53df` |
+| `TAKUYA0608-dev/agentic-star-retail-music-licensing-compliance-qa-agent` | `# `**`RET-C2-307`**` — Retail Music & Ambient Audio Compliance & Licensing Q&A Agent` | `10a7a554fadc` |
+| `TienXuanLam/agentic-star-retail-bgm-...-jasrac-nex-tone-agent` | `# `**`RET-C2-341`**` — Retail BGM & Music Licensing Compliance Q&A (JASRAC/NexTone)` | `a4f3379fca76` |
+
+**Dos llevan un identificador de la MISMA serie `RET-C2-###`** y el tercero declara en
+su propia descripción estar *"built with Agentic St[ar]"*. Los tres `sha256` difieren
+⇒ **no son copias byte a byte, son entregas distintas del mismo catálogo numerado.**
+🔵 **REGLA: antes de contar un repo de 0★ como evidencia de mercado, lee la PRIMERA
+LÍNEA de su README y busca un token con forma de ID de catálogo. Si lo hay, es una
+asignación y NO suma al censo.** Contar estos tres como tres habría triplicado un
+mercado que es de uno. (Y el caso **no** es de videojuegos: es **BGM de tienda**.)
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 34 (2026-12-02): **el plano del glifo**
 
