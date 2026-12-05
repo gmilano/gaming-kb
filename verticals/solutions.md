@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2061,3 +2061,49 @@ por host, no supuesto** — `curl -sI` desde este entorno, 2026-12-04:
 **Número de componentes del SGA Standard, su versión vigente y las condiciones
 exactas de su "open-access": SIN VERIFICAR.** Es la lectura obligada del próximo
 pase que retome este plano.
+## 🏆 Pass 2026-12-05 (cycle 37) — el tier de **plataforma que guarda la partida del jugador**: cinco zonas de aterrizaje alojables, y por primera vez **una de ellas resuelve el problema del plano**
+
+**Sexta vez que esta página mira "plataforma que se aloja y se personaliza", y la
+primera en que el tier abierto no sólo es abundante sino que contiene una pieza
+que trata el objeto del plano como primitiva de producto.**
+
+| Plataforma | Repo | Licencia (byte-leída) | ★ | Rama real | ¿Aloja la partida? | Veredicto de integración |
+|---|---|---|---|---|---|---|
+| **Nakama** | https://github.com/heroiclabs/nakama | **Apache-2.0** (11.358 B → `f87b9863f290`) | 13.812 | `master` | **Sí** — cuentas + storage por usuario | **La zona de aterrizaje por defecto.** Permisiva, autoalojable, módulos en Go/TS/Lua. Es donde se asienta el "lado servidor" de una partida portable sin tocar AGPL. |
+| **Talo** | https://github.com/TaloDev/backend | **MIT** (1.074 B → `fe2a9817987f`) | 107 | **`develop`** | **Sí — saves de primera clase** | ⭐ **El hallazgo de este tier.** Es el único backend abierto que trata *player saves* como primitiva del producto, no como un blob de storage. MIT. ⚠️ **Rama `develop`**: cuarto valor distinto de rama en este pase. |
+| **Rivet** | https://github.com/rivet-dev/rivet | **Apache-2.0** (11.350 B → `f87b9863f290`) | 7.040 | `main` | Estado por actor | Runtime de servidores de juego. Permisivo y muy activo (2026-12-04). |
+| **Colyseus** | https://github.com/colyseus/colyseus | **MIT** (1.075 B → `fe2a9817987f`) | 7.623 | `master` | Estado de sala, no de cuenta | Sirve para el *estado vivo*, no para el archivo de la partida. Se nombra para evitar que se compre por el motivo equivocado. |
+| **Open Match** | https://github.com/googleforgames/open-match | **Apache-2.0** (11.345 B → `f87b9863f290`) | 3.429 | `main` | **No** | 🟡 **Último empuje 2026-07-12: cinco meses de silencio.** Se tabula porque aparece en toda búsqueda del sector, pero **no se recomienda como dependencia viva** sin asumir mantenimiento. No pertenece a este plano: hace matchmaking. |
+
+🔴 **El hallazgo del tier: `TaloDev/backend` es el único backend abierto que
+expone *player saves* como primitiva**, junto a cuentas, leaderboards y analítica,
+para Godot y Unity. **MIT, byte-leído (1.074 B → `fe2a9817987f`).** Todos los
+demás tratan la partida como un blob dentro de un storage genérico por usuario.
+Con 107 ★ es pequeño: **se adopta sabiendo que se asume co-mantenimiento**, no
+como dependencia madura.
+
+**Cómo se eligen entre sí, en una frase cada uno:**
+
+- **¿Hay que alojar cuentas y progreso de verdad, a escala?** → **Nakama**
+  (Apache-2.0, 13.812 ★). Es la respuesta aburrida y correcta.
+- **¿El producto ES la partida portable?** → **Talo** (MIT), asumiendo
+  mantenimiento.
+- **¿Servidores de juego con estado por actor?** → **Rivet** (Apache-2.0).
+- **¿Estado vivo de una sala multijugador?** → **Colyseus** (MIT). **No es el
+  archivo de la partida; se nombra para que no se compre por el motivo
+  equivocado.**
+- **¿Matchmaking?** → **Open Match**, 🟡 **con cinco meses sin empujes
+  (2026-07-12)**. No pertenece a este plano y no se recomienda como dependencia
+  viva.
+
+⚠️ **Lo que NO existe en este tier, medido y declarado:** **ninguna de las cinco
+plataformas implementa un flujo de *solicitud de portabilidad*** — ni el proceso
+de cinco pasos con 15 días hábiles de **GB/T 46901-2025**, ni una exportación
+CSV/JSON/XML por titular, ni verificación de identidad del solicitante, ni el
+régimen de **menores de 14**. Las cinco **almacenan** la partida; **ninguna la
+ENTREGA a quien la reclama.** Ese es el hueco de producto del plano y es
+exactamente lo que la **Receta 112** rellena.
+
+⚠️ **Las URL de las tablas de arriba se verificaron por `git ls-remote` y
+`raw.githubusercontent.com` (rama y licencia). El contenido funcional de cada
+plataforma viene del canal de búsqueda y de su README: NO se desplegó ninguna.**

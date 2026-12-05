@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -2665,3 +2665,64 @@ las herramientas de **carbono incorporado** (LCA de hardware), ni
 `Green-Software-Foundation/if` como *runtime* real de pipeline (está medido en
 `agents/top.md`, pero **no se probó**). Y **no se localizó ningún repo
 fundacional de origen LATAM ni APAC en este plano**.
+## 🏆 Pass 2026-12-05 (cycle 37) — fundaciones del **plano de la partida guardada**: manifiesto → lector → extractor de contenedor → transporte → almacén de cuenta
+
+**Virgen medido ANTES de abrir el plano, con `-w`**, sobre 34.384 líneas:
+`save data` **0**, `portability` **0**, `cross-progression` **0**, `account
+migration` **0**, `data export` **0**, `right to data` **0**. 🔵 **Lo no virgen
+se declara:** `fin de vida` 8, `preservation` 7, `EOL` 3 (cycle 30, plano del
+final — **otro objeto**).
+
+**La cadena del plano, y qué pieza fundacional ocupa cada eslabón.** Este es el
+orden en que un entregable se construye, no el orden de estrellas:
+
+| # | Eslabón | Pieza fundacional | Licencia | Por qué es la fundacional |
+|---|---|---|---|---|
+| 1 | **Saber DÓNDE vive la partida** | `mtkennerly/ludusavi-manifest` | **MIT** | Es el **activo de datos**, no código: el catálogo de rutas de ~19.000 juegos. Reutilizable sin arrastrar ejecutable. **Sin este eslabón, los otros cuatro no tienen objeto.** |
+| 2 | **Leerla y copiarla** | `mtkennerly/ludusavi` | **MIT** | 6.650 ★, multiplataforma, Proton incluido. El lector de referencia del sector. |
+| 3 | **Abrir el contenedor opaco** | `Z1ni/XGP-save-extractor` | **MIT** | Xbox Game Pass / Microsoft Store guardan en contenedores **WGS** codificados. Sin este paso, Game Pass es un silo cerrado. |
+| 4 | **Transportarla** | `Liquid-co/OpenSave` | **MIT** | P2P entre dispositivos emparejados. **La única pieza permisiva de transporte** (las de servidor son AGPL — T160). |
+| 5 | **Almacenarla por cuenta** | `TaloDev/backend` | **MIT** | El único backend abierto que trata *player saves* como primitiva. Rama **`develop`**. |
+
+**Las cinco son MIT.** Es la primera cadena completa y permisiva de extremo a
+extremo que esta KB ha podido montar en 37 ciclos.
+
+### Fundacionales del lado servidor — y la advertencia que las acompaña
+
+| Pieza | Licencia (byte-leída) | ★ | Veredicto |
+|---|---|---|---|
+| `heroiclabs/nakama` | **Apache-2.0** (11.358 B → `f87b9863f290`) | 13.812 | La zona de aterrizaje permisiva por defecto. Rama `master`. |
+| `rivet-dev/rivet` | **Apache-2.0** (11.350 B → `f87b9863f290`) | 7.040 | Runtime de servidores; muy activo. |
+| `rleeon/hoard` | **AGPL-3.0** (34.523 B → `beb168f408de`) | 233 | 🔴 **Técnicamente la mejor del plano** (sincronización autoalojada con historial por fichero) **y la que NO se puede desplegar como servicio sin abrir el backend.** |
+| `mcthesw/game-save-manager` | **AGPL-3.0** (34.523 B → `beb168f408de`) | 1.163 | Igual trampa. Rama **`dev`**. |
+
+🔴 **La regla de uso que sale de esta tabla (T160): lo permisivo de este plano
+corre en el PC del jugador; lo que corre en el servidor es AGPL.** Un entregable
+alojado se monta sobre Nakama/Rivet/Talo y **reimplementa** el transporte, o usa
+`OpenSave` (MIT, P2P). **No se forkea `hoard`.**
+
+### Constantes de licencia de este pase (publicadas **con su receta**, como exige `energy` 31)
+
+- **MIT → 1.020 B / `fe2a9817987f`, 10 de 10.** Seis tamaños crudos distintos
+  (1.062 / 1.068 / 1.070 / 1.074 / 1.075 / 1.089 / 1.143 B) colapsan al mismo
+  cuerpo. **Receta: (a) quitar la línea `Copyright...`; (b) quitar la línea de
+  título `MIT License`; (c) colapsar todo el espacio en blanco.** Tercera
+  industria que la replica (`automotive` 24, `energy` 31, aquí).
+- **Apache-2.0 → 9.007 B / `f87b9863f290`, 3 de 3** (11.345 / 11.350 / 11.358 B
+  crudos). **Receta: cortar en `APPENDIX`, quitar copyright, colapsar.** 🔴 **Esto
+  CIERRA la pregunta que `energy` 31 dejó abierta:** allí la constante
+  `9.129 B / 59d8f0ba87ad` no se pudo reproducir y el control externo dio
+  `9.007 B / f87b9863f290`. **Este pase lo replica en una industria nueva: el
+  invariante real con esta receta es `f87b9863f290`.**
+- **AGPL-3.0 → `beb168f408de`** (34.523 B crudos), 2 de 2. *Receta: quitar
+  copyright, colapsar.*
+- **GPL-3.0 → `ebd05ddbbfe1`** (35.149 B), 2 de 2 — **más la cosecha pre-HTTPS
+  `d5936fd47ff4`** (35.147 B, `gbm`): **4 URL `http://` sobre 674 líneas
+  idénticas. Cosecha, NO texto modificado** (T160).
+
+**No se buscaron en profundidad:** los gestores de partidas de **consola
+homebrew** (3DS/Switch/Vita), los formatos de *savestate* de emulador como objeto
+jurídico distinto, ni el tier de **sincronización genérica** (`rclone`,
+`Syncthing`) como transporte de este plano — se nombran, **no se midieron**. Y
+**no se localizó ningún repo fundacional de origen LATAM en este plano**; el tier
+es europeo, norteamericano y chino.

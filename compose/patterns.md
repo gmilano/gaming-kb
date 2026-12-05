@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -6454,3 +6454,151 @@ resultado, de criptomonedas).
   fuente (**T151**). Se implementa el método; se compra la norma a ISO.
 - **El `UnityEnergySaver` es de autor individual y 36 ★**: se forkea y se asume
   mantenimiento propio, no se trata como dependencia viva.
+## 🆕 Recetas del pass cycle 37 (2026-12-05) — el plano de la partida guardada
+
+**Qué habilitan.** Las tres salen de un hecho medido: **ninguna de las cinco
+plataformas de backend abiertas implementa un flujo de solicitud de
+portabilidad** (`verticals/solutions.md`), y **ninguna de las 13 piezas del plano
+aplica IA a nada** (`agents/top.md`). El hueco es de producto, no de software.
+
+## 🆕 Receta 112: **El exportador de partida que responde a una solicitud** (Global) — la cadena MIT completa, montada contra el único estándar del mundo que fija formato y plazo
+
+**El problema del cliente.** Un publisher recibe una solicitud de portabilidad.
+Tiene que entregar el progreso del jugador **en formato legible por máquina**, en
+plazo, y poder demostrar que lo hizo. Hoy nadie tiene esa tubería.
+
+**Contra qué se especifica.** Se construye contra **GB/T 46901-2025** (China, en
+vigor 1-jul-2026) **no porque el cliente sea chino, sino porque es el único
+instrumento del mundo que pone números**: cinco pasos, **15 días hábiles**,
+**CSV/JSON/XML obligatorio**, régimen para **menores de 14**. Cumplir ese techo
+cubre por arriba a CPRA ("legible por máquina si es técnicamente factible"),
+GDPR art. 20 y LGPD art. 18 V.
+
+**El cableado, pieza a pieza — las cinco son MIT:**
+
+```
+[1] mtkennerly/ludusavi-manifest  (MIT) ──► catálogo de rutas de ~19.000 juegos
+         │  se consume como DATO (YAML), no se enlaza el binario
+         ▼
+[2] mtkennerly/ludusavi           (MIT) ──► localiza y copia la partida
+         │  `ludusavi backup --api` devuelve JSON: ese es el contrato
+         ▼
+[3] Z1ni/XGP-save-extractor       (MIT) ──► SOLO si hay SKU de Game Pass:
+         │  abre el contenedor WGS y lo deja en ficheros planos
+         ▼
+[4] normalizador propio  ◄── ESTO ES LO QUE NO EXISTE Y HAY QUE ESCRIBIR
+         │  mapea {ruta, blob} ──► {jugador, juego, timestamp, artefacto}
+         │  emite CSV + JSON + XML (los tres: el estándar no deja elegir)
+         ▼
+[5] TaloDev/backend               (MIT) ──► almacén por cuenta (rama `develop`)
+         │  o heroiclabs/nakama (Apache-2.0) si hay escala
+         ▼
+    paquete firmado + registro de entrega (fecha, alcance, solicitante)
+```
+
+**Las cuatro decisiones que hacen que esto sea entregable y no una demo:**
+
+1. **El paso [4] es el producto.** Los pasos 1-3 y 5 son software de terceros ya
+   escrito. **Lo que se vende es el normalizador de esquema y el registro de
+   entrega.** No prometer los otros cuatro como trabajo propio.
+2. **El manifiesto se consume como dato, no como dependencia de código.** Es MIT
+   y es un YAML: se *vendoriza con atribución* y se fija versión. Así el
+   entregable no hereda el ciclo de release de `ludusavi`.
+3. 🔴 **NO se usa `hoard` ni `mcthesw/game-save-manager`, por buenos que sean:
+   son AGPL-3.0** y este componente corre como servicio alojado (**T160**). Si
+   hace falta transporte entre dispositivos, **`OpenSave` (MIT)**.
+4. **Los tres formatos, no uno.** GB/T 46901-2025 no ofrece elección de formato;
+   emitir sólo JSON es incumplir con trabajo hecho.
+
+**Lo que NO se promete:**
+
+- **No se promete conformidad con GB/T 46901-2025.** La norma **no se compró ni se
+  leyó**: todo su contenido en esta KB es **fragmento de búsqueda con fuente
+  nombrada**. Se implementa *el método que las fuentes describen*; la conformidad
+  la dictamina quien tenga el texto.
+- **No se promete que el Data Act aplique.** Si un *cloud-save* de consumo es un
+  "servicio de tratamiento de datos" del art. 2 **está sin resolver**
+  (`intel/market.md`, EMEA).
+- **No se promete cobertura de Game Pass sin SKU a mano:** el paso [3] depende del
+  contenedor WGS y **no se probó** contra títulos de Microsoft Store distintos de
+  los que su README declara.
+
+## 🆕 Receta 113: **Cross-progression autoalojada sin contaminación AGPL** (Global) — el reparto por función, aplicado al eje de este plano
+
+**El problema.** El cliente quiere que el jugador siga su partida entre PC, Deck y
+móvil, alojándolo él. **La pieza que mejor lo hace, `hoard`, es AGPL-3.0: si se
+despliega como servicio, el backend se abre.**
+
+**El reparto que lo resuelve** — misma mecánica que esta KB usó en el cycle 34
+para `fribidi`/`Weblate`, con el eje cambiado:
+
+| Función | Pieza | Licencia | Dónde vive |
+|---|---|---|---|
+| Identidad y cuenta | `heroiclabs/nakama` | **Apache-2.0** | **Dentro** del servicio |
+| Almacén de saves por jugador | `TaloDev/backend` | **MIT** | **Dentro** |
+| Transporte dispositivo↔dispositivo | `Liquid-co/OpenSave` | **MIT** | **Dentro** (P2P, sin servidor central) |
+| Detección de rutas | `ludusavi-manifest` | **MIT** (dato) | Vendorizado |
+| **Historial/diff por fichero** | `rleeon/hoard` | **AGPL-3.0** | 🔴 **FUERA: herramienta del equipo de soporte, en su máquina. Nunca en el servicio.** |
+
+🔴 **La línea que compra la permisividad: `hoard` se usa como *herramienta
+interna de diagnóstico*, ejecutada por una persona, no como componente de la
+ruta de datos del producto.** Si entra en la ruta, AGPL muerde.
+
+**Lo que se escribe en propio:** el *merge* de conflictos (dos dispositivos, dos
+partidas, un jugador). **Ninguna pieza del tier lo resuelve** — `hoard` guarda
+historial y `OpenSave` sincroniza, pero **la política de qué partida gana es del
+juego, y no hay implementación abierta de ella.**
+
+## 🆕 Receta 114: **El gate de CI que rechaza un repo-cebo** (Global) — 20 líneas, y es lo que impidió que este pase publicase seis filas falsas
+
+**Por qué existe.** Este plano produjo **seis repos con licencia MIT, 33-55 ★ y
+CERO ficheros de fuente**, entregando un `.exe` por *Releases* con instrucciones
+para saltarse SmartScreen (**T161**). **Los filtros heredados (`size==0`,
+estrellas a 0) no los atrapan.** Un entregable que acepte dependencias por
+estrellas, las acepta.
+
+```bash
+#!/usr/bin/env bash
+# gate-bait.sh — corre en CI antes de aceptar cualquier dependencia de GitHub
+# Único criterio decisivo: CERO fuente + entrega por binario de release.
+set -uo pipefail
+R="$1"                        # "owner/repo"
+D=$(mktemp -d)
+trap 'rm -rf "$D"' EXIT
+
+# 1) rama real: NUNCA asumir main (este plano tiene main, master, dev y develop)
+B=$(git ls-remote --symref "https://github.com/$R" HEAD 2>/dev/null \
+    | sed -n 's|^ref: refs/heads/\([^\t]*\).*|\1|p')
+[ -z "$B" ] && { echo "SIN COMMITS o irresoluble: reintenta antes de declarar muerto"; exit 2; }
+
+git clone --depth 1 -q "https://github.com/$R" "$D/c" || exit 2
+
+# 2) el test que discrimina
+SRC=$(find "$D/c" -type f -not -path '*/.git/*' \
+      \( -name '*.rs' -o -name '*.py' -o -name '*.go' -o -name '*.js' -o -name '*.ts' \
+         -o -name '*.cs' -o -name '*.c' -o -name '*.cpp' -o -name '*.java' -o -name '*.sh' \) | wc -l)
+REL=$(grep -rlE 'releases/latest/download' "$D/c" --include='*.md' 2>/dev/null | wc -l)
+
+if [ "$SRC" -eq 0 ] && [ "$REL" -gt 0 ]; then
+  echo "RECHAZADO $R — cebo: 0 ficheros de fuente + entrega por binario de release"; exit 1
+fi
+[ "$SRC" -eq 0 ] && { echo "RECHAZADO $R — 0 ficheros de fuente"; exit 1; }
+
+# 3) licencia por BYTES, nunca por el badge de la API
+curl -fsS "https://raw.githubusercontent.com/$R/$B/LICENSE" -o "$D/L" \
+  || { echo "AVISO $R — sin LICENSE en la raíz: trátalo como SIN LICENCIA"; exit 1; }
+echo "OK $R — rama=$B fuente=$SRC licencia=$(wc -c <"$D/L")B"
+```
+
+**Las tres piernas que este gate NO usa, y por qué** (las probé y son malas):
+
+1. ❌ **Estrellas.** `SyncCrate` tiene **33 ★, las mismas que la granja, y es
+   real** (284 ficheros, 116 de fuente).
+2. ❌ **Texto de SmartScreen en el README.** Aparece en **`ludusavi`,
+   `Ludonimbus` y `carryover`**, legítimos: un binario OSS sin certificado EV la
+   dispara de verdad.
+3. ❌ **`size` del API.** La granja da 5-12 KB, no 0.
+
+**El coste de equivocarse en esta dirección es asimétrico y por eso el gate falla
+hacia rechazar:** publicar un cebo entrega a un cliente la instrucción de
+ejecutar un binario sin firma; rechazar un repo bueno cuesta una revisión manual.

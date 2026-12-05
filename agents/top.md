@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -6143,3 +6143,87 @@ de carbono**, ninguno mide un juego. ⇒ **El SGA Standard, la calculadora de
 Playing for the Planet y el reporte GCVA tienen CERO implementaciones abiertas.**
 No es una búsqueda fallida: es el resultado, y su causa económica está en
 `intel/market.md` (la regla de quién paga la factura).
+## 🏆 Pass 2026-12-05 (cycle 37) — el plano de la **PARTIDA GUARDADA**: trece piezas verificadas, ocho MIT, y la **18ª lección: una licencia MIT puede estar puesta sobre CERO líneas de fuente**
+
+**El plano.** El cycle 30 midió *qué pasa cuando el juego muere* (preservación,
+fin de vida). **Nunca se midió el tramo complementario: qué pasa cuando el
+JUGADOR se va y quiere llevarse su progreso.** Censo de virginidad corrido **con
+`-w`** sobre 34.384 líneas antes de buscar: `save data` **0**, `portability`
+**0**, `cross-progression` **0**, `account migration` **0**, `data export` **0**,
+`right to data` **0**, `savegame` 1, `portabilidad` 2. 🔵 **Lo que NO era virgen
+se declara:** `fin de vida` 8, `preservation` 7, `Stop Killing Games` 2 — todo
+del cycle 30 y **ninguno sobre sacar el dato**.
+
+🔴 **El resultado que distingue este plano de los 36 anteriores: por primera vez
+la oferta abierta NO es el cuello de botella.** Trece piezas reales, ocho de
+ellas MIT, la insignia con 6.650 ★. **El cuello es la licencia del lado
+servidor** (ver `intel/trends.md` T160).
+
+### El tier verificado — rama real por `git ls-remote --symref`, licencia leída en bytes
+
+| Pieza | Repo | Licencia (byte-leída) | ★ | Lang | Rama real | Ficheros / fuente | Qué resuelve en este plano |
+|---|---|---|---|---|---|---|---|
+| **ludusavi** | https://github.com/mtkennerly/ludusavi | **MIT** (1.089 B → `fe2a9817987f`) | 6.650 | Rust | `master` | 217 / 74 | El lector de referencia. Localiza y copia la partida de ~19.000 juegos en Windows/Linux/macOS, Proton incluido. **La pieza que un entregable usa para LEER.** |
+| **ludusavi-manifest** | https://github.com/mtkennerly/ludusavi-manifest | **MIT** (1.089 B → `fe2a9817987f`) | 195 | Rust | `master` | — | **El activo de verdad de este plano:** la base de datos de *dónde vive* cada partida. Sin este manifiesto, "exportar la partida" no tiene objeto. Es reutilizable sin arrastrar el ejecutable. |
+| **XGP-save-extractor** | https://github.com/Z1ni/XGP-save-extractor | **MIT** (1.070 B → `fe2a9817987f`) | 997 | Python | `main` | 7 / 1 | Abre el contenedor **WGS** de Xbox Game Pass / Microsoft Store y lo convierte en ficheros planos. **7 ficheros y 1 de fuente: es un script, y eso es exactamente lo que es** — no confundir con un repo-cebo (ver la nota de método). |
+| **OpenSave** | https://github.com/Liquid-co/OpenSave | **MIT** (1.143 B → `fe2a9817987f`) | 277 | Go | `main` | 988 / 787 | Sincronización **P2P** entre dispositivos emparejados, LAN o internet. La única pieza permisiva que hace *cross-progression* real sin servidor central. |
+| **steamCloudSaveDownloader** | https://github.com/pyscsd/steamCloudSaveDownloader | **MIT** (1.062 B → `fe2a9817987f`) | 56 | Python | `master` | 43 / 24 | Baja la partida de **Steam Cloud** a disco. El lado "sacar del silo" del plano. |
+| **SyncCrate** | https://github.com/stixez/SyncCrate | **MIT** (1.062 B → `fe2a9817987f`) | 33 | Rust | `main` | 284 / 116 | 🔵 **Fila que estuvo a punto de no publicarse por un prejuicio de método:** 33 ★ y nombre genérico la hacían sospechosa de granja. **El test de ficheros la absolvió: 284 ficheros, 116 de fuente.** Las estrellas no discriminan nada; ver T161. |
+| **Ludonimbus** | https://github.com/Shupian0510/Ludonimbus | **MIT** (1.068 B → `fe2a9817987f`) | 28 | Rust | `main` | 1.122 / 573 | Empujado **hoy mismo (2026-12-05)**. Proyecto joven pero con cuerpo real. Vigilar, no aún recomendar. |
+| **Game-Save-Manager** (dyang886) | https://github.com/dyang886/Game-Save-Manager | **GPL-3.0** (35.149 B → `ebd05ddbbfe1`) | 1.629 | JavaScript | `main` | 60 / 26 | El más estrellado de los gestores con GUI. **Copyleft: vive fuera del juego.** |
+| **game-save-manager** (mcthesw) | https://github.com/mcthesw/game-save-manager | **AGPL-3.0** (34.523 B → `beb168f408de`) | 1.163 | Rust | **`dev`** | 819 / 445 | ⚠️ **Rama por defecto `dev`** — ni `main` ni `master`. Una sonda fijada a cualquiera de los dos habría dado 404 falso. |
+| **SaveState** | https://github.com/Matteo842/SaveState | **GPL-3.0** (35.149 B → `ebd05ddbbfe1`) | 532 | Python | `main` | 225 / 136 | Autodetecta Steam, Epic, GOG y 28+ emuladores; zip con rotación. |
+| **GBM (Game Backup Monitor)** | https://github.com/MikeMaximus/gbm | **GPL-3.0, cosecha `http://`** (35.147 B → `d5936fd47ff4`) | 290 | VB.NET | `master` | 229 / 113 | 🔵 **El hash NO coincide con el GPL-3.0 canónico y NO es texto reescrito:** son 4 URL `http://`→`https://` sobre 674 líneas idénticas (ver T160). El decano del tier: sigue vivo (2026-12-01). |
+| **hoard** | https://github.com/rleeon/hoard | **AGPL-3.0** (34.523 B → `beb168f408de`) | 233 | Rust | `main` | 1.291 / 465 | Sincroniza PC↔Steam Deck con **historial de versiones** y es **autoalojable**. Técnicamente la mejor pieza del plano y **jurídicamente la peor para un entregable** (T160). |
+| **carryover** | https://github.com/akfaiz/carryover | **GPL-3.0** (35.149 B → `ebd05ddbbfe1`) | 42 | Go | `main` | 644 / 430 | Migración entre máquinas. Pequeño pero real. |
+
+**Cómo se verificó cada fila (y por qué el método importa este pase):**
+
+1. **Existencia y rama:** `git ls-remote --symref`. **Cuatro valores distintos de
+   rama por defecto en un solo pase: `main`, `master`, `dev` (`mcthesw`) y
+   `develop` (`TaloDev`).** Una sonda fijada a `main` habría dado **cinco 404
+   falsos**; fijada a `main`+`master`, dos.
+2. **Licencia:** `raw.githubusercontent.com/<repo>/<rama>/LICENSE`, en bytes.
+   Nunca el badge de la API.
+3. **Cuerpo real:** `git clone --depth 1` y recuento de ficheros de fuente. **Es
+   el test que decidió este pase** — ver el aviso de abajo.
+
+> ### ⚠️ AVISO DE MÉTODO — 18ª lección: **seis repos de este plano son CEBOS, y no se publican como datos**
+>
+> Censando `save backup steam` por estrellas, cuatro de los doce primeros
+> resultados contienen **exactamente dos ficheros: `README.md` y `LICENSE`. Cero
+> código.** Entregan un `.exe` por *GitHub Releases* y el README **instruye al
+> usuario a saltarse Windows SmartScreen** (*"More info → Run anyway"*).
+>
+> | Repo | ★ | size (KB) | Ficheros | Ficheros de **fuente** | Licencia | Entrega |
+> |---|---|---|---|---|---|---|
+> | `Boldtheagora/DoomDarkAges-GamePassSteamSync` | 34 | 5 | **2** | **0** | MIT | `releases/.../DoomDarkAgesSave.exe` |
+> | `badgeliontrellis/Avowed-WGSSaveMigrator` | 33 | 5 | **2** | **0** | MIT | binario de release |
+> | `Tideuishrink/IndianaJones-GamePassSaveBridge` | 33 | 5 | **2** | **0** | MIT | binario de release |
+> | `SplendorEmpress/Expedition33-GamePassSaveBridge` | 33 | 5 | — | — | MIT | binario de release |
+> | `VTM2006/craftworld-save-forge` | 55 | 1.186 | 6 | **0** | NONE | — |
+> | `Sortbyculvert/anomalith-steam-cloud-save-backup` | 37 | 12 | 5 | 1 | MIT | binario de release |
+>
+> 🔴 **Los dos filtros del pase 31 de `energy` NO los atrapan:** `size` es **5,
+> no 0**, y las estrellas son **33-34, no 0**. El único test que discrimina es
+> **`ficheros de fuente == 0` ∧ `enlace a releases/latest/download`**.
+>
+> 🔵 **Y dos piernas de firma que probé resultaron MALAS:** la coacción de
+> SmartScreen aparece en **repos legítimos** (`ludusavi`, `Ludonimbus`,
+> `carryover`) porque un binario OSS sin certificado EV la dispara de verdad; y
+> **`SyncCrate` tiene las mismas 33 ★ que la granja y es REAL** (284 ficheros,
+> 116 de fuente). **Filtrar por estrellas o por SmartScreen tira material
+> bueno.** Detalle completo en `intel/trends.md` **T161**.
+
+**Lo que este pass NO reclama:** no se midió ninguna pieza *de IA* nativa de este
+plano, porque **no se encontró ninguna**. Ni un repo del tier aplica modelo alguno
+a decidir qué fichero es una partida, a mapear esquemas entre dos juegos o a
+responder una solicitud de portabilidad. **El hueco de IA de este plano es total y
+es la oportunidad, no un fallo de búsqueda** (ver `compose/patterns.md`,
+Receta 112).
+
+⚠️ **Sobre el informe de sector que vuelve a aparecer:** las cuatro consultas
+regionales mandadas de este pase devolvieron **mayoritariamente *gambling***, con
+el *"State of AI in Gaming 2026"* de UNLV/KPMG (83 empresas) al frente. **Esta KB
+ya lo etiqueta como benchmark de *gambling*, no de videojuegos, desde el cycle 36:
+se confirma por tercera vez y no se recicla como hallazgo nuevo.**

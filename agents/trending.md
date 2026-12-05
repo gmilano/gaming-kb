@@ -1,8 +1,63 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
+
+## 🆕 2026-12-05 — pass cycle 37: **el plano de la PARTIDA GUARDADA** — trece piezas reales, y seis cebos que una licencia MIT hacía pasar por repos
+
+**Frontera con el cycle 30, antes de enumerar.** Aquel pass midió *el juego que
+muere*. Este mide *el jugador que se va y se lleva el dato*. Censo con `-w`:
+`portability` **0**, `save data` **0**, `cross-progression` **0**, `account
+migration` **0** sobre 34.384 líneas.
+
+### ★★★ Lo primero, porque afecta a cómo esta KB censa GitHub: **cuatro de los doce primeros resultados por estrellas son repos sin una sola línea de código**
+
+| Repo | ★ | size | Ficheros | **Fuente** | Entrega |
+|---|---|---|---|---|---|
+| `Boldtheagora/DoomDarkAges-GamePassSteamSync` | 34 | 5 KB | **2** | **0** | `.exe` de release |
+| `badgeliontrellis/Avowed-WGSSaveMigrator` | 33 | 5 KB | **2** | **0** | `.exe` de release |
+| `Tideuishrink/IndianaJones-GamePassSaveBridge` | 33 | 5 KB | **2** | **0** | `.exe` de release |
+| `SplendorEmpress/Expedition33-GamePassSaveBridge` | 33 | 5 KB | — | — | `.exe` de release |
+
+Mismo molde de README (7.915-8.021 B), banner en `postimg.cc`, licencia MIT
+**sobre cero fuente**, y texto que coachea al usuario a saltarse SmartScreen.
+🔴 **`size==0` y "estrellas a 0" —los dos filtros de `energy` 31— NO los
+atrapan.** El test que sí: `fuente==0 ∧ enlace a releases/latest/download`.
+Detalle y autocorrecciones en `intel/trends.md` **T161**.
+
+### Las piezas nuevas de esta semana, verificadas por bytes
+
+- **`mtkennerly/ludusavi`** — **MIT**, 6.650 ★, Rust, rama `master`, empujado
+  **2026-12-04**. El lector de referencia; ~19.000 juegos, Proton incluido.
+- **`mtkennerly/ludusavi-manifest`** — **MIT**, 195 ★. **El activo de datos del
+  plano:** el catálogo de dónde vive cada partida.
+- **`Z1ni/XGP-save-extractor`** — **MIT**, 997 ★. Abre el contenedor **WGS** de
+  Game Pass. **7 ficheros, 1 de fuente: es un script, y es legítimo** — el
+  contraste exacto con la granja de arriba.
+- **`Liquid-co/OpenSave`** — **MIT**, 277 ★, Go. Sincronización **P2P**; la única
+  pieza permisiva de transporte.
+- **`rleeon/hoard`** — **AGPL-3.0**, 233 ★, Rust, empujado **2026-12-04**.
+  Autoalojable con historial por fichero. 🔴 **La mejor del plano y la que un
+  entregable alojado no puede usar.**
+- **`mcthesw/game-save-manager`** — **AGPL-3.0**, 1.163 ★. ⚠️ **Rama por defecto
+  `dev`.**
+- **`TaloDev/backend`** — **MIT**, 107 ★. ⚠️ **Rama `develop`.** Único backend con
+  *saves* como primitiva.
+- **`Shupian0510/Ludonimbus`** — **MIT**, 28 ★, empujado **hoy 2026-12-05**.
+  Vigilar.
+- **`stixez/SyncCrate`** — **MIT**, 33 ★. 🔵 **Absuelta por el test de ficheros
+  tras sospecha infundada por su recuento de estrellas.**
+
+### ⚠️ Lo que las cuatro consultas regionales mandadas devolvieron, y por qué no es del plano
+
+Las cuatro (`AI gaming {región} 2026 adoption regulation players`) devolvieron
+**mayoritariamente *gambling***, encabezadas por el *"State of AI in Gaming
+2026"* de UNLV/KPMG (83 empresas). **Esta KB ya lo etiqueta como benchmark de
+*gambling* desde el cycle 36. Tercera confirmación; no se recicla como hallazgo.**
+Dato reutilizable y declarado como de terceros: ~**80 %** de las empresas
+encuestadas usan IA generativa, **1 de cada 5** reporta retorno medible, y la IA
+agéntica va rezagada por *compliance* y seguridad del jugador.
 
 ## 🆕 2026-12-04 — pass cycle 36: **el plano del VATIO** — quién mide el consumo, con qué instrumento y hacia qué documento
 

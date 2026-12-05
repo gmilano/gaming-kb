@@ -1,8 +1,205 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 37 (2026-12-05): **el plano de la PARTIDA GUARDADA — quién puede sacar su progreso, en qué formato y quién está obligado a entregarlo**
+
+**Frontera con el cycle 30, declarada antes de enumerar.** El cycle 30 (plano del
+final) midió **qué pasa cuando el juego muere**: preservación, fin de vida, el
+escudo de §1201, *Stop Killing Games*. **Este pass es el objeto distinto: qué pasa
+cuando el JUGADOR se va y se lleva el dato.** Censo de virginidad corrido **con
+`-w`** antes de buscar, sobre 34.384 líneas: `save data` **0**, `portability`
+**0**, `cross-progression` **0**, `account migration` **0**, `data export` **0**,
+`right to data` **0**, `savegame` **1**, `portabilidad` **2**, `cloud save` 3
+(raw) / **0** (word). 🔵 **Lo que NO era virgen se declara:** `fin de vida` 8,
+`preservation` 7, `EOL` 3 y `Stop Killing Games` 2 — **todo del cycle 30, y
+ninguno sobre sacar el dato.**
+
+### 🔴 T157 — ★★★ **La regla de "quién verifica" (T157 de `energy`) se confirma por su lado POSITIVO en una industria nueva — y la causalidad NO está establecida**
+
+El pase 31 de `energy` estableció: *el software abierto de un deber probatorio
+aparece donde el verificador es el CLIENTE FINAL, no donde es el regulador.* Lo
+midió por el lado negativo (EEUU exige un número al regulador → 0 repos).
+
+**Este plano es el primer caso positivo limpio de la flota.** El beneficiario del
+deber es **el individuo que pide su dato** — no un regulador que recibe un
+informe — y la oferta abierta es **la más abundante que esta KB ha medido en 37
+ciclos**: 13 piezas verificadas por bytes, 8 de ellas MIT, la insignia con 6.650 ★.
+
+🔴 **Y aquí está la honestidad que la regla necesita para no volverse superstición:
+NO hay vínculo causal demostrado.** `ludusavi` (2021) y la mayor parte del tier
+**son anteriores** a GB/T 46901-2025 y a la ampliación coreana, y **ninguno de los
+13 repos menciona una obligación legal como motivación**. Lo que existe es
+**correlación en la dirección que T157 predice**: donde el que verifica es el
+usuario, hay herramienta — porque el usuario la escribe para sí mismo, con o sin
+norma. **T157 predice bien la PRESENCIA de oferta; no explica su origen.** Se
+publica como confirmación direccional, no como causa.
+
+### 🔴 T158 — ★★★ **El instrumento de portabilidad más operativo del mundo es chino, y eso invierte el orden regional de esta KB por primera vez en 37 ciclos**
+
+**GB/T 46901-2025**, en vigor el **1-jul-2026**, es el primer estándar nacional
+que implementa el art. 45 de la PIPL: **cinco pasos, 15 días hábiles, formato
+obligatorio CSV/JSON/XML**, régimen para **menores de 14** y reglas para dato de
+tercero y destinatario extranjero.
+
+**Por qué es el hallazgo estructural del pase.** Treinta y seis planos anteriores
+encontraron el patrón *"la UE primero, el resto detrás"*. Aquí la UE llega con un
+instrumento **cuyo encaje sobre el objeto del plano no está resuelto** (¿es un
+cloud-save de consumo un "servicio de tratamiento de datos"?) y China llega con
+**un formato de fichero y un plazo en días hábiles**. **El art. 45 llevaba cinco
+años siendo un derecho inejercitable por falta de condiciones de la CAC: el
+estándar es lo que lo convierte en obligación con forma.**
+
+⚠️ `GB/T 46903-2025` aparece emparejado pero **sin texto primario localizable:
+SIN VERIFICAR**. Y el estándar **se obtuvo en inglés**: no se corrió consulta en
+chino, lo que por el precedente de `energy` 31 probablemente deja material fuera.
+
+### 🔴 T159 — ★★ **Una fecha de vigencia LATAM está viva hoy, y las dos respuestas posibles circulan a la vez**
+
+La **Ley 21.719** de Chile fija su entrada en vigencia el **1-dic-2026** —
+**cuatro días antes de este pase**. En **noviembre de 2026 el Congreso despachó
+el proyecto (Boletín 18.623-07) que la posterga al 15-oct-2027**, pendiente de
+promulgación y publicación en el Diario Oficial. **Varias guías comerciales
+siguen publicando 1-dic-2026 sin mencionar la postergación.**
+
+**No se resuelve aquí y no se arrastra ninguna de las dos fechas como cierta.**
+Precedente que obliga a esta cautela: el pase 24 de `automotive` vio una posición
+legislativa darse la vuelta en 48 horas. **El Diario Oficial no se abrió.**
+
+### 🔴 T160 — ★★★ **La geografía de licencia de este plano está INVERTIDA respecto a lo que un entregable necesita: lo permisivo es lo que corre en el PC del jugador, y lo AGPL es el servicio**
+
+Medido por bytes sobre 13 repos, y es un patrón limpio:
+
+| Qué hace la pieza | Licencia dominante | Ejemplos |
+|---|---|---|
+| **Lee/copia en el disco del jugador** (local, offline) | **MIT** | `ludusavi`, `XGP-save-extractor`, `steamCloudSaveDownloader`, `SyncCrate` |
+| **Sincroniza vía servidor, autoalojable, con historial** | **AGPL-3.0** | `hoard` (233 ★), `mcthesw/game-save-manager` (1.163 ★) |
+| GUI de escritorio | GPL-3.0 | `dyang886/Game-Save-Manager`, `SaveState`, `gbm`, `carryover` |
+
+🔴 **La consecuencia operativa, en una frase: la pieza técnicamente mejor del
+plano —`hoard`, que hace sincronización autoalojada con historial por fichero— es
+exactamente la que un estudio NO puede desplegar como servicio sin abrir su
+backend, porque AGPL muerde precisamente al servicio alojado.** Esto no es una
+casualidad de muestreo: es que quien escribe un sincronizador de servidor elige
+AGPL *para* impedir el SaaS propietario. **El reparto por función que esta KB ya
+midió en el cycle 34 se repite aquí con el eje cambiado.**
+
+🔵 **Sub-hallazgo de instrumento, y corrige un falso positivo propio:** `gbm`
+devolvió un hash GPL-3.0 (`d5936fd47ff4`, 35.147 B) **distinto** del canónico
+(`ebd05ddbbfe1`, 35.149 B). **No es texto reescrito:** `diff` da **674 líneas
+idénticas** y exactamente **cuatro diferencias de URL** (`http://`→`https://` en
+fsf.org y gnu.org, más `why-not-lgpl.html` bajo `/philosophy/`). **Es una COSECHA
+anterior del mismo texto de la FSF, no una licencia modificada.** Regla para la
+flota: **un desvío de 2 bytes sobre 674 líneas idénticas en un GPL es cosecha
+pre-HTTPS. NO lo reportes como "cuerpo reescrito".** Refina directamente la
+moraleja del pase 31 de `energy`: el valor de la constante es propiedad de la
+receta **y de la cosecha**.
+
+### 🔴 T161 — ★★★ **CLASE NUEVA DE FALLO DE DESCUBRIMIENTO: la granja-cebo de migración de partidas — una licencia MIT puesta sobre CERO líneas de fuente, entregando un .exe, y los DOS filtros del pase 31 de `energy` fallan**
+
+Censando `save backup steam` por estrellas, **cuatro de los doce primeros
+resultados** son esto:
+
+| Repo | ★ | size (KB) | Ficheros | **Fuente** | Licencia | Lo único que entrega |
+|---|---|---|---|---|---|---|
+| `Boldtheagora/DoomDarkAges-GamePassSteamSync` | 34 | 5 | **2** | **0** | MIT | `releases/latest/download/DoomDarkAgesSave.exe` |
+| `badgeliontrellis/Avowed-WGSSaveMigrator` | 33 | 5 | **2** | **0** | MIT | binario de release |
+| `Tideuishrink/IndianaJones-GamePassSaveBridge` | 33 | 5 | **2** | **0** | MIT | binario de release |
+| `SplendorEmpress/Expedition33-GamePassSaveBridge` | 33 | 5 | — | — | MIT | binario de release |
+
+**Verificado por clonado:** el repo contiene **exactamente dos ficheros,
+`README.md` y `LICENSE`. Cero código.** Los README son el mismo molde (7.915 /
+7.984 / 8.021 B), con banner alojado en `postimg.cc` y badges de shields.io.
+
+🔴 **Y el README coachea al usuario para que atraviese la defensa del sistema
+operativo**, literalmente: *"Windows SmartScreen may show 'Windows protected your
+PC'. Click **More info → Run anyway**"*, más la tranquilización *"does not
+require disabling Windows Defender"*. **Una licencia MIT que no cubre ninguna
+fuente, sobre un binario no auditable, con instrucciones para ignorar la
+advertencia del SO.**
+
+🔴 **POR QUÉ ESTA CLASE ES PEOR QUE LAS DOS ANTERIORES.** La granja de nombres
+cortos (`energy` 31) y la prueba técnica de empleo (`automotive` 24) **gastaban
+el tiempo del censor**. Esta, si una fila llega a publicarse, **entrega a un
+cliente la recomendación de ejecutar un binario sin firma saltándose
+SmartScreen.** El coste del fallo cambia de categoría.
+
+🔴 **LOS DOS FILTROS DE `energy` 31 FALLAN AQUÍ, Y HAY QUE DECIRLO EXPLÍCITAMENTE:**
+
+- `energy` 31 dijo **"FILTRA `size==0` EN EL CENSO"**. Aquí **`size` es 5, no 0.**
+- `energy` 31 observó que en su granja **todas las estrellas eran 0**. Aquí son
+  **33-34, y además casi idénticas entre sí** (compra de estrellas).
+
+**Son necesarios pero NO suficientes.** El test que **sí** discrimina, y es
+barato:
+
+```bash
+# EL GATE: cero ficheros de fuente + enlace a binario de release = cebo, no repo
+git clone --depth 1 -q "https://github.com/$R" /tmp/ck
+SRC=$(find /tmp/ck -type f -not -path '*/.git/*' \
+      \( -name '*.rs' -o -name '*.py' -o -name '*.go' -o -name '*.js' \
+         -o -name '*.ts' -o -name '*.cs' -o -name '*.c' -o -name '*.cpp' \) | wc -l)
+REL=$(grep -rlE 'releases/latest/download' /tmp/ck --include='*.md' | wc -l)
+[ "$SRC" -eq 0 ] && [ "$REL" -gt 0 ] && echo "CEBO — NO PUBLICAR"
+```
+
+🔵 **AUTOCORRECCIÓN, Y ES LA PARTE ÚTIL DE ESTE HALLAZGO — dos de mis propias
+piernas de firma eran malas:**
+
+1. **La coacción de SmartScreen NO es señal de cebo.** Aparece en **repos
+   legítimos**: `ludusavi` (2 ficheros), `Ludonimbus` (6), `carryover` (3) — porque
+   un binario OSS sin certificado EV **de verdad** dispara SmartScreen. Si hubiera
+   filtrado por esta pierna, habría tirado la pieza insignia del plano.
+2. **El recuento de estrellas no discrimina NADA.** `SyncCrate` tiene **33 ★ —
+   el mismo número que la granja— y es REAL**: 284 ficheros, 116 de fuente. **Estuve
+   a punto de no publicarla por prejuicio de método; el test de ficheros la
+   absolvió.**
+
+**Moraleja para la flota: la firma de este cebo tiene UNA sola pierna decisiva
+(fuente==0 ∧ enlace a release), no cinco. Las otras cuatro son ruido, y dos de
+ellas tiran material bueno.**
+
+### 🔴 T162 — ★★ **Corea construyó un derecho de portabilidad general y lo desplegó POR SECTORES — y los videojuegos no están entre los nominados**
+
+**PIPA art. 35-2** (개인정보 전송요구권) está en vigor desde el **13-mar-2025**,
+pero arrancó en **sanidad, telecomunicaciones y energía**. El **10-feb-2026** el
+Consejo de Ministros aprobó extenderlo **a todos los sectores**, con umbral de
+sujeto obligado (facturación > **180.000 M KRW** *y* ≥ **1 M** de titulares, o
+≥ 50.000 con dato sensible), inicio **previsto en agosto** y **un año de
+carencia** para grandes tratantes privados.
+
+**La lectura para un estudio: al juego la obligación no le llega por nominación
+sectorial, le llega por la cláusula general — más tarde y filtrada por tamaño.**
+Un estudio pequeño en Corea **no es sujeto obligado**; un publisher global sí.
+⚠️ **Si la ampliación está hoy en vigor NO se pudo confirmar: la fuente dice
+"previsto". No afirmarlo.**
+
+### 🔵 T163 — ★★ **Brasil: el derecho lleva ocho años escrito y la norma que lo haría ejecutable sigue sin existir — pero acaba de entrar en la agenda, y eso es la ventana**
+
+Portabilidad en el **art. 18, V de la LGPD** desde 2018. **La ANPD nunca dictó
+norma general** que la operacionalice. Lo que cambió en 2026: la **Lei 15.352
+(25-feb-2026)** convirtió a la ANPD en **agencia reguladora**, el Mapa de Temas
+Prioritarios 2026-2027 (**Res. CD/ANPD 30/2025**) puso los derechos del titular
+entre los ejes de fiscalización, y un documento de la ANPD de 2026 registra una
+**propuesta de portabilidad incorporada a la agenda regulatoria**.
+
+🟡 **Divergencia declarada:** una fuente sostiene que la **Res. CD/ANPD 19/2024**
+ya impone formato *estructurado, interoperable y legible por máquina*; **las
+demás no lo mencionan y el texto no se leyó. No usar sin confirmar.**
+
+---
+
+*Cycle 37 — **13 repos del plano verificados en tres canales** (`git ls-remote
+--symref` para rama, `raw.githubusercontent.com` para licencia en bytes,
+`search/repositories` con `repo:` para metadatos), **18 licencias byte-leídas**,
+**5 plataformas del tier de backend verificadas**, **1 falso positivo propio
+corregido** (`SyncCrate`), **1 desvío de hash explicado como cosecha** (`gbm`) y
+**6 repos-cebo identificados y NO publicados como datos**. Constantes de licencia:
+**MIT `fe2a9817987f` 10/10** sobre seis tamaños crudos distintos,
+**Apache-2.0 `f87b9863f290` 3/3**, **AGPL-3.0 `beb168f408de` 2/2**,
+**GPL-3.0 `ebd05ddbbfe1` 2/2 + cosecha `http://` `d5936fd47ff4`**. 2026-12-05.*
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 36 (2026-12-04): **el plano del VATIO — quién mide el consumo y hacia qué documento**
 

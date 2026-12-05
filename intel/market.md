@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -521,6 +521,31 @@ re-evaluating previous proposed ES levels for Game Consoles"*.
   afirmaciones climáticas (AB 1305 / SB 253 / SB 261), **ni DOE**. Si la hipótesis
   de "sustanciación" va a venderse, **ése es el trabajo del próximo pase** y está
   sin hacer.
+
+#### 🆕 cycle 37 (2026-12-05) — el plano de la partida guardada: **la única región de las cuatro donde el derecho existe en ~20 estatutos y en NINGUNO nombra una cuenta de juego**
+
+**El derecho está, el objeto no.** Más de veinte leyes estatales integrales
+vigentes en 2026 incluyen portabilidad (VCDPA de Virginia, CPA de Colorado,
+CTDPA de Connecticut y el resto del bloque). California, vía CPRA, es la que
+pone el adjetivo operativo: formato **estructurado, de uso común y legible por
+máquina**, transmisible a otra entidad *sin obstáculos*, **"cuando sea
+técnicamente factible"**. No hay ley federal de portabilidad.
+
+🔴 **El hueco, medido y declarado:** ninguna de las fuentes barridas conecta ese
+derecho con una **cuenta de juego, una partida guardada o un inventario de
+objetos virtuales**. No se localizó exención sectorial para videojuegos ni
+tratamiento de los *virtual items* como dato personal portable. **Es ausencia de
+RESULTADO en el canal de búsqueda, no una afirmación de que no exista.**
+
+- ⚠️ **No byte-leído:** Cal. Civ. Code §1798.130 y la Colorado Privacy Act se
+  citan **a través de fuentes secundarias de cumplimiento** (blogs de vendor).
+  El eCFR y los códigos estatales **no se abrieron**. No tratar como lectura
+  primaria.
+- **La frase comercial de la región:** la cláusula *"cuando sea técnicamente
+  factible"* es exactamente donde se decide el coste. Un estudio que ya tiene un
+  exportador no tiene que litigar la factibilidad: **la mata el que construye
+  antes de que se la pregunten.**
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -804,6 +829,40 @@ GCVA 5.1, ni el Review Report de 2023, ni las minutas completas: **todo viene de
 fragmentos del canal de búsqueda sobre PDFs alojados en un host inalcanzable.**
 Los límites de potencia concretos en modo navegación y reproducción **no se
 pudieron re-medir**, y el conteo de signatarios tampoco.
+
+#### 🆕 cycle 37 (2026-12-05) — el plano de la partida guardada: **la región tiene DOS instrumentos y el que más se cita (GDPR art. 20) es el más débil para este objeto — mientras el fuerte tiene un reloj con fecha**
+
+**Dos palancas, no una.**
+
+1. **GDPR art. 20** — portabilidad del dato personal. Es el que todo el mundo
+   cita y el que **peor encaja**: una partida guardada es en buena parte *estado
+   de juego*, no dato personal del titular.
+2. **Data Act (Reg. UE 2023/2854), capítulo VI — conmutación.** Aplicable desde
+   el **12-sep-2025**, y **sin régimen transitorio**: el art. 50 no se lo dio al
+   capítulo VI, de modo que cayó de golpe sobre contratos nuevos **y
+   preexistentes**. Preaviso máximo de dos meses, transición de 30 días; si es
+   técnicamente inviable, el proveedor debe decirlo **en 14 días hábiles**,
+   justificarlo y ofrecer alternativa de no más de siete meses.
+
+🔴 **El reloj que importa para un presupuesto:** las tarifas de conmutación,
+**incluidos los costes de egreso**, están limitadas al coste del proveedor
+**hasta el 12-ene-2027** y **prohibidas a partir de esa fecha**.
+
+🔴 **EL HUECO CENTRAL DEL PLANO EN ESTA REGIÓN, y es el que decide si el Data Act
+aplica a un juego:** ninguna fuente barrida dice si un **servicio de guardado en
+nube de consumo** (Steam Cloud, Xbox cloud saves, el backend propio de un
+estudio) es un *"servicio de tratamiento de datos"* del art. 2. La definición
+cubre IaaS, PaaS y SaaS con amplitud deliberada, pero **el encaje del cloud-save
+de consumo NO está resuelto en el canal de búsqueda.** Es la lectura obligada
+del próximo pase que retome este plano: **art. 2 del Reg. 2023/2854 en EUR-Lex,
+en bytes.**
+
+- 🟡 **En disputa, no arrastrar como hecho:** una fuente reporta que el *Digital
+  Omnibus* introduciría exenciones transitorias para contratos celebrados hasta
+  el 12-sep-2025. **No se verificó si se ha adoptado.**
+- ⚠️ **No byte-leído:** EUR-Lex no se abrió. Todo lo anterior es fragmento de
+  búsqueda con fuente nombrada.
+
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -1067,6 +1126,57 @@ catálogo** (host no alcanzado); **METI y MOTIE no se consultaron en primaria**;
 el dato de **carbono incorporado de consolas portátiles** que apareció en el
 barrido (`climatecost.org`, *Handheld Game Console Embodied Carbon*)
 **no se verificó ni se le midió licencia: NO CITAR.**
+
+#### 🆕 cycle 37 (2026-12-05) — el plano de la partida guardada: ★★★ **LA REGIÓN VA DELANTE, Y ROMPE EL PATRÓN DE ESTA KB: el instrumento más operativo de portabilidad del mundo es un estándar CHINO en vigor desde el 1-jul-2026**
+
+**Treinta y seis planos de esta KB han encontrado a la UE primero. Este no.**
+
+🔴 **China — GB/T 46901-2025.** Primer estándar nacional que implementa el
+derecho de portabilidad del **art. 45 de la PIPL**. Emitido el **31-dic-2025**,
+**en vigor el 1-jul-2026**. Lo que lo hace el instrumento más operativo del
+plano, en cualquier región:
+
+| Elemento | Lo que fija |
+|---|---|
+| Proceso | **Cinco pasos**: iniciación, verificación, tratamiento, exportación, importación |
+| Plazo | **15 días hábiles** de respuesta |
+| Formato | **Estructurado y legible por máquina, obligatorio: CSV / JSON / XML** |
+| Menores | Régimen propio para **menores de 14 años** |
+| Terceros | Reglas para el dato de tercero arrastrado en la transferencia, y para destinatarios en el extranjero |
+
+**Por qué esto importa más que el art. 45 en sí:** el art. 45 condicionaba la
+transferencia a requisitos que la CAC nunca especificó, así que durante cinco
+años fue **un derecho que nadie podía ejercer**. El estándar es el que lo
+convierte en obligación con forma.
+
+🔵 **Corea — PIPA art. 35-2, 개인정보 전송요구권 ("derecho de requerimiento de
+transmisión", MyData).** En vigor desde el **13-mar-2025**, pero **con despliegue
+POR SECTORES**: arrancó en **sanidad, telecomunicaciones y energía**. El
+**10-feb-2026** el Consejo de Ministros aprobó la ampliación **a todos los
+sectores**, con umbrales de sujeto obligado (facturación media > **180.000
+millones KRW** *y* ≥ **1 millón** de titulares, o ≥ 50.000 con dato sensible),
+inicio previsto en **agosto** y carencia de un año para los grandes tratantes
+privados.
+
+🔴 **El dato que un estudio necesita: los videojuegos NO están entre los sectores
+enumerados del arranque.** La obligación le llega al juego por la vía general, no
+por una nominación sectorial — y por eso llega **más tarde y con umbral de
+tamaño**.
+
+- 🟡 **En disputa / no confirmado:** si la ampliación coreana está **efectivamente
+  en vigor hoy (2026-12-05)** no se pudo determinar con el canal de búsqueda; la
+  fuente da "agosto" como *previsto*. **No afirmarlo.**
+- 🟡 **GB/T 46903-2025** aparece emparejado con el anterior (alcance, plazos,
+  formatos, tarifas, y un régimen de auditoría bienal para grandes tratantes),
+  pero **no se localizó texto primario: detalles SIN VERIFICAR.**
+- ⚠️ **No byte-leído:** TC260, SAMR, CAC y el 국가법령정보센터 **no se abrieron**.
+- 🔴 **HUECO DECLARADO: Japón (APPI), India, Australia y Nueva Zelanda NO
+  MEDIDOS** en este plano. La pata coreana se corrió **en coreano** y pagó (el
+  desglose sectorial y los umbrales no salieron en inglés). **La pata china se
+  obtuvo EN INGLÉS; no se corrió consulta en chino, y por el precedente del pase
+  31 de energía eso probablemente deja hallazgos sobre la mesa.** Japonés e hindi
+  **no se corrieron**.
+
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -1359,6 +1469,48 @@ leído**; **Argentina, Chile, Colombia y Perú NO BUSCADOS** en este plano; ning
 diario oficial alcanzado; y **ninguna autoridad latinoamericana publica código ni
 esquema de este plano**, a diferencia de lo que `enterprise` 36 encontró en HMRC
 y Skatteetaten para su plano fiscal.
+
+#### 🆕 cycle 37 (2026-12-05) — el plano de la partida guardada: **la región donde el derecho está escrito y la norma que lo haría ejecutable NO existe — y donde una fecha de vigencia está viva HOY**
+
+🔴 **Chile — Ley 21.719, y la fecha se decidió hace cuatro días.** La ley
+(publicada el 13-dic-2024) fija su vigencia en *"el día primero del mes
+vigésimo cuarto posterior a la publicación"* = **1-dic-2026**. Una guía oficial
+de gobierno confirma esa fecha. **Pero en noviembre de 2026 el Congreso despachó
+el proyecto (Boletín 18.623-07) que posterga la vigencia al 15-oct-2027**, y a
+la fecha de las fuentes **faltaba promulgación y publicación en el Diario
+Oficial**.
+
+⚠️ **Estado real a 2026-12-05, declarado como disputa y NO resuelto:** la fecha
+legalmente vigente sigue siendo el **1-dic-2026** — es decir, **la ley habría
+entrado en vigor hace cuatro días** — salvo que la postergación se haya
+publicado en el entretanto. **Varias guías comerciales siguen afirmando
+1-dic-2026 sin mencionar la postergación.** El **Diario Oficial no se abrió**:
+esto es la lectura obligada e inmediata del próximo pase. **No se afirma ninguna
+de las dos fechas como cierta.**
+
+🔵 **Brasil — el derecho existe, el instrumento no.** Portabilidad en el
+**art. 18, V de la LGPD**. La ANPD **no ha dictado norma general** que la
+operacionalice, y el detalle está delegado a esa regulación inexistente.
+
+- 🟡 **Divergencia declarada entre fuentes:** un análisis sostiene que la
+  **Resolución CD/ANPD nº 19/2024** ya exige entregar en formato *estructurado,
+  interoperable y legible por máquina*; **las demás fuentes no lo mencionan.**
+  **No se leyó el texto de la resolución. No usar ese dato sin confirmarlo.**
+- **Lo que sí está firme:** la **Lei 15.352, de 25-feb-2026**, convirtió a la
+  ANPD en **agencia reguladora**; el Mapa de Temas Prioritarios 2026-2027
+  (Res. CD/ANPD nº 30/2025) pone los derechos del titular entre los ejes de
+  fiscalización; y un documento de la propia ANPD de 2026 registra una
+  **propuesta de portabilidad incorporada a la agenda regulatoria**. Traducción
+  comercial: **la norma que falta está anunciada, y quien llegue con exportador
+  hecho llega antes que ella.**
+- **ECA Digital (Lei 15.211/2025), en vigor desde el 17-mar-2026**, con la ANPD
+  como fiscalizadora. Relevante para juego con público infantojuvenil, pero
+  **ninguna fuente lo conecta con portabilidad**: se nombra para no inflarlo.
+
+🔴 **HUECO DECLARADO: México, Colombia, Argentina y Perú NO MEDIDOS.** La pata
+LATAM se corrió en **español sobre Chile** y en **portugués sobre Brasil**.
+**No se presenta Chile ni Brasil como "LATAM".**
+
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -1371,6 +1523,47 @@ y Skatteetaten para su plano fiscal.
 - 🔴 **El deber lingüístico no tiene instrumento abierto en NINGUNA región.** No hay repo que determine si una SKU debe salir en una lengua, ni que cruce el inventario de idiomas con la región de venta. Es la misma forma de hueco que el plano del hogar protegido encontró en energía: **el regulador exige un resultado que nadie modela.**
 - 🔴 **Y el verificador de la licencia del glifo apunta al revés** (T140): `fontbakery` responde la pregunta del catálogo, no la del estudio.
 - **La contradicción operativa del plano, en una frase:** **cumplir el deber lingüístico obliga a ampliar el subset de la fuente, y ampliar el subset es el acto que la OFL condiciona.** Las dos tablas —regiones de venta y transformaciones de build— tienen que mirarse juntas, y hoy ningún estudio las mira juntas.
+
+
+#### 🆕 cycle 37 (2026-12-05) — el plano de la partida guardada: **el primer plano de esta KB donde la oferta abierta es ABUNDANTE y el problema es de LICENCIA, no de existencia — y donde el orden de las regiones se invierte**
+
+**El mapa del plano, en una tabla.**
+
+| Región | Instrumento | Estado | ¿Formato impuesto? |
+|---|---|---|---|
+| **APAC (China)** | GB/T 46901-2025 (PIPL art. 45) | **En vigor 1-jul-2026** | ✅ **CSV/JSON/XML, 15 días hábiles** |
+| **APAC (Corea)** | PIPA art. 35-2 (MyData) | En vigor 13-mar-2025, **por sectores; juegos no enumerados** | Parcial |
+| **EMEA** | Data Act cap. VI + GDPR art. 20 | Aplicable 12-sep-2025; **egreso prohibido 12-ene-2027** | ⚠️ Encaje del cloud-save **sin resolver** |
+| **North America** | ~20 estatutos estatales + CPRA | Vigentes | "Legible por máquina" **si es técnicamente factible** |
+| **LATAM** | LGPD art. 18 V / Ley 21.719 | **Norma operativa inexistente; fecha chilena en disputa** | ❌ |
+
+🔴 **Los dos hechos que ordenan todo el plano:**
+
+1. **La oferta abierta NO es el cuello.** Trece piezas verificadas por bytes, de
+   las cuales **ocho son MIT**. Por primera vez en esta KB el problema no es que
+   falte software: es **cuál se puede embarcar**.
+2. **Y la geografía de licencia está invertida respecto a lo que un entregable
+   necesita** (ver **T160**): lo **permisivo es local y offline** (`ludusavi`,
+   `XGP-save-extractor`), y lo **AGPL es justo el lado servidor** (`hoard`,
+   `mcthesw/game-save-manager`) — que es lo que un estudio desplegaría como
+   servicio. **La pieza técnicamente mejor del plano es la jurídicamente
+   inembarcable.**
+
+**Lo que este pass NO reclama como nuevo:** que la especificación de un plano no
+sea abierta aunque sus implementaciones lo sean (cerrado en el cycle 33 y
+confirmado en el 36) — aquí no aplica, porque **GB/T 46901-2025 es una norma
+nacional de pago y no se compró**. Tampoco se reclama la regla de "quién
+verifica" (**T157 de energía**): este plano la **confirma en su dirección
+positiva**, pero la causalidad **no está establecida** — ver T157 de este pass.
+
+⚠️ **HUECO DE CANAL, DECIMOQUINTO PASE CONSECUTIVO DE LA FLOTA SIN TEXTO
+REGULATORIO PRIMARIO.** EUR-Lex, eCFR, TC260/SAMR/CAC, 국가법령정보센터, Diario
+Oficial de Chile y los textos de la ANPD **no se abrieron**. **TODO el contenido
+regulatorio de este pase (GB/T 46901-2025, PIPA art. 35-2 y su ampliación de
+feb-2026, Data Act cap. VI y el reloj del 12-ene-2027, CPRA, LGPD art. 18 V,
+Res. CD/ANPD 19/2024 y 30/2025, Lei 15.352, Lei 15.211/2025, Ley 21.719 y el
+Boletín 18.623-07) es FRAGMENTO DE BÚSQUEDA CON FUENTE NOMBRADA. NO presentarlo
+como byte-read.**
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

@@ -1,8 +1,68 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
+
+## 🆕 2026-12-05 — pass cycle 37: **el plano de la partida guardada** — el instrumento de censo cambió otra vez, y esta vez el que falla es un filtro propio de la flota
+
+### ★★★ Corrección de instrumento que afecta a TODA la flota: **`size` y las estrellas NO filtran la granja de este plano**
+
+`energy` 31 dejó dos filtros: **"filtra `size==0`"** y la observación de que su
+granja tenía **todas las estrellas a 0**. Medido hoy sobre la granja de este
+plano:
+
+| Filtro de `energy` 31 | Valor en la granja de cycle 37 | ¿Filtra? |
+|---|---|---|
+| `size == 0` | **5-12 KB** | ❌ **No** |
+| estrellas == 0 | **33-55** | ❌ **No** |
+| `git ls-remote` vacío | resuelve bien | ❌ **No** |
+| **ficheros de fuente == 0** | **0** | ✅ **Sí** |
+| **enlace `releases/latest/download`** | presente | ✅ **Sí** (como confirmación) |
+
+**El canal que discrimina es `git clone --depth 1` + recuento de extensiones de
+fuente.** Cuesta ~2 s por repo y es el único que separó los 13 reales de los 6
+cebos.
+
+### ★★ Cuatro valores distintos de rama por defecto en un solo pase
+
+`main`, `master`, **`dev`** (`mcthesw/game-save-manager`) y **`develop`**
+(`TaloDev/backend`). `energy` 31 avisó de `master`; **este pase añade dos
+valores más.** Una sonda fijada a `main` habría producido **cinco 404 falsos** en
+este plano; fijada a `main`+`master`, dos. **`git ls-remote --symref` SIEMPRE.**
+
+### ★★ Las constantes de licencia, y una que cierra una pregunta abierta de `energy` 31
+
+| Licencia | Constante normalizada | Replicación | Tamaños crudos distintos |
+|---|---|---|---|
+| MIT | **1.020 B / `fe2a9817987f`** | **10/10** | 6 (1.062→1.143 B) |
+| Apache-2.0 | **9.007 B / `f87b9863f290`** | **3/3** | 3 (11.345/11.350/11.358 B) |
+| AGPL-3.0 | **`beb168f408de`** | 2/2 | 1 (34.523 B) |
+| GPL-3.0 | **`ebd05ddbbfe1`** | 2/2 | 1 (35.149 B) |
+| GPL-3.0 **cosecha `http://`** | **`d5936fd47ff4`** | 1 (`gbm`) | 35.147 B |
+
+🔴 **El Apache CIERRA lo que `energy` 31 dejó abierto.** Allí
+`9.129 B / 59d8f0ba87ad` no se pudo reproducir con tres recetas y el control
+externo (`kubernetes`, `kafka`) dio `9.007 B / f87b9863f290` 5/5. **Aquí replica
+3/3 en una industria nueva: el invariante con la receta publicada es
+`f87b9863f290`.** La receta, siempre junta: **cortar en `APPENDIX`, quitar
+copyright, colapsar espacio**.
+
+🔵 **Y el GPL de `gbm` NO es texto reescrito**, que es el falso positivo que
+`energy` 31 avisó que se generaría: `diff` da **674 líneas idénticas** y **4
+diferencias de URL** `http://`→`https://`. **Cosecha pre-HTTPS de la FSF.**
+Regla: **2 bytes de desvío sobre 674 líneas idénticas = cosecha, no modificación.**
+
+### Repos del plano, por eslabón de la cadena
+
+1. **Manifiesto** — `mtkennerly/ludusavi-manifest` (MIT, 195 ★)
+2. **Lector** — `mtkennerly/ludusavi` (MIT, 6.650 ★, `master`)
+3. **Contenedor WGS** — `Z1ni/XGP-save-extractor` (MIT, 997 ★)
+4. **Transporte** — `Liquid-co/OpenSave` (MIT, 277 ★) · `rleeon/hoard` (**AGPL**, 233 ★)
+5. **Almacén de cuenta** — `TaloDev/backend` (MIT, `develop`) · `heroiclabs/nakama` (Apache-2.0, 13.812 ★)
+
+**Las cinco de la ruta recomendada son MIT.** Primera cadena permisiva completa
+en 37 ciclos.
 
 ## 🆕 2026-12-04 — pass cycle 36: **el plano del vatio** — el canal de medida de GitHub cambió, y hay que decirlo antes de los repos
 
