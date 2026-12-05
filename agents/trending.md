@@ -4,6 +4,131 @@ region: Global
 updated: 2026-12-05
 ---
 
+## 🆕 2026-12-05 — pass cycle 38: **el plano del PRODUCTO DEFECTUOSO** — la capa agéntica de este plano es permisiva y real, pero el NOMBRE del plano no devuelve software: devuelve contratos
+
+**Frontera con el cycle 29 y con el cycle 36, declarada antes de enumerar.** El
+cycle 29 midió *el invitado* (responsabilidad del host por código ajeno:
+aislamiento, DSA, intermediación). El cycle 36 midió el deber de **ciberseguridad**
+del CRA (`fabricante` vs `steward`). **Este pass mide el objeto distinto: el DAÑO
+CIVIL.** Quién paga cuando el juego —como *producto*— rompe algo, y con qué
+prueba. Censo de virginidad con `-w` sobre **34.755 líneas**, corrido ANTES de
+buscar: `product liability` **0**, `PLD` **0**, `2024/2853` **0**, `2853` **0**,
+`AILD` **0**, `responsabilidad civil` **0**, `producto defectuoso` **0**,
+`strict liability` **0**, `design defect` **0**, `tort` **0**, `carga de la
+prueba` **0**, `burden of proof` **0**, `indemnización` **0**, `85/374` **0**,
+`GPSR` **0**, `recall` **0**, `escrow` **0**, `Copyright Office` **0**,
+`human authorship` **0**.
+
+🔵 **Lo que NO era virgen se declara Y SE ATRIBUYE, no se revende.** `responsabilidad`
+censó **13 y atribuí las trece**: **siete son topes contractuales de EULA** (el de
+**US$10** de AMD, cycle 29/31), **tres** son *responsabilidad del agente por su
+output*, **una** es el host de UGC del cycle 33, **una** es el reparto de tiers, y
+**una sola dice «responsabilidad de fabricante» — y es la del CRA, es decir
+CIBERSEGURIDAD, no daños** (`intel/trends.md:2220`). `Roblox` censó **77 y
+ninguna de las 77 es de responsabilidad por producto**. `defectuoso` censó **1 y
+es un *instrumento* defectuoso, no un producto**. `daños` censó **4: dos de
+copyright (Suno), una de *loot boxes* en Brasil, una de un proyecto de ley de
+Washington**. ⇒ **El `-w` decía «ocupado»; la atribución dijo «virgen». El censo
+`-w` es NECESARIO Y NO SUFICIENTE, por cuarta vez en la flota.**
+
+### ★★★ Lo primero, porque es un defecto de BÚSQUEDA y no de licencia: **buscar el plano por su propio nombre devuelve TRES repos, y los tres son contratos pegados en un README**
+
+`product liability` en `search/repositories`: **115 en total, 3 con ≥10 ★**. Los tres:
+
+| Repo | ★ | Licencia | `size` | Último push | Qué es REALMENTE |
+|---|---|---|---|---|---|
+| [Rastaman4e/-1](https://github.com/Rastaman4e/-1) | 83 | `NULL` | **0 KB** | 2021-04-16 | Los **términos de servicio de NiceHash** pegados en la descripción |
+| [mdxedia/Awsome-Cash](https://github.com/mdxedia/Awsome-Cash) | 37 | `NULL` | **0 KB** | 2017-04-06 | Unos **Website Terms of Service** traducidos |
+| [NestieGuilas/Marketing-Platform-](https://github.com/NestieGuilas/Marketing-Platform-) | 26 | `BSL-1.0` | 11 KB | 2021-07-14 | Los **Google Analytics Terms of Service** |
+
+**La frase «product liability» vive en el *boilerplate* legal, no en el código.**
+Un repo que la contiene es, con probabilidad alta, un volcado de contrato.
+
+🆕 **Y ESO RESUCITA UN FILTRO QUE EL CYCLE 37 DECLARÓ MUERTO HACE UN PASS.** El
+cycle 37 midió la granja de su plano y escribió que el filtro `size == 0` de
+`energy` 31 **«❌ No filtra»** (la granja tenía 5-12 KB). Medido hoy sobre este
+defecto: **`size == 0` filtra DOS DE LOS TRES**, y el tercero cae con `push <
+2022`. ⇒ **UN FILTRO NO MUERE: DEJA DE SERVIR PARA UNA CLASE DE DEFECTO. `size ==
+0` está muerto contra la GRANJA GENERADA y vivo contra el VOLCADO DE CONTRATO.
+Al retirar un filtro hay que nombrar la clase contra la que se retira, o el
+siguiente pass lo pierde entero.** Corrección directa al cycle 37, medida al pass
+siguiente.
+
+⇒ **Consecuencia de método para este plano: hay que buscar por el ARTEFACTO DE
+PRUEBA (atestación, provenance, SBOM, log de crash), no por el concepto
+jurídico.** Así se encontró todo lo que sigue.
+
+### La capa agéntica del plano: **ocho piezas reales, siete permisivas, y el triaje de crash es un tail de 1-3 ★**
+
+Pares medidos hoy en `search/repositories` (*total* / *con ≥10 ★*):
+`sbom agent LLM` **28 / 7**, `vulnerability triage agent LLM` **38 / 3**,
+`build provenance attestation` **58 / 5**, `game crash reporting` **96 / 7**,
+`crash triage LLM` **20 / 0**, `crash triage agent` **31 / 0**,
+`incident postmortem agent LLM` **24 / 0**, `liability agent LLM` **6 / 0**,
+`defect evidence compliance agent` **0 / 0**, `release attestation game` **0 / 0**.
+
+| Agente | ★ | Licencia (**byte-leída**) | Push | Qué resuelve de este plano |
+|---|---|---|---|---|
+| [0sec-labs/0security](https://github.com/0sec-labs/0security) | **1.723** | **Apache-2.0** (`LICENSE-APACHE` 11.323 B · `9b99582fe11a`) | 2026-12-05 | Agentes de revisión de código, seguridad de apps LLM y análisis de dependencias. El más grande de la capa y **el único con push el día de la medición** |
+| [Trusera/ai-bom](https://github.com/Trusera/ai-bom) | 370 | **Apache-2.0** (10.758 B · `e55b2cb48c67`) | 2026-05-24 | Descubre cada agente, modelo y API en la infraestructura ⇒ **el inventario de la parte del producto que «aprende»**, que es exactamente la que el PLD señala |
+| [apisec-inc/mcp-audit](https://github.com/apisec-inc/mcp-audit) | 168 | **MIT** (1.063 B · `0188cdf17d4d` → constante **1.020 B** `fe2a9817987f`) | 2026-08-18 | Qué puede alcanzar un agente: escanea configs MCP por secretos y APIs en la sombra |
+| [kubernetes-sigs/tejolote](https://github.com/kubernetes-sigs/tejolote) | 75 | **Apache-2.0** (**11.357 B · `c71d239df917`**, plantilla limpia exacta) | 2026-12-01 | **Observa la build y emite la *provenance* SLSA firmada** — el agente que produce la prueba, no el que la lee |
+| [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | 73 | ⚠️ **`NOASSERTION`** (687 B · `fc5b6edb08ce`) | 2026-12-04 | Red-teaming de aplicaciones agénticas. **Ver el aviso de licencia abajo: su fichero DICE «Apache License» y NO ES el grant** |
+| [saasvista/aibom-scanner](https://github.com/saasvista/aibom-scanner) | 23 | **Apache-2.0** (10.760 B · `ab02165f6fcd`) | 2026-11-09 | Mapea SDK de IA, servidores MCP y herramientas de agente contra NIST AI RMF / ISO |
+| [ByteRay-AI/Xpsd](https://github.com/ByteRay-AI/Xpsd) | 17 | **Apache-2.0** (11.343 B · `6441f37befe9`) | 2026-10-21 | ★ **Triaje de ALCANZABILIDAD: pasa el hallazgo del escáner a un agente LLM que decide si es explotable.** Es, literalmente, la pregunta que decide el defecto |
+| [Nathan-Luevano/AutoFTE](https://github.com/Nathan-Luevano/AutoFTE) | **3** | **MIT** (1.071 B · `600cebc05332` → constante **1.020 B**) | 2026-11-13 | Triaje de crash *local-first* para salida de fuzzing: dedup por stack-hash, análisis de mitigaciones del binario |
+
+⚠️ **Y la tabla termina en 3 ★ porque la capa termina en 3 ★.** `crash triage
+LLM` da **20 repos y NINGUNO llega a 10 ★**; los mejores son `AutoFTE` (3 ★),
+`cpprhtn/raon` (1 ★, MIT), `HenryCooper86/oxfuzz` (1 ★, MIT, push 2026-12-05) y
+`feigo808/triagemate` (**0 ★**). `incident postmortem agent LLM` **24 / 0**.
+⇒ **El agente que convierte un volcado de crash en una decisión escrita sobre el
+defecto NO EXISTE con adopción. Es el hueco más grande de este plano y es
+construible: hay dos piezas MIT de 1-3 ★ sobre las que montarlo.**
+
+### 🔴 Tres defectos de licencia medidos hoy, y uno es de MI PROPIO INSTRUMENTO
+
+1. ⚠️ **`in-toto/in-toto` (1.062 ★): su `LICENSE` entero son 560 B y es el
+   ENCABEZADO CORTO de Apache-2.0, no el grant.** Texto completo leído: nombra
+   «Licensed under the Apache License, Version 2.0» y remite a la URL. **No hay
+   texto de concesión en el repo.** La API de GitHub dice `NOASSERTION` **y tiene
+   razón**. ⇒ Para un SBOM, `NOASSERTION` es la respuesta CORRECTA aquí, y es la
+   tercera vez que esta KB mide un `NOASSERTION` inocente (Receta 83).
+2. ⚠️ **`NuGuardAI/nuguard` (73 ★): fichero de 687 B cuya primera línea es
+   «Apache License» y que NO CONTIENE Apache-2.0** (el grant son 11.357 B). Es el
+   caso **inverso** al anterior: aquí el fichero *nombra* una licencia que no
+   lleva. `NOASSERTION` también es correcto. ⇒ **Un fichero llamado `LICENSE` que
+   empieza con el nombre de una licencia no es prueba de nada; 687 B lo desmiente
+   por aritmética.**
+3. 🆕 **EL DEFECTO ERA MÍO, Y LO PUBLICO PORQUE CASI SALE COMO HALLAZGO.** Mi
+   primera sonda sobre `0sec-labs/0security` (**1.723 ★**) devolvió
+   **`NO-LICENSE-FILE`** y estuve a punto de escribir «repo insignia de 1.723 ★
+   sin fichero `LICENSE`», que es el hallazgo del cycle 33 sobre `apache/fineract`.
+   **Era falso: el fichero existe y se llama `LICENSE-APACHE`.** Mi lista de
+   nombres de fichero no lo incluía. ⇒ **UN VEREDICTO «NO HAY LICENCIA» NO VALE
+   MÁS QUE LA LISTA DE NOMBRES CON QUE SE BUSCÓ. Hay que probar `LICENSE`,
+   `LICENSE.txt`, `LICENSE.md`, `LICENCE`, `COPYING`, `LICENSE-APACHE`,
+   `LICENSE-MIT` y `NOTICE` en TODAS las ramas antes de declarar la ausencia — y
+   cotejar siempre contra el campo `license` de la API, que aquí decía
+   `Apache-2.0` y era quien tenía razón.** El hallazgo de `fineract` sigue en pie;
+   este no era otro caso.
+
+### 🟢 Lo que este pass NO reclama
+
+- ⚠️ **NO leí NI UNA LÍNEA de texto regulatorio primario.** `eur-lex.europa.eu`
+  da **HTTP 000 por `curl` Y `ENOTFOUND` por `WebFetch`** — los dos canales, el
+  mismo fallo de DNS. **Detalle y consecuencia en `intel/trends.md` (T164) y en
+  `intel/market.md`.**
+- **No es replicación del cycle 32.** Busqué el patrón «grant permisivo con una
+  prohibición en el MISMO fichero» en `backtrace-labs/backtrace-unity` (2.246 B,
+  el doble de un MIT) y **NO está**: son **dos avisos MIT apilados**, el del
+  plugin y el de la librería JSON vendorizada (Newton-King). Benigno. **Resultado
+  negativo declarado, no omitido.**
+- Las búsquedas regionales mandadas devolvieron **otra vez mayoritariamente
+  *gambling***, con el *State of AI in Gaming 2026* de UNLV/KPMG (83 empresas) al
+  frente. **Esta KB ya lo etiqueta como benchmark de *gambling* desde el cycle 36
+  y el cycle 37 lo confirmó por tercera vez: ésta es la CUARTA. No se recicla.**
+
 ## 🆕 2026-12-05 — pass cycle 37: **el plano de la PARTIDA GUARDADA** — trece piezas reales, y seis cebos que una licencia MIT hacía pasar por repos
 
 **Frontera con el cycle 30, antes de enumerar.** Aquel pass midió *el juego que

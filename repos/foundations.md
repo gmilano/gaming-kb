@@ -2726,3 +2726,67 @@ jurídico distinto, ni el tier de **sincronización genérica** (`rclone`,
 `Syncthing`) como transporte de este plano — se nombran, **no se midieron**. Y
 **no se localizó ningún repo fundacional de origen LATAM en este plano**; el tier
 es europeo, norteamericano y chino.
+
+
+## 🏆 Pass 2026-12-05 (cycle 38) — fundaciones del **plano del producto defectuoso**: firmar la build → atestar el origen → inventariar lo que lleva → **probar que la actualización se entregó** → conservarlo diez años
+
+**Virgen medido ANTES de abrir el plano**, sobre **34.755 líneas**: `TUF` **0**,
+`The Update Framework` **0**, `in-toto` **0**, `Sigstore` **0**, `SLSA` **0**,
+`cosign` **0**, `Crashpad` **0**, `Breakpad` **0**, `reproducible build` **0**,
+`CycloneDX` **0**, `product liability` **0**, `PLD` **0**, `escrow` **0**.
+🔵 **Lo que NO era virgen se declara:** `SPDX` **114** y `SBOM` **18** —y las 18
+son **identificación de licencia**, no prueba de defecto (Receta 83)—; `CRA` **16,
+todas de reporte de vulnerabilidades**; `Sentry` **12** y `GlitchTip` **12**, ya
+tabulados en el cycle 16 con la trampa **FSL-1.1** y con el aviso de que el
+`GlitchTip` de GitHub es un *stub* de 3 ★ **—no se revenden, se usan de base—**;
+`OpenTelemetry` **5**; `provenance` **2**; `attestation` **1**.
+
+**Por qué esta cadena y no otra.** El PLD no exime cuando el defecto viene del
+software, de las actualizaciones **o de la FALTA de actualizaciones de seguridad**,
+el plazo de caducidad es de **10 años** desde la puesta en el mercado y **se
+reinicia con la modificación sustancial** (Art. 17, fuente nombrada). ⇒ **El
+estudio tiene que poder demostrar, diez años después, QUÉ BUILD ENVIÓ y QUE LA
+ACTUALIZACIÓN SE ENTREGÓ.** Eso no es una herramienta: es una **cadena de
+registro atestado**. Y está **entera en permisivo**.
+
+| # | Repo | ★ | Licencia (**byte-leída**) | Push | Eslabón |
+|---|---|---|---|---|---|
+| 1 | [sigstore/cosign](https://github.com/sigstore/cosign) | **6.505** | **Apache-2.0** (**11.357 B · `c71d239df917`**) | 2026-12-04 | **Firma** el binario y la imagen. Cabeza de la cadena |
+| 2 | [sigstore/rekor](https://github.com/sigstore/rekor) | 1.242 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-04 | **Log de transparencia**: el registro público e inmutable de que *esa* firma existió *ese* día. **Es el eslabón que sobrevive diez años** |
+| 3 | [actions/attest-build-provenance](https://github.com/actions/attest-build-provenance) | 1.072 | **MIT** (1.053 B · `32d0bae2419f` → constante **1.020 B** `fe2a9817987f`) | 2026-08-21 | Emite la **atestación de *provenance*** del artefacto en el propio CI |
+| 4 | [slsa-framework/slsa-verifier](https://github.com/slsa-framework/slsa-verifier) | 352 | **Apache-2.0** (**11.357 B · `c71d239df917`**) | 2026-12-02 | **Verifica** la *provenance* — el lado que se usa en el juicio, años después |
+| 5 | [theupdateframework/python-tuf](https://github.com/theupdateframework/python-tuf) | 1.734 | **Apache-2.0** ⚠️ (**9.694 B · `d3174ad63e72` — el cuerpo SIN el apéndice**) | 2026-12-01 | **Entrega de actualizaciones con garantía criptográfica**: el eslabón que responde a «¿se entregó el parche de seguridad?» |
+| 6 | [anchore/syft](https://github.com/anchore/syft) | **10.025** | **Apache-2.0** (**11.357 B · `c71d239df917`**) | 2026-12-04 | **SBOM** del build enviado: qué terceros iban dentro |
+| 7 | [cdxgen/cdxgen](https://github.com/cdxgen/cdxgen) | 1.146 | **Apache-2.0** ⚠️ (11.357 B · **`b40930bbcf80`** — *mismo tamaño que el canónico, fichero distinto*) | 2026-12-05 | SBOM CycloneDX desde fuente y contenedor. Alternativa a (6) |
+| 8 | [chromium/crashpad](https://github.com/chromium/crashpad) | 620 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-02 | **Captura del crash** en cliente. El hecho bruto del que se discutirá si fue defecto |
+| 9 | [google/trillian](https://github.com/google/trillian) | 3.768 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-12-02 | Log verificable de propósito general: la **conservación a 10/25 años** sin depender de Rekor público |
+| 10 | [openvex/spec](https://github.com/openvex/spec) | 202 | **CC0-1.0** (7.048 B · `a2010f343487`) | 2026-10-30 | ★ **El formato para decir «presente pero NO explotable»** ⇒ la **decisión de alcanzabilidad escrita**, que es lo que piden CRA (cycle 36) y PLD |
+| 11 | [ossf/scorecard](https://github.com/ossf/scorecard) | 5.899 | **Apache-2.0** (11.355 B · `61324beb8841`, titular rellenado, **−2 B**) | 2026-12-04 | Diligencia medible sobre cada dependencia **antes** de embarcarla |
+| 12 | [sigstore/gitsign](https://github.com/sigstore/gitsign) | 1.136 | **Apache-2.0** (**11.357 B · `c71d239df917`**) ⚠️ API dice `NOASSERTION` | 2026-12-05 | Firma de *commits* sin claves: ata la build a **quién escribió qué** |
+
+⇒ **DOCE PIEZAS, DOCE PERMISIVAS, CERO COPYLEFT, CERO *NON-COMMERCIAL*.** Es la
+**segunda cadena permisiva completa** que esta KB encuentra en 38 ciclos (la
+primera fue la del cycle 37). ⇒ **Todo esto se puede vendorizar en un entregable
+propietario de Globant.** ⚠️ Dos salvedades de licencia **que no cambian el
+veredicto pero sí el SBOM**: `python-tuf` lleva el grant **sin apéndice** (−1.663
+B) y `gitsign` tiene el canónico **exacto** mientras la API dice `NOASSERTION`
+⇒ **aquí el badge se equivoca y los bytes tienen razón; en `nuguard` pasa lo
+contrario. Leer siempre los dos.**
+
+🔴 **Lo específico de ESTE sector, y es el hueco:** la capa de crash **de
+videojuego** no es permisiva. Los dos únicos SDK con adopción para motores son
+**comerciales con `NOASSERTION`**: [backtrace-labs/backtrace-unity](https://github.com/backtrace-labs/backtrace-unity)
+(157 ★, `LICENSE.md` 2.246 B · `4e424bfec19e` — **dos avisos MIT apilados**, el
+del plugin y el de la JSON vendorizada; benigno pero no es un grant único) y
+[BugSplat-Git/bugsplat-unity](https://github.com/BugSplat-Git/bugsplat-unity)
+(10 ★, `LICENSE.md` 1.616 B · `a984d8195674`, **y su primera línea es `## Scope`:
+es un documento de términos, no una licencia**). ⇒ **La captura genérica
+(`crashpad`) es Apache-2.0; la integrada en motor es de proveedor. El puente
+Unity/Unreal → `crashpad` → `rekor` es construible y NO EXISTE empaquetado.**
+
+⚠️ **No se midió:** `Breakpad` (`google/breakpad` 2.906 ★, **`NOASSERTION`**, es
+un *mirror*) como eslabón, ni `immudb` (`codenotary/immudb` 9.058 ★,
+**`NOASSERTION`** — hay que resolverlo antes de proponerlo), ni `in-toto/in-toto`
+como fundacional **porque su licencia son 560 B de encabezado corto sin
+concesión**. Y **no se localizó ningún repo fundacional de origen LATAM en este
+plano**: la cadena es norteamericana y europea. **Declarado, no omitido.**

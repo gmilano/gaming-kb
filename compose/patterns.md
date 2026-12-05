@@ -6602,3 +6602,197 @@ echo "OK $R — rama=$B fuente=$SRC licencia=$(wc -c <"$D/L")B"
 **El coste de equivocarse en esta dirección es asimétrico y por eso el gate falla
 hacia rechazar:** publicar un cebo entrega a un cliente la instrucción de
 ejecutar un binario sin firma; rechazar un repo bueno cuesta una revisión manual.
+
+
+## 🆕 Receta 115: **El expediente de build que sobrevive diez años** (EMEA) — porque el Art. 17 reinicia el plazo con cada modificación sustancial, y un *live-service* nunca sale de la ventana
+
+**Problema.** Desde la transposición del **PLD (UE) 2024/2853** el software es un
+producto; el derecho **caduca a los 10 años** de la puesta en el mercado, **se
+reinicia con la modificación sustancial** y llega a **25 años** si la lesión es
+latente (Art. 17, fuente nombrada). **No hay exención** cuando el defecto viene
+del software, de las actualizaciones **o de la falta de actualizaciones de
+seguridad**. ⇒ El estudio tiene que poder demostrar, **una década después**,
+**qué build envió** y **que entregó el parche**. Un repositorio de Git no lo
+demuestra: se puede reescribir.
+
+**Montaje — cinco piezas, cinco permisivas, byte-leídas (cycle 38):**
+
+1. **Firmar** cada artefacto de release con [`sigstore/cosign`](https://github.com/sigstore/cosign)
+   (**Apache-2.0**, 11.357 B · `c71d239df917`).
+2. **Atestar el origen** en el propio CI con
+   [`actions/attest-build-provenance`](https://github.com/actions/attest-build-provenance)
+   (**MIT**, 1.053 B → constante 1.020 B `fe2a9817987f`), o con
+   [`kubernetes-sigs/tejolote`](https://github.com/kubernetes-sigs/tejolote)
+   (**Apache-2.0**, plantilla limpia exacta) si el build no vive en GitHub Actions.
+3. **Inventariar** lo que lleva dentro con [`anchore/syft`](https://github.com/anchore/syft)
+   (**Apache-2.0**) → SBOM por *build*, no por repo.
+4. **Anclar** firma + atestación + SBOM en un log de transparencia **autoalojado**:
+   [`sigstore/rekor`](https://github.com/sigstore/rekor) (**Apache-2.0**), y
+   [`google/trillian`](https://github.com/google/trillian) (**Apache-2.0**) si el
+   cliente exige custodia propia.
+   🔴 **NO usar [`codenotary/immudb`](https://github.com/codenotary/immudb) aquí**:
+   9.058 ★ y **BSL 1.1** (4.787 B · `0997cd51dbe7`), con el *Additional Use Grant*
+   condicionando el uso **«hosted or embedded»** — y un entregable instalado en
+   casa del cliente ES uso *embedded*.
+5. **Consultar** el conjunto con [`guacsec/guac`](https://github.com/guacsec/guac)
+   (**Apache-2.0**, 11.346 B · `ef9b46b601ea`), que es lo que convierte el archivo
+   en respuesta: *«¿qué builds enviados llevaban este componente?»*
+6. **Verificar años después** con
+   [`slsa-framework/slsa-verifier`](https://github.com/slsa-framework/slsa-verifier)
+   (**Apache-2.0**) — el lado que se ejercita en el litigio, no en el CI.
+
+**Entregable.** Un `release-dossier/` por versión publicada: artefacto + firma +
+atestación de *provenance* + SBOM + índice en el log + **el `.jsonl` del
+`slsa-verifier` demostrando que se verificó en su día**. Retención **10 años**,
+**25** si el título es apto para menores.
+
+⚠️ **Lo que esta receta NO resuelve y hay que decirlo al cliente:** **qué cuenta
+como «modificación sustancial»** para un parche de contenido frente a uno de
+motor. No está medido contra el texto (`eur-lex` no abre desde este entorno).
+**La recomendación conservadora es tratar CADA release firmada como una puesta en
+el mercado nueva** y dejar que el reloj se reinicie por diseño, en vez de apostar
+a que no se reinicia.
+
+## 🆕 Receta 116: **El gate del CDC brasileño sobre el tope de EULA** (LATAM) — el tope sigue vivo hacia arriba y muerto hacia abajo, y hay que saber cuál es cuál antes de firmar
+
+**Problema.** Esta KB tiene **byte-leído** desde el cycle 29/31 que el EULA de
+`GPUOpen-LibrariesAndSDKs/FidelityFX-SDK` trae un **tope de responsabilidad de
+US$10**. Nadie preguntó contra quién vale. Medido en el cycle 38: **CDC brasileño
+art. 51, I** → las cláusulas que exoneran o atenúan la responsabilidad del
+proveedor son **nulas de pleno derecho**; **art. 12** → responsabilidad
+**objetiva** por «produto defeituoso», con **toda la cadena** respondiendo. Y
+**PLD Art. 15** → la responsabilidad frente al perjudicado **no se puede limitar
+por contrato**, aunque el reparto **entre empresas sí**.
+
+**Procedimiento, tres pasos y el segundo es el que nadie hace:**
+
+1. 🟢 **Inventariar los topes.** Por cada dependencia embarcada, extraer la
+   cláusula de limitación **de los bytes del fichero de licencia/EULA**, no del
+   badge. Es exactamente el barrido que esta KB ya hizo para AMD, NVIDIA e Intel
+   en el cycle 29.
+2. 🔴 **Clasificar cada tope por DIRECCIÓN, no por validez.** Un tope tiene dos
+   vidas: *hacia el jugador* (**nulo** en Brasil por el 51-I y **inoperante** en la
+   UE por el Art. 15) y *hacia el proveedor* (**válido** en los dos). **La tabla
+   que hay que entregar tiene dos columnas, no una.**
+3. 🟢 **Cuantificar el hueco.** Para cada dependencia: `responsabilidad hacia el
+   jugador = ILIMITADA y objetiva` vs `recurso hacia el proveedor = el tope
+   leído`. **Para FidelityFX eso es «ilimitada contra US$10».** Eso es el número
+   que va al registro de riesgo, y es el que justifica seguro o renegociación.
+
+**Entregable.** Una matriz `dependencia × (exposición aguas abajo, recurso aguas
+arriba, delta)` con la cláusula citada por bytes. ⇒ **El estudio es el único
+eslabón sin tope en ninguna dirección; esta receta pone cifra a eso.**
+⚠️ **No afirmado:** que el tope sea inválido **entre AMD y el estudio** — las
+fuentes dicen que ahí sigue valiendo. Y **no leí el Art. 15 ni el CDC en bytes**:
+son fragmentos con fuente nombrada.
+
+## 🆕 Receta 117: **El corte entre el repositorio y el binario** (Global) — la única mitigación REAL que da el PLD al open source, y no es la exención que todo el mundo cita
+
+**Problema.** Todo el mundo cita el **Art. 2(2)** («el FOSS desarrollado o
+suministrado fuera de una actividad comercial queda fuera del ámbito») como si
+protegiese a quien publica un juego. **No lo hace:** el recital ata «actividad
+comercial» al **pago o a los datos**, y **quien INTEGRA responde** — que una
+parte sea abierta **no exime al conjunto**. ⇒ **Para un videojuego comercial la
+exención NUNCA aplica. Citarla como mitigación en un entregable es un error.**
+
+**Lo que sí da mitigación es el Recital 13: el código fuente puro es
+INFORMACIÓN, no producto.**
+
+**Montaje.** Separar, por diseño y por artefacto, lo que se publica como **fuente**
+de lo que se entrega como **producto**:
+
+1. El motor, las herramientas y los *SDK* internos del estudio se publican **como
+   repositorio fuente**, con licencia permisiva y **sin binarios de release**.
+   Bajo el Recital 13 eso es información.
+2. El **binario firmado** que llega al jugador es el **producto**, y es el único
+   artefacto que entra en el expediente de la **Receta 115**.
+3. 🔴 **El gate que hace que esto no sea un truco:** si el repositorio «fuente»
+   publica *releases* compiladas, atrae la calificación de producto. **Un job de
+   CI que falle cuando un tag del repo-fuente adjunta un binario** es la
+   implementación entera de la frontera.
+4. Y la decisión de alcanzabilidad por componente se escribe en **OpenVEX**
+   ([`openvex/spec`](https://github.com/openvex/spec), **CC0-1.0**, 7.048 B ·
+   `a2010f343487`), con [`ByteRay-AI/Xpsd`](https://github.com/ByteRay-AI/Xpsd)
+   (**Apache-2.0**, 17 ★) proponiendo el borrador y **una persona firmando**.
+   ⇒ **El mismo documento sirve al CRA (Receta P89, cycle 36) y al PLD.** Es el
+   único artefacto de este pase que vale para dos instrumentos a la vez.
+
+⚠️ **Límite declarado:** el Recital 13 es un recital y llega por **fuente
+nombrada, no por bytes**. No se construye sobre él una defensa única; se construye
+una **separación de artefactos** que, además, es buena ingeniería.
+
+## 🆕 Receta 118: **El dossier de *design defect* para una plataforma con UGC** (North America) — porque aquí no hay estatuto y lo que decide es qué considera el juez «diseño» y qué «expresión»
+
+**Problema.** En Norteamérica **ningún estatuto** convierte el software en
+producto: se litiga caso a caso y **los tribunales se están partiendo** (cycle 38,
+fuente nombrada). Lo medido: el tribunal de distrito de **Polk County (Iowa)**
+**desestimó la moción de Roblox** y dejó vivas *strict products liability design
+defect*, *failure to warn* y *negligent design defect*; **Travis County (Texas,
+6-mar-2026)** tiró el *common nuisance* y dejó vivo el **DTPA**; **Luisiana** tiró
+negligencia y enriquecimiento injusto y dejó vivo el **LUTPA** (con *writ*
+pendiente en el 1er Circuito); y un juez federal de **Illinois** **desestimó** las
+demandas por adicción **rechazando tratar rasgos EXPRESIVOS como diseño de
+producto**. **Al 18-nov-2026 no hay acuerdo ni veredicto público** en un caso de
+adicción a videojuegos.
+
+⇒ **La línea que decide no es «es software»: es «¿este rasgo es DISEÑO o es
+EXPRESIÓN?».** Y eso se gana o se pierde con documentación interna.
+
+**Procedimiento.**
+
+1. 🟢 **Clasificar cada rasgo del producto en dos cubos, por escrito y con
+   fecha**: *mecánica* (verificación de edad, matchmaking, moderación,
+   notificaciones, bucles de recompensa, controles parentales) vs *expresión*
+   (narrativa, arte, diálogo, mundo).
+2. 🔴 **Para cada rasgo del cubo «mecánica», un registro de decisión de diseño**:
+   qué alternativa se consideró, qué daño previsible se evaluó, qué se eligió y
+   **por qué**. Es el documento que responde a *design defect* y a *failure to
+   warn* a la vez.
+3. 🟢 **Atar cada registro a la build en la que entró** — y eso ya está montado:
+   es el log de la **Receta 115** con el campo `feature-decision-id`.
+4. 🟢 **Para la advertencia**, versionar el texto mostrado al jugador y al tutor
+   **como artefacto firmado**, no como string en el cliente: *failure to warn* se
+   gana demostrando **qué** se mostró y **cuándo**.
+
+**Entregable.** `design-decision-record/` por rasgo mecánico, firmado y anclado,
+más el mapa rasgo→build. ⚠️ **Lo que NO se afirma:** que este dossier gane el
+caso. Lo que se afirma es que **las tres teorías que sobrevivieron en Iowa son
+precisamente las que se discuten con documentación de diseño**, y que esa
+documentación hoy no existe en la mayoría de los estudios. ⚠️ **Todo lo procesal
+viene de fuente nombrada: `courthousenews.com` y `www.sec.gov` dan HTTP 000 desde
+este entorno y NO se leyó ningún auto.**
+
+## 🆕 Receta 119: **El gate de «producto que incorpora software» para APAC** (APAC / Japón) — la región excluye el software puro, y por eso el riesgo se muda al hardware que lo lleva
+
+**Problema.** APAC es la **única** de las cuatro regiones donde la ley dice **no**:
+la *PL Act* japonesa deja el software —**incluida la IA**— **fuera** de su ámbito,
+de modo que el desarrollador de software autónomo **no responde** por esa vía
+(queda el agravio del Código Civil, y **Japón no admite daños punitivos**). Corea
+define «producto» como bien **mueble**, lo que hace discutible el software puro.
+**Pero la misma guía dice la otra mitad, y es la que paga:** cuando el defecto del
+software provoca un fallo en **el producto que lo incorpora**, el fabricante de
+ese producto **responde claramente** bajo la *PL Act*.
+
+⇒ **En APAC el riesgo no desaparece: se MUDA al artefacto físico.** Para gaming
+eso es concreto: el título que se embarca **en** una consola, un *handheld*, un
+visor o un mueble de arcade; el *firmware*; el periférico con *driver* propio.
+
+**Procedimiento.**
+
+1. 🟢 **Separar el catálogo en «software entregado como software» (descarga,
+   *store*, *cloud*) y «software incorporado a un bien mueble»** (consola,
+   cartucho, visor, arcade, periférico). **La frontera jurídica de APAC es
+   exactamente ésa.**
+2. 🔴 **Para el segundo grupo, el deber es del FABRICANTE DEL BIEN, y el estudio
+   suele ser su proveedor** ⇒ el contrato de *publishing* o de *co-dev* traslada
+   el riesgo por indemnidad, y **ahí el tope contractual SÍ es válido** (no hay
+   un Art. 15 ni un 51-I que lo anule entre empresas). **Negociar ese tope es la
+   acción con más valor por hora en esta región.**
+3. 🟢 **Reutilizar el expediente de la Receta 115 sin cambios**: el fabricante del
+   bien va a pedir precisamente *provenance* y SBOM del *firmware* embarcado.
+   **Un expediente montado para la UE sirve de evidencia comercial en APAC.**
+
+⚠️ **Fuente nombrada, no bytes** (`practiceguides.chambers.com` da HTTP 000 desde
+este entorno). **No medido:** China más allá de que tiene responsabilidad objetiva
+del productor sin estatuto específico de IA y admite daños punitivos en algunos
+casos; **ni India, ni ASEAN, ni Australia.**

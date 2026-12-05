@@ -36,6 +36,101 @@ updated: 2026-12-05
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 38 (2026-12-05): **el plano del producto defectuoso es el primero de esta KB donde las cuatro regiones no están «más o menos avanzadas» sino que RESPONDEN COSAS DISTINTAS a la misma pregunta — y la respuesta más antigua y más dura del mundo es la de LATAM, por 36 años**
+
+**El plano.** Quién indemniza cuando el juego —**como producto**— rompe algo, y con
+qué prueba. **No es** el cycle 29 (responsabilidad del *host* por código ajeno)
+**ni** el cycle 36 (deber de **ciberseguridad** del CRA): es el **daño civil**.
+Virgen medido antes de buscar sobre **34.755 líneas**: `product liability` **0**,
+`PLD` **0**, `2024/2853` **0**, `AILD` **0**, `responsabilidad civil` **0**,
+`producto defectuoso` **0**, `design defect` **0**, `tort` **0**, `recall` **0**.
+
+| Región | ¿El software es un producto del que se responde por daños? | Instrumento | Vigente desde |
+|---|---|---|---|
+| **EMEA** | **Sí, por ley** | PLD (UE) **2024/2853** — el software es producto, integrado o autónomo | transposición **9-dic-2026** |
+| **LATAM** | **Sí, por ley — y desde 1990** | **CDC** brasileño: art. 12 (responsabilidad **objetiva**) + art. 51, I (cláusulas de exoneración **nulas**) | **1990** |
+| **North America** | **Sin decidir — lo deciden los jueces, y se están partiendo** | *common law* estatal, caso a caso | 2026, en curso |
+| **APAC** | **No, por ley, para el software puro** | *PL Act* japonesa: el software **queda fuera**; Corea define producto como bien **mueble** | — |
+
+⇒ ★★★ **DA LA VUELTA AL ARGUMENTO COMERCIAL HABITUAL DE ESTA KB.** La región que
+se vende como «la que va detrás» lleva **36 años** con responsabilidad objetiva
+sobre «produto» y con los topes de EULA nulos de pleno derecho. La UE llega a eso
+el **9-dic-2026**; EEUU lo está litigando; **Japón lo excluye expresamente**. ⇒
+**Un estudio que ya vende en Brasil cumpliendo el CDC tiene hecha la mitad del
+trabajo del PLD. Eso es una ventaja LATAM EXPORTABLE, no un descuento por
+*nearshore*.**
+
+🔴 **El hallazgo que decide quién paga, y usa una medición PROPIA de esta KB.** El
+cycle 29/31 leyó en bytes el EULA de `FidelityFX-SDK` y registró un **tope de
+responsabilidad de US$10**. Cruzado con el **PLD Art. 15** (la responsabilidad
+frente al perjudicado **no se puede limitar por contrato**, pero el reparto
+**entre empresas sí**) y con el **CDC art. 51, I**:
+
+| Parte | Frente al jugador | Recurso hacia arriba |
+|---|---|---|
+| Proveedor del SDK (AMD) | tope **inoperante** en UE y Brasil | — |
+| **El estudio que empaqueta** | **objetiva, SIN TOPE** | **US$10** |
+
+⇒ **El tope no desaparece: se MUEVE. Y el estudio es el único eslabón sin tope en
+ninguna dirección.** Extiende el cycle 36 («la responsabilidad del stack abierto
+está en quien lo EMPAQUETA») del eje seguridad al eje daños, y con una asimetría
+nueva: **en seguridad el empaquetador asume un deber; en daños asume un deber Y
+pierde el recurso.**
+
+🔴 **La exención open source del PLD es una TRAMPILLA, no un escudo.** El **Art.
+2(2)** exime el FOSS «desarrollado o suministrado **fuera de una actividad
+comercial**», pero quien **integra** responde y que una parte sea abierta **no
+exime al conjunto** ⇒ **para un videojuego comercial la exención NUNCA aplica.**
+Y **«steward» no es un concepto del PLD, es del CRA**: dos instrumentos europeos,
+dos tiers distintos para el open source, dos fechas distintas (**11-dic-2027 sin
+sanciones** en el CRA), y **ninguno pone deber sobre la parte de la que el estudio
+depende. El estudio carga el 100% de los dos.** La mitigación real y estrecha es
+el **Recital 13**: el **código fuente puro es información, no producto** (Receta
+117).
+
+🔵 **El reloj y el hueco.** Art. 16: prescripción de **3 años** desde el
+conocimiento. Art. 17: caducidad a los **10 años** de la puesta en el mercado,
+**reiniciada por la modificación sustancial**, y **25 años** si la lesión es
+latente. **Y no hay exención cuando el defecto viene de las actualizaciones o de
+la FALTA de actualizaciones de seguridad** ⇒ **un *live-service* parcheado diez
+años no envejece jurídicamente, y dejar de parchear es por sí mismo una vía al
+defecto.** Pero el PLD **no cubre el daño puramente económico**: la cuenta
+borrada o la partida corrupta de un jugador **no profesional** entran por la vía
+de los datos (Art. 6(1)); **la pérdida del creador, del *streamer* o del equipo
+de esports queda FUERA** y vuelve al derecho nacional sin armonizar —y la **AI
+Liability Directive fue RETIRADA** (⚠️ fechas formales en conflicto: 16-jul-2025 /
+6-oct-2025 / 31-jul-2025 según la fuente, **sin resolver**). ⇒ **Para el mismo
+fallo técnico, el jugador tiene régimen armonizado y objetivo y el profesional no
+tiene ninguno.** Refina el cycle 33: **el creador es la parte peor protegida de
+este eje.**
+
+🟢 **Y la oferta, que es la mitad de primera mano:** la cadena para producir la
+prueba del **artefacto** existe, se aloja y es **permisiva de punta a punta**
+(doce piezas, cero copyleft: `cosign`, `rekor`, `trillian`, `syft`, `cdxgen`,
+`slsa-verifier`, `python-tuf`, `crashpad`, `openvex`, `scorecard`, `gitsign`,
+`attest-build-provenance`; plataformas `dependency-track` 4.583 ★ y `guac` 1.585 ★,
+las dos Apache-2.0). **La cadena para sostener la DECISIÓN sobre el defecto no
+existe:** `quality management system QMS CAPA stars:>=10` **0 resultados**,
+`legal hold evidence preservation stars:>=10` **0**, `crash triage LLM` **20/0**,
+`incident postmortem agent LLM` **24/0**. ⇒ **HAY HERRAMIENTAS PARA PRODUCIR LA
+PRUEBA Y NINGUNA PARA SOSTENER EL JUICIO. Ése es el entregable.**
+
+> ⚠️ **PROCEDENCIA — SÉPTIMO PASS CONSECUTIVO DE ESTA KB CON EL MISMO DEFECTO DE
+> RED, Y DECIMOSÉPTIMO DE LA FLOTA.** **No se leyó NI UNA LÍNEA de texto
+> regulatorio primario.** Probado hoy **con los DOS canales**:
+> `eur-lex.europa.eu` **HTTP 000** por `curl` **y `ENOTFOUND` por `WebFetch`**;
+> `www.sec.gov`, `courthousenews.com`, `practiceguides.chambers.com` y
+> `www.procon.sp.gov.br` **HTTP 000**. **El fallo es de DNS ⇒ es NUESTRO
+> allowlist, no su WAF.** ⚠️ **Refina a `enterprise` 39: la asimetría «`curl`
+> muere / `WebFetch` vive» es ESPECÍFICA DEL HOST — contra `eur-lex` mueren los
+> dos.** Todo número de artículo, plazo y estado de transposición de este pass es
+> **fragmento de búsqueda con fuente nombrada**. **Lo de primera mano:**
+> metadatos vía `search/repositories`, **31 ficheros de licencia leídos por bytes con
+> `sha256` y control positivo canónico exacto** (`apache/.github` 11.357 B ·
+> `c71d239df917`), **tres pruebas de igualdad de bytes**, la auditoría de granja
+> por propiedad del método, y **30 `git ls-remote` (26 LIVE) con CUATRO controles
+> negativos que dieron DEAD correctamente**.
+
 ## 🔴 Lo que cambió — pass cycle 36 (2026-12-04): **el plano del vatio es el primero de esta KB donde la obligación es VOLUNTARIA EN LAS CUATRO REGIONES — y el primero donde la oferta open source permisiva viene ENTERA de otra industria**
 
 **El plano.** La capa de **medida y declaración del consumo**: qué instrumento
@@ -545,6 +640,46 @@ RESULTADO en el canal de búsqueda, no una afirmación de que no exista.**
   factible"* es exactamente donde se decide el coste. Un estudio que ya tiene un
   exportador no tiene que litigar la factibilidad: **la mata el que construye
   antes de que se la pregunten.**
+#### 🆕 cycle 38 (2026-12-05) — el plano del producto defectuoso: **la única región sin estatuto, y por eso la única donde el entregable es un DOSSIER DE DISEÑO y no un expediente de cumplimiento**
+
+**Lo medido (fuente nombrada; `courthousenews.com` y `www.sec.gov` dan HTTP 000
+desde este entorno y NO se leyó ningún auto).** Ningún estatuto norteamericano
+convierte el software en producto: se litiga caso a caso, **y en 2026 los
+tribunales se están partiendo**.
+
+| Foro | Qué resolvió | Qué sobrevive |
+|---|---|---|
+| **Polk County District Court (Iowa)** | **DENEGÓ la moción de Roblox** | ★★★ *strict products liability **design defect***, *failure to warn*, *negligent design defect* |
+| **Travis County District Court (Texas)**, 6-mar-2026 | parcialmente estimada | cayó *common nuisance*; **vive el DTPA** |
+| **Luisiana** | parcialmente estimada | cayeron negligencia y enriquecimiento injusto; **vive el LUTPA** (*writ* pendiente en el 1er Circuito) |
+| **Federal, Illinois** | **DESESTIMÓ** las demandas por adicción | **rechazó tratar rasgos EXPRESIVOS como diseño de producto** |
+
+**Al 18-nov-2026 no hay acuerdo ni veredicto público** en un caso de adicción a
+videojuegos, y el 10-Q de Roblox describe los procedimientos como *«still in the
+early stages of litigation»*.
+
+⇒ ★★★ **LA LÍNEA QUE DECIDE NO ES «ES SOFTWARE»: ES «¿ESTE RASGO ES DISEÑO O ES
+EXPRESIÓN?».** Iowa dejó pasar las tres teorías de producto; Illinois las cerró
+precisamente al negar que un rasgo expresivo sea diseño. **La misma plataforma,
+dos resultados opuestos, por cómo se caracterizó el rasgo.** ⇒ **Y eso se gana o
+se pierde con documentación interna fechada, no con una licencia ni con un
+expediente regulatorio.**
+
+**Oportunidad concreta (Receta 118).** El `design-decision-record/` por rasgo
+**mecánico** —verificación de edad, matchmaking, moderación, notificaciones,
+bucles de recompensa, controles parentales— con la alternativa considerada, el
+daño previsible evaluado y la elección motivada, **atado a la build** por el log
+de la Receta 115, y con **el texto de advertencia versionado como artefacto
+firmado** (*failure to warn* se gana demostrando qué se mostró y cuándo). **Hoy
+eso no existe en la mayoría de los estudios y es el único entregable de este
+plano que esta región compra.**
+
+⚠️ **Nada de esto es consejo jurídico ni predicción de resultado.** Lo que se
+afirma es que **las tres teorías que sobrevivieron en Iowa son exactamente las que
+se discuten con documentación de diseño**. ⚠️ **No medido:** Canadá entero, ni
+México como parte de Norteamérica (va en LATAM), ni la vía FTC/estatal de
+*unfair practices* más allá de los dos casos DTPA/LUTPA citados.
+
 
 ### EMEA
 
@@ -862,6 +997,62 @@ en bytes.**
   el 12-sep-2025. **No se verificó si se ha adoptado.**
 - ⚠️ **No byte-leído:** EUR-Lex no se abrió. Todo lo anterior es fragmento de
   búsqueda con fuente nombrada.
+#### 🆕 cycle 38 (2026-12-05) — el plano del producto defectuoso: **la región que lo resolvió por LEY, con fecha a CUATRO DÍAS — y un mapa de transposición tan desigual que la fecha no basta para saber qué derecho aplica**
+
+**Lo medido (fuente nombrada; `eur-lex.europa.eu` da HTTP 000 por `curl` **y**
+`ENOTFOUND` por `WebFetch` — los dos canales, fallo de DNS, allowlist nuestro).**
+
+- **PLD (UE) 2024/2853:** el **software es un producto**, integrado o autónomo,
+  **con independencia de cómo se suministre o se acceda**. **Transposición:
+  9-dic-2026** (⚠️ **conflicto de fuentes sin resolver:** una da **8-dic-2026**
+  citando un *corrigendum* del **7-may-2026**). Deroga la **85/374/CEE** desde esa
+  fecha. Los productos puestos en el mercado **antes** quedan bajo el régimen viejo.
+- **Art. 2(2):** FOSS exento **sólo fuera de actividad comercial** (el recital ata
+  «comercial» al **pago o a los datos**; si hay datos personales usados para algo
+  que no sea *exclusivamente* seguridad, compatibilidad o interoperabilidad, **el
+  PLD aplica**). **Quien integra responde.** **Recital 13:** el **código fuente
+  puro es información, no producto**.
+- **Art. 15:** la responsabilidad frente al perjudicado **no se puede limitar ni
+  excluir por contrato**; el reparto **entre empresas sí** (indemnidades, seguro,
+  topes).
+- **Arts. 9/10:** el demandado debe **exhibir prueba** una vez el demandante hace
+  plausible la pretensión, limitado a lo «necesario y proporcionado»; **no
+  exhibir activa una presunción**. ⚠️ **Conflicto sin resolver:** una fuente sitúa
+  la presunción en **Art. 10(2)(a)**, otra la ancla en el **Art. 9(1)**.
+- **Arts. 16/17:** **3 años** de prescripción; **10 años** de caducidad desde la
+  puesta en el mercado, **reiniciados por modificación sustancial**; **25 años**
+  si la lesión es latente.
+- **La AILD fue RETIRADA** ⇒ el daño basado en **culpa** vuelve al derecho
+  nacional, sin armonizar.
+
+🔴 **EL MAPA DE TRANSPOSICIÓN, QUE ES EL DATO OPERATIVO Y NO LA FECHA.**
+**Alemania, lista:** la ley de modernización se publicó en el *Bundesgesetzblatt*
+el **27-oct-2026**, en vigor el **9-dic-2026**. **Hungría** adoptada (un monitor
+de julio añadía **Croacia**). **Países Bajos:** el proyecto **36906** pasó la
+Cámara Baja el **15-oct-2026** y estaba en agenda del Senado. ⚠️ **Y al
+22-nov-2026 NO HAY proyecto publicado en FRANCIA, GRECIA, IRLANDA, LUXEMBURGO,
+MALTA, PORTUGAL NI ESPAÑA**; un monitor de julio contaba **14 de 27 sin ningún
+paso legislativo público**.
+
+⇒ ★★★ **LA OPORTUNIDAD REAL DE EMEA NO ES «PREPARARSE PARA EL PLD»: ES EL HUECO
+DE TRANSPOSICIÓN.** A partir del **9-dic-2026** un mismo juego se vende
+simultáneamente en Estados donde el régimen nuevo rige y en Estados donde sigue
+rigiendo la **85/374/CEE** —y **España y Portugal, los dos mercados naturales de
+la operación hispanohablante de Globant, están en el segundo grupo**. ⇒ **El
+entregable es un mapa `Estado miembro × régimen aplicable × fecha` que se
+actualiza, y la decisión de producto que lo acompaña: cumplir el estándar más
+alto en toda la UE, o segmentar.** Y tiene **caducidad propia**: el hueco se
+cierra solo cuando los 27 transpongan.
+
+**Oportunidad técnica.** El expediente de la **Receta 115** (firma → atestación →
+SBOM → log → verificación) es la respuesta directa a los **Arts. 9/10 y 17**:
+exhibir prueba sin exhibir secreto, y poder hacerlo **diez años después**. ⚠️ Y la
+pregunta que **no está medida** y que decide el coste: **qué cuenta como
+«modificación sustancial»** para un parche de contenido frente a uno de motor.
+
+⚠️ **No medido:** Reino Unido (fuera del PLD), ni Turquía, ni Israel, ni **África
+entera**, ni **Oriente Medio entero**.
+
 
 ### APAC
 
@@ -1176,6 +1367,52 @@ tamaño**.
   obtuvo EN INGLÉS; no se corrió consulta en chino, y por el precedente del pase
   31 de energía eso probablemente deja hallazgos sobre la mesa.** Japonés e hindi
   **no se corrieron**.
+#### 🆕 cycle 38 (2026-12-05) — el plano del producto defectuoso: **la única región de las cuatro donde la LEY DICE NO — y por eso el riesgo no desaparece, se MUDA al bien mueble que lleva el software**
+
+**Lo medido (fuente nombrada; `practiceguides.chambers.com` da HTTP 000 desde
+este entorno).**
+
+- **Japón:** la *Product Liability Act* deja el software —**incluida la IA**—
+  **fuera de su ámbito**; el desarrollador de software autónomo **no responde por
+  esa vía** (queda el agravio del Código Civil). **Japón no admite daños
+  punitivos.**
+- **🔴 Y la otra mitad de la misma guía, que es la que paga:** cuando el defecto
+  del software provoca un fallo en **el producto que lo incorpora** y de ahí
+  resulta un accidente, **el fabricante de ese producto responde claramente** bajo
+  la *PL Act*.
+- **Corea:** la *Product Liability Act* define «producto» como bien **mueble**, lo
+  que hace **discutible** la cobertura del software puro.
+- **China:** responsabilidad **objetiva** del productor por la *Product Quality
+  Law*, **sin** estatuto integral de responsabilidad por IA; las obligaciones del
+  proveedor, el registro de algoritmos y la gobernanza de datos **pueden volverse
+  prueba** en una disputa posterior de seguridad del producto. Daños **punitivos**
+  disponibles en algunos supuestos.
+
+⇒ ★★★ **EL CONTRASTE ES EXACTO Y ES LA INVERSA DE EMEA: Europa hizo del software
+un producto; Japón lo excluye expresamente. La misma pregunta, dos respuestas
+legislativas opuestas, el mismo año.** Y **ninguna de las dos deja al estudio
+fuera**, porque la exclusión japonesa se evapora en cuanto el software viaja
+**dentro** de un bien: consola, *handheld*, cartucho, visor, mueble de arcade,
+periférico con *driver*, *firmware*.
+
+**Oportunidad concreta (Receta 119).** Partir el catálogo por la frontera que la
+ley de la región usa —**«software entregado como software» vs «software
+incorporado a un bien mueble»**— y, para el segundo grupo, **negociar la
+indemnidad y el tope en el contrato de *publishing* / co-desarrollo**: aquí **el
+tope contractual SÍ es válido**, porque no hay un Art. 15 ni un art. 51-I que lo
+anule entre empresas. ⇒ **Es la única región donde la acción con más valor por
+hora es CONTRACTUAL y no documental.** Y el expediente de la Receta 115 se
+reutiliza sin cambios: el fabricante del bien va a pedir **provenance y SBOM del
+firmware** como condición comercial. ⇒ **Un expediente montado para la UE se
+convierte en argumento de venta en APAC.**
+
+⚠️ **Hueco declarado y es grande:** **no se midió India, ni ASEAN, ni Australia,
+ni Taiwán**, ni la posición de Nintendo / Sony / Krafton / NetEase como
+*fabricantes del bien* en este eje — que es, dado lo anterior, **el actor decisivo
+de la región y está sin mapear**. ⚠️ **Y no se corrió ninguna búsqueda en japonés,
+coreano ni chino:** la lección del cycle 31 de `energy` dice que eso
+probablemente deja hallazgos sobre la mesa.
+
 
 ### LATAM
 
@@ -1510,6 +1747,55 @@ operacionalice, y el detalle está delegado a esa regulación inexistente.
 🔴 **HUECO DECLARADO: México, Colombia, Argentina y Perú NO MEDIDOS.** La pata
 LATAM se corrió en **español sobre Chile** y en **portugués sobre Brasil**.
 **No se presenta Chile ni Brasil como "LATAM".**
+#### 🆕 cycle 38 (2026-12-05) — el plano del producto defectuoso: ★★★ **LA REGIÓN VA DELANTE POR 36 AÑOS, Y ES EL CASO MÁS CLARO DE ESTA KB EN QUE «LATAM ATRASADA» ES FALSO**
+
+**Lo medido (fuente nombrada; `www.procon.sp.gov.br` da HTTP 000 desde este
+entorno).**
+
+- **Brasil, CDC (Lei 8.078, de 11-set-1990):** régimen de **responsabilidad
+  OBJETIVA** — basta el daño y el nexo causal, **sin discutir culpa**. **Art. 12,
+  §1º:** el producto es defectuoso cuando **«não oferece a segurança que dele
+  legitimamente se espera»**. **Toda la cadena de proveedores** puede responder
+  (desarrolladora **y** plataforma que aloja y procesa los pagos). **Art. 51, I:**
+  las cláusulas de adhesión que **exoneran o atenúan** la responsabilidad del
+  proveedor son **NULAS DE PLENO DERECHO**.
+- **Actualizaciones:** la doctrina sobre el caso **CrowdStrike** sostiene
+  responsabilidad objetiva **cuando el defecto viene de una actualización del
+  propio fabricante**, con regreso contractual después. ⇒ **Es la misma regla que
+  el PLD estrena en 2026, aplicada en Brasil desde 1990.**
+
+⇒ ★★★ **EL ORDEN CRONOLÓGICO INVIERTE EL DISCURSO.** «Software es un producto»,
+«responsabilidad sin culpa», «el tope de EULA no vale», «la actualización
+defectuosa responde»: **las cuatro piezas que la UE pone en vigor el 9-dic-2026
+están en el CDC brasileño desde 1990.** ⇒ **Un estudio que ya vende en Brasil
+cumpliendo el CDC tiene hecha la mitad del expediente del PLD.** Esto es
+**ventaja estructural exportable** —no descuento por *nearshore*— y es el
+argumento más vendible que esta página ha podido escribir para la región.
+
+🔴 **Y el riesgo que viene con la ventaja, porque es simétrico:** el **art. 51, I**
+anula el tope de responsabilidad **de todo EULA embarcado**, incluidos los que
+esta KB ya tiene **byte-leídos** —el de **US$10** de `FidelityFX-SDK` (cycle
+29/31)—. ⇒ **En Brasil ese tope es nulo hacia el jugador y válido hacia AMD: el
+estudio responde sin límite y recupera US$10.** Ésa es la matriz de la **Receta
+116**, y Brasil es la jurisdicción donde se mide primero porque es donde la
+nulidad es más antigua y menos discutible.
+
+**Contexto de mercado de la región (fuente nombrada).** El informe
+**Xsolla / GamesBeat 2026** cuenta **más de 335 millones de jugadores** en
+Latinoamérica, con acceso *mobile-first* y necesidad de localización; el estudio
+**PGB Latam 2026** presentado en **gamescom latam** halla disposición a jugar
+títulos hechos con IA, con reservas por despidos y pérdida de creatividad; y
+**Brasil entra en 2026 como mercado plenamente supervisado**, con el foco movido
+al **cumplimiento operativo cotidiano** (esto último, del lado *iGaming*). ⚠️ El
+**PNUD** advierte que **América Latina y el Caribe van por detrás en adopción de
+IA** — **se declara el contrapeso, no se oculta**.
+
+⚠️ **No medido:** **México** (LFPC y PROFECO en este eje: `PROFECO` censó **0** en
+esta KB y **sigue en 0**), ni Argentina, Chile, Colombia o Perú. **La región se
+corrió en portugués sobre Brasil y NO se presenta Brasil como «LATAM».** El
+**ECA Digital / Lei 15.211**, ya tabulada en esta KB (18 menciones), **no se
+reexaminó en el eje de daños** y es el cruce pendiente más obvio.
+
 
 ### Global
 
@@ -1564,6 +1850,70 @@ feb-2026, Data Act cap. VI y el reloj del 12-ene-2027, CPRA, LGPD art. 18 V,
 Res. CD/ANPD 19/2024 y 30/2025, Lei 15.352, Lei 15.211/2025, Ley 21.719 y el
 Boletín 18.623-07) es FRAGMENTO DE BÚSQUEDA CON FUENTE NOMBRADA. NO presentarlo
 como byte-read.**
+#### 🆕 cycle 38 (2026-12-05) — el plano del producto defectuoso: **la oferta abierta para probar el ARTEFACTO es completa y permisiva; la oferta para sostener la DECISIÓN sobre el defecto no existe — y es el primer plano de esta KB con dos tiers de veredicto opuesto**
+
+**Medido de primera mano hoy** (metadatos por `search/repositories`, licencias
+leídas por bytes con `sha256`, control positivo canónico **exacto**
+`apache/.github` 11.357 B · `c71d239df917`, **30 `git ls-remote` (26 LIVE) con cuatro
+controles negativos** que dieron DEAD correctamente).
+
+**(a) La prueba del artefacto — DOCE piezas, DOCE permisivas, CERO copyleft:**
+`sigstore/cosign` **6.505 ★** · `anchore/syft` **10.025 ★** · `google/trillian`
+**3.768 ★** · `theupdateframework/python-tuf` **1.734 ★** ·
+`sigstore/rekor` **1.242 ★** · `cdxgen/cdxgen` **1.146 ★** ·
+`sigstore/gitsign` **1.136 ★** · `actions/attest-build-provenance` **1.072 ★
+(MIT)** · `ossf/scorecard` **5.899 ★** · `slsa-framework/slsa-verifier` **352 ★** ·
+`openvex/spec` **202 ★ (CC0)** · `chromium/crashpad` **620 ★**. Plataformas
+alojables: **`DependencyTrack/dependency-track` 4.583 ★** y **`guacsec/guac`
+1.585 ★**, las dos **Apache-2.0**. ⇒ **Segunda cadena permisiva completa en 38
+ciclos (la primera fue el cycle 37): vendorizable en un entregable propietario.**
+
+**(b) La decisión sobre el defecto — VACÍO MEDIDO:**
+`quality management system QMS CAPA stars:>=10` **0 resultados** ·
+`nonconformance corrective action open source stars:>=5` **0** ·
+`legal hold evidence preservation stars:>=10` **0** ·
+`tamper evident audit log append only stars:>=50` **0** ·
+`crash triage LLM` **20/0** · `crash triage agent` **31/0** ·
+`incident postmortem agent LLM` **24/0** · `liability agent LLM` **6/0** ·
+`defect evidence compliance agent` **0/0** · `release attestation game` **0/0**.
+Lo único que existe es **`AliakseiT/dearauditor-qms-baseline`, 20 ★, y su grant
+está PARTIDO**: Apache-2.0 para `.github/`, `scripts/`, `services/`, `tools/` y
+**CC BY-SA 4.0 para `sops/`, `docs/`, `records/`, `matrices/`** ⇒ **la
+automatización es permisiva y LOS REGISTROS SON SHAREALIKE**, que es justo la
+capa que el cliente querría privada. **Confirma por segunda vez la 17ª lección
+del cycle 33 («el grant puede estar partido por artefacto») y la extiende: ahora
+también POR RUTA DE DIRECTORIO.**
+
+🔴 **Dos piezas que todo el mundo llama open source y no lo son, y las dos están
+en este tier:** **`codenotary/immudb` 9.058 ★ es BSL 1.1 de MariaDB** (4.787 B ·
+`0997cd51dbe7`) con el *Additional Use Grant* condicionando el uso **«hosted or
+**embedded**»** —y un entregable instalado en casa del cliente **es** uso
+*embedded*—; y **`odoo/odoo` 56.332 ★ es LGPL-3.0 + GPL-3.0 apilados** (43.529 B ·
+`abc09dad5f84`), **copyleft, no vendorizable**. ⇒ **Sustitución directa y
+recomendada: `rekor` y `trillian`, Apache-2.0, hacen el mismo trabajo sin esa
+condición.** Y es la **segunda vez** que esta KB encuentra una licencia
+*source-available* en la capa de registro de errores (la primera,
+`getsentry/sentry` con **FSL-1.1**, cycle 16) ⇒ **en este sector hay que presumir
+NO permisivo en la capa de evidencia y probar lo contrario.**
+
+🔴 **El hueco específico de videojuego:** la captura de crash **genérica** es
+Apache-2.0 (`crashpad`), pero **la integrada en motor es de proveedor y con
+`NOASSERTION`**: `backtrace-labs/backtrace-unity` **157 ★** (`LICENSE.md` 2.246 B ·
+`4e424bfec19e`, **dos avisos MIT apilados**) y `BugSplat-Git/bugsplat-unity`
+**10 ★** (`LICENSE.md` 1.616 B · `a984d8195674`, **y su primera línea es
+`## Scope`: es un documento de términos, no una licencia**). ⇒ **El puente
+Unity/Unreal → `crashpad` → `rekor` es construible, es todo Apache-2.0 y NO EXISTE
+EMPAQUETADO. Es el hueco de producto más limpio de este plano.**
+
+🟢 **Y el dato de mercado global, declarado como lo que es:** las búsquedas
+regionales mandadas devolvieron **otra vez mayoritariamente *gambling***, con el
+*State of AI in Gaming 2026* de **UNLV/KPMG** (83 empresas; índice de madurez
+**45/100**, **gobernanza 30/100**, **>80 %** usando IA generativa, **1 de cada 5**
+con ROI significativo, **58,1 %** de reguladores en desacuerdo con que la
+industria se autorregule) al frente. **Esta KB lo etiqueta como benchmark de
+*gambling* y no de videojuegos desde el cycle 36; el cycle 37 lo confirmó por
+tercera vez; ÉSTA ES LA CUARTA. No se recicla como hallazgo nuevo.**
+
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

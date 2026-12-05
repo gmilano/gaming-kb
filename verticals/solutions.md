@@ -2107,3 +2107,93 @@ exactamente lo que la **Receta 112** rellena.
 ⚠️ **Las URL de las tablas de arriba se verificaron por `git ls-remote` y
 `raw.githubusercontent.com` (rama y licencia). El contenido funcional de cada
 plataforma viene del canal de búsqueda y de su README: NO se desplegó ninguna.**
+
+
+## 🏆 Pass 2026-12-05 (cycle 38) — el tier de **plataforma que CONSERVA LA PRUEBA DEL PRODUCTO**: cuatro zonas de aterrizaje alojables y permisivas para la prueba del ARTEFACTO, y **una sola, de 20 ★ y con ShareAlike, para la prueba de la DECISIÓN**
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza», y la
+primera en que el tier se parte limpiamente en dos mitades con veredictos
+opuestos.** Lo que el plano necesita son dos registros distintos: **(a)** qué
+artefacto se envió y qué llevaba dentro, y **(b)** qué se DECIDIÓ sobre un
+defecto y cuándo. (a) está resuelto, alojable y permisivo. (b) **casi no existe.**
+
+### (a) La prueba del ARTEFACTO — abundante, alojable, permisiva
+
+| Plataforma | Alojable | Licencia (**byte-leída**) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | ✅ | **Apache-2.0** (`LICENSE.txt` 11.357 B · `b40930bbcf80`) | **4.583** | **La zona de aterrizaje recomendada.** Ingesta SBOM continua, análisis de componentes, política e histórico por versión del producto. **Es el «Odoo» de este plano:** se aloja, se personaliza y ya modela *producto → versión → componente* |
+| [guacsec/guac](https://github.com/guacsec/guac) | ✅ | **Apache-2.0** (11.346 B · `ef9b46b601ea`, titular `The GUAC Authors`, **−11 B**) | 1.585 | Grafo de metadatos de cadena de suministro (SBOM + atestaciones + vulnerabilidades). **La capa de CONSULTA sobre el registro**: «¿qué builds llevaban este componente?» en una consulta, que es la pregunta del juicio |
+| [sigstore/rekor](https://github.com/sigstore/rekor) | ✅ | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 1.242 | Log de transparencia **autoalojable**. El registro inmutable que sobrevive los **10 años** del Art. 17 sin depender de la instancia pública |
+| [google/trillian](https://github.com/google/trillian) | ✅ | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 3.768 | Log verificable de propósito general. La opción cuando el cliente exige **custodia propia** del log |
+
+### (b) La prueba de la DECISIÓN — ★★★ **el tier está VACÍO, y lo único que hay tiene copyleft justo en la capa que el cliente querría privada**
+
+**Medido hoy en `search/repositories`:** `quality management system QMS CAPA
+stars:>=10` → **0 resultados**. `nonconformance corrective action open source
+stars:>=5` → **0 resultados**. `legal hold evidence preservation stars:>=10` →
+**0 resultados**. `tamper evident audit log append only stars:>=50` → **0
+resultados**. Lo único que aparece:
+
+| Plataforma | Alojable | Licencia (**byte-leída**) | ★ | Veredicto |
+|---|---|---|---|---|
+| [AliakseiT/dearauditor-qms-baseline](https://github.com/AliakseiT/dearauditor-qms-baseline) | ✅ (nativo GitHub) | 🔴 **PARTIDA** (1.002 B · `49e56a7d3456`) | **20** | eQMS *GitHub-native* para software regulado. **Ver el aviso de abajo: es el único candidato del tier y su grant está PARTIDO** |
+
+🔴 **LA TRAMPA, Y ES LA 17ª LECCIÓN DE ESTA KB (cycle 33) REPLICADA EN SU PEOR
+SITIO POSIBLE.** El fichero de licencia, leído entero, dice **«split licensing»**:
+
+- **Apache-2.0** para «code, scripts, GitHub Actions workflows, automation assets,
+  and service code» → `.github/`, `scripts/`, `services/`, `tools/`.
+- **CC BY-SA 4.0** para «SOPs, work instructions, templates, docs, and other
+  narrative content» → `docs/`, `sops/`, `wis/`, **`records/`**, `examples/`,
+  **`matrices/`**.
+- Y además: marcas **excluidas** del grant (`TRADEMARKS.md`) y un **«no
+  regulatory, legal, or quality-system warranty»** expreso (`DISCLAIMER.md`).
+
+⇒ ★★★ **EL GRANT ESTÁ PARTIDO EXACTAMENTE POR LA LÍNEA QUE IMPORTA: la
+automatización es permisiva y LOS REGISTROS, LOS SOP Y LAS MATRICES SON
+SHAREALIKE.** Lo que un estudio necesita de un QMS **no es el workflow de CI: son
+las plantillas de registro y los procedimientos**, y ésos salen con **copyleft de
+documentos**. ⇒ **Un entregable de Globant que adapte `sops/` o `records/` de
+este repo tiene que publicarse bajo CC BY-SA 4.0. Los `.github/` y `scripts/`, no.
+La frontera de vendorización NO cae entre repos: cae ENTRE DIRECTORIOS DEL MISMO
+REPO.** Esto confirma el cycle 33 por segunda vez y en una industria distinta de
+la suya: **«el grant puede estar partido POR ARTEFACTO» ⇒ ahora también POR RUTA.**
+
+### 🔴 Dos plataformas que todo el mundo llamaría open source y NO lo son — y las dos están en este tier
+
+| Plataforma | ★ | Lo que dice el índice | **Lo que dicen los bytes** |
+|---|---|---|---|
+| [codenotary/immudb](https://github.com/codenotary/immudb) | **9.058** | «immutable database… tamperproof», `NOASSERTION` | 🔴 **BSL 1.1 de MariaDB** (4.787 B · `0997cd51dbe7`). Primera línea: *«License text copyright (c) 2020 MariaDB Corporation Ab»*. El *Additional Use Grant* permite producción **salvo** ofrecerlo a terceros «**on a hosted or embedded basis**» para competir con la versión paga de Codenotary |
+| [odoo/odoo](https://github.com/odoo/odoo) | **56.332** | `NOASSERTION` | **LGPL-3.0 + GPL-3.0 apilados** (43.529 B · `abc09dad5f84`; «Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3» en la línea 4, y el texto GPL-3.0 desde la línea 183). **Copyleft: no vendorizable** |
+
+⚠️⚠️ **`immudb` es el riesgo concreto de este plano y hay que decirlo por su
+nombre: es la pieza a la que un arquitecto va a querer ir para guardar el log
+inmutable de diez años, tiene 9.058 ★, y la palabra que lo mata es
+«EMBEDDED».** Embarcar `immudb` dentro de un entregable que se instala en casa
+del cliente es, literalmente, uso «embedded»; si ese entregable se vende, hay que
+leer el *competitive offering* antes de firmar. ⇒ **Para el mismo trabajo,
+`rekor` y `trillian` son Apache-2.0 y no tienen esa condición. La sustitución es
+directa y es la recomendación.** Y es la **segunda vez** que esta KB encuentra el
+patrón *source-available* en la capa de registro de errores: la primera fue
+`getsentry/sentry` con **FSL-1.1** en el cycle 16. ⇒ **LA CAPA QUE GUARDA LA
+EVIDENCIA ES DONDE SE CONCENTRAN LAS LICENCIAS *SOURCE-AVAILABLE* DE ESTE SECTOR.
+Dos de dos. Hay que presumir no-permisivo y probar lo contrario.**
+
+🆕 **Y un uso NUEVO del sha de licencia, que corrige la polaridad del
+instrumento de `enterprise` 39.** `DependencyTrack/dependency-track`
+(`LICENSE.txt`) y `cdxgen/cdxgen` (`LICENSE`) son **BYTE POR BYTE EL MISMO
+FICHERO**: 11.357 B · `b40930bbcf80`, la variante con `{}` en vez de `[]`. **Son
+dos organizaciones distintas y las dos son legítimas** (ambas de la familia
+CycloneDX). ⇒ **`enterprise` 39 usó el sha crudo para detectar PERTENENCIA A UNA
+GRANJA («un `curl` decide si un repo con nombre perfecto es granja o hallazgo»).
+Eso es insuficiente: un sha compartido prueba ANCESTRÍA COMÚN, y la ancestría
+común es INOCENTE entre dos proyectos de la misma familia de estándares. El sha
+no distingue falso de real: distingue QUIÉN COPIÓ DE QUIÉN.** Para decidir granja
+hace falta la propiedad del método (repos del dueño, agrupación de `created_at`),
+no el sha solo.
+
+⚠️ **Las URL de las tablas se verificaron con `git ls-remote` al publicar, con
+control negativo que dio DEAD. Las licencias son byte-leídas por
+`raw.githubusercontent.com` con `sha256`. NO SE DESPLEGÓ NINGUNA PLATAFORMA:** el
+comportamiento funcional viene del canal de búsqueda y del README. **Y no se
+localizó ninguna plataforma de este tier de origen LATAM ni APAC.**

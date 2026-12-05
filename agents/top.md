@@ -6227,3 +6227,75 @@ regionales mandadas de este pase devolvieron **mayoritariamente *gambling***, co
 el *"State of AI in Gaming 2026"* de UNLV/KPMG (83 empresas) al frente. **Esta KB
 ya lo etiqueta como benchmark de *gambling*, no de videojuegos, desde el cycle 36:
 se confirma por tercera vez y no se recicla como hallazgo nuevo.**
+
+
+## 🏆 Pass 2026-12-05 (cycle 38) — el plano del **PRODUCTO DEFECTUOSO**: ocho agentes verificados, siete permisivos, y la **19ª lección: un veredicto «no hay licencia» no vale más que la lista de nombres de fichero con que se buscó**
+
+**El plano.** Quién indemniza cuando el juego —**como producto**— rompe algo, y
+con qué prueba. **No es** el cycle 29 (responsabilidad del *host* por código
+ajeno) **ni** el cycle 36 (deber de **ciberseguridad** del CRA). Es el **daño
+civil**. Censo de virginidad con `-w` sobre **34.755 líneas, ANTES de buscar**:
+`product liability` **0**, `PLD` **0**, `2024/2853` **0**, `AILD` **0**,
+`responsabilidad civil` **0**, `producto defectuoso` **0**, `strict liability`
+**0**, `design defect` **0**, `tort` **0**, `carga de la prueba` **0**, `85/374`
+**0**, `GPSR` **0**, `recall` **0**, `escrow` **0**. 🔵 **Lo no virgen, atribuido
+uno por uno y declarado:** `responsabilidad` **13** —siete son **topes de EULA**
+(los US$10 de AMD del cycle 29/31), tres el *output* del agente, una el host de
+UGC, una el reparto de tiers y **una sola «de fabricante», que es la del CRA
+(ciberseguridad, no daños)**—; `Roblox` **77, ninguna de responsabilidad por
+producto**; `CRA` **16, todas de reporte de vulnerabilidades**; `SBOM` **18, todas
+de identificación de licencia**. ⇒ **El `-w` dijo «ocupado»; la atribución dijo
+«virgen». Cuarta vez en la flota.**
+
+**Cómo se encontró la capa, porque el nombre del plano no sirve.** `product
+liability` en `search/repositories` da **115 / 3 con ≥10 ★**, y **los tres son
+volcados de contratos** (ToS de NiceHash, de Google Analytics, unos Website ToS),
+`size` 0/0/11 KB, push 2017-2021. **Hay que buscar por el ARTEFACTO DE PRUEBA**
+—atestación, *provenance*, SBOM, alcanzabilidad, volcado de crash—, no por el
+concepto jurídico.
+
+| Agente | ★ | Licencia (**byte-leída**) | Push | Papel en el plano |
+|---|---|---|---|---|
+| [0sec-labs/0security](https://github.com/0sec-labs/0security) | **1.723** | **Apache-2.0** — ⚠️ el fichero se llama **`LICENSE-APACHE`**, 11.323 B · `9b99582fe11a` | 2026-12-05 | Agentes de revisión de código, seguridad de apps LLM y análisis de dependencias. El mayor de la capa y el único con push **el día de la medición** |
+| [Trusera/ai-bom](https://github.com/Trusera/ai-bom) | 370 | **Apache-2.0** (10.758 B · `e55b2cb48c67`) | 2026-05-24 | Inventario de **cada agente, modelo y API** en la infraestructura ⇒ la parte del producto que «aprende», que es la que el PLD señala |
+| [apisec-inc/mcp-audit](https://github.com/apisec-inc/mcp-audit) | 168 | **MIT** (1.063 B · `0188cdf17d4d` → constante **1.020 B** `fe2a9817987f`) | 2026-08-18 | **Qué puede ALCANZAR un agente**: configs MCP, secretos expuestos, APIs en la sombra |
+| [kubernetes-sigs/tejolote](https://github.com/kubernetes-sigs/tejolote) | 75 | **Apache-2.0** (**11.357 B · `c71d239df917`** — plantilla limpia exacta) | 2026-12-01 | **Observa la build y emite *provenance* SLSA firmada.** El agente que PRODUCE la prueba |
+| [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | 73 | ⚠️ **`NOASSERTION`** (687 B · `fc5b6edb08ce`) | 2026-12-04 | Red-teaming de aplicaciones agénticas. **No usar sin resolver la licencia: su fichero DICE «Apache License» y NO ES el grant** |
+| [saasvista/aibom-scanner](https://github.com/saasvista/aibom-scanner) | 23 | **Apache-2.0** (10.760 B · `ab02165f6fcd`) | 2026-11-09 | SDK de IA, servidores MCP y herramientas de agente mapeados a **NIST AI RMF / ISO** |
+| [ByteRay-AI/Xpsd](https://github.com/ByteRay-AI/Xpsd) | 17 | **Apache-2.0** (11.343 B · `6441f37befe9`) | 2026-10-21 | ★★★ **Triaje de ALCANZABILIDAD: el hallazgo del escáner va a un agente LLM que decide si es explotable.** Es la pregunta que decide el defecto, y sirve al CRA *y* al PLD |
+| [Nathan-Luevano/AutoFTE](https://github.com/Nathan-Luevano/AutoFTE) | **3** | **MIT** (1.071 B · `600cebc05332` → constante **1.020 B**) | 2026-11-13 | Triaje de crash *local-first*: dedup por stack-hash, mitigaciones del binario |
+
+**Son ocho porque hay ocho.** `crash triage LLM` da **20 repos y NINGUNO llega a
+10 ★** (`AutoFTE` 3, `cpprhtn/raon` 1 MIT, `HenryCooper86/oxfuzz` 1 MIT,
+`feigo808/triagemate` **0**); `incident postmortem agent LLM` **24 / 0**;
+`liability agent LLM` **6 / 0**; `defect evidence compliance agent` **0 / 0**.
+⇒ **El agente que convierte un volcado de crash en una DECISIÓN ESCRITA sobre el
+defecto no existe con adopción. Es el hueco mayor del plano y es construible
+sobre dos piezas MIT de 1-3 ★.**
+
+🔴 **LA 19ª LECCIÓN DE LICENCIA, Y EL DEFECTO ERA DEL INSTRUMENTO, NO DEL REPO.**
+Mi primera sonda sobre `0sec-labs/0security` (**1.723 ★**) devolvió
+`NO-LICENSE-FILE` y estuve a punto de publicar «repo de 1.723 ★ sin fichero
+`LICENSE`» — que es exactamente el hallazgo del cycle 33 sobre `apache/fineract`.
+**Era falso.** El fichero existe y se llama **`LICENSE-APACHE`**; la API decía
+`Apache-2.0` y **la API tenía razón**. ⇒ **ANTES DE DECLARAR UNA AUSENCIA DE
+LICENCIA HAY QUE PROBAR `LICENSE`, `LICENSE.txt`, `LICENSE.md`, `LICENCE`,
+`COPYING`, `LICENSE-APACHE`, `LICENSE-MIT` Y `NOTICE` EN TODAS LAS RAMAS, Y
+COTEJAR CONTRA EL CAMPO `license` DE LA API. Una ausencia es la afirmación más
+caída de desmentir y la que más fácil se afirma mal.** El hallazgo de `fineract`
+sigue válido; **éste no era un segundo caso, era mi lista corta.**
+
+⚠️ **Y los dos defectos que SÍ son de los repos, en direcciones opuestas:**
+`in-toto/in-toto` (1.062 ★) tiene **560 B** de licencia y es el **encabezado
+corto** de Apache-2.0 sin texto de concesión → `NOASSERTION` es **correcto**;
+`NuGuardAI/nuguard` tiene **687 B** que **nombran** «Apache License» sin serlo →
+`NOASSERTION` también es **correcto**. ⇒ **Un fichero `LICENSE` que empieza con el
+nombre de una licencia no prueba nada: 687 B lo desmienten por aritmética contra
+los 11.357 B del grant.**
+
+⚠️ **Canal:** `gh api repos/{owner}/{repo}` está **fuera del scope de esta sesión
+y devuelve error de permiso, NO un 404** — todos los metadatos de arriba vienen de
+`search/repositories`. **No confundir ese error con «el repo no existe».** Las
+ocho URL resueltas con `git ls-remote` **al publicar** (30 resoluciones en el
+pase, 26 LIVE, **cuatro controles negativos** DEAD). Y **ningún dueño es granja**: 6 / 4 / 2 /
+7 / 7 / 23 repos, `created_at` disperso 2025-12 → 2026-08, forks e issues reales.

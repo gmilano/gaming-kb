@@ -4,6 +4,212 @@ region: Global
 updated: 2026-12-05
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 38 (2026-12-05): **el plano del PRODUCTO DEFECTUOSO — el juego como *producto* del que se RESPONDE POR DAÑOS, y las cuatro regiones dan CUATRO respuestas distintas a la misma pregunta**
+
+**Frontera declarada antes de enumerar.** El cycle 29 midió la responsabilidad del
+**host** por código ajeno (DSA, intermediación). El cycle 36 midió el deber de
+**ciberseguridad** del CRA (`fabricante` vs `steward`). **Este pass mide el daño
+civil: quién indemniza cuando el producto rompe algo, y con qué prueba.** Censo
+`-w` sobre **34.755 líneas**: `product liability` **0**, `PLD` **0**,
+`2024/2853` **0**, `AILD` **0**, `responsabilidad civil` **0**, `producto
+defectuoso` **0**, `strict liability` **0**, `design defect` **0**, `tort` **0**,
+`carga de la prueba` **0**, `85/374` **0**, `recall` **0**, `escrow` **0**.
+🔵 **Lo no virgen, atribuido una por una:** `responsabilidad` **13** (siete topes
+de EULA, tres del output del agente, una del host de UGC, una de reparto, **una
+sola de «fabricante» y es la del CRA: ciberseguridad, no daños**); `Roblox` **77,
+ninguna de responsabilidad por producto**; `CRA` **16, las dieciséis de reporte de
+vulnerabilidades**; `SBOM` **18, las dieciocho de identificación de licencia**.
+
+### 🔴 T164 — **17º PASS CONSECUTIVO DE LA FLOTA SIN TEXTO REGULATORIO PRIMARIO, y esta vez la asimetría de canal de `enterprise` 39 TAMPOCO salva**
+
+Probado hoy, host por host, **con los DOS canales**:
+
+| Host primario | `curl -sI` | `WebFetch` |
+|---|---|---|
+| `eur-lex.europa.eu` | **HTTP 000** | **`ENOTFOUND`** |
+| `www.sec.gov` | **HTTP 000** | no probado |
+| `courthousenews.com` | **HTTP 000** | no probado |
+| `practiceguides.chambers.com` | **HTTP 000** | no probado |
+| `www.procon.sp.gov.br` | **HTTP 000** | no probado |
+| `raw.githubusercontent.com` | **301 y FUNCIONA** | — |
+| `api.github.com` | 400 (y `gh` funciona) | — |
+
+**El fallo es de DNS, es decir NUESTRO allowlist, no su WAF** (la corrección de
+`automotive` 25: un 403 es de ellos, un fallo de DNS es nuestro). ⚠️ **Y refina
+la nota de `enterprise` 39: la asimetría «`curl` muere / `WebFetch` vive» es
+ESPECÍFICA DEL HOST. Contra `eur-lex` los dos canales mueren igual, en DNS.** Al
+primer `ENOTFOUND` dejé de probar hosts primarios, que es lo que la nota pide.
+
+***!!! LA CONSECUENCIA HONESTA, PUESTA AQUÍ Y NO ENTERRADA: NO LEÍ EL PLD. Los
+números de artículo, los plazos y el estado de transposición que siguen son
+FRAGMENTOS DE BÚSQUEDA CON FUENTE NOMBRADA, NO BYTES QUE YO HAYA LEÍDO.** Lo que
+**sí** es de primera mano es la mitad que decide el *engagement*: **la oferta y
+las licencias** — metadatos vía `search/repositories`, **31 ficheros de licencia
+leídos por bytes con `sha256`**, el control positivo canónico **exacto**, las
+tres pruebas de igualdad de bytes, la auditoría de granja y **30 `git ls-remote` (26 LIVE)
+con cuatro controles negativos**. !!!***
+
+### ★★★ 🔴 T165 — **EL TOPE DE RESPONSABILIDAD NO DESAPARECE: SE MUEVE. Y el estudio es el único de los tres que se queda sin tope en las dos direcciones**
+
+Esta KB **ya tiene medido en bytes** el dato que cierra este hallazgo: el cycle
+29/31 leyó el EULA de `GPUOpen-LibrariesAndSDKs/FidelityFX-SDK` y registró un
+**tope de responsabilidad de US$10** (y una cláusula de mayoría de edad). Nadie
+preguntó entonces **contra quién** vale ese tope.
+
+Medido este pass, con fuente nombrada:
+
+- **PLD (UE) 2024/2853, Art. 15:** la responsabilidad frente a la **persona
+  perjudicada** **no puede limitarse ni excluirse por contrato**. Pero el reparto
+  **entre empresas** (indemnidades, seguro, topes) **sigue siendo válido**.
+- **Brasil, CDC (Lei 8.078/1990) art. 51, I:** las cláusulas que exoneran o
+  atenúan la responsabilidad del proveedor son **nulas de pleno derecho**. Y la
+  responsabilidad del art. 12 es **objetiva** («produto defeituoso» = el que no
+  ofrece «a segurança que dele legitimamente se espera»), **con toda la cadena de
+  proveedores respondiendo**.
+
+⇒ **El tope de US$10 de AMD NO se cae: deja de proteger a AMD frente al JUGADOR
+(UE, Brasil) y sigue protegiendo a AMD frente al ESTUDIO.** Y entonces la
+posición de cada uno queda así:
+
+| Parte | Frente al jugador | Hacia arriba (recurso) |
+|---|---|---|
+| Proveedor del SDK (AMD) | tope **inoperante** en UE/Brasil | — |
+| **El estudio que empaqueta** | **responsabilidad objetiva SIN TOPE** | **techo de US$10** |
+| El jugador | — | — |
+
+⇒ ★★★ **EL ESTUDIO ES EL ÚNICO ESLABÓN SIN TOPE EN NINGUNA DIRECCIÓN: asume
+responsabilidad objetiva ilimitada aguas abajo y tiene US$10 de recurso aguas
+arriba.** Esto **extiende** el hallazgo del cycle 36 («durante 2026-2027 la
+responsabilidad de ciberseguridad del stack abierto está en quien lo EMPAQUETA»)
+del eje *seguridad* al eje *daños*, y con una asimetría que el cycle 36 no tenía:
+**en seguridad el empaquetador asume un deber; en daños asume un deber Y pierde
+el recurso.**
+⚠️ **NO AFIRMADO:** que el tope de AMD sea inválido **entre AMD y el estudio** —
+las fuentes dicen lo contrario. Y **no leí el Art. 15**: es fragmento con fuente
+nombrada.
+
+### 🔴 T166 — **la exención open source del PLD es una TRAMPILLA, no un escudo — y el PLD NO TIENE tier de `steward`, que es justo lo que el CRA sí tiene**
+
+- **PLD Art. 2(2):** el software libre y de código abierto **desarrollado o
+  suministrado FUERA de una actividad comercial** queda fuera del ámbito. El
+  recital ata «actividad comercial» al **pago o a los datos** entregados a
+  cambio; si se usan datos personales para algo que no sea **exclusivamente**
+  seguridad, compatibilidad o interoperabilidad, **el PLD aplica**.
+- **Quien INTEGRA responde:** el fabricante del producto comercial, **no el
+  mantenedor de la librería**. Que una parte sea abierta **no exime al conjunto**.
+- **Recital 13:** el **código fuente puro** es **información, no producto**.
+- ⚠️ **«Steward» NO ES UN CONCEPTO DEL PLD: es del CRA.** Verificado: la
+  búsqueda específica por «steward» en el PLD no devuelve nada del PLD.
+
+⇒ **Y puestos uno al lado del otro, los dos instrumentos europeos tratan al open
+source de dos maneras incompatibles:**
+
+| | **CRA** | **PLD** |
+|---|---|---|
+| Figura para el open source | **`open-source steward`**, tier propio | **ninguna** — sólo dentro/fuera del ámbito |
+| Qué le pide | reportar, **desde el 11-dic-2027, sin sanciones** (cycle 36) | nada, **mientras no haya actividad comercial** |
+| Quién carga si hay comercio | **quien empaqueta** = fabricante | **quien integra** = fabricante |
+
+⇒ **DOS INSTRUMENTOS, DOS TIERS DISTINTOS PARA EL OPEN SOURCE, DOS FECHAS
+DISTINTAS — Y NINGUNO PONE UN DEBER SOBRE LA PARTE DE LA QUE EL ESTUDIO REALMENTE
+DEPENDE. El estudio carga el 100% de los dos.** ⇒ **Para un videojuego comercial
+la exención del Art. 2(2) NUNCA aplica: exime al mantenedor de aguas arriba, jamás
+a quien publica el juego. Citarla como mitigación en un entregable es un error.**
+⚠️ El **Recital 13** («el código fuente es información») es, en cambio, una
+mitigación REAL y estrecha: **separa publicar código de publicar un binario**, y
+es la base de la Receta 117.
+
+### 🔴 T167 — **el reloj de 10 años se REINICIA con la modificación sustancial, y por eso un *live-service* nunca sale de la ventana**
+
+Con fuente nombrada (Art. 16 y 17 del PLD):
+
+- **Art. 16:** prescripción de **3 años** desde que se conocen el daño, el defecto
+  y el operador responsable.
+- **Art. 17:** el derecho **caduca a los 10 años** del momento en que el producto
+  se puso en el mercado; **para un producto SUSTANCIALMENTE MODIFICADO, el plazo
+  corre de nuevo** desde su nueva puesta a disposición; y se extiende a **25 años**
+  cuando la lesión personal es **latente**.
+- **No hay exención** cuando el defecto viene del software, de las
+  actualizaciones **o de la FALTA de actualizaciones de seguridad**.
+
+⇒ **Un juego como servicio que se parchea durante diez años NO ENVEJECE
+JURÍDICAMENTE: cada modificación sustancial reabre la ventana.** Y la misma norma
+dice que **no parchear** es, por sí mismo, una vía al defecto. ⇒ **El estudio no
+puede elegir entre «dejo de parchear y espero a que caduque» y «sigo parcheando»:
+la primera opción es un defecto y la segunda reinicia el plazo.**
+⚠️ **No verifiqué** qué cuenta como «modificación sustancial» para un parche de
+contenido frente a uno de motor — **es la pregunta abierta más valiosa de este
+plano** y hay que medirla contra el texto cuando `eur-lex` se abra.
+⇒ **Consecuencia operativa inmediata y es la que paga:** hay que poder demostrar,
+**diez años después**, **qué build se envió** y **que la actualización de
+seguridad se entregó**. Eso es un **registro atestado**, y toda la cadena para
+hacerlo es permisiva (ver `repos/foundations.md` y la Receta 115).
+
+### 🟡 T168 — **las cuatro regiones no están «más o menos avanzadas»: responden cosas DISTINTAS, y la que lleva más tiempo con la respuesta es LATAM, por 36 años**
+
+| Región | ¿El software es un producto del que se responde? | Instrumento | Desde |
+|---|---|---|---|
+| **EMEA** | **Sí, por ley** | PLD (UE) 2024/2853 | transposición **9-dic-2026** |
+| **LATAM** | **Sí, por ley — y desde 1990** | CDC brasileño, art. 12 (objetiva) + art. 51, I | **1990** |
+| **North America** | **Sin decidir: lo deciden los jueces, y se están partiendo** | *common law* estatal, caso a caso | 2026, en curso |
+| **APAC** | **No, por ley** | PL Act japonés: el software **queda fuera** | — |
+
+⇒ ★★★ **La región que esta KB vende como «la que va detrás» es la que tiene la
+respuesta más antigua y más dura del mundo.** El CDC brasileño lleva **36 años**
+con responsabilidad objetiva sobre «produto» y con las cláusulas de exoneración
+nulas; la UE llega a eso en 2026; EEUU lo está litigando; **Japón lo excluye
+expresamente**. ⇒ **Y da la vuelta al argumento comercial habitual: el estudio que
+ya vende en Brasil cumpliendo el CDC tiene hecha la mitad del trabajo del PLD, y
+eso es una ventaja LATAM EXPORTABLE, no un descuento.**
+⚠️ **Fuente nombrada, no bytes.** Y **no medí** Corea ni China más allá de que
+Corea define «producto» como bien **mueble** (el software puro es discutido) y que
+China tiene responsabilidad objetiva del productor sin estatuto específico de IA.
+
+### 🟡 T169 — **la UE retiró el instrumento de culpa y se quedó sólo con el de producto: el hueco es el daño PURAMENTE ECONÓMICO, que es el 90% del daño de un videojuego**
+
+La **AI Liability Directive fue RETIRADA** (listada para retirada en el Programa
+de Trabajo de la Comisión del **11-feb-2025**; ⚠️ **las fuentes discrepan en la
+fecha formal**: decisión **16-jul-2025** y aviso en el DOUE **6-oct-2025** según
+unas, **31-jul-2025** según otra — **sin resolver**). Queda **sólo** el PLD.
+
+⇒ **El PLD cubre muerte, lesión, daño a cosas y la destrucción o corrupción de
+datos NO usados profesionalmente (Art. 6(1)). NO cubre el daño puramente
+económico.** ⇒ **Y ahí está el hueco que importa a este sector: la cuenta
+borrada, el inventario perdido, la moneda virtual evaporada, el progreso que no
+se puede sacar (cycle 37) y la partida corrupta de un jugador NO PROFESIONAL caen
+DENTRO por la vía de los datos; la pérdida económica del creador, del *streamer*
+o del equipo de esports caen FUERA y vuelven al derecho civil nacional, sin
+armonización.** ⇒ **Para el mismo fallo técnico, el jugador tiene un régimen
+armonizado y objetivo, y el profesional no tiene ninguno.** Esto **refina** el
+cycle 33 (pago al creador): el creador es, en este eje, **la parte peor
+protegida**, y lo es por la frontera «datos profesionales / no profesionales».
+
+### 🟢 T170 — **el plano no tiene nombre buscable, y eso no es un detalle de método: es la razón de que no haya oferta**
+
+`product liability` en GitHub: **115 repos, 3 con ≥10 ★, y los tres son volcados
+de contratos** (ToS de NiceHash, de Google Analytics, y unos Website ToS) con
+`size` **0 / 0 / 11 KB** y último push **2017-2021**. Detalle y tabla en
+`agents/trending.md`. Pares del lado de la prueba, en cambio: `build provenance
+attestation` **58/5**, `sbom agent LLM` **28/7**, `game crash reporting` **96/7**.
+Y del lado del juicio: `crash triage LLM` **20/0**, `incident postmortem agent
+LLM` **24/0**, `liability agent LLM` **6/0**, `defect evidence compliance agent`
+**0/0**, `release attestation game` **0/0**, `legal hold evidence preservation
+stars:>=10` **0 resultados**, `tamper evident audit log append only stars:>=50`
+**0 resultados**.
+
+⇒ **HAY HERRAMIENTAS PARA PRODUCIR LA PRUEBA Y NINGUNA PARA SOSTENER LA
+DECISIÓN.** Firmar la build, atestarla, inventariarla: resuelto y permisivo.
+Decidir por escrito si un crash era un defecto, conservar esa decisión diez años
+y poder exhibirla: **cero repos con adopción.** ⇒ **Extiende la lección de
+`enterprise` 39 («buscar por instrumento, no por concepto») con la causa: el
+concepto jurídico no genera software porque el obligado no es quien compra la
+herramienta. Aquí el obligado —el estudio— no ha comprado nada todavía.**
+🆕 **Y la pieza más cercana que existe es un agente de 17 ★:** `ByteRay-AI/Xpsd`
+(Apache-2.0, byte-leída) pasa el hallazgo del escáner a un LLM que decide
+**alcanzabilidad**. **La decisión de alcanzabilidad escrita es, literalmente, lo
+que el CRA pidió en el cycle 36 (Receta P89) y lo que el PLD va a pedir.** El
+mismo artefacto sirve a los dos instrumentos, y lo produce un repo de 17 estrellas.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 37 (2026-12-05): **el plano de la PARTIDA GUARDADA — quién puede sacar su progreso, en qué formato y quién está obligado a entregarlo**
 
 **Frontera con el cycle 30, declarada antes de enumerar.** El cycle 30 (plano del
