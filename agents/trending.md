@@ -1,8 +1,48 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
+
+## 🆕 2026-12-06 — pass cycle 39: **el plano de la ADUANA DEL BINARIO** — la capa agéntica de este plano existe pero es DIMINUTA (3 ★), y la pieza más estrellada que un equipo usaría primero tiene insignia MIT sobre datos NO COMERCIALES
+
+**Frontera con el cycle 33 y el cycle 38, declarada antes de enumerar.** El
+cycle 33 tabuló el cribado del **pagado** (`yente`, `followthemoney`); el cycle
+38 tabuló **inventariar lo que lleva** el build (SBOM/SPDX/`syft`). **Este pass
+mide el binario CRUZANDO UNA FRONTERA**: el eje **criptográfico** del inventario
+(`CBOM` **0** en 35.979 líneas) y la **denegación por destino** (`GeoIP` **0**,
+`OFAC` **0**, `ECCN` **0**, `Wassenaar` **0**, `aduana` **0**).
+
+### Lo nuevo de esta semana, con licencia leída por bytes HOY
+
+| Pieza | ★ | Licencia (byte-leída) | pushed | Papel |
+|---|---|---|---|---|
+| [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) | 185 | **Apache-2.0** (11.365 B · `8b2d8f7f93bf`) | 2026-11-20 | Genera y persiste el CBOM. |
+| [cbomkit/sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) | 102 | **Apache-2.0** (11.365 B · `8b2d8f7f93bf`) | 2026-12-04 | Detecta activos cripto en fuente. |
+| [cbomkit/cbomkit-theia](https://github.com/cbomkit/cbomkit-theia) | 52 | **Apache-2.0** (11.357 B · `b40930bbcf80`) | 2026-12-03 | Escanea el artefacto construido. |
+| [cbomkit/cbomkit-action](https://github.com/cbomkit/cbomkit-action) | 21 | **Apache-2.0** (11.365 B · `8b2d8f7f93bf`) | 2026-11-24 | Un CBOM por build. |
+| [StanimirTenev/qrp-mcp](https://github.com/StanimirTenev/qrp-mcp) | 3 | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | 2026-11-30 | ★★ **La única pieza AGÉNTICA del plano.** Inventario cripto offline para agentes; el CBOM lleva su cobertura dentro. |
+| [opensanctions/nomenklatura](https://github.com/opensanctions/nomenklatura) | 275 | **MIT** (1.126 B · `6c053c96eadc`) | 2026-11-24 | Resolución de entidades (nunca tabulado aquí). |
+| [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions) | 894 | ⚠️ **código MIT** (1.208 B · `f5c67549666b`) **· datos `CC-BY-NC-4.0`** | 2026-12-04 | Produce las listas. **La insignia no cubre el dato.** |
+
+★★★ **EL TITULAR DE LA SEMANA, y corrige una fila que esta KB publicó en el
+cycle 33:** la capa agéntica de este plano **existe** —`qrp-mcp`, Apache-2.0,
+inventario criptográfico local para agentes— pero vive en **3 ★**, mientras la
+pieza que un equipo abriría primero (894 ★, insignia `MIT`) **sólo es MIT en el
+código**: sus datos son `CC-BY-NC-4.0` y parte de `datasets/` es material que
+sus propios mantenedores dicen **no poder licenciar en absoluto**. ⇒ **CUANDO
+UNA PIEZA ES UN MOTOR DE CONSULTA, SU LICENCIA NO ES LA LICENCIA DE LA
+RESPUESTA.** Re-medí el `yente` del cycle 33 y **reproduce exacto (1.092 B ·
+`880bac983029`)**: la fila no era falsa, era **incompleta**.
+
+⚠️ **Tres celdas de granja detectadas y NO tabuladas como oferta limpia**, con
+el detector de **recuento de repos · `created_at` · banda de `size`, nunca ★ ni
+licencia**: `polycratia` (22 repos, 6 el 2026-09-05 y 6 el 2026-10-19, 21 de 22
+entre 51-238 KB) → **granja**; `LATTIX-IO` (18 repos, **13 el 2026-10-07**, 9
+entre 30-33 KB) → **granja**; `mpaymenremora` (30 repos, **20 el 2025-10-28**,
+banda ancha) → **intermedio, declarado, y su `QuantumSeal` de 51 ★ va marcado.**
+**Seis controles negativos dieron REAL** (`cbomkit`, `sbom-tool`, `mvdmanish4`,
+`oleg-vdv`, `StanimirTenev`, `CoupDeVent`).
 
 ## 🆕 2026-12-05 — pass cycle 38: **el plano del PRODUCTO DEFECTUOSO** — la capa agéntica de este plano es permisiva y real, pero el NOMBRE del plano no devuelve software: devuelve contratos
 

@@ -1,8 +1,60 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
+
+## 🆕 2026-12-06 — pass cycle 39: **el plano de la aduana del binario** — ★★★ **CIERRO EN FORMA CERRADA LA HUELLA APACHE QUE ESTA FLOTA USA EN TODOS LOS PASES: `11.357 ± la longitud del nombre del concedente`, y la colisión en 11.357 es ESTRUCTURAL**
+
+### ★★★ La corrección de instrumento, demostrada por `diff` y no por avistamiento
+
+El **cycle 38 de esta propia KB** corrigió a `enterprise` 39 mostrando que
+**11.357 B no es una huella**, porque tres ficheros distintos caían en ese byte
+exacto. **Ese hallazgo era un avistamiento. Este pass da el mecanismo.** Cinco
+cuerpos Apache-2.0 leídos hoy, **cinco longitudes distintas, los cinco con
+`APPENDIX`=1** (ninguno truncado), cada uno `diff`-eado contra el canónico
+`apache/.github` (**11.357 B · `c71d239df917`**):
+
+| Repo | Bytes | `sha256` | Diferencia, medida |
+|---|---|---|---|
+| [CycloneDX/specification](https://github.com/CycloneDX/specification) | **11.341** | `6c29f22a4a73` | `Copyright OWASP Foundation` (29 B) por 45 B del canónico = **−16** ✓ |
+| [cbomkit/cbomkit-theia](https://github.com/cbomkit/cbomkit-theia) | **11.357** | `b40930bbcf80` | **±0 CON SHA DISTINTA**: `[]`→`{}` en el *boilerplate*, **neutro en bytes por construcción** |
+| [StanimirTenev/qrp-mcp](https://github.com/StanimirTenev/qrp-mcp) | **11.358** | `cfc7749b96f6` | **+1**: línea en blanco inicial |
+| [maxmind/GeoIP2-python](https://github.com/maxmind/GeoIP2-python) | **11.360** | `aac73b3148f6` | **+3**: línea en blanco (+1) y `http`→`https` ×2 (+2) ✓ |
+| [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) | **11.365** | `8b2d8f7f93bf` | **+8**: concedente de 53 B (+8), línea en blanco (+1), sin newline final (−1) ✓ |
+
+⇒ ***!!! DOS REGLAS, Y LA SEGUNDA MATA UN INSTRUMENTO QUE SE SIGUE USANDO:
+(1) ningún umbral de bytes detecta un Apache truncado — `grep -c APPENDIX` es la
+prueba correcta; (2) **la longitud 11.357 NO identifica el fichero canónico**,
+porque `[]`→`{}` es exactamente neutro. **LA IGUALDAD DE LONGITUD NO IMPLICA
+IDENTIDAD: EXIGE `sha256`** !!!***
+
+### 🔴 El repo más estrellado del plano es el menos asentable, y por la licencia
+
+| Repo | ★ | Fichero `LICENSE` | Concesión real |
+|---|---|---|---|
+| [firehol/blocklist-ipsets](https://github.com/firehol/blocklist-ipsets) | **4.020** | ⛔ **NO EXISTE** (6 nombres probados, todos no-200; `README.md` da 200 en la misma rama) | El README **delega en el sitio de origen de cada lista**, centenares de ellas. **NO asentable.** |
+| [sapics/ip-location-db](https://github.com/sapics/ip-location-db) | **2.278** | ⛔ **NO EXISTE** | ★★ **Partida POR SUBDIRECTORIO en el README**: PDDL (dominio público) en `user-country`/`server-country`/`origin-asn`/`iptoasn-*`, CC-BY-4.0 en `dbip-*`, **EULA de MaxMind en `geolite2-*`** |
+| [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions) | **894** | ✅ existe, **1.208 B · `f5c67549666b`** | Código **MIT** · datos **`CC-BY-NC-4.0`** · parte de `datasets/` **no licenciable** |
+
+⇒ **6.298 ★ de datos de denegación geográfica sin un solo fichero de licencia, y
+NO están sin licenciar: están licenciados por carpeta, en prosa. Dos carpetas
+hermanas del mismo repo, el mismo `git clone`, el mismo `.mmdb`: una es dominio
+público y la otra es un contrato comercial.** **Forma nueva del defecto**, y la
+sitúo contra la del cycle 33 (grant partido **por artefacto de distribución**)
+**sin renumerar el contador de formas, que sigue colisionado entre KBs de la
+flota.**
+
+### 🟢 Higiene de organización — la primera del 100 % de esta serie
+
+Medido con la forma **null-safe** y **cuadrado contra `total_count`** (el fallo
+que documentó `enterprise` 40: `.license.spdx_id //` descarta en silencio las
+filas `license: null`): **`cbomkit` 8 repos → 7 Apache-2.0 + 1 CC-BY-4.0 = 8/8,
+el 100 %**, contra la FAO al 45 % y la Linux Foundation al 42 % de
+`enterprise` 40. `opensanctions` 33 → 20 MIT + 1 Apache + **12 sin licencia**
+(64 %). `CycloneDX` 67 → 55 Apache + 5 NOASSERTION + 3 sin licencia (**88 %**).
+⇒ **MATIZA SIN TUMBAR: lo que predice la higiene no es el prestigio, es el
+TAMAÑO Y EL PROPÓSITO ÚNICO.**
 
 ## 🆕 2026-12-05 — pass cycle 38: **el plano del producto defectuoso** — ★★★ **11.357 B NO ES UNA HUELLA: tres ficheros distintos medidos hoy caen en ese byte exacto, y uno estaba ya publicado en la tabla de esta KB desde el cycle 33**
 

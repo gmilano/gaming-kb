@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -6796,3 +6796,128 @@ visor o un mueble de arcade; el *firmware*; el periférico con *driver* propio.
 este entorno). **No medido:** China más allá de que tiene responsabilidad objetiva
 del productor sin estatuto específico de IA y admite daños punitivos en algunos
 casos; **ni India, ni ASEAN, ni Australia.**
+
+## 🆕 Receta 120: **El CBOM atado al build, con su propia cobertura dentro** (Global) — porque un inventario criptográfico sin su límite declarado es peor que ninguno
+
+**El problema.** Un juego moderno lleva TLS, firma de parches, cifrado de
+`save`, DRM y SDK de terceros. Para cualquier pregunta de aduana —clasificar
+bajo `5D002`, responder un cuestionario de cliente, o preparar la guía de CBOM
+que CISA/NIST deben publicar hacia **~19-mar-2027**— hace falta saber **qué
+algoritmos lleva el binario que se embarcó**, no el repo.
+
+**El cableado, todo Apache-2.0 y verificado hoy:**
+
+| Paso | Pieza | Licencia (byte-leída) | Qué aporta |
+|---|---|---|---|
+| 1. Detectar en fuente | [cbomkit/sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) | **Apache-2.0** (11.365 B · `8b2d8f7f93bf`) | Encuentra `RSA`/`ECDSA`/`DH` en el código del juego y de los SDK con fuente. |
+| 2. Detectar en el artefacto | [cbomkit/cbomkit-theia](https://github.com/cbomkit/cbomkit-theia) | **Apache-2.0** (11.357 B · `b40930bbcf80`) | Escanea la **imagen/contenedor ya construido**: es el único paso que ve los binarios de terceros sin fuente. |
+| 3. Emitir y guardar | [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) | **Apache-2.0** (11.365 B · `8b2d8f7f93bf`) | Consolida y persiste el CBOM. |
+| 4. Atar al pipeline | [cbomkit/cbomkit-action](https://github.com/cbomkit/cbomkit-action) | **Apache-2.0** (11.365 B · `8b2d8f7f93bf`) | Un CBOM por build, no un CBOM por auditoría. |
+| 5. Fusionar con el SBOM | [CycloneDX/cyclonedx-cli](https://github.com/CycloneDX/cyclonedx-cli) | **Apache-2.0** (11.341 B · `6c29f22a4a73`) | Une el CBOM con el SBOM del cycle 38 en **un** expediente CycloneDX/ECMA-424. |
+
+**El paso que casi todos se saltan, y es el que da valor:** copiar lo que hace
+[StanimirTenev/qrp-mcp](https://github.com/StanimirTenev/qrp-mcp) (Apache-2.0,
+11.358 B · `cfc7749b96f6`) — **que el CBOM lleve dentro su propia cobertura y
+sus propios límites**. Un CBOM que no dice «no pude mirar dentro de estos 14
+binarios sin fuente» se leerá como «aquí no hay criptografía», y esa lectura es
+exactamente la que un revisor convertirá en una afirmación falsa del estudio.
+⚠️ **Receta NO EJECUTADA:** no levanté `cbomkit` sobre un build real. Es
+pendiente abierto de este pass.
+
+## 🆕 Receta 121: **El log de denegación que distingue embargo de segmentación de precio** (EMEA) — la misma rama de código es infracción de competencia o deber legal según el motivo, y sólo el registro lo prueba
+
+**El problema (T174).** La Comisión multó a **Valve y cinco editoras** por
+geo-bloquear juegos con claves de Steam, y el Tribunal General **confirmó 1,6 M
+EUR** a Valve, razonando que el bloqueo buscaba **eliminar importaciones
+paralelas**, no proteger derechos de autor. Al mismo tiempo, el régimen de doble
+uso y el de sanciones **obligan** a denegar por destino, y **poner el software a
+disposición electrónica de alguien fuera de la Unión es una exportación**.
+**La rama de código es la misma; el veredicto es opuesto.**
+
+**El entregable.** No el bloqueo: **el registro que prueba cuál de los dos es.**
+Por cada denegación, una fila inmutable con: `timestamp`, país/IP resuelta, la
+**regla** que disparó, su **base jurídica nombrada** (régimen de sanciones o de
+doble uso — nunca «política comercial»), el **autor y la fecha de alta de esa
+regla**, y la decisión.
+
+**El cableado:**
+
+1. **La resolución de destino** con [sapics/ip-location-db](https://github.com/sapics/ip-location-db) — **sólo las subcarpetas PDDL** (`user-country`, `server-country`, `origin-asn`, `iptoasn-*`), que son dominio público. **NO `geolite2-*`, que arrastra el EULA de MaxMind** (T173). Si se prefiere cliente mantenido, [maxmind/GeoIP2-python](https://github.com/maxmind/GeoIP2-python) es Apache-2.0 **pero su base no lo es**.
+2. **La identidad de la persona**, cuando hay cuenta o pago, con [opensanctions/nomenklatura](https://github.com/opensanctions/nomenklatura) (MIT) sobre [opensanctions/yente](https://github.com/opensanctions/yente) (MIT, cycle 33). ⚠️ **Y la licencia del DATO se decide ANTES de escribir código: las listas son `CC-BY-NC-4.0` y un engagement comercial necesita licencia de pago.**
+3. **La inmutabilidad** reusando el log de build de la **Receta 115** (cycle 38): el mismo almacén, un tipo de evento distinto.
+
+⇒ **La prueba de que la receta está bien montada es que se pueda responder, para
+una denegación de hace nueve meses, POR QUÉ se denegó — y que la respuesta cite
+una norma y no una decisión comercial.**
+
+## 🆕 Receta 122: **El gate que sólo pregunta por el dato que puede comprar** (Global) — cómo usar el eje de sanciones sin heredar `CC-BY-NC`
+
+**El problema (T171).** `opensanctions/opensanctions` tiene insignia `MIT` a
+894 ★, y su README declara **tres concesiones**: código MIT, **datos
+`CC-BY-NC-4.0`**, y parte de `datasets/` «que no podemos licenciar en absoluto».
+Un equipo que lea la insignia y clone el repo se lleva una obligación no
+comercial dentro de un entregable de cliente **sin haber tomado nunca esa
+decisión**.
+
+**El gate, 15 líneas en CI, y es la pieza más barata de todo este plano:**
+
+1. Por cada dependencia de datos del repo (no de código), **resolver su
+   concesión y escribirla en un fichero versionado** `DATA-GRANTS.md`: ruta,
+   concesión, y si permite uso comercial.
+2. **Fallar el build** si una ruta de datos no tiene fila, o si su fila dice
+   `NC` y el perfil del proyecto es comercial.
+3. Para las sanciones en un engagement comercial, las dos salidas honestas son:
+   **(a)** licencia de pago del proveedor de listas, o **(b)** consumir las
+   listas **oficiales** de cada autoridad directamente y asumir el coste de
+   normalizarlas — que es exactamente el trabajo que `nomenklatura` (MIT) sirve
+   para hacer. **`nomenklatura` es el camino (b) y es permisivo de verdad.**
+
+⚠️ **El gate comprueba la concesión declarada, no su validez jurídica.** Y no
+sustituye asesoría: decide **qué pregunta hay que hacerle al abogado**.
+
+## 🆕 Receta 123: **El `sha256` obligatorio en el gate de licencia** (Global) — porque la longitud del fichero ya no distingue un Apache canónico
+
+**El problema (T172).** Varios pases de esta flota usaron **la longitud en
+bytes** como huella de un cuerpo de licencia. Está roto en los dos sentidos, y
+este pass lo demuestra en forma cerrada: **cinco cuerpos Apache-2.0, cinco
+longitudes (11.341 · 11.357 · 11.358 · 11.360 · 11.365), los cinco con
+`APPENDIX`=1**, y la diferencia la explica enteramente **la longitud del nombre
+del concedente** más ruido de newline y `http`→`https`. **Y lo decisivo:
+`cbomkit-theia` mide 11.357 B —la longitud exacta del canónico— con `sha256`
+distinto, porque la sustitución `[]`→`{}` del *boilerplate* es neutra en bytes.**
+
+**El gate correcto, tres comprobaciones y ninguna de longitud:**
+
+1. **`wc -c` > 0** y **`sha256` ≠ `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`** (la cadena vacía) — un `LICENSE` de 0 bytes simula cumplimiento ante la automatización.
+2. **`grep -c APPENDIX` ≥ 1** para todo cuerpo que se afirme Apache-2.0 — prueba de contenido, no de tamaño; detecta el truncado a cualquier longitud.
+3. **`sha256` contra una lista de hashes conocidos**, y *pinned*. **La igualdad de longitud con el canónico NO implica identidad.**
+4. Y el control que distingue «no hay fichero» de «no resuelve la ruta»: probar
+   **varios nombres** de fichero **y además `README.md`** en la misma rama, con
+   `HEAD` y nunca `main` a mano.
+
+## 🆕 Receta 124: **El mapa de concesión por subdirectorio** (Global) — cuando un repo con 2.278 ★ y sin `LICENSE` sí está licenciado, pero por carpeta
+
+**El problema (T173).** `sapics/ip-location-db` no tiene fichero `LICENSE` (seis
+nombres probados, todos no-200) y la API dice `license: null`. **No está sin
+licenciar: su README tabula la concesión POR BASE DE DATOS** — PDDL (dominio
+público) para `user-country`/`server-country`/`origin-asn`/`iptoasn-*`,
+CC-BY-4.0 para `dbip-*`, **y el EULA de MaxMind para `geolite2-*`**. Dos
+carpetas hermanas, el mismo `git clone`, el mismo formato `.mmdb`, y una te mete
+en un contrato comercial.
+
+**La receta:** antes de usar un repo de **datos** sin `LICENSE`, no concluir
+«sin licencia» ni «permisivo». **Construir el mapa:**
+
+1. Leer el `README.md` **por bytes** y extraer la tabla de concesión si existe.
+2. Escribir un `vendor/<repo>/GRANTS.tsv` con `subdirectorio → concesión → uso
+   comercial`, versionado.
+3. **Hacer que el `fetch` sólo pueda traer rutas de la lista permitida**, por
+   *allowlist* explícita de subcarpetas. Lo contrario —clonar entero y elegir
+   luego— es precisamente cómo entra el EULA sin que nadie lo decida.
+4. Y si el README delega («comprueba el sitio de origen de cada lista», como
+   hace `firehol/blocklist-ipsets` a 4.020 ★ para centenares de listas),
+   **tratar el repo como NO asentable** hasta haber resuelto lista por lista.
+
+⚠️ **Y una regla de higiene que este pass encontró por accidente: ese tipo de
+README puede llevar credenciales de terceros en texto plano.** Si aparece una
+clave, **no se reutiliza y no se republica**: se pide la propia.

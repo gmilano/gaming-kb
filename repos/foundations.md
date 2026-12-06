@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -2790,3 +2790,40 @@ un *mirror*) como eslabón, ni `immudb` (`codenotary/immudb` 9.058 ★,
 como fundacional **porque su licencia son 560 B de encabezado corto sin
 concesión**. Y **no se localizó ningún repo fundacional de origen LATAM en este
 plano**: la cadena es norteamericana y europea. **Declarado, no omitido.**
+
+## 🏆 Pass 2026-12-06 (cycle 39) — fundaciones del **plano de la aduana del binario**: clasificar lo que lleva dentro → emitir el CBOM → resolver la identidad → denegar por destino → **probar por qué se denegó**
+
+**Virgen medido ANTES de abrir el plano**, sobre 35.979 líneas: `CBOM` **0**,
+`cryptographic bill` **0**, `PQC` **0**, `post-quantum` **0**, `ECCN` **0**,
+`5D002` **0**, `EAR` **0**, `OFAC` **0**, `Wassenaar` **0**, `GeoIP` **0**,
+`GeoLite2` **0**, `MaxMind` **0**, `nomenklatura` **0**, `aduana` **0**.
+🔵 **Lo que NO era virgen se declara:** `SBOM` **35** y `SPDX` **115** — **la
+capa de inventario de componentes ya estaba tabulada por el cycle 38**, y
+`yente` **8** por el cycle 33. **El eje CRIPTOGRÁFICO del inventario no existía:
+es lo único que este pass añade al sustrato.**
+
+| # | Repo | ★ | Licencia (byte-leída hoy) | Eslabón del plano |
+|---|---|---|---|---|
+| 1 | [CycloneDX/specification](https://github.com/CycloneDX/specification) | **591** | 🟢 **Apache-2.0** (11.341 B · `6c29f22a4a73` · `APPENDIX`=1) | **El formato.** CycloneDX 1.6 es además norma **ECMA-424**; los activos criptográficos se modelan como componentes tipados con dependencias. Es el sustrato de todo lo demás. |
+| 2 | [CycloneDX/cyclonedx-cli](https://github.com/CycloneDX/cyclonedx-cli) | **568** | 🟢 **Apache-2.0** (11.341 B · `6c29f22a4a73` · `APPENDIX`=1) | Conversión, mezcla y validación de BOM. El eslabón que ata CBOM y SBOM en un solo expediente. |
+| 3 | [opensanctions/nomenklatura](https://github.com/opensanctions/nomenklatura) | **275** | 🟢 **MIT** (1.126 B · `6c053c96eadc`) | **Resolución de entidades.** Decide si el nombre del padrón **es** el de la lista. Nunca estuvo tabulado en esta KB. |
+| 4 | [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) | **185** | 🟢 **Apache-2.0** (11.365 B · `8b2d8f7f93bf` · `APPENDIX`=1) | **El generador del CBOM.** Organización medida al **100 % de concesión acreditada (8/8)**. |
+| 5 | [cbomkit/sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) | **102** | 🟢 **Apache-2.0** (11.365 B · `8b2d8f7f93bf` · `APPENDIX`=1) | Detector de activos criptográficos **en fuente**. Es el que ve `RSA`/`ECDSA`/`DH` antes de compilar. |
+| 6 | [maxmind/GeoIP2-python](https://github.com/maxmind/GeoIP2-python) | **1.224** | ⚠️ **Código Apache-2.0** (11.360 B · `aac73b3148f6`) **· base `GeoLite2` bajo EULA con clave de cuenta** | El **cliente** de denegación por destino. El cliente es permisivo; el dato no (T171). |
+| 7 | [sapics/ip-location-db](https://github.com/sapics/ip-location-db) | **2.278** | ⚠️ **SIN fichero `LICENSE`** (6 nombres probados, todos no-200) **· grant PARTIDO POR SUBDIRECTORIO en el README**: PDDL / CC-BY-4.0 / EULA MaxMind | **El dato de destino que SÍ se puede usar** — pero sólo en las subcarpetas PDDL (`user-country`, `server-country`, `origin-asn`, `iptoasn-*`). Ver T173. |
+| 8 | [firehol/blocklist-ipsets](https://github.com/firehol/blocklist-ipsets) | **4.020** | ⛔ **SIN fichero `LICENSE`** · el README **delega la concesión en el sitio de origen de cada lista** | Agregador de conjuntos IP. **No es asentable como fundación por la concesión, y lo digo aunque sea el más estrellado del plano.** |
+
+**Ocho eslabones, siete asentables. El octavo está tabulado precisamente para
+que nadie lo asiente sin leer la columna de licencia.**
+
+### 🔴 El hueco de sustrato, en una frase
+
+**La cadena permisiva es completa hasta el momento de DECIDIR.** Se puede
+clasificar lo que lleva el build (CBOM, Apache-2.0 de punta a punta), atarlo al
+pipeline y resolver identidades (MIT). **Lo que no existe en abierto es el
+expediente de la DECISIÓN**: nadie lleva, en código permisivo, el registro de
+*«a esta IP/este país/esta persona se le denegó la descarga el día D, por la
+regla R, con base jurídica B, y así se probó»*. **Es el mismo hueco de forma que
+el cycle 38 encontró en el producto defectuoso —la prueba del artefacto es
+abundante, la prueba de la decisión no existe— y es la segunda vez consecutiva
+que este patrón aparece en esta KB con dos planos sin relación entre sí.**

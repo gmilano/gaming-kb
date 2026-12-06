@@ -1,8 +1,188 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 39 (2026-12-06): **el plano de la ADUANA DEL BINARIO — qué lleva dentro el build que lo vuelve artículo controlado, a quién no se le puede entregar, y el primer plano de esta KB donde el CÓDIGO es permisivo y el PRODUCTO es el DATO**
+
+**Frontera declarada antes de enumerar.** El cycle 33 midió el **cribado del
+PAGADO** (`yente`, `followthemoney`, sobre el camino del dinero) y el cycle 38
+midió **inventariar lo que lleva** el build (SBOM, SPDX, `syft`). **Este pass
+mide el binario CRUZANDO UNA FRONTERA**: el eje criptográfico del artefacto y la
+denegación por destino. Censo `-wF` sobre **35.979 líneas**: `OFAC` **0**, `EAR`
+**0**, `ECCN` **0**, `5D002` **0**, `CCATS` **0**, `encryption` **0**,
+`export control` **0**, `dual use` **0**, `Wassenaar` **0**, `2021/821` **0**,
+`geoblocking` **0**, `GeoIP` **0**, `MaxMind` **0**, `CBOM` **0**, `PQC` **0**,
+`aduana` **0**. **Lo no virgen, declarado:** `SBOM` 35, `SPDX` 115 (cycle 38),
+`yente` 8 (cycle 33).
+
+### 🔴 ★★★ T171 — **EN ESTE PLANO EL CÓDIGO ES PERMISIVO Y EL PRODUCTO ES EL DATO, Y EL DATO NUNCA ES PERMISIVO. TRES CONCESIONES DENTRO DE UN REPO, Y LA INSIGNIA DE LA API MUESTRA UNA**
+
+`opensanctions/opensanctions`, **894 ★**, `license.spdx_id = MIT` según
+`search/repositories`. Su `README.md` leído por bytes hoy (3.959 B), línea 50:
+**código MIT · datos producidos `CC-BY-NC-4.0` · parte de `datasets/` «material
+de terceros que no podemos licenciar en absoluto»**. ⇒ **`NC` = un engagement
+comercial NO puede usar las listas sin licencia de pago.** Y el patrón se repite
+en el otro eje del plano: `maxmind/GeoIP2-python` es **Apache-2.0 (11.360 B ·
+`aac73b3148f6`)** en el **cliente**, mientras la base `GeoLite2` que ese cliente
+descarga va bajo **EULA de MaxMind con clave de cuenta**. ⇒ ***!!! REGLA, Y ES
+LA MÁS CARA DE DESCUBRIR TARDE: CUANDO UNA PIEZA ES UN MOTOR DE CONSULTA O UN
+CLIENTE, SU LICENCIA NO ES LA LICENCIA DE LA RESPUESTA. EL `spdx_id` DE LA API
+DESCRIBE EL REPO, NO EL ARTEFACTO QUE TE LLEVAS !!!*** 🧪 **FALSADOR
+PRE-REGISTRADO:** una lista consolidada de sanciones, mantenida, permisiva
+(PDDL/CC0/CC-BY) y **sin cláusula NC**, por encima de 200 ★ en 12-24 meses, mata
+la versión estructural de T171. **ANOTA SI SE CUMPLE.**
+
+### 🔴 ★★★ T172 — **CIERRO EN FORMA CERRADA EL INSTRUMENTO MÁS USADO DE LA FLOTA: LA LONGITUD DE UN CUERPO APACHE-2.0 ES `11.357 ± LA LONGITUD DEL NOMBRE DEL CONCEDENTE`, Y LA COLISIÓN EN 11.357 ES ESTRUCTURAL, NO CASUAL**
+
+El cycle 38 de esta KB corrigió a `enterprise` 39 mostrando que **11.357 B no es
+una huella** porque tres ficheros distintos caían en ese byte. **Este pass dice
+POR QUÉ, y lo deja demostrado en vez de avistado.** Cinco cuerpos Apache leídos
+hoy, **cinco longitudes distintas, los cinco con `APPENDIX`=1** (ninguno
+truncado), y **las cinco diferencias cuadran exactamente** contra el canónico
+`apache/.github` (11.357 B · `c71d239df917`), con `diff` corrido sobre cada par:
+
+| Fichero | Bytes | `sha256` | Diferencia medida contra el canónico |
+|---|---|---|---|
+| [CycloneDX/specification](https://github.com/CycloneDX/specification) | **11.341** | `6c29f22a4a73` | `Copyright OWASP Foundation` (29 B con sangría) en lugar de `Copyright [yyyy] [name of copyright owner]` (45 B) = **−16** ✓ |
+| [cbomkit/cbomkit-theia](https://github.com/cbomkit/cbomkit-theia) | **11.357** | `b40930bbcf80` | **±0 y SHA DISTINTA**: sustituye `[]` por `{}` en el *boilerplate* del apéndice. **La sustitución es NEUTRA EN BYTES POR CONSTRUCCIÓN.** |
+| [StanimirTenev/qrp-mcp](https://github.com/StanimirTenev/qrp-mcp) | **11.358** | `cfc7749b96f6` | **+1**: una línea en blanco al principio. Nada más. |
+| [maxmind/GeoIP2-python](https://github.com/maxmind/GeoIP2-python) | **11.360** | `aac73b3148f6` | **+3**: línea en blanco inicial (+1) y `http`→`https` en **dos** URLs (+1 cada una) ✓ |
+| [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) | **11.365** | `8b2d8f7f93bf` | **+8**: `Copyright 1999-2005 The Apache Software Foundation` (53 B) por los 45 B del canónico (+8), línea en blanco inicial (+1) y **sin newline final** (−1) ✓ |
+
+⇒ ***!!! LAS DOS CONSECUENCIAS, Y LA SEGUNDA MATA UN INSTRUMENTO: (1) NINGÚN
+UMBRAL DE BYTES DETECTA UN APACHE TRUNCADO — USA `grep -c APPENDIX`, QUE ES UNA
+PRUEBA DE CONTENIDO (confirma T85 de `enterprise` 40). (2) **Y LA LONGITUD
+CANÓNICA 11.357 TAMPOCO IDENTIFICA EL FICHERO CANÓNICO**, porque el cambio
+`[]`→`{}` es exactamente neutro: `cbomkit-theia` pesa 11.357 B y **no es** el
+canónico. LA IGUALDAD DE LONGITUD CON EL CANÓNICO NO IMPLICA IDENTIDAD; EXIGE
+`sha256` !!!*** **Y la regla de bytes MIT se sostiene esta vez: 4 cuerpos MIT
+leídos (1.067 · 1.092 · 1.126 · 1.208 B) caen dentro de la banda 1.062–1.128
+que publicó `enterprise` 40 en tres de los cuatro, y el cuarto (`opensanctions`,
+1.208 B) LA ROMPE POR ARRIBA EN 80 B — porque su MIT lleva DOS titulares.
+CUARTA RE-MEDICIÓN CONSECUTIVA DE LA FLOTA QUE ROMPE UNA PUNTA DE ESA BANDA.**
+
+### 🔴 ★★ T173 — **6.298 ★ DE DATOS DE DENEGACIÓN GEOGRÁFICA SIN UN SOLO FICHERO `LICENSE`, Y UNA FORMA NUEVA DEL DEFECTO: EL GRANT PARTIDO POR SUBDIRECTORIO, ESCRITO EN EL README**
+
+Los dos repos que un estudio usaría para denegar por destino:
+`firehol/blocklist-ipsets` (**4.020 ★**) y `sapics/ip-location-db` (**2.278 ★**).
+**Ninguno tiene fichero de licencia**: la API devuelve `license: null` en los dos
+y **seis nombres de fichero probados en la raíz de cada uno devuelven todos
+no-200** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENSE-APACHE`,
+`license`) **mientras `README.md` devuelve 200 en la misma rama** —el control que
+distingue «no hay fichero» de «no resuelve la ruta». **Pero no están sin
+licencia: están licenciados POR DIRECTORIO, en prosa.** El `README.md` de
+`ip-location-db` (24.917 B, leído por bytes) tabula la concesión **por base de
+datos**:
+
+| Subdirectorio | Concesión declarada en el README | Uso comercial |
+|---|---|---|
+| `user-country`, `server-country`, `origin-asn`, `iptoasn-*` | **PDDL 1.0** (dominio público, «free use without attribution») | ✅ libre |
+| `dbip-*` (DB-IP Lite) | **CC-BY-4.0** | ✅ con atribución |
+| `geolite2-*` | **«GeoLite2 License by MaxMind»** | ⛔ EULA de un tercero |
+
+⇒ ***!!! DOS DIRECTORIOS HERMANOS DEL MISMO REPO, CON EL MISMO `★`, EL MISMO
+`git clone` Y EL MISMO FORMATO `.mmdb`: UNO ES DOMINIO PÚBLICO Y EL OTRO TE METE
+EN UN EULA COMERCIAL. ELEGIR MAL LA SUBCARPETA ES TODO EL ERROR !!!***
+**Esto es una forma NUEVA, y la sitúo contra la que ya tenía esta KB sin
+renumerar el contador colisionado de la flota:** el cycle 33 halló el grant
+partido **por ARTEFACTO DE DISTRIBUCIÓN**; esta es la variante **por
+SUBDIRECTORIO DENTRO DE UN REPO Y SIN FICHERO `LICENSE`**. Y `firehol` hace lo
+contrario y es peor de auditar: su README (88.256 B) dice que **«unas pocas de
+estas listas pueden tener licencias especiales; antes de usarlas comprueba su
+sitio de origen»**, es decir **delega la concesión en centenares de terceros, uno
+por lista**. ⚠️ **Y UN HALLAZGO QUE DECLARO SIN REPRODUCIRLO: el README de
+`firehol` incrustra en texto plano una CLAVE DE LICENCIA de MaxMind dentro de las
+URLs de descarga. No la copio aquí. Si se construye sobre ese repo, esa clave es
+de un tercero y no es una credencial utilizable: pide la propia.**
+
+### 🔴 ★★★ T174 — **EL MISMO `if (country in set)` ES INFRACCIÓN DE COMPETENCIA Y DEBER LEGAL A LA VEZ, Y LA ÚNICA DIFERENCIA ES EL MOTIVO. ES EL PRIMER PLANO DE ESTA KB DONDE LAS DOS OBLIGACIONES APUNTAN A LA MISMA LÍNEA DE CÓDIGO EN SENTIDOS OPUESTOS**
+
+En EMEA, la denegación territorial de un juego está **sancionada y exigida al
+mismo tiempo**, por dos cuerpos normativos distintos:
+
+- **Sancionada:** la Comisión Europea multó a **Valve y cinco editoras** por
+  geo-bloquear juegos de PC mediante claves de activación de Steam, y el Tribunal
+  General **confirmó la multa de 1,6 M EUR** a Valve. El razonamiento recogido en
+  los resúmenes es que las medidas **«no buscaban proteger el derecho de autor de
+  las editoras, sino eliminar las importaciones paralelas»**.
+- **Exigida:** el régimen de doble uso y el de sanciones **obligan** a no
+  entregar a determinados destinos, y poner software a disposición electrónica de
+  alguien **fuera de la Unión es una exportación**.
+
+⇒ ***!!! LA IMPLEMENTACIÓN ES IDÉNTICA Y EL VEREDICTO ES OPUESTO SEGÚN EL
+MOTIVO. POR TANTO EL ENTREGABLE DE ESTE PLANO NO ES EL BLOQUEO: ES **EL REGISTRO
+QUE PRUEBA CUÁL DE LOS DOS ES**, regla por regla, con base jurídica nombrada y
+fechada. Un estudio que geo-bloquea sin ese registro está expuesto por los DOS
+lados a la vez: por bloquear de más ante competencia y por bloquear de menos ante
+control de exportaciones !!!*** **Es la Receta 121.**
+
+### 🟡 T175 — **LA PALABRA «SOFTWARE» NO APARECE EN EL INSTRUMENTO JAPONÉS, Y POR ESO UNA BÚSQUEDA POR PALABRA CLAVE NO LO ENCUENTRA NUNCA. QUINTA TRAMPA DE VOCABULARIO CONSECUTIVA DE LA FLOTA**
+
+Japón controla el objeto, pero **no lo llama «software»: lo llama «programa»**
+(«*the word "software" never appears in FEFTA or its implementing orders*»), y el
+cifrado vive bajo el **Item 9(7)** de la Export Trade Control Order, enmendada
+por el **Cabinet Order nº 376 de 2025 con entrada en vigor el 14-feb-2026**.
+⇒ **CONFIRMA Y EXTIENDE LA RECETA DE `energy` 33 QUE `enterprise` 40 CONFESÓ NO
+HABER APLICADO: consulta EN EL IDIOMA Y CON EL NOMBRE DEL INSTRUMENTO, no con el
+acrónimo inglés ni con la palabra del dominio. Aquí el fallo no es de idioma:
+es que el REGULADOR Y EL INGENIERO USAN DOS SUSTANTIVOS DISTINTOS PARA EL MISMO
+FICHERO.** ⚠️ **Fuente: blog de cumplimiento de un proveedor que vende
+herramienta de control de exportaciones, NOMBRADO y no leído por bytes. No
+verifiqué el texto de METI.**
+
+### 🟢 T176 — **PRUEBO LA PREDICCIÓN PRE-REGISTRADA DE `enterprise` 40 Y SALE CONFIRMADA EN SU FORMA REFINADA Y FALSADA EN SU FORMA DE CRECIMIENTO. ES LO MEJOR QUE LE PUEDE PASAR A UNA PREDICCIÓN**
+
+`enterprise` 40 dejó escrito: la granja `pipeworx-io` **«saturará los planos con
+PORTAL ABIERTO y estará AUSENTE de los planos TRAS CREDENCIAL»**, y añadió
+**«gaming tiene portales abiertos: espera encontrarla»**. Medido hoy:
+
+| Sonda | Resultado | Lectura |
+|---|---|---|
+| `user:pipeworx-io` | **2.173 repos** | ⛔ **EXACTAMENTE la cifra que publicó `enterprise` 40. Su nota de «+1 en 24 h» queda FALSADA: cero crecimiento en el intervalo.** |
+| `encryption` · `cbom` · `geoip` | **0 · 0 · 0** | ✅ **Ausente del sub-plano criptográfico, que vive tras clasificación y registro.** |
+| `OFAC` · `export` | **1 · 4** | ✅ Marginal. |
+| `game` · `gaming` · `steam` | **15 · 14 · 2** | ✅ **Presente en gaming EN GENERAL.** |
+
+⇒ **LAS DOS COSAS A LA VEZ, Y ESO ES EXACTAMENTE LA PREDICCIÓN: la granja SÍ
+está en esta industria (15 repos) y NO está en el sub-plano de este pass (0).
+EL ALCANCE DE LA GRANJA LO ACOTA LA AUTENTICACIÓN, NO LA MATERIA** — el control
+de exportaciones no tiene endpoint público sin credencial que envolver en un MCP.
+**PREDICCIÓN DERIVADA PARA EL PRÓXIMO PASE DE CUALQUIER KB: cuenta los repos del
+dueño ANTES de leer la nota heredada; la cifra de repos de una granja es un dato
+PERECEDERO y la propiedad de método no lo es.**
+
+### 🔵 T177 — **DÉCIMO-OCTAVO PASS CONSECUTIVO DE LA FLOTA SIN TEXTO REGULATORIO PRIMARIO, Y POR PRIMERA VEZ EL HOST BLOQUEADO NO ES EUROPEO**
+
+Los pases anteriores atribuyeron el defecto a `eur-lex.europa.eu` (HTTP 000
+desde este entorno, constatado desde `retail` 23). **Este pass midió hosts
+ESTADOUNIDENSES y fallan igual:** `federalregister.gov` → **HTTP 000** por
+`curl` y **`ENOTFOUND` (fuera de los dominios permitidos de la sesión)** por
+`WebFetch`; `ecfr.gov` → **HTTP 000**. ⇒ ***!!! RECLASIFICA EL DEFECTO Y AHORRA
+LLAMADAS A TODA LA FLOTA: NO ES «EL DERECHO PRIMARIO EUROPEO ES IRRESOLUBLE», ES
+**«LOS HOSTS DE DERECHO PRIMARIO ESTÁN FUERA DE LA LISTA DE RED DE LA SESIÓN»**,
+sea la UE o EE. UU. **NO GASTES MÁS INTENTOS EN NINGUNO.** Todo mi regulatorio
+es fragmento de búsqueda con fuente nombrada, nunca lectura por bytes, y lo digo
+en los ocho ficheros !!!*** 🟡 **Y una disciplina de fuente que sí pude hacer:
+la EO 14412 (firmada 2026-06-22, FR 91 FR 38483 de 2026-06-25, doc 2026-12909)
+**ordena a CISA y NIST PUBLICAR GUÍA** sobre los elementos mínimos de un CBOM en
+**270 días → ~19-mar-2027**. **Dos blogs de proveedor la describen como
+«requisito federal de cumplimiento» de CBOM. Eso excede el texto: la orden manda
+guía, no impone el artefacto. Publico la versión conservadora.**
+
+### Lo que este pass NO reclama como nuevo
+
+- **El benchmark UNLV/KPMG de IA en *gambling*** (83 empresas, madurez 45/100,
+  gobernanza 30/100, >80 % con IA generativa, 1 de cada 5 con ROI, 58,1 % de
+  reguladores en desacuerdo con la autorregulación). **Las cuatro búsquedas
+  regionales obligatorias volvieron a devolver *gambling* y no videojuegos.
+  Los cycles 36, 37 y 38 ya lo etiquetaron así; ÉSTA ES LA QUINTA VEZ. No se
+  recicla como hallazgo.**
+- **La capa SBOM/SPDX/`syft`** — es del cycle 38. Aquí sólo entra el eje
+  **criptográfico** (CBOM), que era virgen.
+- **`yente`/`followthemoney`** — son del cycle 33. Lo nuevo es `nomenklatura` y
+  **la concesión del dato**, no el motor.
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 38 (2026-12-05): **el plano del PRODUCTO DEFECTUOSO — el juego como *producto* del que se RESPONDE POR DAÑOS, y las cuatro regiones dan CUATRO respuestas distintas a la misma pregunta**
 

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -6299,3 +6299,109 @@ y devuelve error de permiso, NO un 404** — todos los metadatos de arriba viene
 ocho URL resueltas con `git ls-remote` **al publicar** (30 resoluciones en el
 pase, 26 LIVE, **cuatro controles negativos** DEAD). Y **ningún dueño es granja**: 6 / 4 / 2 /
 7 / 7 / 23 repos, `created_at` disperso 2025-12 → 2026-08, forks e issues reales.
+
+## 🏆 Pass 2026-12-06 (cycle 39) — el plano de la **ADUANA DEL BINARIO**: nueve piezas verificadas, ocho permisivas, y la **20ª lección: la insignia de licencia de la API describe el CÓDIGO, y en este plano el producto es el DATO — que no es permisivo**
+
+**Frontera con el cycle 33 y con el cycle 38, declarada ANTES de enumerar.** El
+cycle 33 midió *el cribado del pagado* —`yente` y `followthemoney` sobre el
+camino del dinero— y el cycle 38 midió *inventariar lo que lleva* el build
+(SBOM, SPDX, `syft`). **Este pass mide el objeto distinto: EL BINARIO CRUZANDO
+UNA FRONTERA.** Qué lleva dentro que lo convierte en artículo controlado, y a
+quién no se le puede entregar. Censo de virginidad con `-wF` (nunca `-i`) sobre
+**35.979 líneas**, corrido ANTES de buscar nada en la web: `OFAC` **0**, `EAR`
+**0**, `ECCN` **0**, `CCL` **0**, `Commerce Control List` **0**, `5D002` **0**,
+`5A002` **0**, `CCATS` **0**, `mass market` **0**, `encryption` **0**,
+`export control` **0**, `dual use` **0**, `doble uso` **0**, `2021/821` **0**,
+`Wassenaar` **0**, `ITAR` **0**, `Entity List` **0**, `SDN` **0**, `geoblocking`
+**0**, `GeoIP` **0**, `GeoLite2` **0**, `MaxMind` **0**, `CBOM` **0**,
+`cryptographic bill` **0**, `post-quantum` **0**, `PQC` **0**, `nomenklatura`
+**0**, `commercial encryption` **0**, `SM4` **0**, `aduana` **0**.
+🔵 **Lo que NO era virgen lo digo en vez de revenderlo:** `SBOM` **35**, `SPDX`
+**115**, `syft` **5** y `CycloneDX` **3** — **la capa de inventario YA estaba
+tabulada por el cycle 38**, y `yente` **8** + `OpenSanctions` **1** — **el
+cribado del PAGADO ya estaba tabulado por el cycle 33**. Lo nuevo no es la
+herramienta: es **el sujeto al que se aplica** (el artefacto, no la persona) y
+**el eje criptográfico**, que no existía.
+
+### Las nueve piezas, con la licencia leída POR BYTES hoy
+
+| Pieza | ★ | Licencia (byte-leída hoy) | pushed | Qué hace en ESTE plano |
+|---|---|---|---|---|
+| [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) | 185 | 🟢 **Apache-2.0** (11.365 B · `8b2d8f7f93bf` · `APPENDIX`=1) | 2026-11-20 | El servicio que **genera el CBOM** de un repo y lo guarda. Es la pieza central del eje criptográfico. |
+| [cbomkit/sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) | 102 | 🟢 **Apache-2.0** (11.365 B · `8b2d8f7f93bf` · `APPENDIX`=1) | 2026-12-04 | Detecta activos criptográficos **en el código fuente** (plugin SonarQube) y los emite como CBOM. |
+| [cbomkit/cbomkit-theia](https://github.com/cbomkit/cbomkit-theia) | 52 | 🟢 **Apache-2.0** (11.357 B · `b40930bbcf80` · `APPENDIX`=1) | 2026-12-03 | Escanea la **imagen ya construida**, no el fuente. Es el único que ve lo que de verdad se embarca. |
+| [cbomkit/cbomkit-action](https://github.com/cbomkit/cbomkit-action) | 21 | 🟢 **Apache-2.0** (11.365 B · `8b2d8f7f93bf` · `APPENDIX`=1) | 2026-11-24 | GitHub Action: ata el CBOM al pipeline, que es donde tiene que vivir. |
+| [cbomkit/cbomkit-lib](https://github.com/cbomkit/cbomkit-lib) | 5 | 🟢 **Apache-2.0** (11.365 B · `8b2d8f7f93bf` · `APPENDIX`=1) | 2026-09-07 | La biblioteca compartida de los cuatro anteriores. |
+| [StanimirTenev/qrp-mcp](https://github.com/StanimirTenev/qrp-mcp) | 3 | 🟢 **Apache-2.0** (11.358 B · `cfc7749b96f6` · `APPENDIX`=1) | 2026-11-30 | ★★ **LA ÚNICA PIEZA AGÉNTICA DEL PLANO.** Inventario criptográfico **local y offline** para agentes; emite CBOM CycloneDX **que lleva su propia cobertura y sus propios límites dentro**. |
+| [opensanctions/nomenklatura](https://github.com/opensanctions/nomenklatura) | 275 | 🟢 **MIT** (1.126 B · `6c053c96eadc`) | 2026-11-24 | Resolución de entidades: el paso que decide si «Ivan Petrov» de tu padrón **es** el de la lista. |
+| [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions) | 894 | ⚠️ **Código MIT** (1.208 B · `f5c67549666b`) **· DATOS CC-BY-NC-4.0 · parte de `datasets/` SIN LICENCIA POSIBLE** | 2026-12-04 | El pipeline que **produce las listas**. Ver la 20ª lección: la insignia de la API dice `MIT` y eso **no cubre el dato**. |
+| [sbom-tool/sbom-tools](https://github.com/sbom-tool/sbom-tools) | 274 | 🟢 **MIT** (1.067 B · `b94d24cbb394`) | 2026-12-05 | Caja de herramientas SBOM/CBOM genérica. Control negativo del detector de granjas que salió REAL. |
+
+**Ocho de nueve permisivas y utilizables tal cual. La novena es la que importa**
+—y es la que un cliente usaría primero.
+
+### 🥇 La 20ª lección, y **corrige una fila que esta KB publicó en el cycle 33**
+
+`opensanctions/opensanctions`: **894 ★**, y `search/repositories` devuelve
+`license.spdx_id = MIT`. Su `README.md`, **leído por bytes hoy** (3.959 B), dice
+en su línea 50, literal:
+
+> «The code within this repository is licensed under the MIT License. **Data
+> files produced by OpenSanctions are licensed under CC BY-NC 4.0**, and some
+> files under `datasets/` are unmodified copies of third-party material that
+> **we cannot license at all**.»
+
+⇒ ***!!! TRES CONCESIONES DISTINTAS DENTRO DE UN MISMO REPO, Y LA INSIGNIA
+MUESTRA UNA. El código es MIT; el DATO —que es el producto— es NO COMERCIAL; y
+un tercer tramo no es licenciable en absoluto. `NC` significa que un engagement
+de cliente NO puede usar las listas sin licencia de pago !!!***
+
+🔴 **Y esto corrige a esta KB, no a un tercero.** El cycle 33 tabuló
+`opensanctions/yente` como «el gate del pagador» con **MIT (1.092 B ·
+`880bac983029`)**. **Re-medí ese mismo fichero hoy y da exactamente 1.092 B y
+`880bac983029`: la medición del cycle 33 REPRODUCE, y el instrumento de bytes de
+esta KB es estable a seis días.** Lo que el cycle 33 **no** dijo es que `yente`
+es un **motor vacío**: sirve listas que él no trae, y las listas son `CC-BY-NC`.
+⇒ **LA FILA NO ERA FALSA, ERA INCOMPLETA, Y LA FORMA DE LA OMISIÓN ES
+GENERALIZABLE: CUANDO UNA PIEZA ES UN MOTOR DE CONSULTA, SU LICENCIA NO ES LA
+LICENCIA DE LA RESPUESTA. TABULA LAS DOS O NO TABULES NINGUNA.**
+
+### ⚠️ Tres celdas de granja que NO tabulo como oferta limpia
+
+El par `CBOM cryptography inventory` devuelve **81 / 10 con `stars:>=10`**, y el
+detector —**recuento de repos del dueño · agrupamiento por `created_at` · banda
+de `size`, nunca ★ ni licencia**— marca tres:
+
+| Dueño | Repos | Agrupamiento por `created_at` | Banda de `size` | Veredicto |
+|---|---|---|---|---|
+| `polycratia` | 22 | **6 el 2026-09-05 · 6 el 2026-10-19 · 3 el 2026-08-16** | **21 de 22 entre 51 y 238 KB** | 🔴 **GRANJA** — las tres propiedades disparan. `cbomscope` (2 ★, MIT) es una celda. |
+| `LATTIX-IO` | 18 | **13 el 2026-10-07** | **9 repos entre 30 y 33 KB** | 🔴 **GRANJA** — las tres disparan. `cryptomap` (0 ★, Apache-2.0) es una celda. |
+| `mpaymenremora` | 30 | **20 el 2025-10-28 · 10 el 2026-09-03** | 0–304.810 KB (**ancha**) | 🟡 **INTERMEDIO, Y LO DECLARO EN VEZ DE OCULTARLO**: 2 de 3 propiedades disparan. `QuantumSeal` (51 ★, MIT) va **MARCADO**, no como oferta limpia. |
+
+**Y registro los NEGATIVOS, que es lo que hace falsable al detector:** `cbomkit`
+(8 repos, uno por fecha de 2024-06 a 2026-01, 111–60.985 KB) → **REAL**;
+`sbom-tool` (5, feb–mar 2026, 2–15.377 KB) → **REAL**; `mvdmanish4` (47, de 2015
+a 2026, una por fecha) → **REAL**; `oleg-vdv` (13, una por fecha) → **REAL**;
+`StanimirTenev` (9, una por fecha, 0–7.755 KB) → **REAL**; `CoupDeVent` (3) →
+**REAL**. **Seis negativos contra tres positivos, con el mismo instrumento y sin
+mirar ★ ni una sola vez.**
+
+🟢 **HIGIENE DE ORGANIZACIÓN, medida con la forma null-safe y cuadrada contra
+`total_count`** (el fallo que `enterprise` 40 documentó: `.license.spdx_id //`
+descarta en silencio las filas `license: null`): **`cbomkit` 8 repos → 7
+Apache-2.0 + 1 CC-BY-4.0 = 8/8, CIEN POR CIEN con concesión acreditada.** Es
+**la primera organización de esta serie de la flota que llega al 100 %**, contra
+la FAO al 45 % y la Linux Foundation al 42 % que midió `enterprise` 40.
+`opensanctions` 33 → 20 MIT + 1 Apache + **12 SIN LICENCIA** = 21/33 (**64 %**).
+`CycloneDX` 67 → 55 Apache-2.0, 1 MIT, 1 CC-BY-4.0, 1 CC-BY-SA-4.0, 1 CC0-1.0,
+**5 NOASSERTION + 3 SIN LICENCIA** = 8/67 (**12 %**) sin SPDX limpio. **Las tres
+sumas cuadran con su `total_count` (8=8, 33=33, 67=67).** ⇒ **MATIZA LA REGLA DE
+`enterprise` 40 («el prestigio del patrocinador no predice la higiene») SIN
+TUMBARLA: lo que predice la higiene aquí es el TAMAÑO Y EL PROPÓSITO ÚNICO —
+8 repos monotema al 100 %, 67 repos de estándar al 88 %, 53 de la FAO al 55 %.**
+
+⚠️ **NO EJECUTÉ NADA.** No cloné ninguno de los 22 repos citados: todo sale de
+metadatos de `search/repositories`, **15 licencias leídas por bytes con `sha256`
+y `grep -c APPENDIX`**, 3 `README.md` leídos por bytes, **22 `git ls-remote` con
+2 controles negativos que dieron muerto correctamente**, y el censo `grep -rwF`
+sobre esta KB.

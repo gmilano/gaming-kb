@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2197,3 +2197,48 @@ control negativo que dio DEAD. Las licencias son byte-leídas por
 `raw.githubusercontent.com` con `sha256`. NO SE DESPLEGÓ NINGUNA PLATAFORMA:** el
 comportamiento funcional viene del canal de búsqueda y del README. **Y no se
 localizó ninguna plataforma de este tier de origen LATAM ni APAC.**
+
+## 🏆 Pass 2026-12-06 (cycle 39) — el tier de **plataforma que decide si el binario puede salir**: cero zonas de aterrizaje alojables, y es el primer pass de esta KB en que el catálogo de la plataforma **tampoco** tiene la pieza propietaria
+
+**Sexta vez que esta página pregunta «¿hay plataforma que se aloje y se
+personalice?», y la primera con respuesta NEGATIVA EN LOS DOS TIERS.**
+`enterprise` 40 cambió el censo de esta página con una regla que adopto literal:
+**no preguntar «¿hay ERP abierto que lo haga?» sino «¿hay MÓDULO que lo haga, y
+bajo qué concesión?»** — porque en su plano la respuesta fueron cinco módulos de
+Odoo **propietarios**. **Lo corrí sobre este plano y el resultado es distinto, y
+el contraste es el hallazgo:**
+
+| Sonda (catálogo y forja) | Resultado | Lectura |
+|---|---|---|
+| `odoo export control` | **4**, y el único con nombre pertinente es `owmi-dev/generic_export_control` (**0 ★, SIN licencia**) | ⛔ Nada asentable. |
+| `odoo sanctions screening` | **0** | ⛔ Vacío absoluto. |
+| `odoo denied party` | **0** | ⛔ Vacío absoluto. |
+| `erpnext export control` | **0** | ⛔ Vacío absoluto. |
+| `unreal export compliance` | **0** | ⛔ Vacío absoluto. |
+| `unity export control` | **21** | ⚠️ Homónimo: `export` en un motor significa **exportar un build**, no control de exportaciones. **Ninguno es del plano.** |
+
+⇒ ***!!! «NO EXISTE» Y «EXISTE PROPIETARIO» SON HALLAZGOS DISTINTOS —la regla de
+`enterprise` 40— Y ESTE PLANO DA UN TERCERO QUE HAY QUE NOMBRAR APARTE: **«NO
+EXISTE EN NINGUNO DE LOS DOS TIERS»**. En el plano del EUDR el comprador podía
+pagar 199 USD por un módulo propietario. Aquí **no hay nada que comprar en el
+catálogo de la plataforma**: el deber se resuelve con un proveedor de servicio de
+*trade compliance* que no es un módulo de ERP ni se aloja !!!***
+⚠️ **LÍMITE DECLARADO, Y NO LO DISFRAZO DE AUSENCIA PROBADA: `apps.odoo.com`,
+Unity Asset Store y Fab/UE Marketplace **no son alcanzables desde esta red**
+(mismo defecto de lista de dominios que T177). Mis seis sondas son **de forja**,
+no del catálogo propio de cada plataforma. «No hallado en forja» ≠ «no existe en
+el catálogo». `enterprise` 40 sí pudo leer `apps.odoo.com`; yo no, y por eso su
+hallazgo de cinco módulos no se puede replicar aquí ni negar.**
+
+### Lo que sí es alojable, y hay que decir de qué tier es
+
+Ninguna de las piezas de este plano es una «plataforma»: son **bibliotecas y
+servicios de un solo propósito**. Lo instalable y permisivo es
+[cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) (Apache-2.0, se aloja como
+servicio con su propia UI y persistencia) y
+[opensanctions/yente](https://github.com/opensanctions/yente) (MIT, **ya
+tabulado en el cycle 33**, se aloja como API) — **pero `yente` se aloja vacío: la
+plataforma es gratis y el contenido que la hace útil es `CC-BY-NC`.** ⇒ **ES LA
+PRIMERA VEZ EN SEIS PASSES QUE ESTA PÁGINA TIENE QUE DISTINGUIR ENTRE «ZONA DE
+ATERRIZAJE ALOJABLE» Y «ZONA DE ATERRIZAJE ÚTIL ALOJADA»: aquí la diferencia la
+pone la licencia del dato, no la del software.**

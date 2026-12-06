@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,62 @@ updated: 2026-12-05
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 39 (2026-12-06): **el plano de la aduana del binario es el primero de esta KB donde las dos obligaciones de una misma región apuntan a LA MISMA LÍNEA DE CÓDIGO EN SENTIDOS OPUESTOS — y el primero donde el software permisivo cubre el código y no el dato**
+
+El plano: **el binario cruzando una frontera.** Qué lleva dentro que lo vuelve
+artículo controlado (el eje criptográfico) y a quién no se le puede entregar (la
+denegación por destino). **Frontera con dos passes previos, declarada antes de
+cualquier dato:** el cycle 33 midió el cribado del **pagado**; el cycle 38 midió
+**inventariar lo que lleva** el build. Este mide **el artefacto y su destino**.
+
+| Región | Quién manda | El reloj vivo | Lo que esta región compra |
+|---|---|---|---|
+| **North America** | BIS/EAR (`5A002`, `5D002`, `5E002`, ENC de §740.17) + **EO 14412** | **~19-mar-2027**: CISA con NIST debe publicar guía de elementos mínimos de **CBOM** (270 días desde la firma del 22-jun-2026) | El **CBOM atado al build**, antes de que la guía fije el formato |
+| **EMEA** | Reglamento de doble uso + **régimen de competencia, en sentido contrario** | **20-nov-2026**: en vigor el Delegated Regulation **(UE) 2026/2288** (Anexo I) | **El log de denegación que prueba el MOTIVO** (Receta 121) |
+| **APAC** | METI (Japón), NPPA + Ley de Criptografía (China), MOTIE (Corea) | **14-feb-2026** ya en vigor (Cabinet Order nº 376 de 2025); transición al permiso integral especial hasta **28-nov-2026** | La clasificación del **«programa»**, que es como se llama allí al fichero |
+| **LATAM** | CIBES/MCTI (Brasil); Argentina y México **son** participantes de Wassenaar | **CIBES nº 44 (may-2026)**, que modifica la Resolución nº 40/2025 | Nada todavía: **el hueco es de instrumento, no de adopción** |
+
+★★★ **EL HALLAZGO QUE ORDENA TODO EL PASS, Y ES DE OFERTA, NO DE NORMA:** en los
+dos ejes del plano **el código abierto cubre el motor y NO cubre el dato**.
+`opensanctions/opensanctions` tiene **894 ★** e insignia `MIT`, y su README
+—leído por bytes hoy— declara **datos `CC-BY-NC-4.0`** y parte de `datasets/`
+«que no podemos licenciar en absoluto». `maxmind/GeoIP2-python` es
+**Apache-2.0** en el cliente con la base `GeoLite2` **bajo EULA**. Y los dos
+repos de datos de destino más estrellados —`firehol/blocklist-ipsets` (4.020 ★)
+y `sapics/ip-location-db` (2.278 ★)— **no tienen fichero `LICENSE` en absoluto**.
+⇒ **PARA UN ENGAGEMENT: LA PIEZA GRATIS ES EL MOTOR, EL COSTE ESTÁ EN LA
+SUSCRIPCIÓN AL DATO, Y ESA PARTIDA NO APARECE EN NINGÚN PRESUPUESTO DE SOFTWARE
+PORQUE LA INSIGNIA DEL REPO DICE `MIT`.**
+
+### Tamaño de mercado — la cifra del sub-segmento existe, la de ESTA industria no
+
+🟡 **Publico la cifra estrecha marcada como estrecha, y nombro la dispersión en
+vez de promediarla.** *Trade compliance software*: **2,19 B USD en 2026 → 3,45 B
+en 2030, CAGR 12,3 %** (The Business Research Company), y su segmentación
+**nombra literalmente `Restricted Party Screening Software`**, que es el artefacto
+de este plano. **Dispersión entre casas para el MISMO año 2026: 1,37 B (Fortune
+Business Insights) · 1,89 B (Next MSC, «AI trade compliance») · 2,19 B (TBRC) ·
+3,0 B (Future Market Insights) · 5,8 B (MarkWide) ⇒ un factor de 4,2×**, porque
+cada casa define la categoría distinto. ⛔ **Y lo que NO existe y no invento:
+ninguna casa mide control de exportaciones PARA ESTUDIOS DE VIDEOJUEGOS. La
+cifra es de adyacencia, no del sujeto, y así va etiquetada.**
+
+⚠️ **ADVERTENCIA DE PROCEDENCIA, Y RECLASIFICA UN DEFECTO DE SEIS PASSES:**
+**no se leyó ni un solo texto regulatorio primario en este pass**, y por primera
+vez **el host bloqueado no es europeo**: `federalregister.gov` → **HTTP 000** por
+`curl` y **`ENOTFOUND`** por `WebFetch`; `ecfr.gov` → **HTTP 000**. ⇒ **El
+defecto no es «el derecho primario europeo es irresoluble» sino «los hosts de
+derecho primario están fuera de la lista de dominios de la sesión», sea UE o
+EE. UU. NO GASTÉIS MÁS INTENTOS.** Todo el regulatorio de abajo es **fragmento
+de búsqueda con fuente nombrada**, nunca lectura por bytes.
+🟡 **Y la quinta confirmación consecutiva del mismo sesgo de búsqueda:** las
+cuatro consultas regionales obligatorias devolvieron otra vez mayoritariamente
+***gambling***, con el *State of AI in Gaming 2026* de **UNLV/KPMG** (83
+empresas, madurez **45/100**, gobernanza **30/100**, **>80 %** con IA
+generativa, **1 de cada 5** con ROI, **58,1 %** de reguladores en desacuerdo con
+la autorregulación) al frente. **Los cycles 36, 37 y 38 ya lo etiquetaron como
+benchmark de *gambling*; ÉSTA ES LA QUINTA. No se recicla como hallazgo nuevo.**
 
 ## 🔴 Lo que cambió — pass cycle 38 (2026-12-05): **el plano del producto defectuoso es el primero de esta KB donde las cuatro regiones no están «más o menos avanzadas» sino que RESPONDEN COSAS DISTINTAS a la misma pregunta — y la respuesta más antigua y más dura del mundo es la de LATAM, por 36 años**
 
@@ -681,6 +737,52 @@ México como parte de Norteamérica (va en LATAM), ni la vía FTC/estatal de
 *unfair practices* más allá de los dos casos DTPA/LUTPA citados.
 
 
+#### 🆕 cycle 39 (2026-12-06) — el plano de la aduana del binario: **la única región con un reloj de CBOM ya corriendo, y la única donde el deber no viene de una ley sino de una ORDEN QUE SÓLO MANDA PUBLICAR GUÍA**
+
+**El instrumento nuevo, y hay que leerlo por lo que dice y no por lo que venden
+los proveedores.** La **Executive Order 14412**, *Securing the Nation Against
+Advanced Cryptographic Attacks*, **firmada el 22-jun-2026** y publicada en el
+Federal Register (**91 FR 38483**, del 25-jun-2026, documento **2026-12909**),
+ordena al Secretario de Seguridad Nacional, **a través de CISA y en coordinación
+con NIST**, publicar guía con **los elementos mínimos de un *cryptographic bill
+of materials*** en **270 días → ~19-mar-2027**, con un único criterio
+establecido: que esos elementos **«permitan la evaluación automatizada de los
+activos criptográficos utilizados por un elemento de hardware o software»**.
+
+⇒ ***!!! DISCIPLINA DE FUENTE, Y LA HAGO CONTRA DOS FUENTES DE ESTE MISMO
+PLANO: dos blogs de proveedor describen la EO como «requisito federal de
+cumplimiento de CBOM». **ESO EXCEDE EL TEXTO.** La orden **manda publicar
+guía**; no impone el artefacto a nadie, y menos a un estudio de videojuegos.
+Publico la versión conservadora, y la diferencia importa para un pitch: lo que
+se vende aquí no es cumplimiento, es **estar listo antes de que el formato se
+fije** !!!***
+
+**El eje que sí es deber hoy, y es el viejo.** Bajo la EAR, el software que
+*realiza o contiene* cifrado se clasifica contra **`5A002` / `5D002` / `5E002`**;
+la vía de alivio para producto de consumo es la de **mass-market** del
+**§ 740.17 (ENC)**, que permite **autoclasificación** con un **informe de
+autoclasificación a BIS**, y una fuente secundaria añade **presentación anual
+antes del 1 de febrero a BIS y NSA** —⚠️ **dato de guía secundaria que NO pude
+confirmar contra el texto reglamentario, y lo marco**. Un extracto del eCFR
+indica además que el software clasificado como mass-market conforme al §740.17(b)
+**queda liberado de los controles de cifrado**, y que una vez clasificado **y
+hecho públicamente disponible**, en general **deja de estar sujeto a la EAR**.
+
+⇒ **LO QUE ESTA REGIÓN COMPRA.** Casi todo juego comercial lleva TLS, firma de
+parches y cifrado de `save`, así que **cae en Categoría 5 Parte 2 por defecto y
+sale por la puerta de mass-market, no por ausencia de criptografía**. El
+entregable es el de la **Receta 120**: el **CBOM atado al build** (cadena
+`cbomkit`, Apache-2.0 de punta a punta) que sostiene la posición de
+clasificación **con la lista de algoritmos realmente embarcados** y **con su
+propia cobertura declarada dentro**. Hoy eso no existe en la mayoría de los
+estudios, y es barato: son cinco piezas permisivas y una GitHub Action.
+
+⚠️ **No medido en esta región:** **Canadá entero** (ni el Export Control List ni
+el régimen de *Controlled Goods*), México como parte de Norteamérica (va en
+LATAM), la vía ITAR —que **no** aplica a software de entretenimiento y por eso no
+la desarrollo—, ni el contenido final de la guía CISA/NIST, **que no es exigible
+hasta marzo de 2027 y por tanto no se puede anticipar como requisito**.
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -1054,6 +1156,60 @@ pregunta que **no está medida** y que decide el coste: **qué cuenta como
 entera**, ni **Oriente Medio entero**.
 
 
+#### 🆕 cycle 39 (2026-12-06) — el plano de la aduana del binario: ★★★ **LA ÚNICA REGIÓN DEL MUNDO QUE MULTA Y EXIGE LA MISMA LÍNEA DE CÓDIGO, Y LA DIFERENCIA NO ESTÁ EN EL CÓDIGO SINO EN EL MOTIVO**
+
+**Las dos obligaciones, y apuntan al mismo `if`.**
+
+- ⛔ **SANCIONADA.** La Comisión Europea multó a **Valve y cinco editoras** por
+  **geo-bloquear** juegos de PC mediante claves de activación de Steam, y el
+  **Tribunal General confirmó la multa de 1,6 M EUR** a Valve. El razonamiento
+  recogido: las medidas de bloqueo territorial **«no buscaban proteger el derecho
+  de autor de las editoras, sino eliminar las importaciones paralelas»**.
+- ✅ **EXIGIDA.** El régimen de doble uso controla el cifrado en **Categoría 5
+  Parte 2** (`5A002`–`5E002`), y **poner software a disposición electrónica de
+  alguien fuera de la Unión ES una exportación**. La *Cryptography Note* libera
+  por **Nota 3** lo disponible al público por venta minorista sin restricción, y
+  por **Nota 2** lo que acompaña a su usuario para uso personal.
+
+⇒ ***!!! MISMA RAMA DE CÓDIGO, VEREDICTO OPUESTO SEGÚN EL MOTIVO. UN ESTUDIO QUE
+GEO-BLOQUEA SIN REGISTRO ESTÁ EXPUESTO POR LOS DOS LADOS A LA VEZ: POR BLOQUEAR
+DE MÁS ANTE COMPETENCIA Y POR BLOQUEAR DE MENOS ANTE CONTROL DE EXPORTACIONES.
+EL ENTREGABLE NO ES EL BLOQUEO: ES EL REGISTRO QUE PRUEBA CUÁL DE LOS DOS ES
+(Receta 121) !!!*** **Es el primer plano de esta KB en que dos cuerpos
+normativos de la MISMA región tiran de la misma implementación en sentidos
+contrarios** — distinto de los planos anteriores, donde las regiones discrepaban
+entre sí pero cada una era internamente coherente.
+
+**El reloj del Anexo I, con sus fechas y su límite.** El **Delegated Regulation
+(UE) 2026/2288** se **adoptó el 14-sep-2026**, se publicó en el DOUE el
+**19-nov-2026** y **entró en vigor el 20-nov-2026**; alinea la lista con las
+decisiones de 2025 de **Wassenaar, el Grupo de Australia y el NSG**, y sus
+cambios citados afectan a celdas secundarias, láseres, turboexpansores,
+sintetizadores de ácidos nucleicos y una definición nueva de *Extreme
+Ultraviolet*. 🟢 **Y el dato que importa aquí es NEGATIVO y lo publico como tal:
+NO localicé ningún cambio de 2026 en la Categoría 5 Parte 2.** Las enmiendas de
+criptografía **son del Delegated Regulation (UE) 2025/2003** (DOUE 14-nov-2025,
+en vigor **15-nov-2025**), que sí tocó `5A002`–`5E002`. ⇒ **PARA UN ENGAGEMENT:
+la lista cripto vigente es la de nov-2025, no la de nov-2026. Citar 2026/2288
+como fuente del deber criptográfico sería un error de instrumento.**
+
+##### Africa en este plano
+🆕 **Recojo la licencia que se tomó `enterprise` 40 y el aviso de `automotive`
+26 («África no es un desierto, vale una consulta»), y aquí la respuesta honesta
+es un HUECO MEDIDO, no una cobertura.** No localicé régimen de control de
+exportaciones de criptografía aplicable a distribución digital de juegos en
+Sudáfrica, Nigeria, Kenia ni Egipto, **ni busqué en los idiomas locales**. Lo
+que sí es estructural y sirve para un pitch: **el continente es casi siempre
+DESTINO y casi nunca EXPORTADOR en este plano**, así que la exposición de un
+estudio no está en exportar desde África sino en **a quién le sirve la
+descarga**, y eso se resuelve con la misma Receta 121. **Declarado como hueco,
+no vendido como hallazgo.**
+
+⚠️ **No medido en esta región:** Reino Unido tras el Brexit (régimen propio,
+*open general licences* — `open general licence` da **0** en esta KB y sigue
+pendiente), Suiza, Noruega, Turquía, Israel, ni el eje de sanciones de la UE por
+país, que es un instrumento distinto del de doble uso y **no lo fusiono con él**.
+
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -1413,6 +1569,56 @@ de la región y está sin mapear**. ⚠️ **Y no se corrió ninguna búsqueda e
 coreano ni chino:** la lección del cycle 31 de `energy` dice que eso
 probablemente deja hallazgos sobre la mesa.
 
+
+#### 🆕 cycle 39 (2026-12-06) — el plano de la aduana del binario: **la región donde el instrumento NO USA LA PALABRA «SOFTWARE», y por eso una búsqueda por palabra clave no lo encuentra nunca**
+
+**Japón — la trampa de vocabulario, y es la quinta consecutiva de la flota.**
+La *Export Trade Control Order* fue enmendada por el **Cabinet Order nº 376 de
+2025**, con **entrada en vigor el 14-feb-2026**. Y el punto que decide si un
+equipo encuentra o no su propia obligación: **la palabra «software» no aparece en
+la FEFTA ni en sus órdenes de desarrollo** — el objeto controlado se llama
+**«programa»**, y los umbrales y exenciones de cifrado viven bajo el **Item
+9(7)**. Hay además una ronda de enmiendas de **abril de 2026** que reorganizó
+partidas con **transición al permiso integral especial hasta el 28-nov-2026**, y
+un **borrador de orden en consulta pública desde el 19-oct-2026**.
+⇒ ***!!! AQUÍ EL FALLO NO ES DE IDIOMA, ES DE SUSTANTIVO: EL REGULADOR Y EL
+INGENIERO USAN DOS PALABRAS DISTINTAS PARA EL MISMO FICHERO. BUSCAR «software
+export control Japan» DEVUELVE EL INSTRUMENTO SÓLO POR GLOSA DE TERCEROS, NUNCA
+POR EL TEXTO. CONSULTA POR EL NOMBRE DEL INSTRUMENTO Y POR «programa» !!!***
+⚠️ **Fuente: blog de cumplimiento de un proveedor que VENDE herramienta de
+control de exportaciones, nombrado y no leído por bytes. No verifiqué METI.**
+
+**China — dos regímenes que NO se tocan, y me niego a unirlos sin prueba.**
+Existe la **Ley de Criptografía de 2019** (vigente desde enero de 2020), que
+divide el cifrado en **nuclear, ordinario y comercial**, y existe la aprobación
+de **NPPA** sin la cual ningún juego en línea puede lanzarse ni monetizar, con
+vía separada para títulos extranjeros vía editor chino. ⛔ ***!!! BUSQUÉ Y **NO
+HALLÉ** NINGUNA NORMA QUE CONDICIONE LA APROBACIÓN NPPA DE UN JUEGO AL USO DE
+`SM2`/`SM4` NI A CERTIFICACIÓN OSCCA. LO DECLARO COMO **NO HALLADO**, NO COMO
+INEXISTENTE, Y LA DISTINCIÓN IMPORTA PORQUE SERÍA EL REQUISITO MÁS CARO DEL
+PLANO SI EXISTIERA. Una fuente describe la prohibición de productos de cifrado
+sin certificación OSCCA, pero es una descripción **anterior a 2020** y puede no
+reflejar la norma vigente !!!*** 🟡 **Y un conflicto de cifras que NO promedio:**
+sobre aprobaciones de 2026, una fuente da **1.978 títulos de enero a noviembre
+(1.913 nacionales + 65 importados)** y otra da **1.571 con 46 importados hasta
+septiembre**; una tercera titula **212 aprobaciones en noviembre**. **No son
+reconciliables con lo que leí y van las tres citadas, sin media.**
+
+**Corea — nombrada y poco más, y lo digo.** El administrador es **MOTIE**, con
+enfoque de **licencia situacional / lista *catch-all***. **No localicé detalle de
+sus reglas de cifrado ni enmiendas coreanas de 2026.**
+
+⇒ **LO QUE ESTA REGIÓN COMPRA.** La clasificación del **«programa»** bajo el
+vocabulario del regulador, no del ingeniero: un CBOM (Receta 120) **cuya tabla
+de algoritmos se pueda mapear al Item 9(7)** sin que nadie tenga que adivinar
+qué fichero es «el software». **Y el aviso comercial: la ventaja de haber hecho
+el expediente para EMEA o Norteamérica se transfiere aquí casi entera; lo que no
+se transfiere es el NOMBRE de las cosas.**
+
+⚠️ **No medido en esta región:** India, Taiwán, Australia, Nueva Zelanda, ASEAN
+(Singapur, Vietnam, Tailandia, Indonesia, Filipinas, Malasia) y Hong Kong como
+régimen propio. **Es el mismo hueco chino/japonés/coreano que la flota arrastra:
+esta vez Japón SÍ se alcanzó y China sólo a medias.**
 
 ### LATAM
 
@@ -1797,6 +2003,54 @@ corrió en portugués sobre Brasil y NO se presenta Brasil como «LATAM».** El
 reexaminó en el eje de daños** y es el cruce pendiente más obvio.
 
 
+#### 🆕 cycle 39 (2026-12-06) — el plano de la aduana del binario: **la región con la asimetría más limpia de todo el pass — DOS de sus países están en el club que ESCRIBE la lista, y el más grande no se confirmó dentro**
+
+**El dato que reordena la región, y es de pertenencia, no de adopción.** El
+*chair statement* del plenario de **diciembre de 2025** del **Wassenaar
+Arrangement** enumera **42 Estados participantes**, y **Argentina y México están
+entre ellos**. ⇒ ***!!! ESO SIGNIFICA QUE DOS PAÍSES DE LATAM NO SON RECEPTORES
+DE ESTA NORMA: SON CO-AUTORES DE LA LISTA QUE LUEGO LA UE TRANSPONE EN SU ANEXO I
+Y EE. UU. EN SU CCL. **ES EL CASO MÁS CLARO DE ESTE PASS DE QUE «LATAM VA
+DETRÁS» ES FALSO EN EL EJE QUE IMPORTA**, y sigue la línea que el cycle 38 abrió
+con los 36 años de ventaja del CDC brasileño !!!*** ⚠️ **Y LO QUE NO AFIRMO: la
+pertenencia de BRASIL a Wassenaar NO quedó confirmada en las fuentes que
+alcancé** —la lista visible venía truncada— y una fuente de terceros (un blog)
+dice que Brasil es miembro del **MTCR desde 2015**, que es un régimen distinto.
+**Declarado como no confirmado, no resuelto por inferencia.**
+
+**El régimen doméstico brasileño, que sí tiene nombres y fechas.** La **Lei
+9.112/1995** creó la **CIBES**, la comisión interministerial responsable de las
+**Listas de Bens Sensíveis**; el software, la tecnología y los servicios de esas
+listas, cuando se exportan **fuera del Portal Único de Comércio Exterior**,
+siguen las *Diretrizes de Exportação de Bens Sensíveis* publicadas por
+resoluciones de la CIBES. La **Resolução CIBES nº 40, de 28-abr-2025**, fue
+**modificada por la CIBES nº 44 (mayo de 2026)** según el propio listado del
+MCTI. Y el **Decreto 13.007 (junio de 2026)** promulga un protocolo
+Brasil–Suecia de control de exportación de productos de defensa que **alcanza
+expresamente el software de defensa y la tecnología** para desarrollarlo, con
+autorización previa por escrito para transferencias a terceros países.
+
+⛔ **LOS DOS HUECOS, Y SON DE INSTRUMENTO, NO DE MADUREZ.** (1) **No localicé
+ningún control brasileño de exportación específico para software de
+criptografía** —las Listas de Bens Sensíveis son el vehículo plausible, pero no
+verifiqué su contenido criptográfico. (2) **No existe —o no localicé— un régimen
+de sanciones del MERCOSUR**, lo que significa que un estudio regional no tiene un
+bloque normativo propio al que mapear la denegación por destino: **mapea al
+estadounidense o al europeo por contrato de plataforma, no por su propia ley.**
+⇒ **Y ESO ES LA OPORTUNIDAD REAL AQUÍ: el deber llega por el CONTRATO con la
+tienda (Steam, consolas, tiendas móviles), no por el BOE local. El entregable que
+esta región compra no es cumplimiento regulatorio: es poder DEMOSTRARLE A LA
+PLATAFORMA que el estudio cumple el régimen del comprador, que es el único que
+le aplica.**
+
+⚠️ **No medido en esta región:** **Chile, Colombia, Perú, Uruguay, Paraguay,
+Bolivia, Ecuador, Venezuela, Centroamérica y el Caribe** — **diez más, y no
+presento Brasil+Argentina+México como «LATAM»**. Tampoco el régimen mexicano
+propio más allá de su pertenencia a Wassenaar, ni el argentino (una fuente de
+proveedor menciona **solicitud de clasificación con 30 días de espera** para
+cierto hardware de red en Argentina, Brasil y Uruguay, **sin verificar y por eso
+no lo publico como dato**).
+
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -1914,6 +2168,47 @@ industria se autorregule) al frente. **Esta KB lo etiqueta como benchmark de
 *gambling* y no de videojuegos desde el cycle 36; el cycle 37 lo confirmó por
 tercera vez; ÉSTA ES LA CUARTA. No se recicla como hallazgo nuevo.**
 
+
+#### 🆕 cycle 39 (2026-12-06) — el plano de la aduana del binario: **la oferta abierta cubre CLASIFICAR y resuelve IDENTIDAD, y NO cubre el dato ni la decisión — y el hueco de la decisión aparece por segundo pass consecutivo en un plano sin relación con el anterior**
+
+**El mapa de oferta, por eslabón y por concesión, todo leído por bytes hoy:**
+
+| Eslabón | Mejor pieza abierta | Concesión real | Veredicto |
+|---|---|---|---|
+| Detectar cripto en fuente | [cbomkit/sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) (102 ★) | **Apache-2.0** canónico-equivalente (11.365 B · `8b2d8f7f93bf`) | ✅ **Tomable entero** |
+| Detectar cripto en el artefacto | [cbomkit/cbomkit-theia](https://github.com/cbomkit/cbomkit-theia) (52 ★) | **Apache-2.0** (11.357 B · `b40930bbcf80`) | ✅ **Tomable entero** |
+| Emitir / persistir el CBOM | [cbomkit/cbomkit](https://github.com/cbomkit/cbomkit) (185 ★) | **Apache-2.0** (11.365 B) | ✅ **Tomable entero** |
+| El formato | [CycloneDX/specification](https://github.com/CycloneDX/specification) (591 ★) | **Apache-2.0** (11.341 B · `6c29f22a4a73`), y es **ECMA-424** | ✅ **Norma, no producto** |
+| La capa agéntica | [StanimirTenev/qrp-mcp](https://github.com/StanimirTenev/qrp-mcp) (**3 ★**) | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | ⚠️ **Existe y es buena; está en 3 ★** |
+| Resolver identidad | [opensanctions/nomenklatura](https://github.com/opensanctions/nomenklatura) (275 ★) | **MIT** (1.126 B · `6c053c96eadc`) | ✅ **Tomable entero** |
+| **El dato de sanciones** | [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions) (894 ★) | ⛔ código MIT, **datos `CC-BY-NC-4.0`**, parte de `datasets/` **no licenciable** | ⛔ **NO para uso comercial sin pagar** |
+| **El dato de destino** | [sapics/ip-location-db](https://github.com/sapics/ip-location-db) (2.278 ★) | ⚠️ **sin `LICENSE`**; PDDL sólo en 4 subcarpetas, **EULA MaxMind en `geolite2-*`** | ⚠️ **Utilizable SÓLO por subcarpeta** |
+| **El expediente de la DECISIÓN** | — | — | ⛔ **NO EXISTE** |
+
+⇒ ★★★ **LA FRASE QUE DECIDE LA CONVERSACIÓN: EL MOTOR ES GRATIS Y EL DATO SE
+PAGA, Y LA INSIGNIA DEL REPO NO LO DICE.** Un presupuesto montado leyendo
+insignias de licencia sale **sin la partida de suscripción al dato**, que es la
+única recurrente de todo el plano. **Y es el primer plano de esta KB con dos
+tiers de veredicto opuesto POR LA LICENCIA DEL DATO y no por la del software.**
+
+🔵 **Y el patrón de segundo orden, que vale más que el plano:** el cycle 38
+cerró con *«la prueba del ARTEFACTO es completa y permisiva; la prueba de la
+DECISIÓN no existe»*. **Este pass, sobre un plano sin ninguna relación con el
+producto defectuoso, llega a la MISMA forma: se puede probar qué lleva el binario
+y no se puede probar por qué se denegó una descarga.** ⇒ ***!!! DOS PLANOS
+INDEPENDIENTES, EL MISMO HUECO: **EL OPEN SOURCE DE CUMPLIMIENTO SABE DESCRIBIR
+ARTEFACTOS Y NO SABE REGISTRAR DECISIONES.** Es la nominación de producto más
+sólida que esta KB tiene ahora mismo, porque ya tiene DOS planos de demanda
+apuntándole. 🧪 **FALSADOR PRE-REGISTRADO: un libro mayor de decisiones de
+cumplimiento, permisivo, genérico y >100 ★ en 12-24 meses mata esta
+generalización. ANOTA SI SE CUMPLE** !!!***
+
+🟢 **Dato de método global, y es bueno:** la organización `cbomkit` da **8/8 de
+concesión acreditada (7 Apache-2.0 + 1 CC-BY-4.0)** — **la primera al 100 % de
+esta serie de la flota**, contra el 45 % de la FAO y el 42 % de la Linux
+Foundation que midió `enterprise` 40. **Lo que predice la higiene de concesión
+no es el prestigio del patrocinador: es el TAMAÑO y el PROPÓSITO ÚNICO** (8
+repos monotema → 100 %; 67 repos de estándar → 88 %; 53 de la FAO → 55 %).
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
