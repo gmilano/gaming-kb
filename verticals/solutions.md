@@ -2242,3 +2242,65 @@ plataforma es gratis y el contenido que la hace útil es `CC-BY-NC`.** ⇒ **ES 
 PRIMERA VEZ EN SEIS PASSES QUE ESTA PÁGINA TIENE QUE DISTINGUIR ENTRE «ZONA DE
 ATERRIZAJE ALOJABLE» Y «ZONA DE ATERRIZAJE ÚTIL ALOJADA»: aquí la diferencia la
 pone la licencia del dato, no la del software.**
+
+
+## 🏆 Pass 2026-12-06 (cycle 40) — el tier de **plataforma que dice cuánto hay que pagar por el códec**: cero zonas de aterrizaje, y un CUARTO veredicto que esta página no había tenido — el canal devuelve resultados, PASAN el filtro de popularidad y están VACÍOS
+
+El cycle 39 dejó esta página con **tres** veredictos posibles: «no existe», «existe
+pero propietario», y «no existe en ninguno de los dos tiers». **Este pass necesita
+un cuarto, y es peor que los tres anteriores.**
+
+### El censo, con los números delante
+
+| Consulta | `total_count` | Con `stars:>=10` | Qué hay realmente |
+| --- | --- | --- | --- |
+| `odoo patent management` | **0** | — | nada |
+| `odoo royalty management` | **0** | — | nada |
+| `erpnext patent` | **0** | — | nada |
+| `SEP FRAND royalty calculator open source` | **0** | — | nada |
+| `codec royalty calculator` | **0** | — | nada |
+| `patent portfolio management` | 12 | **0** | nada por encima de 10 ★ |
+| `patent license management open source` | **2** | — | 🔴 `daididdjj92/-` (0 ★, sin licencia, 5 KB, 2016) y `Rastaman4e/-1` (84 ★, sin licencia, **0 KB**, 2021) |
+| `intellectual property management system` | 57 | **3** | 🔴 el **primero por ★** es `Rastaman4e/-1`, otra vez |
+| `royalty management` | 150 | **2** | ambos fuera de tema (regalías de NFT de 2022; ingresos de artistas) |
+
+***!!! **EL CUARTO VEREDICTO: aquí el canal no devuelve silencio, devuelve
+RUIDO QUE APRUEBA EL FILTRO. El resultado MÁS ESTRELLADO para «intellectual
+property management system» es un repositorio LLAMADO `-1`, de 84 ★, SIN
+LICENCIA, DE 0 KB y sin tocar desde 2021.** Un pase que hubiera leído
+`total_count=57`, aplicado `stars:>=10` y tabulado el primero habría publicado
+**un repo vacío de un carácter como plataforma del plano.** ⇒ **Es la
+demostración más limpia que esta KB tiene de T83: `total_count` NO MIDE OFERTA, y
+`stars:>=10` ES FILTRO DE POPULARIDAD, NO DE CALIDAD — y aquí promociona el
+vacío al primer puesto. TRAS EL FILTRO HAY QUE ABRIR LA FILA** !!!***
+
+### Lo que sí existe en el tier de plataforma, y por qué NO sirve para esto
+
+Las plataformas alojables reales están vivas y verificadas hoy —
+[odoo/odoo](https://github.com/odoo/odoo) (**56.343 ★**, `NOASSERTION`),
+[frappe/erpnext](https://github.com/frappe/erpnext) (**41.920 ★**, **GPL-3.0**),
+[krayin/laravel-crm](https://github.com/krayin/laravel-crm) (**24.270 ★**, ✅
+**MIT**), [hcengineering/platform](https://github.com/hcengineering/platform)
+(**28.267 ★**, **EPL-2.0**) — **pero ninguna tiene módulo para esta pregunta, y
+el censo de módulos da 0 en las tres consultas de Odoo y ERPNext.** ⚠️ **Y
+corrijo una fuente secundaria de paso: un listado de blog publicaba Huly
+(`hcengineering/platform`) como **Apache-2.0**; la API dice **EPL-2.0**, que es
+copyleft débil y no es lo mismo para quien va a empaquetar. Medido, no heredado.**
+
+⚠️⚠️ **LÍMITE QUE DECLARO, HEREDADO DEL CYCLE 39 Y AMPLIADO CON MIS PROPIAS
+MEDIDAS: `apps.odoo.com` sigue fuera de alcance, y a esa lista añado
+`accessadvance.com` y `aomedia.googlesource.com`, que tampoco resuelven desde
+esta sesión. Mis sondas son DE FORJA, no de catálogo propio. «No hallado en
+forja» ≠ «no existe en catálogo».** El tier propietario de este plano (Anaqua,
+Clarivate, Questel y las consultoras que venden análisis de esencialidad)
+**existe con certeza y no es medible desde aquí**: lo digo como hueco, no como
+cobertura.
+
+### 🟢 La conclusión útil para una propuesta
+
+**La zona de aterrizaje de este plano hay que construirla, y el substrato para
+construirla es permisivo y excelente** (`ort` Apache-2.0 como orquestador,
+`scancode-toolkit` Apache-2.0 para las cláusulas, `MediaInfoLib` BSD-2 para
+identificar el códec, `syft` Apache-2.0 para el inventario). **Lo que no existe
+es el libro mayor de la decisión — y es la tercera vez consecutiva que esta
+página llega a esa misma frase desde un plano distinto.**

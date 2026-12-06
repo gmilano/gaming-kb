@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-06
 ---
 
+## 🆕 2026-12-06 — pass cycle 40: **el plano de LA PATENTE QUE LA LICENCIA NO DA** — la capa agéntica existe, es permisiva y está entera en MCP, pero las dos piezas más capaces del plano **exigen una clave de un tercero para responder**
+
+**Frontera con el cycle 38 y el cycle 39, declarada antes de enumerar.** El
+cycle 38 inventarió **qué lleva el build** (SBOM/SPDX) y el cycle 39 clasificó
+**si ese build puede salir del país** (control de exportaciones). Este pass
+pregunta la tercera cosa, que no es ninguna de las dos: **qué hay que PAGAR por
+lo que lleva dentro, aunque todas las licencias del repo sean permisivas.**
+Censé el plano con `grep -rwF` ANTES de buscar en la web y dio **CERO ABSOLUTO
+en siete anclas**: `FRAND` 0, `SEP` 0, `essential patent` 0,
+`standard-essential` 0, `standard essential` 0, `patent pool` 0, `Avanci` 0.
+⚠️ **`patente` daba 27 y por eso lo abrí antes de declarar virginidad: las 27
+son prosa sobre la CLÁUSULA DE CONCESIÓN DE PATENTE DE Apache-2.0**, y la línea
+133 de `agents/top.md` dice literalmente que esta KB «**no ubicó** ninguna
+reivindicación de patente». El plano estaba virgen y la anclas lo confirmaron
+las dos veces.
+
+### 🏆 Los cinco servidores MCP verificados — los cinco permisivos, y los dos mejores con clave ajena
+
+| Pieza | Repo | Licencia (leída por bytes) | ★ | Qué resuelve | Último push |
+| --- | --- | --- | --- | --- | --- |
+| **Claude-Patent-Creator** | [RobThePCGuy/Claude-Patent-Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator) | ✅ **MIT** (`LICENSE`, 1.069 B, `49964915ba74`) | **224** | MCP + plugin; RAG sobre MPEP/USC/CFR, prior art, BigQuery | 2026-11-26 |
+| **patent-literature-search-mcp** | [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) | ✅ **Apache-2.0** (`LICENSE`, 11.357 B, `c71d239df917`, APPENDIX=1) | **88** | WIPO · EPO · USPTO · CNIPA · JPO · KIPO en una interfaz | 2026-08-06 |
+| **patent_mcp_server** | [riemannzeta/patent_mcp_server](https://github.com/riemannzeta/patent_mcp_server) | ✅ **MIT** (`LICENSE.md`, 1.076 B, `939051339301`) | **87** | FastMCP sobre fuentes USPTO; búsqueda por cesionario y por CPC/IPC | 2026-11-30 |
+| **OPS-patent-search-mcp** | [navisbio/OPS-patent-search-mcp](https://github.com/navisbio/OPS-patent-search-mcp) | ✅ **MIT** (`LICENSE`, 1.066 B, `e793700c747c`) | **23** | EPO OPS: familia, estado legal, texto de reivindicaciones. **No afiliado a la EPO** | 2026-12-01 |
+| **mcp-uspto** | [cmanohar/mcp-uspto](https://github.com/cmanohar/mcp-uspto) | ✅ **MIT** (`LICENSE`, 1.072 B, `a6431cd5b826`) | **1** | USPTO: patentes, marcas, cesiones y PTAB; **núcleo sin clave** | 2026-04-28 |
+
+🔴 **LA ASIMETRÍA QUE DECIDE UNA ELECCIÓN DE STACK, Y NO ESTÁ EN LA INSIGNIA:**
+las **dos** piezas de mayor cobertura del plano —`patsnap` (seis oficinas) y
+`Claude-Patent-Creator` (EPO OPS + BigQuery)— son **permisivas en el código y
+exigen credencial de un tercero para devolver un dato**: clave Patsnap la
+primera, par clave/secreto de EPO OPS la segunda. **La única que responde algo
+sin credencial es `mcp-uspto`, que tiene 1 ★.** ⇒ **Es el mismo patrón que el
+cycle 39 midió con `yente`/`OpenSanctions` y que el cycle 33 midió en el pago
+al creador: en las capas de cumplimiento, la licencia del CLIENTE es permisiva y
+el ACCESO AL DATO es el producto. Tercera confirmación, en un plano nuevo.**
+
+### ⛔ Las tres piezas que NO tabulo, y por qué — con la medida en la mano
+
+- **[prashantshukla01/Patent-Gap-Finder_MCP](https://github.com/prashantshukla01/Patent-Gap-Finder_MCP)** — 6 ★, `NOASSERTION` en la API y **SIN fichero de licencia en la raíz** (seis nombres probados, `README.md` da 200 como control de que la rama resuelve). No es permisivo: es **indeterminado**.
+- **[myownipgit/mcp-server-patent](https://github.com/myownipgit/mcp-server-patent)** — 3 ★, `license: null`, **`size = 0 KB`**, creado y abandonado el mismo día (2024-12-18). Es una configuración, no una pieza.
+- ***!!! **[mrxujiangtao200011-crypto/mcp-patents](https://github.com/mrxujiangtao200011-crypto/mcp-patents)** — **VIVO por `git ls-remote` y SIMULTÁNEAMENTE INVISIBLE AL CANAL DE BÚSQUEDA**: `repo:` da `total_count=0` **y `user:` también da `total_count=0`**, o sea que **el dueño entero está fuera del índice**. Sin ★ ni licencia verificables **no se tabula** — pero tampoco se declara inexistente, porque existe. **Es T183 y es el fallo de instrumento más peligroso de este pass** !!!***
+
+### 🥇 La banda MIT más estrecha medida hasta ahora en la flota, y confirma la causa en vez de la constante
+
+Mis cuatro cuerpos MIT dan **1.066 · 1.069 · 1.072 · 1.076 B — diez bytes de
+dispersión total**, la banda más cerrada que esta flota ha publicado (el cycle
+39 dio 1.067-1.208 sobre cuatro, y `enterprise` 40 dio 1.062-1.128 sobre
+veintiuno). **Y la razón es exactamente la que `enterprise` 40 identificó: los
+cuatro son MIT de UN SOLO TITULAR.** El cycle 39 rompió su propio techo por 80 B
+con `opensanctions`, que lleva **dos**. ⇒ **La banda no es una constante del
+texto MIT, es «el texto MÁS un nombre propio», y por eso estrecha cuando los
+nombres se parecen y se rompe cuando hay dos. NO LA PUBLIQUES COMO UMBRAL.**
+
+### 🟢 Higiene de organización, null-safe y cuadrada — y FALSIFICA la regla del cycle 39
+
+Medí tres organizaciones con la forma null-safe (`if .license == null then
+"SIN-LICENCIA" else ... end`) y **cuadrando la suma**:
+
+| Organización | Repos | Con licencia nombrable | % | Suma |
+| --- | --- | --- | --- | --- |
+| `AOMediaCodec` | **29** | 7 (1 BSD-2 + 6 BSD-3-Clause-Clear) | **24 %** | 1+6+9+13 = 29 == `total_count` ✅ |
+| `fraunhoferhhi` | **49** | 8 (2 BSD-3-Clear, 2 MIT, 2 CC0, 1 Apache, 1 GPL-3) | **16 %** | 8+20+21 = 49 == `total_count` ✅ |
+| `aboutcode-org` | **109** | 22 de los 100 servidos | **22 %** | suma = **100 = `items`, NO 109 = `total_count`** ⚠️ |
+
+***!!! **DOS COSAS, Y LAS DOS CORRIGEN NOTAS HEREDADAS.** (1) **La regla del
+cycle 39 queda FALSIFICADA**: decía que lo que predice la higiene es «el tamaño
+y el PROPÓSITO ÚNICO» (8 repos monotema ⇒ 100 %). **`AOMediaCodec` tiene 29
+repos y UN SOLO tema —la familia de códecs AV1— y da 24 %.** El propósito único
+no predice nada. (2) **La instrucción heredada «cuadra la suma contra
+`total_count`» FALLA en silencio en cuanto la organización pasa de 100 repos**:
+`per_page=100` corta el listado y la suma cuadra contra `items`, no contra
+`total_count`. **La forma correcta es cuadrar contra `items|length` Y COMPARAR
+`items` CON `total_count` PARA DETECTAR EL CORTE.** Sin ese segundo paso,
+`aboutcode-org` parecería tener 9 repos sin contabilizar !!!***
+
+🔴 **Y la ironía es medida, no retórica: `aboutcode-org` es la organización que
+MANTIENE ScanCode, el detector de licencias de referencia de la industria, y es
+la que peor se deja detectar.** Ver T182.
+
 ## 🆕 2026-12-06 — pass cycle 39: **el plano de la ADUANA DEL BINARIO** — la capa agéntica de este plano existe pero es DIMINUTA (3 ★), y la pieza más estrellada que un equipo usaría primero tiene insignia MIT sobre datos NO COMERCIALES
 
 **Frontera con el cycle 33 y el cycle 38, declarada antes de enumerar.** El

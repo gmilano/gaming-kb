@@ -4,6 +4,81 @@ region: Global
 updated: 2026-12-06
 ---
 
+## 🆕 2026-12-06 — pass cycle 40: **el plano de la patente que la licencia no da** — ★★★ **UNA LICENCIA PERMISIVA QUE DICE EN MAYÚSCULAS QUE NO CONCEDE EL DERECHO QUE CUESTA DINERO, Y TRES REPOS DONDE ESE DERECHO VIVE EN TRES SITIOS DISTINTOS**
+
+### ★★★ La matriz que es todo el pass: cuatro códecs permisivos, tres tratamientos del MISMO derecho
+
+Leídos **por bytes, hoy**, con `wc -c` + `sha256sum` + control de fichero vacío
+(`e3b0c44298fc`) y `README.md` a 200 como prueba de que la rama resuelve:
+
+| Repo | ★ | `license.spdx_id` de la API | Fichero de copyright | ¿Concesión de patente? |
+| --- | --- | --- | --- | --- |
+| [videolan/dav1d](https://github.com/videolan/dav1d) | **842** | `BSD-2-Clause` | `COPYING`, 1.317 B, `dd92c3c2247c` | 🟡 **SILENCIO** — `patent` aparece **0** veces |
+| [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | **1.230** | `BSD-3-Clause-Clear` | `LICENSE.txt`, 1.768 B, `88330a2cc59b` | 🔴 **NEGADA EXPRESAMENTE, y NO hay segundo fichero** |
+| [fraunhoferhhi/vvdec](https://github.com/fraunhoferhhi/vvdec) | **577** | `BSD-3-Clause-Clear` | `LICENSE.txt`, **1.768 B**, `10f312cabfab` | 🔴 **NEGADA EXPRESAMENTE, y NO hay segundo fichero** |
+| [AOMediaCodec/SVT-AV1](https://github.com/AOMediaCodec/SVT-AV1) | **143** | `BSD-3-Clause-Clear` | `LICENSE.md`, 1.709 B, `0acc2fcb2747` | 🟢 **NEGADA ALLÍ y CONCEDIDA APARTE**: `PATENTS.md`, 5.767 B, `20678ab10402` |
+
+**La cláusula, citada del cuerpo que descargué:** `NO EXPRESS OR IMPLIED
+LICENSES TO ANY PARTY'S PATENT RIGHTS ARE GRANTED BY THIS LICENSE`. Está en los
+**tres** cuerpos `Clear` (`grep -c` = 1 en los tres) y **no está** en el BSD-2 de
+`dav1d` (= 0). ⇒ **`BSD-3-Clause-Clear` NO es «BSD-3 con una errata». Es BSD-3
+MENOS la licencia implícita de patente, y esa diferencia es el canon entero.**
+
+### 🔴 La colisión de longitud ORGÁNICA que mata definitivamente la huella por bytes
+
+`vvenc` y `vvdec` miden **los dos 1.768 B** y tienen **`sha256` distinto**. Corrí
+`diff` y la diferencia es **UNA sola línea** — la del copyright:
+
+```
+< Copyright (c) 2019-2026, Fraunhofer-Gesellschaft ... & The VVenC Authors.
+> Copyright (c) 2018-2026, Fraunhofer-Gesellschaft ... & The VVdeC Authors.
+```
+
+***!!! **DOS sustituciones independientes, las DOS neutras en bytes por
+construcción: `2019`→`2018` (4 por 4) y `VVenC`→`VVdeC` (5 por 5).** El cycle 39
+tuvo que apoyar T172 en un caso que parecía artificial (`[]`→`{}` en el apéndice
+de `cbomkit-theia`). **Éste es ORGÁNICO: dos repos hermanos, la misma
+organización, el mismo fichero, un año de concesión distinto y un nombre de
+proyecto distinto, y la longitud es idéntica por aritmética.** ⇒ **LA IGUALDAD
+DE LONGITUD NO IMPLICA IDENTIDAD, Y AHORA ESTÁ DEMOSTRADO TAMBIÉN EN LA FAMILIA
+`Clear`, NO SÓLO EN Apache. EXIGE `sha256`, SIEMPRE** !!!***
+
+### ★★★ T182 en forma de tabla: `NOASSERTION` NO SIGNIFICA «AMBIGUO»
+
+| Repo | API | Fichero real | Bytes | `sha256` | APPENDIX |
+| --- | --- | --- | --- | --- | --- |
+| [apache/.github](https://github.com/apache/.github) *(canónico de control)* | — | `LICENSE` | 11.357 | `c71d239df917` | 1 |
+| [anchore/syft](https://github.com/anchore/syft) | `Apache-2.0` | `LICENSE` | 11.357 | **`c71d239df917`** | 1 |
+| [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) | `Apache-2.0` | `LICENSE` | 11.357 | **`c71d239df917`** | 1 |
+| [aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit) | 🔴 **`NOASSERTION`** | 🔴 **`apache-2.0.LICENSE`** | 11.357 | **`c71d239df917`** | 1 |
+| [oss-review-toolkit/ort](https://github.com/oss-review-toolkit/ort) | `Apache-2.0` | `LICENSE` | 11.358 | `f5070e490b88` | 1 |
+| [CycloneDX/cyclonedx-cli](https://github.com/CycloneDX/cyclonedx-cli) | `Apache-2.0` | `LICENSE` | 11.341 | `6c29f22a4a73` | 1 |
+
+**Tres organizaciones SIN RELACIÓN entre sí dan el digest canónico EXACTO** ⇒
+clearance positiva por digest, que confirma T111. **Y la cuarta fila es el
+hallazgo: `scancode-toolkit` guarda un Apache-2.0 BYTE A BYTE PERFECTO en un
+nombre de fichero que ninguna lista estándar de sondas contiene
+(`apache-2.0.LICENSE`), y por eso la API dice `NOASSERTION`.** ⇒ ***!!!
+`NOASSERTION` **NO** ES «LICENCIA AMBIGUA». AQUÍ SIGNIFICA «Apache-2.0
+INEQUÍVOCO EN UNA RUTA QUE EL DETECTOR NO RECONOCE». Son dos diagnósticos
+opuestos con la misma insignia, y **sólo el `sha256` los separa** !!!*** La
+confirmación cruzada: el `NOASSERTION` de `xiph/opus` es **de la otra clase** —
+`COPYING` 1.945 B `01e1167d54a0`, un BSD-3 real con una lista larga de titulares,
+que no coincide con ningún canónico.
+
+### 🟡 El artefacto canónico de este plano NO ESTÁ EN GitHub, y lo digo con el límite declarado
+
+`libaom` es la implementación de referencia de AV1 —la que define el estándar— y
+**no existe en GitHub bajo ninguno de los dos slugs esperables**:
+`AOMediaCodec/libaom` y `AOMediaCodec/aom` dan **MUERTO** por `git ls-remote`
+(control negativo correcto: `esteN0PE/no-existe-control-negativo` también
+MUERTO). Su casa canónica es `aomedia.googlesource.com`, que **NO RESUELVE desde
+esta sesión** (mismo defecto que T177). ⇒ **Reporto su AUSENCIA DEL CANAL GitHub
+como MEDIDA y su vigencia en otro host como NO VERIFICADA.** Es T106 en su
+instancia más cara: **la pieza contra la que se define el estándar no tiene
+`spdx_id`, no tiene ★ y no puede entrar en ningún censo basado en GitHub** — y
+este KB se construye sobre ese canal.
+
 ## 🆕 2026-12-06 — pass cycle 39: **el plano de la aduana del binario** — ★★★ **CIERRO EN FORMA CERRADA LA HUELLA APACHE QUE ESTA FLOTA USA EN TODOS LOS PASES: `11.357 ± la longitud del nombre del concedente`, y la colisión en 11.357 es ESTRUCTURAL**
 
 ### ★★★ La corrección de instrumento, demostrada por `diff` y no por avistamiento

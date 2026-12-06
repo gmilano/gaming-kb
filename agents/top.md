@@ -6405,3 +6405,69 @@ metadatos de `search/repositories`, **15 licencias leídas por bytes con `sha256
 y `grep -c APPENDIX`**, 3 `README.md` leídos por bytes, **22 `git ls-remote` con
 2 controles negativos que dieron muerto correctamente**, y el censo `grep -rwF`
 sobre esta KB.
+
+
+## 🏆 Pass 2026-12-06 (cycle 40) — el plano de **LA PATENTE QUE LA LICENCIA NO DA**: cinco agentes verificados, los cinco permisivos, y la **21ª lección: una licencia permisiva puede DECLARAR POR ESCRITO que no concede el derecho que cuesta dinero, y la insignia de la API no lo muestra**
+
+**Plano elegido por censo de ancla ANTES de buscar, y era virgen:** `FRAND` 0,
+`SEP` 0, `essential patent` 0, `standard-essential` 0, `standard essential` 0,
+`patent pool` 0, `Avanci` 0 sobre 36.859 líneas. **`patente` daba 27 y las abrí
+una a una antes de declarar virginidad: las 27 son prosa sobre la cláusula de
+concesión de patente de Apache-2.0** — y la línea 133 de este mismo fichero dice
+que esta KB «no ubicó ninguna reivindicación de patente». **La pregunta de este
+pass no es de copyright: es qué hay que PAGAR por lo que el build lleva dentro.**
+
+### Los cinco agentes, verificados en el momento de publicar
+
+| Agente | Repo | Licencia (bytes + `sha256`) | ★ | Para qué sirve en este plano | Credencial |
+| --- | --- | --- | --- | --- | --- |
+| **Claude-Patent-Creator** | [RobThePCGuy/Claude-Patent-Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator) | ✅ **MIT** (`LICENSE`, 1.069 B, `49964915ba74`) | **224** | RAG sobre MPEP/USC/CFR + BigQuery; prior art sobre una reivindicación de códec | 🔴 clave/secreto **EPO OPS** |
+| **patent-literature-search-mcp** | [patsnap/patent-literature-search-mcp](https://github.com/patsnap/patent-literature-search-mcp) | ✅ **Apache-2.0** (`LICENSE`, 11.357 B, `c71d239df917`, APPENDIX=1) | **88** | Seis oficinas (WIPO·EPO·USPTO·CNIPA·JPO·KIPO) en una interfaz — la única con cobertura APAC | 🔴 clave **Patsnap** |
+| **patent_mcp_server** | [riemannzeta/patent_mcp_server](https://github.com/riemannzeta/patent_mcp_server) | ✅ **MIT** (`LICENSE.md`, 1.076 B, `939051339301`) | **87** | USPTO; búsqueda por **cesionario** (el eje que importa: quién posee la reivindicación) y por CPC/IPC | 🟡 parcial |
+| **OPS-patent-search-mcp** | [navisbio/OPS-patent-search-mcp](https://github.com/navisbio/OPS-patent-search-mcp) | ✅ **MIT** (`LICENSE`, 1.066 B, `e793700c747c`) | **23** | EPO OPS: **familia de patentes y estado legal** — lo que decide si una reivindicación sigue viva en una jurisdicción | 🔴 **EPO OPS** |
+| **mcp-uspto** | [cmanohar/mcp-uspto](https://github.com/cmanohar/mcp-uspto) | ✅ **MIT** (`LICENSE`, 1.072 B, `a6431cd5b826`) | **1** | USPTO: patentes, cesiones y **PTAB** (invalidaciones) | 🟢 **núcleo SIN clave** |
+
+🔴 **LA ASIMETRÍA ES EL HALLAZGO, NO EL RECUENTO: las dos piezas de mayor
+cobertura son permisivas en el código y NO RESPONDEN NADA sin credencial de un
+tercero; la única que responde sin credencial tiene 1 ★.** Tercera confirmación
+en esta KB (cycle 33 en el pago al creador, cycle 39 con `yente`) de que **en
+cumplimiento la licencia del cliente es permisiva y el producto es el acceso al
+dato.**
+
+⛔ **TRES PIEZAS NO TABULADAS, con la medida delante:**
+`prashantshukla01/Patent-Gap-Finder_MCP` (6 ★, **sin fichero de licencia en la
+raíz**, seis nombres probados con `README.md` a 200 de control);
+`myownipgit/mcp-server-patent` (3 ★, `license: null`, **0 KB**, creado y
+abandonado el 2024-12-18); y
+`mrxujiangtao200011-crypto/mcp-patents`, **vivo por `ls-remote` e invisible al
+índice de búsqueda** (ver T183). **Cinco filas reales valen más que ocho con
+tres rellenos, y lo digo con los números que las descartan.**
+
+### 🥇 La 21ª lección
+
+> **Una licencia permisiva puede DECLARAR POR ESCRITO que no concede el derecho
+> que cuesta dinero.** `BSD-3-Clause-Clear` dice en mayúsculas `NO EXPRESS OR
+> IMPLIED LICENSES TO ANY PARTY'S PATENT RIGHTS ARE GRANTED BY THIS LICENSE`, y
+> la insignia `license.spdx_id` de la API —que es verde— **no lo muestra**. Las
+> veinte lecciones anteriores de esta casa trataban de **averiguar cuál es la
+> licencia**; ésta trata de que **conocerla exactamente no responde la pregunta
+> del coste**, porque copyright y patente son derechos distintos y el fichero
+> `LICENSE` sólo gobierna uno. ⇒ **Para cualquier implementación de un estándar
+> con pool activo —códec, inalámbrico, audio—, el gate de licencia debe tener
+> una SEGUNDA columna: ¿dónde está la concesión de patente, y existe?**
+
+### 🟢 La misma forma que el cycle 38 y el cycle 39, por TERCERA vez y en un plano sin relación
+
+El cycle 38 cerró con «la prueba del ARTEFACTO es completa y permisiva; la de la
+DECISIÓN no existe». El cycle 39 llegó a la misma forma en el control de
+exportaciones. **Este pass, sobre patentes, la repite exacta: se puede probar por
+`sha256` y por SBOM QUÉ CÓDEC lleva el build (y la oferta abierta para eso es
+excelente: `syft` 10.029 ★, `scancode-toolkit` 2.695 ★, `ort` 2.129 ★,
+`MediaInfoLib` 807 ★), y NO HAY NADA, ni abierto ni en catálogo, que registre la
+decisión de qué pool cubre esa combinación y con qué base.** ⇒ ***TRES PLANOS
+INDEPENDIENTES, EL MISMO HUECO: el open source de cumplimiento sabe DESCRIBIR
+ARTEFACTOS y no sabe REGISTRAR DECISIONES. Es la nominación de producto más
+sólida que tiene gaming, y ya tiene tres planos de demanda apuntándole.***
+🧪 **FALSADOR PRE-REGISTRADO (el mismo que dejó el cycle 39, y lo mantengo
+abierto): un libro mayor de decisiones de cumplimiento, permisivo, genérico y
+>100 ★ en 12-24 meses mata esta generalización. ANOTA SI SE CUMPLE.**

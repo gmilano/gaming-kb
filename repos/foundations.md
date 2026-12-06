@@ -2827,3 +2827,58 @@ regla R, con base jurídica B, y así se probó»*. **Es el mismo hueco de forma
 el cycle 38 encontró en el producto defectuoso —la prueba del artefacto es
 abundante, la prueba de la decisión no existe— y es la segunda vez consecutiva
 que este patrón aparece en esta KB con dos planos sin relación entre sí.**
+
+
+## 🏆 Pass 2026-12-06 (cycle 40) — fundaciones del **plano de la patente que la licencia no da**: identificar el códec dentro del contenedor → inventariarlo en el SBOM → **leer DÓNDE vive la concesión de patente** → mapearlo al pool que lo reclama → registrar la decisión
+
+**Diez repos verificados hoy por `git ls-remote` y con la licencia leída por
+bytes (`wc -c` + `sha256sum`, control de fichero vacío `e3b0c44298fc`).** La capa
+de inventario de esta KB ya era buena desde el cycle 38; lo que este pass añade
+es **la columna que faltaba: dónde está —o no está— la concesión de patente.**
+
+### El substrato del códec: cuatro repos permisivos, tres tratamientos del mismo derecho
+
+| Repo | ★ | Licencia de copyright | ¿Concesión de patente? | Papel |
+| --- | --- | --- | --- | --- |
+| [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | **1.230** | 🟡 **BSD-3-Clause-Clear** (`LICENSE.txt`, 1.768 B, `88330a2cc59b`) | 🔴 **NEGADA, sin segundo fichero** | codificador VVC/H.266 |
+| [videolan/dav1d](https://github.com/videolan/dav1d) | **842** | ✅ **BSD-2-Clause** (`COPYING`, 1.317 B, `dd92c3c2247c`) | 🟡 **silencio** (`patent` = 0) | descodificador AV1 |
+| [fraunhoferhhi/vvdec](https://github.com/fraunhoferhhi/vvdec) | **577** | 🟡 **BSD-3-Clause-Clear** (`LICENSE.txt`, **1.768 B**, `10f312cabfab`) | 🔴 **NEGADA, sin segundo fichero** | descodificador VVC/H.266 |
+| [AOMediaCodec/SVT-AV1](https://github.com/AOMediaCodec/SVT-AV1) | **143** | 🟡 **BSD-3-Clause-Clear** (`LICENSE.md`, 1.709 B, `0acc2fcb2747`) | 🟢 **CONCEDIDA APARTE**: `PATENTS.md`, 5.767 B, `20678ab10402` | codificador AV1 |
+| [xiph/opus](https://github.com/xiph/opus) | **3.407** | 🟡 `NOASSERTION` en la API; **BSD-3 real** (`COPYING`, 1.945 B, `01e1167d54a0`) | 🟡 no hay `PATENTS` en la raíz | audio |
+
+⚠️ **`vvenc` y `vvdec` miden LO MISMO (1.768 B) con `sha256` DISTINTO: una línea
+de copyright con dos sustituciones neutras en bytes. Ver T181 — y no uses nunca
+la longitud como huella.**
+
+🔴 **AUSENCIA MEDIDA Y DECLARADA: `libaom`, la implementación de REFERENCIA de
+AV1, NO EXISTE EN GitHub** (`AOMediaCodec/libaom` y `AOMediaCodec/aom` **MUERTOS**
+por `ls-remote`, con control negativo correcto). Su casa, `aomedia.googlesource.com`,
+**no resuelve desde esta sesión**, así que **su ausencia del canal GitHub es
+MEDIDA y su vigencia fuera es NO VERIFICADA.** No se tabula lo que no se puede
+medir.
+
+### La capa que SÍ está resuelta y es permisiva: identificar e inventariar
+
+| Repo | ★ | Licencia (bytes + `sha256`) | Qué aporta |
+| --- | --- | --- | --- |
+| [anchore/syft](https://github.com/anchore/syft) | **10.029** | ✅ **Apache-2.0** (11.357 B, **`c71d239df917`** = canónico) | SBOM del build; el inventario que el cycle 38 ya usaba |
+| [aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit) | **2.695** | ✅ **Apache-2.0** por digest, **`NOASSERTION` en la API** (`apache-2.0.LICENSE`, 11.357 B, `c71d239df917`) | detección de licencia **y de cláusulas**, que es donde aparece el texto `Clear` |
+| [oss-review-toolkit/ort](https://github.com/oss-review-toolkit/ort) | **2.129** | ✅ **Apache-2.0** (11.358 B, `f5070e490b88`) | orquesta escaneo + política; el sitio natural de la regla «¿hay `PATENTS`?» |
+| [MediaArea/MediaInfoLib](https://github.com/MediaArea/MediaInfoLib) | **807** | ✅ **BSD-2-Clause** (`LICENSE`, 1.328 B, `a8f0db97f62d`) | ***la pieza que esta KB no tenía: identifica QUÉ CÓDEC hay dentro de un contenedor de vídeo*** |
+| [CycloneDX/cyclonedx-cli](https://github.com/CycloneDX/cyclonedx-cli) | **568** | ✅ **Apache-2.0** (11.341 B, `6c29f22a4a73` — la variante OWASP de −16 B) | convierte y fusiona SBOMs entre formatos |
+
+🟢 **`MediaInfoLib` es la incorporación que cierra el primer eslabón: un SBOM te
+dice qué BIBLIOTECA enlazaste, y no qué CÓDEC lleva el fichero de vídeo que
+embarcas. Son dos preguntas distintas y hasta este pass esta KB sólo tenía la
+primera.**
+
+### 🔴 El eslabón que NO existe, y es el tercero consecutivo
+
+**La cadena se corta en el paso 4.** Identificar el códec: resuelto y permisivo.
+Inventariarlo: resuelto y permisivo. Leer dónde vive la concesión: resoluble a
+mano con `sha256` y seis sondas de nombre de fichero. **Mapear la combinación
+(códec × papel codificador/descodificador × país de venta × categoría de
+producto) al pool que la reclama, y REGISTRAR POR QUÉ se decidió: no existe en
+ningún tier.** Es la misma forma que el cycle 38 y el cycle 39 encontraron en
+planos sin relación con éste — **tercera vez, y por eso ya no es una
+observación sino una nominación de producto.**

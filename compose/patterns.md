@@ -6921,3 +6921,167 @@ en un contrato comercial.
 ⚠️ **Y una regla de higiene que este pass encontró por accidente: ese tipo de
 README puede llevar credenciales de terceros en texto plano.** Si aparece una
 clave, **no se reutiliza y no se republica**: se pide la propia.
+
+
+## 🆕 Receta 125: **El gate de códec antes de firmar** (Global) — del contenedor de vídeo al pool que lo reclama, en cinco pasos y con piezas permisivas
+
+**Para quién:** estudio o publisher que embarca vídeo (cinemáticas, captura de
+repetición, vídeo en juego, *streaming* del cliente) y **no sabe qué códec lleva
+el build que firma**. Aplica también al audio.
+
+**Por qué no se puede comprar hecho:** medido en este pass, **cero** plataformas
+alojables y **cero** módulos de Odoo/ERPNext para esta pregunta (ver
+`verticals/solutions.md`), y el tier propietario no es alcanzable desde esta red.
+
+**El cableado concreto:**
+
+1. **Identificar el códec en el ARTEFACTO, no en la biblioteca.**
+   [`MediaArea/MediaInfoLib`](https://github.com/MediaArea/MediaInfoLib) (BSD-2,
+   `LICENSE` 1.328 B `a8f0db97f62d`) sobre cada `.mp4`/`.webm`/`.mkv` del paquete.
+   ⚠️ **Un SBOM te dice qué enlazaste; esto te dice qué EMBARCAS. Son preguntas
+   distintas y el pool cobra por la segunda.**
+2. **Inventariar la biblioteca.**
+   [`anchore/syft`](https://github.com/anchore/syft) (Apache-2.0, 11.357 B
+   `c71d239df917`) → SBOM CycloneDX/SPDX; normaliza con
+   [`CycloneDX/cyclonedx-cli`](https://github.com/CycloneDX/cyclonedx-cli).
+3. ***!!! **Resolver DÓNDE VIVE LA CONCESIÓN DE PATENTE, que es el paso que nadie
+   hace.** Para cada componente de códec, sondea en la raíz del repo
+   `PATENTS`, `PATENTS.md`, `PATENTS.txt`, `AOM_PATENT_LICENSE`, y **usa
+   `README.md` como control de que la rama resuelve**. Clasifica en tres cubos:
+   **SILENCIO** (`dav1d`: BSD-2, `patent`=0) · **NEGADA SIN REMEDIO**
+   (`vvenc`/`vvdec`: `Clear` y sin segundo fichero) · **NEGADA Y CONCEDIDA APARTE**
+   (`SVT-AV1`: `Clear` + `PATENTS.md` 5.767 B). **Corre
+   [`scancode-toolkit`](https://github.com/aboutcode-org/scancode-toolkit) para
+   detectar la CLÁUSULA, no sólo el identificador** !!!***
+4. **Mapear al acreedor, con el papel y el país en la clave.** La clave es
+   `(códec × codificador|descodificador × país de venta × categoría de producto)`.
+   **`Game Console` es categoría propia en el tarifario de VVC Advance.** Resuelve
+   titularidad y vigencia con
+   [`navisbio/OPS-patent-search-mcp`](https://github.com/navisbio/OPS-patent-search-mcp)
+   (MIT, familia + estado legal) y
+   [`riemannzeta/patent_mcp_server`](https://github.com/riemannzeta/patent_mcp_server)
+   (MIT, búsqueda por cesionario).
+5. **Registrar la decisión** con base nombrada, fecha e inmutabilidad. **Esto hay
+   que construirlo: es el hueco de los cycles 38, 39 y 40.**
+
+🔴 **Criterio de parada:** si el paso 3 devuelve «NEGADA SIN REMEDIO» para un
+códec con pool activo, **no es un hallazgo de licencia, es una línea de coste** y
+sube a la decisión comercial, no al *backlog* de ingeniería.
+
+## 🆕 Receta 126: **El aviso legal que la AOM Patent License exige en binario y en SILICIO** (Global) — el entregable más barato de este plano y el que falta siempre
+
+**Para quién:** cualquiera que embarque AV1 vía `SVT-AV1`, `dav1d` o un motor que
+los incluya.
+
+**El deber, citado del texto primario** (`PATENTS.md`, 5.767 B, `20678ab10402`):
+la licencia debe reproducirse **(a)** en distribución de código fuente, **en el
+directorio raíz**; y **(b)** en cualquier otra forma —**«binary, object form,
+and/or hardware description code (e.g., HDL, RTL, Gate Level Netlist,
+GDSII)»**— **en la documentación, avisos legales u otros materiales escritos**.
+
+**El cableado:**
+
+1. Del SBOM del paso 2 de la Receta 125, extrae los componentes cuyo repo tiene
+   `PATENTS` ⇒ lista de textos de licencia de patente a reproducir.
+2. **Genera la pantalla de avisos legales del juego a partir de esa lista**, no a
+   mano. En un pipeline de Unity/Unreal es un paso de build, no un documento.
+3. ***Si hay descodificador en HARDWARE en el producto (consola, mando con
+   pantalla, *handheld* propio), el mismo texto va en la documentación del
+   silicio.*** **Es el caso que ningún generador de avisos de OSS contempla,
+   porque los generadores piensan en bibliotecas y esta cláusula piensa en
+   netlists.**
+
+🟢 **Coste: horas. Riesgo que cubre: el incumplimiento de una CONDICIÓN de la
+concesión — y en esta licencia las condiciones no son avisos, son el precio.**
+
+## 🆕 Receta 127: **El expediente de reciprocidad del estudio con cartera de patentes** (North America) — la obligación DE SALIDA que crea un códec «gratis»
+
+**Para quién:** publisher o grupo con **cartera de patentes propia** que embarca
+AV1. En Norteamérica es el caso normal, no el raro.
+
+**El deber, citado:** «**As a condition** to the grant of rights … **Licensee
+must make its Necessary Claims available under this License**». ⇒ **Embarcar el
+códec obliga a licenciar las reivindicaciones necesarias PROPIAS, gratis y bajo
+los mismos términos.**
+
+**El cableado:**
+
+1. **Censa la cartera propia contra el estándar.** `patent_mcp_server` (MIT)
+   búsqueda **por cesionario** = tu propia entidad y sus *Affiliates*; cruza con
+   las clases CPC de codificación de vídeo. `Claude-Patent-Creator` (MIT, 224 ★)
+   para el análisis de reivindicación contra la especificación.
+2. **Determina qué reivindicaciones serían *Necessary Claims*** para una
+   Implementación — y **hazlo por separado para codificador y descodificador**,
+   porque **la licencia define los dos papeles aparte**.
+3. **Documenta la puesta a disposición** antes de embarcar, no después.
+4. **Escala a decisión de negocio si la cartera tiene valor de licenciamiento:**
+   la pregunta real es si embarcar AV1 **devalúa un activo de la casa**. Es una
+   decisión de dirección, y hoy se toma sin que nadie la plantee.
+
+⚠️ **Nadie está mirando esto: es una obligación de salida creada por un fichero
+de un repositorio, y los equipos la leen como «royalty-free, luego gratis».**
+
+## 🆕 Receta 128: **El gate de terminación defensiva a nivel de GRUPO** (EMEA) — cuando el riesgo no lo crea el estudio que embarca el códec
+
+**Para quién:** grupo editor con **varias sociedades** y litigio de patentes
+activo en alguna de ellas. En EMEA el riesgo es cautelar del UPC con efecto
+multi-estado, no una factura.
+
+**El deber, citado:** la concesión se extingue **inmediatamente** si «any
+Licensee, **its Affiliates, or its agents**» inicia, mantiene o **participa
+voluntariamente** en un pleito alegando que una Implementación infringe
+*Necessary Claims*, salvo respuesta a demanda previa o para hacer valer la propia
+licencia. **«Affiliate» = más del 50 % del poder de voto.**
+
+**El cableado:**
+
+1. **Dibuja el perímetro de *Affiliates* por el criterio de la licencia (>50 %
+   del voto), no por el organigrama de marca.** Suele ser más amplio.
+2. **Cruza ese perímetro con el registro de litigios del grupo**, incluidas
+   **intervenciones voluntarias** y actuaciones de **agentes** (despachos,
+   entidades de licenciamiento contratadas).
+3. **Pon un gate en el proceso de litigio, no en el de ingeniería:** antes de
+   presentar una demanda de patentes en cualquier sociedad del grupo, comprobar
+   si alguna otra embarca AV1. **Hoy esos dos procesos no se hablan en ninguna
+   empresa.**
+4. **Registra el resultado con fecha** y conserva la base.
+
+🔴 **Es el único riesgo de este plano que se dispara por una acción de OTRA
+sociedad y apaga la licencia de la que embarca. Y el UPC de Düsseldorf ya
+demostró el 23-jul-2026 que una cautelar por un códec es real.**
+
+## 🆕 Receta 129: **El dossier FRAND pericial para una cautelar en Río** (LATAM) — escrito para un perito, no para un abogado
+
+**Para quién:** estudio o fabricante con exposición en Brasil. **Brasil es una de
+las cinco jurisdicciones a las que la industria mundial escribió en nov-2026**, y
+la 7.ª Vara Empresarial de Río **nombra un perito SÓLO para FRAND**.
+
+**Por qué el entregable es distinto al de cualquier otra región:** el tribunal
+**no fija una cifra FRAND**; determina **si la oferta lo es o no**, con **dos
+peritos (técnico y FRAND)**. ⇒ **El expediente tiene que ser legible y
+contrastable por un perito económico, con las dos preguntas separadas.**
+
+**El cableado:**
+
+1. **Parte técnica (perito 1):** códec identificado por `MediaInfoLib` en el
+   artefacto, inventario por `syft`, y **la clasificación del paso 3 de la Receta
+   125** (silencio / negada / concedida aparte) con `sha256` de cada cuerpo de
+   licencia. **Reproducible por un tercero: es lo que un perito puede verificar.**
+2. **Parte FRAND (perito 2):** familia y **estado legal por jurisdicción** de cada
+   reivindicación (`OPS-patent-search-mcp`, MIT); titularidad y cesiones
+   (`patent_mcp_server`, MIT); **invalidaciones PTAB** (`mcp-uspto`, MIT, núcleo
+   sin clave).
+3. ***!!! **Registro fechado e inmutable de oferta y CONTRAOFERTA.** Y la
+   advertencia que viene de India y vale aquí: en `InterDigital v. Transsion` el
+   Tribunal Superior de Delhi **calculó el depósito a partir de la contraoferta
+   del propio demandado**. ⇒ **TODA CIFRA QUE SE PONGA POR ESCRITO EN UNA
+   NEGOCIACIÓN DE CÓDEC PUEDE VOLVER COMO OBLIGACIÓN PROPIA. Que la ponga quien
+   pueda defenderla** !!!***
+4. **No alinees el dossier con un único criterio brasileño:** el informe de la
+   **CCIA de abr-2026** concluye que el criterio **está fragmentado**, y la 7.ª
+   Vara ya sostuvo en `Sun Patent Trust v. Great Wall Motor` que **el compromiso
+   FRAND no impide la cautelar**. **Prepara el expediente para las dos lecturas.**
+
+🟢 **Ventaja de Globant, concreta: los estudios de la región están en el mismo
+huso horario que el foro, y este dossier es trabajo de ingeniería reproducible
+—`sha256`, SBOM, estado legal— no de opinión jurídica.**

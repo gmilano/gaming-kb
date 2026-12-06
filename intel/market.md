@@ -36,6 +36,62 @@ updated: 2026-12-06
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 40 (2026-12-06): **el plano de la patente que la licencia no da es el primero de esta KB donde la industria del videojuego NO es una adyacencia sino una LÍNEA NOMBRADA en el tarifario del acreedor — y el primero donde LATAM es el foro más ruidoso en vez del más atrasado**
+
+**La cifra del plano, y la etiqueto antes de darla.** Diez asociaciones
+sectoriales internacionales —**la Motion Picture Association** entre ellas, con
+la Streaming Innovation Alliance— escribieron a gobiernos a **principios de
+noviembre de 2026** denunciando prácticas abusivas de licenciamiento de patentes
+esenciales sobre **códecs de vídeo**, y cifran el coste de aplicar el marco de
+canon propuesto al mercado global de vídeo por suscripción en **más de 5.000 M
+USD anuales**, sobre unos **100.000 M USD** de ingresos globales de SVOD
+proyectados para 2026. Las cartas fueron a **cinco jurisdicciones: EEUU, Reino
+Unido, UE, Alemania y Brasil**. La carta estadounidense se dirigió al **director
+del USPTO, John Squires**. El término que usan es **«bait-and-switch patent
+*holdup*»**. ⛔ **ESTO ES CIFRA DE SVOD, NO DE VIDEOJUEGOS, Y VA ETIQUETADA ASÍ:
+es el mercado vecino que paga por el mismo códec.**
+
+***!!! **PERO AQUÍ ESTE PLANO SE SEPARA DE TODOS LOS ANTERIORES, Y ES EL HALLAZGO
+DE MERCADO DEL PASS: el *Program Overview* del pool VVC Advance lista **«Game
+Console» COMO CATEGORÍA PROPIA DE TARIFA**, junto a *Set-Top Box* y *Blu-ray
+Player*. El cycle 39 tuvo que publicar su cifra como «adyacencia» porque ninguna
+casa medía control de exportaciones para estudios de videojuegos. **Aquí no hace
+falta: el acreedor nombra la consola en su propio tarifario.** La industria no es
+vecina de este plano, es un renglón de la factura** !!!*** ⛔⛔ **Y EL LÍMITE, SIN
+ADORNO: **EL IMPORTE EN DÓLARES DE ESA LÍNEA NO ESTÁ VERIFICADO**, porque
+`accessadvance.com` **NO RESUELVE DESDE ESTA SESIÓN** (mismo defecto que T177 —
+`federalregister.gov`, `ecfr.gov`, `eur-lex.europa.eu`). **Confirmo la EXISTENCIA
+de la categoría por el extracto del documento y declaro el IMPORTE como NO
+MEDIDO. No lo invento y no lo promedio.**
+
+**Cifras secundarias, etiquetadas como secundarias y sin promediar** (blogs de
+análisis y un paper comparativo, no tarifarios primarios): HEVC y VVC publicados
+entre **0,277 y 1,677 USD por dispositivo**; AV1 con titular de **0 USD** bajo la
+licencia de patente de AOMedia; el pool **AV1 de Sisvel** —que NO es AOMedia—
+cobrando **0,32 EUR** por dispositivo con pantalla y **0,11 EUR** sin pantalla
+(**0,24 / 0,08 EUR** para licenciatarios conformes). **La divergencia entre «0 USD»
+y «0,32 EUR» por el MISMO códec no es un error de una de las dos fuentes: son dos
+acreedores distintos sobre el mismo estándar, y ésa es la trampa del plano.**
+
+🔴 **DOS RELOJES ADMINISTRATIVOS VIVOS, y el primero vence en 25 días:** Access
+Advance anunció el **11-nov-2026** una reducción en dos fases del descuento
+efectivo del *Multi-Codec Bridging Agreement* para quien firme **a partir del
+1-ene-2027**; quien firme **hasta el 31-dic-2026** conserva un descuento efectivo
+de **hasta el 50 %**. Y la subida de tarifa de HEVC Advance del **25 %** rige para
+nuevos licenciatarios desde el **1-ene-2026**, con la fecha de garantía de tarifas
+anteriores situada en el **30-jun-2026**. 🟡 **Las dos noticias provienen del sitio
+del propio pool y de prensa especializada; `accessadvance.com` no es alcanzable
+desde aquí, así que las doy por la vía secundaria y marcadas.**
+
+🧪 **Litigio que fija el riesgo real, no el teórico:** en **marzo de 2026** Dolby
+demandó a **Snap** sobre patentes adquiridas por separado que, según Dolby, cubren
+**AV1 y HEVC a la vez** — es decir, **sobre el códec «royalty-free»**. AOMedia
+sostiene que AV1 está libre de reivindicaciones de terceros válidas y mantiene un
+*Patent Defense Program* para sus miembros. ⇒ **«Royalty-free» describe la
+posición de los MIEMBROS del consorcio, no la de todo titular de patente del
+mundo. Un estudio que elige AV1 para no pagar canon ha reducido el riesgo, no lo
+ha eliminado, y debe saber cuál de las dos cosas compró.**
+
 ## 🔴 Lo que cambió — pass cycle 39 (2026-12-06): **el plano de la aduana del binario es el primero de esta KB donde las dos obligaciones de una misma región apuntan a LA MISMA LÍNEA DE CÓDIGO EN SENTIDOS OPUESTOS — y el primero donde el software permisivo cubre el código y no el dato**
 
 El plano: **el binario cruzando una frontera.** Qué lleva dentro que lo vuelve
@@ -782,6 +838,35 @@ el régimen de *Controlled Goods*), México como parte de Norteamérica (va en
 LATAM), la vía ITAR —que **no** aplica a software de entretenimiento y por eso no
 la desarrollo—, ni el contenido final de la guía CISA/NIST, **que no es exigible
 hasta marzo de 2027 y por tanto no se puede anticipar como requisito**.
+#### 🆕 cycle 40 (2026-12-06) — el plano de la patente que la licencia no da: **la región donde la industria pidió AYUDA ADMINISTRATIVA en vez de un tribunal, y la única sin mecanismo FRAND de ningún tipo**
+
+**El hecho, fechado.** La coalición de diez asociaciones —**Motion Picture
+Association** y **Streaming Innovation Alliance** entre ellas— dirigió su carta
+estadounidense al **director del USPTO, John Squires**, pidiendo **apoyo a la
+observancia frente a prácticas abusivas de licenciamiento de SEP**; la cobertura
+especializada la fecha el **3-nov-2026**. La cifra que acompaña: **>5.000 M USD
+anuales** sobre **~100.000 M USD** de SVOD global proyectado para 2026.
+
+**Lo que esto dice del foro, y es lo útil para un *engagement*:** EEUU **no tiene
+—ni intentó tener— un mecanismo administrativo de determinación FRAND**. La
+región donde el canon se discute por vía de **observancia, competencia y
+litigio**, y por eso la industria escribe a la oficina de patentes en vez de
+pedir un reglamento. **Contrasta con EMEA, que sí creó el instrumento y luego lo
+BORRÓ** (ver el bloque de EMEA): dos regiones sin mecanismo, por dos caminos
+opuestos, y eso cambia a quién se escribe un memorando.
+
+**Oportunidad para Globant en esta región.** El entregable que un estudio
+norteamericano no puede comprar hecho es **el expediente de reciprocidad**: la
+AOM Patent License 1.0 exige, *como condición* del beneficio, que el
+licenciatario **ponga sus propias *Necessary Claims* a disposición** (T180.1). Un
+estudio con cartera de patentes —y los publishers grandes de esta región la
+tienen— **asume una obligación DE SALIDA al embarcar AV1, y nadie se la ha
+mapeado.** Receta 127.
+
+⛔ **HUECO MEDIDO Y DECLARADO: CANADÁ NO MEDIDO**, igual que en el cycle 39 — es
+la ausencia más rara de este bloque y van **dos passes consecutivos** sin
+cerrarla. México se trata en el bloque LATAM.
+
 
 ### EMEA
 
@@ -1209,6 +1294,46 @@ no vendido como hallazgo.**
 *open general licences* — `open general licence` da **0** en esta KB y sigue
 pendiente), Suiza, Noruega, Turquía, Israel, ni el eje de sanciones de la UE por
 país, que es un instrumento distinto del de doble uso y **no lo fusiono con él**.
+#### 🆕 cycle 40 (2026-12-06) — el plano de la patente que la licencia no da: ★★★ **LA ÚNICA REGIÓN DEL MUNDO QUE CREÓ UN MECANISMO FRAND Y LUEGO LO DEROGÓ ANTES DE APLICARLO — y la única donde un tribunal ya PARÓ un servicio por un códec**
+
+**El dato administrativo, y es excepcional.** La Comisión Europea **retiró
+formalmente su propuesta de Reglamento sobre patentes esenciales el
+11-feb-2025**, alegando en su programa de trabajo la ausencia de «acuerdo
+previsible» entre las partes. El **Parlamento Europeo comunicó el 20-jun-2025 que
+no se oponía** a la retirada. **Francia, Alemania, Italia y España pidieron
+revertirla**, y según las fuentes consultadas **no hay propuesta sustitutiva**.
+⇒ **El marco vigente en EMEA es el de antes: nada armonizado, y la disputa se
+resuelve en tribunales nacionales y en el Tribunal Unificado de Patentes.**
+***!!! **ESTO ES UN PATRÓN NUEVO PARA ESTA KB. En el cycle 30 (el plano del
+final) la UE RECHAZÓ CREAR el deber; aquí lo CREÓ, lo tramitó y lo BORRÓ ANTES DE
+QUE NACIERA. Son dos cosas distintas y la segunda es peor para planificar,
+porque deja el expediente preparado y sin foro donde presentarlo** !!!***
+
+**El riesgo que ya se materializó, fechado.** La **División Local de Düsseldorf
+del Tribunal Unificado de Patentes** dictó una **segunda medida cautelar sobre
+otra patente HEVC el 23-jul-2026** contra **Disney**, y quedan casos pendientes,
+**incluido uno sobre una patente declarada esencial para VP9**. ⇒ **En EMEA una
+reivindicación de códec no se traduce en una factura: se traduce en una ORDEN DE
+CESE con efecto multi-estado.** Y el **Tribunal Regional de Múnich I** publicó el
+**13-ago-2026** una guía FRAND que propone un marco económico de cánones por
+categorías, **una de ellas el vídeo en *streaming*** — las fuentes advierten que
+**no son tarifas de titulares concretos ni laudos finales**, y así lo publico.
+
+**Oportunidad para Globant en esta región.** El entregable es **el gate de
+terminación defensiva a nivel de GRUPO** (Receta 128): la AOM Patent License se
+extingue si el licenciatario, **sus *Affiliates* (>50 % del poder de voto) o sus
+agentes** inician o **participan voluntariamente** en un pleito sobre *Necessary
+Claims* (T180.3). **Para un grupo editor europeo con varios estudios y una
+cartera litigando, el riesgo no lo crea el estudio que embarca el códec: lo crea
+otra sociedad del grupo.** Nadie lo está mirando a nivel de grupo.
+
+##### 🆕 África en este plano — hueco MEDIDO, no cobertura
+Recogiendo la licencia que `enterprise` 40 abrió y el cycle 39 mantuvo: **no
+busqué en idiomas locales ni en los registros de la OAPI/ARIPO**, y el UPC no
+alcanza África. **Lo declaro como hueco medido: cero fuentes abiertas, cero
+instrumentos verificados.** Reino Unido, aunque recibió una de las cinco cartas,
+**tampoco se midió por separado** y sigue pendiente desde el cycle 39.
+
 
 ### APAC
 
@@ -1619,6 +1744,44 @@ se transfiere es el NOMBRE de las cosas.**
 (Singapur, Vietnam, Tailandia, Indonesia, Filipinas, Malasia) y Hong Kong como
 régimen propio. **Es el mismo hueco chino/japonés/coreano que la flota arrastra:
 esta vez Japón SÍ se alcanzó y China sólo a medias.**
+#### 🆕 cycle 40 (2026-12-06) — el plano de la patente que la licencia no da: **la región con la jurisprudencia FRAND más ACTIVA de 2026 y el único tribunal que fija la garantía con la CONTRAOFERTA DEL PROPIO DEMANDADO**
+
+**Cuatro resoluciones de 2026 del Tribunal Superior de Delhi, fechadas:**
+
+- **`Malikie v. Xiaomi`, 30-abr-2026** — un *Division Bench* confirmó que los
+  tribunales indios pueden ordenar **garantía *pro tem*** antes de resolver el
+  fondo, y subrayó que **el marco SEP impone obligaciones RECÍPROCAS**: el
+  titular debe ofrecer en términos FRAND, **y el implementador no puede seguir
+  explotando la tecnología sin un arreglo provisional**.
+- ***!!! **`InterDigital v. Transsion`, 1-jul-2026** — el tribunal tuvo al
+  demandado por **licenciatario dispuesto** y **aun así ordenó un depósito**, y
+  **calculó el importe a partir de LA PROPIA CONTRAOFERTA DEL DEMANDADO**, por no
+  haber licencias comparables del titular. ⇒ **LA CONTRAOFERTA DEJA DE SER UNA
+  POSICIÓN NEGOCIADORA Y SE CONVIERTE EN LA BASE DE CÁLCULO DE LO QUE HAY QUE
+  DEPOSITAR. Cualquier cifra que un estudio ponga por escrito en una negociación
+  de códec en India puede volver como su propia obligación** !!!***
+- **Xiaomi «Find Device», 7-sep-2026** — el *Division Bench* negó la cautelar
+  sobre una patente **no esencial**: **la demora prolongada y consciente basta,
+  por sí sola, para denegar** (nueve años en ese caso).
+- 🟡 **18-may-2026** — una fuente reporta que un *Division Bench* **revocó el
+  primer fallo post-juicio de India en materia SEP**, elevando el estándar
+  probatorio. **No pude confirmar el detalle más allá del titular, y así lo
+  marco.**
+
+**Oportunidad para Globant en esta región.** India es **el único foro medido
+donde el expediente de la contraoferta es un activo de defensa**, y la pieza que
+lo sostiene es permisiva y existe: `patsnap/patent-literature-search-mcp`
+(Apache-2.0, 88 ★) es **el único de los cinco agentes con cobertura de CNIPA,
+JPO y KIPO** además de EPO y USPTO. Receta 125 instrumentada sobre esa pieza.
+
+⛔⛔ **HUECOS DECLARADOS, Y EL PRIMERO ES EL MÁS CARO DE LA FLOTA: CHINA SÓLO SE
+ALCANZÓ A MEDIAS — ninguna fuente sobre reglas SEP de la SAMR ni sobre práctica
+de medidas anti-demanda china en 2026. Es el DÉCIMO pass consecutivo de la flota
+con este hueco, y NO apliqué la receta de `energy` 33 (consultar EN EL IDIOMA con
+el nombre del instrumento). Sigue siendo el hueco más barato de cerrar que tiene
+gaming.** **Japón, Corea, Taiwán, Australia, ASEAN y Hong Kong: NO MEDIDOS** (el
+cycle 39 sí alcanzó Japón en su plano; yo no en el mío, y no lo revendo).
+
 
 ### LATAM
 
@@ -2050,6 +2213,57 @@ propio más allá de su pertenencia a Wassenaar, ni el argentino (una fuente de
 proveedor menciona **solicitud de clasificación con 30 días de espera** para
 cierto hardware de red en Argentina, Brasil y Uruguay, **sin verificar y por eso
 no lo publico como dato**).
+#### 🆕 cycle 40 (2026-12-06) — el plano de la patente que la licencia no da: ★★★ **ROMPE EL PATRÓN DE ESTA KB: LATAM NO VA DETRÁS, ES UNO DE LOS CINCO FOROS A LOS QUE LA INDUSTRIA MUNDIAL ESCRIBIÓ — Y EL ÚNICO QUE NOMBRA UN PERITO SÓLO PARA FRAND**
+
+**El dato que coloca la región, y es el hallazgo regional del pass.** De las
+**cinco** jurisdicciones a las que las diez asociaciones dirigieron su carta de
+**noviembre de 2026** (EEUU, Reino Unido, UE, Alemania y **Brasil**), **Brasil es
+la única de fuera del Atlántico Norte.** ⇒ **La industria mundial no trata a
+Brasil como mercado seguidor en este plano: lo trata como VENUE DE RIESGO. Es la
+primera vez en esta KB que LATAM aparece en una acción regulatoria global por ser
+un foro temible y no por ser un mercado emergente.**
+
+**Por qué, con la jurisprudencia de Río delante:**
+
+- ***!!! **7.ª Vara Empresarial, dic-2025 — el test de dos preguntas y DOS
+  PERITOS**: no concede cautelar hasta oír prueba sobre (1) **si la oferta del
+  titular es FRAND** y (2) **si hay infracción de una patente válida**, y nombra
+  **dos peritos: uno técnico y OTRO SÓLO PARA FRAND**. El tribunal **no fija una
+  cifra FRAND**: sólo determina **si la oferta lo es o no**. ⇒ **ES EL ÚNICO
+  FORO MEDIDO EN ESTE PASS QUE CONVIERTE «FRAND» EN UNA CUESTIÓN PERICIAL
+  SEPARADA. Para un entregable, eso significa que el expediente tiene que estar
+  escrito para un PERITO, no para un abogado** !!!***
+- **6.ª Vara Empresarial** — exigió al titular **probar su adhesión a condiciones
+  FRAND**; y el **Tribunal de Apelación de Río** aclaró, en una **orden
+  provisional de mayo-2024**, que **la carga de demostrar la oferta FRAND recae
+  en el titular** antes de obtener cautelar.
+- 🔴 **LA CONTRACORRIENTE, que publico porque sin ella el cuadro es falso:** en
+  **`Sun Patent Trust v. Great Wall Motor`** la 7.ª Vara sostuvo que **el
+  compromiso FRAND NO impide la cautelar**; la **7.ª Cámara Civil** sustituyó una
+  cautelar **por una fianza del implementador**, razonando que el fondo era
+  dinero; y la **3.ª Vara Empresarial concedió cautelar en feb-2026** contra
+  productos **HMD**, **confirmada en el fondo en ago-2026**. Un informe de la
+  **CCIA de abr-2026** concluye que el criterio **sigue fragmentado y no ha
+  cristalizado en un estándar nacional**. ⇒ **Brasil es rápido y es
+  IMPREDECIBLE, y las dos cosas son la razón por la que la carta fue allí.**
+- En **`InterDigital v. Transsion`** un perito designado por vía expedita
+  concluyó que las patentes eran **esenciales al 5G** y que los dispositivos las
+  implementaban **sin licencia**.
+
+**Oportunidad para Globant en esta región.** El entregable es **el dossier FRAND
+pericial para una cautelar en Río** (Receta 129): no un argumento jurídico, sino
+**un expediente técnico-económico legible por un perito**, con el códec
+identificado por `MediaInfoLib`, el inventario por `syft`, la familia y el estado
+legal de cada reivindicación por `OPS-patent-search-mcp`, y **el registro fechado
+de la oferta y la contraoferta**. **Globant tiene estudios en la región y el foro
+está a dos horas de avión de ellos: es la ventaja geográfica más concreta que
+este plano ofrece.**
+
+⛔ **HUECOS DECLARADOS: sólo BRASIL medido en profundidad. México, Chile,
+Colombia, Argentina, Perú, Uruguay, Centroamérica y el Caribe NO MEDIDOS en este
+plano.** El cycle 39 dejó Argentina y México medidos para el suyo; **no importo
+esa cobertura a este plano porque no es la misma pregunta.**
+
 
 ### Global
 
@@ -2209,6 +2423,39 @@ esta serie de la flota**, contra el 45 % de la FAO y el 42 % de la Linux
 Foundation que midió `enterprise` 40. **Lo que predice la higiene de concesión
 no es el prestigio del patrocinador: es el TAMAÑO y el PROPÓSITO ÚNICO** (8
 repos monotema → 100 %; 67 repos de estándar → 88 %; 53 de la FAO → 55 %).
+#### 🆕 cycle 40 (2026-12-06) — el plano de la patente que la licencia no da: **la oferta abierta cubre IDENTIFICAR e INVENTARIAR, no cubre DECIDIR — y es la TERCERA vez consecutiva que esta página llega a esa frase desde un plano distinto**
+
+**Lo que está tomable entero y permisivo** (verificado hoy por bytes):
+`anchore/syft` Apache-2.0 **10.029 ★**, `aboutcode-org/scancode-toolkit`
+Apache-2.0 por digest **2.695 ★**, `oss-review-toolkit/ort` Apache-2.0
+**2.129 ★**, `MediaArea/MediaInfoLib` BSD-2 **807 ★**, `CycloneDX/cyclonedx-cli`
+Apache-2.0 **568 ★**, y la capa agéntica entera en MCP y permisiva (**224 · 88 ·
+87 · 23 · 1 ★**, cuatro MIT y un Apache-2.0).
+
+**Lo que NO existe en ningún tier, abierto ni de catálogo:** el mapeo
+`(códec × papel codificador/descodificador × país de venta × categoría de
+producto) → pool que lo reclama`, **con el registro fechado de por qué se
+decidió**. El cycle 38 lo dijo del producto defectuoso, el cycle 39 del control
+de exportaciones, **y éste lo repite sobre patentes: el open source de
+cumplimiento sabe DESCRIBIR ARTEFACTOS y no sabe REGISTRAR DECISIONES.**
+
+🔴 **Y una trampa de vocabulario que es la SÉPTIMA consecutiva de la flota, y
+esta vez en inglés y entre dos cuerpos normativos:** un documento de la **OMPI**
+señala que la política de la **UIT** para los estándares de códec de vídeo usa
+**«RAND»** y no **«FRAND»**, y que en la práctica **se tratan como
+sustancialmente lo mismo**. ⇒ **El mismo deber se llama de dos maneras según el
+organismo de normalización, y una búsqueda por «FRAND» pierde el corpus de la
+UIT entero. El cycle 39 encontró la forma japonesa (*programa* en vez de
+*software*); ésta es la misma clase de defecto DENTRO del inglés.**
+
+🟡 **Y el reloj global, por si el *engagement* empieza en enero:** el descuento
+efectivo de hasta el **50 %** del *Multi-Codec Bridging Agreement* de Access
+Advance aplica a quien firme **hasta el 31-dic-2026**, con reducción en dos fases
+desde el **1-ene-2027**. **Son 25 días desde la fecha de este pass, y es el único
+plazo accionable que este plano tiene a corto.** ⛔ **Importe en dólares de la
+línea «Game Console»: NO VERIFICADO — `accessadvance.com` no resuelve desde esta
+sesión.**
+
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

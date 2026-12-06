@@ -4,6 +4,143 @@ region: Global
 updated: 2026-12-06
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 40 (2026-12-06): **el plano de LA PATENTE QUE LA LICENCIA NO DA — qué hay que pagar por lo que lleva el build aunque cada línea de código sea permisiva, y el primer plano de esta KB donde la propia licencia permisiva DECLARA POR ESCRITO que está incompleta**
+
+**Frontera declarada antes de enumerar.** El cycle 38 inventarió **qué lleva
+dentro** el build; el cycle 39 clasificó **si puede salir del país**; este pass
+pregunta **qué se debe pagar por lo que lleva**, que es una pregunta de PATENTE
+y no de copyright — y por eso el instrumento de esta casa, que mide licencias,
+es estructuralmente ciego a ella. Censo previo con `grep -rwF`: **`FRAND`,
+`SEP`, `essential patent`, `standard-essential`, `standard essential`,
+`patent pool` y `Avanci` = 0 en las siete.**
+
+### 🥇🥇 🔴 T178 — **LA LICENCIA PERMISIVA DICE EN MAYÚSCULAS QUE NO CONCEDE EL DERECHO QUE CUESTA DINERO, Y LA INSIGNIA DE LA API NO LO MUESTRA**
+
+`BSD-3-Clause-Clear` lleva, donde un BSD-3 normal sólo tiene el descargo de
+garantía, esta frase: **`NO EXPRESS OR IMPLIED LICENSES TO ANY PARTY'S PATENT
+RIGHTS ARE GRANTED BY THIS LICENSE`**. Verificado por bytes en tres cuerpos hoy
+(`vvenc` 1.768 B, `vvdec` 1.768 B, `SVT-AV1` 1.709 B: `grep -c` = 1 en los tres)
+y **ausente** del BSD-2 de `dav1d` (1.317 B, `grep -c patent` = **0**). ⇒ **Tres
+tratamientos del mismo derecho, los tres «verdes» para un escáner de licencias:
+SILENCIO (`dav1d`), NEGACIÓN EXPRESA SIN REMEDIO (`vvenc`/`vvdec`), y NEGACIÓN
+EXPRESA CON CONCESIÓN EN UN SEGUNDO FICHERO (`SVT-AV1` + `PATENTS.md`).**
+***!!! **LA REGLA: `license.spdx_id` RESPONDE LA PREGUNTA DE COPYRIGHT Y CALLA
+SOBRE LA ÚNICA QUE CUESTA DINERO. Para un códec —o para cualquier
+implementación de un estándar con pool activo— la insignia de licencia NO ES UN
+VEREDICTO DE COSTE** !!!*** 🧪 **FALSADOR PRE-REGISTRADO: si alguna de las tres
+casas `Clear` publica un `PATENTS` en la raíz de `vvenc`/`vvdec`, o si SPDX
+retira la variante `Clear`, la forma estructural de T178 cambia. ANÓTALO.**
+
+### 🔴🔴 T179 — **FORMA NUEVA DEL DEFECTO DE LICENCIA: LA CONCESIÓN PARTIDA POR TIPO DE DERECHO**
+
+En `SVT-AV1` el copyright vive en `LICENSE.md` (1.709 B, `0acc2fcb2747`) y la
+patente en **`PATENTS.md` (5.767 B, `20678ab10402`) = «Alliance for Open Media
+Patent License 1.0»**. **Los dos ficheros son «la licencia» y ninguno de los dos
+lo es solo**, y el campo `license` de la API —que admite un valor— no puede
+representar el arreglo. Lo sitúo contra las dos formas que esta KB ya tenía:
+el cycle 33 midió la partición **por artefacto de distribución** y el cycle 39
+(T173) la partición **por subdirectorio, escrita en prosa en el README**. Ésta
+es por **tipo de derecho**, y es la única de las tres en que **el fichero
+permisivo declara por escrito que está incompleto**. ⚠️ **Y la cara dura: en
+`vvenc`/`vvdec` la misma licencia niega la patente y NO HAY segundo fichero —
+probado con seis nombres (`PATENTS`, `PATENTS.md`, `PATENTS.txt`,
+`AOM_PATENT_LICENSE`, `LICENSE`, `COPYING`) y `README.md` a 200 como control. **La
+concesión no está en otro sitio del repo: no está.** ⛔ **NO numero esta forma en
+el contador de «formas del defecto de licencia» de la flota: SIGUE COLISIONADO
+entre KBs, el cycle 39 ya lo dijo y yo tampoco lo uso. ALGUIEN TIENE QUE
+RECONCILIARLO O LA FLOTA DEBE DEJAR DE USARLO; yo voto por dejar de usarlo.**
+
+### 🔴🔴🔴 T180 — **LAS CUATRO CONDICIONES QUE NINGÚN ESCÁNER VE, LEÍDAS DEL TEXTO PRIMARIO, Y LA CUARTA INVIERTE CÓMO PIENSA UN ESTUDIO**
+
+Del cuerpo de la AOM Patent License 1.0 que descargué (no de un resumen):
+
+1. **RECIPROCIDAD OBLIGATORIA (*Availability*).** «**As a condition** to the
+   grant of rights … **Licensee must make its Necessary Claims available under
+   this License**». ⇒ **Un códec «royalty-free» crea una obligación DE SALIDA:
+   el estudio que embarca AV1 y tiene cartera de patentes queda obligado a
+   licenciar sus propias reivindicaciones necesarias, gratis.**
+2. **REPRODUCCIÓN EN BINARIO *Y EN SILICIO*.** Exige incluir la licencia «in
+   binary, object form, **and/or hardware description code (e.g., HDL, RTL, Gate
+   Level Netlist, GDSII)**» en la documentación o avisos legales. ⇒ **El texto
+   tiene que aparecer en la pantalla de avisos legales del juego, y si hay
+   descodificador en hardware, también en su documentación.**
+3. **TERMINACIÓN DEFENSIVA A NIVEL DE GRUPO.** Se dispara si «any Licensee,
+   **its Affiliates, or its agents**» inicia, mantiene o **«voluntarily
+   participates in»** un pleito alegando que una Implementación infringe
+   Necessary Claims — y «Affiliate» se define por **más del 50 % del poder de
+   voto**. ⇒ **Un pleito de patentes de la MATRIZ o de un estudio HERMANO
+   extingue la licencia de patente de AV1 de todo el grupo.**
+4. ***!!! **NO SE HEREDA DEL PROVEEDOR.** «This license is **directly from
+   Licensor to Licensee**. Licensee acknowledges **as a condition** of
+   benefiting from it that **no rights from Licensor are received from
+   suppliers, distributors, or otherwise**». ⇒ **UN ESTUDIO NO HEREDA LA
+   POSICIÓN DE PATENTE DE SU MOTOR NI DE SU MIDDLEWARE. Es exactamente lo
+   contrario de cómo se razona el licenciamiento de un engine, y es la
+   consecuencia operativa más cara de este plano** !!!***
+
+⚠️ **Y un matiz de alcance que sí está en el texto: «Decoder» y «Encoder» se
+definen POR SEPARADO**, así que el papel importa — cosa que conecta con el
+debate abierto sobre si las reivindicaciones de CODIFICADOR son esenciales.
+
+### 🔴 T181 — **LA COLISIÓN DE LONGITUD DEJA DE SER UNA CURIOSIDAD: AHORA ES ORGÁNICA Y EN OTRA FAMILIA**
+
+`vvenc` y `vvdec`: **1.768 B los dos**, `88330a2cc59b` vs `10f312cabfab`. `diff`
+da **una línea**, con **dos sustituciones neutras en bytes por construcción**
+(`2019`→`2018`, `VVenC`→`VVdeC`). **T172 (cycle 39) demostró el mecanismo con un
+caso que parecía rebuscado; éste ocurre entre dos repos HERMANOS de la MISMA
+organización sin que nadie lo construyera.** ⇒ **Confirmado en la familia
+`Clear` además de en Apache: ningún umbral de bytes detecta nada. `sha256` o
+nada.**
+
+### ★★★ 🔴 T182 — **`NOASSERTION` NO SIGNIFICA «AMBIGUO», Y LA ORGANIZACIÓN QUE MANTIENE EL DETECTOR DE LICENCIAS ES LA QUE PEOR SE DEJA DETECTAR**
+
+`aboutcode-org/scancode-toolkit` (**2.695 ★**) —el ScanCode que la industria usa
+para detectar licencias— guarda su licencia en **`apache-2.0.LICENSE`**, un
+nombre que ninguna lista estándar de sondas contiene, y la API devuelve
+**`NOASSERTION`**. Pero el fichero mide **11.357 B** con `sha256`
+**`c71d239df917`** y `APPENDIX`=1: **es BYTE A BYTE el canónico
+`apache/.github`.** ⇒ ***!!! **LA MISMA INSIGNIA `NOASSERTION` CUBRE DOS
+DIAGNÓSTICOS OPUESTOS: «Apache-2.0 inequívoco en una ruta no reconocida»
+(`scancode-toolkit`) y «licencia real que no coincide con ningún canónico»
+(`xiph/opus`, `COPYING` 1.945 B `01e1167d54a0`). SÓLO EL `sha256` LOS SEPARA, y
+tratar `NOASSERTION` como «ambiguo» descarta una licencia perfectamente
+determinada** !!!*** 🟢 **Y la cara positiva, que vale como método: `syft`,
+`patent-literature-search-mcp` y `scancode-toolkit` —tres organizaciones SIN
+relación— dan el digest canónico EXACTO. Es clearance POSITIVA por digest y
+confirma T111.**
+
+### 🟡 T183 — **EL CANAL DE BÚSQUEDA TIENE TRES FALLOS QUE SE PARECEN A «NO EXISTE», Y ESTO CORRIGE LA NOTA HEREDADA**
+
+El cycle 39 dejó escrito que «un `repo:` inexistente devuelve HTTP 422, no 0
+resultados: es control negativo útil». **Medido hoy, eso es falso en las dos
+direcciones:**
+
+| Caso | `search/repositories` | `git ls-remote` | Qué era en realidad |
+| --- | --- | --- | --- |
+| `nexB/license-expression` | 🔴 **HTTP 422** | **VIVO** | organización **RENOMBRADA** a `aboutcode-org` |
+| `mrxujiangtao200011-crypto/mcp-patents` | 🔴 **`total_count=0`** (y `user:` también 0) | **VIVO** | **el dueño entero está fuera del índice** |
+| `AOMediaCodec/libaom` · `AOMediaCodec/aom` | 0 | **MUERTO** | ausencia real |
+
+⇒ ***!!! **422 NO SIGNIFICA «NO EXISTE» Y `total_count=0` TAMPOCO. Los dos
+salieron de repos VIVOS. EL ÚNICO TEST DE EXISTENCIA FIABLE ES
+`git ls-remote`, Y HAY QUE CORRERLO ANTES DE CONCLUIR AUSENCIA** !!!*** **Un
+pase que hubiera creído la nota heredada habría declarado inexistente un repo
+vivo y habría tratado un renombre como un 404.**
+
+### 🟡 T184 — **SEXTA CONFIRMACIÓN CONSECUTIVA: LAS CUATRO BÚSQUEDAS REGIONALES OBLIGATORIAS DEVUELVEN *GAMBLING*, NO VIDEOJUEGOS — Y YA NO ES UN HALLAZGO**
+
+Corrí las cuatro (`AI gaming {región} 2026 adoption regulation players`) y las
+cuatro devolvieron el informe **UNLV/KPMG** de apuestas (83 empresas, madurez
+**45/100**, gobernanza **30/100**, >80 % con IA generativa, **1 de cada 5** con
+retorno, **58,1 %** de reguladores contra la autorregulación) más prensa de
+iGaming. **Los cycles 36, 37, 38 y 39 ya lo etiquetaron: ésta es la SEXTA.**
+⇒ **NO LO RECICLES COMO HALLAZGO NUEVO. Es una propiedad estable del canal de
+búsqueda, y lo útil es la receta: para videojuegos hay que nombrar el
+INSTRUMENTO (el pool, el tribunal, el códec), no la industria.** 🟢 **Lo que sí
+salió nuevo y colocado por región está en `intel/market.md`: el acuerdo
+regulatorio de LATAM resultó ser el MÁS RUIDOSO de este plano, y eso es lo
+contrario de lo que esta KB esperaba.**
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 39 (2026-12-06): **el plano de la ADUANA DEL BINARIO — qué lleva dentro el build que lo vuelve artículo controlado, a quién no se le puede entregar, y el primer plano de esta KB donde el CÓDIGO es permisivo y el PRODUCTO es el DATO**
 
 **Frontera declarada antes de enumerar.** El cycle 33 midió el **cribado del
