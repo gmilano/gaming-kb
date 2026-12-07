@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -2882,3 +2882,78 @@ producto) al pool que la reclama, y REGISTRAR POR QUÉ se decidió: no existe en
 ningún tier.** Es la misma forma que el cycle 38 y el cycle 39 encontraron en
 planos sin relación con éste — **tercera vez, y por eso ya no es una
 observación sino una nominación de producto.**
+
+## 🏆 Pass 2026-12-07 (cycle 41) — fundaciones del **plano de la voz en vivo**: transportar el canal → detectar que alguien habla → transcribir → **ATRIBUIR quién habló** → clasificar → **motivar la decisión** → retener o borrar
+
+**Virgen medido ANTES de abrir el plano**, con `grep -rwFio` sobre **37.744
+líneas**: `voice chat` **0**, `voice moderation` **0**, `diarization` **0**,
+`pyannote` **0**, `voiceprint` **0**, `speaker recognition` **0**,
+`speech-to-text` **0**, `wiretap` **0**, `two-party consent` **0**, `VAD` **0**,
+`retention` **0**, `trust and safety` **0**, `transparency database` **0**.
+🔵 **Lo que NO era virgen se declara:** `Whisper` **58** (los tres repos ya
+tabulados en este mismo fichero, líneas **1629-1631**: `openai/whisper`
+113.247 ★ MIT, `whisper.cpp` 55.409 ★ MIT, `faster-whisper` 26.929 ★ MIT — **no
+los vuelvo a tabular**), `Detoxify` **28** (ya tabulado), `Art. 17` **14** y
+`statement of reasons` **8** (la fila 5 de la tabla de **línea 543** de este
+fichero ya los dejó en **0 repos**), `moderación` **76**, `BIPA` **7** (todas de
+cara/iris, **ninguna de voz**).
+
+### ★★★ Los siete pasos, y el censo de cada uno — la oferta abierta es 602× más grande en el paso que CREA la exposición legal que en el paso que la ley EXIGE
+
+Censo en `gh api search/repositories`, `in:name,description`, hoy:
+
+| # | Paso del *pipeline* | Consulta censada | Repos | Techo ★ | Veredicto |
+|---|---|---|---|---|---|
+| 1 | **Transporte** del canal | `game voice chat` | 628 | 22.565 | 🟢 abundante y permisivo |
+| 2 | **Detectar** que alguien habla | `voice activity detection` | **854** | 10.270 | 🟢 abundante y permisivo |
+| 3 | **Transcribir** | (ya tabulado, cycle 28/35) | — | 113.247 | 🟢 **MIT de punta a punta** |
+| 4 | **ATRIBUIR** quién habló | `speaker diarization` | **3.012** | 33.334 | 🔴 **abundante en CÓDIGO, cerrado en PESOS, y es el paso que fabrica el dato regulado** |
+| 4b | ídem, por huella | `speaker verification` 1.303 · `voiceprint` **544** | 1.847 | — | 🔴 **la maquinaria biométrica está en todas partes** |
+| 5 | **Clasificar** | `toxicity detection` 16 (voz) · `audio moderation` 149 | 165 | 407 | 🟡 **desierto de licencias: 4 de los 8 primeros SIN licencia** |
+| 6 | **MOTIVAR** la decisión | **`statement of reasons DSA`** | **🔴 5** | **🔴 1** | 🔴🔴 **VACÍO — y es obligación legal en la UE** |
+| 7 | **Registrar** la decisión | `moderation decision log` 11 · `content moderation queue` 46 | 57 | 1 | 🔴 **vacío, y contaminado por granjas SEO** |
+
+★★★ **LA RAZÓN QUE ES TODO EL PASS: paso 4 (3.012 repos) ÷ paso 6 (5 repos) =
+602×. Por estrellas, 33.334 ★ ÷ 17 ★ ≈ 1.960×.** La oferta abierta se concentra
+**exactamente en el paso que crea la exposición legal** (fabricar una huella
+vocal) y **desaparece en el paso que la ley obliga** (motivar la decisión).
+
+### 🟢 La tabla de fundaciones — once piezas, nueve permisivas, todas byte-leídas hoy
+
+| Repo | ★ | Licencia (bytes · `sha256`) | Rama | Papel en el plano |
+|---|---|---|---|---|
+| [livekit/livekit](https://github.com/livekit/livekit) | **22.565** | **Apache-2.0** · 11.358 · `cfc7749b96f6` | `master` | **Transporte.** SFU autoalojable; **da identidad de hablante por SESIÓN, no por voz** |
+| [modelscope/FunASR](https://github.com/modelscope/FunASR) | **21.238** | **MIT** · 1.061 · `f382b62dcc61` | `main` | Pila ASR completa (ASR+VAD+puntuación+diarización) |
+| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | **16.489** | **Apache-2.0** · 11.358 · `cfc7749b96f6` | `master` | Runtime ONNX *on-device*: **sin enviar la voz a ningún servidor** |
+| [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | **11.340** | **Apache-2.0** · **11.925** · `fb30c09cd8a8` | `main` | Transcripción en vivo. ⚠️ **LICENSE con inventario dentro** |
+| [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | **10.882** | **MIT** · 1.061 · `a3b53644a76e` | `main` | **Atribución.** 🔴 pesos reportados CC-BY-4.0 **con puerta** (no verificado) |
+| [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | **10.838** | **MIT** · 1.075 · `2e63e9a38b6e` | `master` | VAD de referencia |
+| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | **10.270** | **Apache-2.0** · 11.358 · `cfc7749b96f6` | `master` | STT de baja latencia con VAD |
+| [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | **5.678** | **BSD-2-Clause** · 1.303 · `41b0e751cd07` | `main` | Atribución por lote |
+| [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) | **3.368** | **Apache-2.0** · 11.357 · `c71d239df917` | `main` | ASR+diarización en Swift/CoreML (Apple on-device) |
+| [juanmc2005/diart](https://github.com/juanmc2005/diart) | **2.048** | **MIT** · 1.105 · `e459a25bfc32` | `main` | Atribución en *streaming* |
+| [dpirch/libfvad](https://github.com/dpirch/libfvad) | 611 | **BSD-3-Clause** · 1.543 · `78b16d4e8039` | `master` | VAD de WebRTC como librería C |
+
+### 🔴 El paso 6 tiene UN solo artefacto institucional en el mundo, es de la Comisión Europea, y es copyleft
+
+| Repo | ★ | Insignia | ¿Bytes? | Lectura |
+|---|---|---|---|---|
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **55** | **`GPL-2.0`** | 🔴 **NO: sin fichero de licencia en 9 nombres sondeados** | **La base de datos de transparencia del DSA, publicada por la propia Comisión. Push 2026-12-03.** Modela la **PRESENTACIÓN** del motivo, no la decisión |
+| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | 1 | **`Apache-2.0`** | — | Descargador de los *statements of reasons*. **Permisivo ⇒ sirve para pruebas de ida y vuelta** |
+
+⚠️ **Primera vez en esta KB que el defecto va en la dirección CONTRARIA al
+`NOASSERTION`: aquí la INSIGNIA ESTÁ y los BYTES NO.** Sondeé `LICENSE`,
+`LICENSE.md`, `LICENSE.txt`, `COPYING`, `COPYING.txt`, `LICENCE`, `LICENSE-GPL`,
+`licenses/LICENSE`, `LICENSE.GPL2` = **9 nombres, ninguno a 200**. ⇒ **el
+veredicto `GPL-2.0` descansa SÓLO en la insignia de la API y queda etiquetado
+como NO VERIFICADO POR BYTES.** 🟢 **Y la consecuencia práctica no cambia: para
+un entregable propietario se LEE EL ESQUEMA, no se vendoriza el código.**
+
+### 🔴 El hueco de mercado de esta capa, en una frase
+
+**Todo lo que hace falta para SABER qué se dijo es abierto, permisivo y de
+primera línea; nada de lo que hace falta para JUSTIFICAR lo que se hizo al
+respecto existe en abierto — y el único artefacto que lo intenta lo publicó el
+regulador, bajo GPL-2.0, para recibir el informe, no para producirlo.**
+**Cuarta llegada consecutiva de esta KB a la misma frontera** (cycles 38, 39, 40
+y 41), y las cuatro desde planos sin relación entre sí.

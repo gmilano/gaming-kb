@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,47 @@ updated: 2026-12-06
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 41 (2026-12-07): **el plano de la voz en vivo es el primero de esta KB donde las cuatro regiones regulan el MISMO acto físico con cuatro disparadores distintos — y en dos de ellas el disparador NO es escuchar, es IDENTIFICAR**
+
+**El plano.** La palabra hablada del jugador como objeto de un deber: captar →
+transcribir → **atribuir quién habló** → clasificar → decidir → **motivar** →
+retener o borrar. Censo de virginidad previo sobre 37.744 líneas: `voice chat`,
+`voice moderation`, `diarization`, `voiceprint`, `wiretap`, `two-party consent`,
+`trust and safety`, `retention`, `transparency database`, `ToxMod`, `Modulate`
+= **0 en los once**. Lo no virgen se declara en `agents/top.md`.
+
+### ★★★ El cuadro comparado, y la columna que importa es la última
+
+| Región | Instrumento medido | Qué dispara el deber | Reloj |
+|---|---|---|---|
+| **North America** | **COPPA enmendada** (90 FR 16918) + **BIPA** | 🔴 **IDENTIFICAR** — la *huella vocal*, no la escucha | **2026-04-22 VENCIDO** |
+| **EMEA** | **DSA Art. 17** + Reglamento de IA Art. 50 / 5(1)(ba),(bb) | **MOTIVAR** la decisión ante el usuario | Art. 50 **2026-08-02**; Art. 5(1)(ba) **2026-12-02** |
+| **APAC** | Ley Marco de IA de Corea; nada específico de voz | 🟡 **nada mide la voz** — las posturas las fijan los OPERADORES | en vigor **2026-01-22**, gracia de 1 año |
+| **LATAM** | **ECA Digital (Lei 15.211/2025) Art. 21** | 🔴 **ABRIR EL CANAL** — prohibido por defecto sin consentimiento | fase 2 **2026-12-31 (24 días)** |
+
+⇒ **Mismo micrófono, mismo modelo, mismo binario: cuatro disparadores
+incompatibles.** Norteamérica castiga la **plantilla**; la UE castiga la
+**decisión sin motivo**; Brasil castiga el **canal abierto**; APAC no castiga
+nada y por eso la postura es una decisión de producto. 🟢 **Es el mejor caso de
+venta de «un *build*, una bandera de configuración por región» que esta KB ha
+medido** (ver `compose/patterns.md`, Recetas 130-133).
+
+### ⚠️ Advertencia de procedencia, y es la misma de siempre más un host NUEVO
+
+- 🔴 **`huggingface.co` NO RESUELVE desde este entorno (`ENOTFOUND`)** ⇒ **CERO
+  licencias de pesos de modelo verificadas en todo el pass.** **Host nuevo para
+  la lista de bloqueados de esta KB.** En un plano de IA es el hueco que cubre
+  la decisión de despliegue, no un detalle.
+- ⚠️ `eur-lex.europa.eu` sigue devolviendo 403/000 ⇒ **todas las fechas EMEA de
+  este pass son SECUNDARIAS** y van etiquetadas.
+- 🔴 **RE-CONFIRMADO POR MEDICIÓN: la plantilla regional de la flota
+  (`AI gaming {región} 2026 adoption regulation players`) devuelve APUESTAS, no
+  videojuegos.** Las cuatro consultas trajeron el informe KPMG/AiR HUB «State of
+  AI in Gaming 2026», **que es un *benchmark* de *gambling***. Esta KB ya lo
+  etiquetaba así; **queda confirmado y hay que decirlo cada pass.** Los datos de
+  apuestas que sí salieron van marcados como tales abajo.
+
 
 ## 🔴 Lo que cambió — pass cycle 40 (2026-12-06): **el plano de la patente que la licencia no da es el primero de esta KB donde la industria del videojuego NO es una adyacencia sino una LÍNEA NOMBRADA en el tarifario del acreedor — y el primero donde LATAM es el foro más ruidoso en vez del más atrasado**
 
@@ -868,6 +909,55 @@ la ausencia más rara de este bloque y van **dos passes consecutivos** sin
 cerrarla. México se trata en el bloque LATAM.
 
 
+#### 🆕 cycle 41 (2026-12-07) — el plano de la voz en vivo: **la única región donde el deber NO se dispara al escuchar sino al IDENTIFICAR, y por eso la decisión de arquitectura ES la decisión de cumplimiento**
+
+**Dos instrumentos independientes, la misma distinción: VOZ ≠ HUELLA VOCAL.**
+
+**(1) COPPA enmendada — el reloj ya venció.** Publicada en el *Federal Register*
+el **2025-04-22** (**90 FR 16918**), efectiva el **2025-06-23**, **cumplimiento
+pleno el 2026-04-22; no consta prórroga en el Federal Register.** Añade a
+«información personal» el **identificador biométrico utilizable para el
+reconocimiento automatizado o semiautomatizado de un individuo**, e **incluye
+expresamente las huellas vocales** (y las faciales y dactilares).
+★★★ **El detalle que vale dinero: el texto final NO incluye «datos DERIVADOS de
+datos de voz, de marcha o faciales» — se propuso en el NPRM de 2024 y NO quedó.**
+⇒ **transcribir y clasificar sin construir plantilla de hablante puede quedar
+fuera; diarizar por huella vocal entra.**
+
+**(2) BIPA (Illinois) — la cuestión está VIVA en los tribunales.**
+- ***Delgado v. Meta***: resolución de **2026-06-25** que **DENIEGA** el
+  *summary judgment* de Meta, cuya tesis era que las grabaciones ordinarias caen
+  fuera de BIPA.
+- ***Pena v. Cerence*** (N.D. Ill. **1:23-cv-02667**, doc. 294): el núcleo es si
+  el dato «voiceprint» es información biométrica.
+- **Nueve demandas colectivas coordinadas, 2026-05-11/14, N.D. Ill.**, sobre
+  entrenamiento de voz con IA (*Marin v. Alphabet*, *Amer v. ElevenLabs*,
+  *Rogers v. NVIDIA* entre ellas). ⚠️ **las fuentes discrepan en la lista de
+  demandados.**
+- ***Deyerler v. HireVue***: acuerdo de **3,75 M USD** (voz y cara).
+- ⚠️ **Y el único punto donde voz + videojuego + BIPA se tocan es
+  ACTIVISION/ToxMod — pero es una INVESTIGACIÓN DE ABOGADOS, NO una demanda
+  presentada.** No lo cites como litigio.
+
+**El hueco de oferta, medido.** El paso que crea la exposición
+(`speaker diarization` 3.012 repos, techo 33.334 ★) está sobreabastecido; el paso
+que la ley exige (`statement of reasons DSA` **5 repos**, techo **1 ★**) está
+vacío. **602× de diferencia.**
+
+🟢 **La oportunidad, en una frase: Norteamérica no necesita un mejor
+clasificador, necesita una ATESTACIÓN DE QUE NO SE FABRICÓ UNA PLANTILLA** —
+SBOM + test que falla si se carga un modelo de *embedding* de hablante + diagrama
+del flujo del dato. Es ingeniería reproducible, no opinión jurídica, y el reloj
+ya pasó: **es exposición viva, no preparación.**
+
+⚠️ **Contexto de APUESTAS, declarado como tal y NO de videojuegos:** la
+actividad reguladora de IA en *gambling* se concentra en Norteamérica y Europa
+Occidental; la comisión de juego de **Nueva York** publicó en **marzo de 2026**
+una pre-propuesta para **prohibir a los operadores licenciados usar IA en
+promociones personalizadas o apuestas sugeridas**; **Carolina del Norte** exige
+documentar y divulgar el uso de sistemas de IA. **No aplica a videojuegos.**
+
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -1335,6 +1425,55 @@ instrumentos verificados.** Reino Unido, aunque recibió una de las cinco cartas
 **tampoco se midió por separado** y sigue pendiente desde el cycle 39.
 
 
+#### 🆕 cycle 41 (2026-12-07) — el plano de la voz en vivo: **la única región que obliga a MOTIVAR la decisión, y el único artefacto abierto del mundo que modela ese deber lo publicó la propia Comisión bajo COPYLEFT**
+
+**El deber.** El **DSA Art. 17** exige una *statement of reasons* clara cada vez
+que se restringe contenido o una cuenta. Esta KB ya había censado el deber a
+**0 repos** (`repos/foundations.md:543`, fila 5 «Motivos»). **Este pass encuentra
+que no es cero: es UNO, y es del regulador.**
+
+★★★ **[`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database)
+— 55 ★, insignia `GPL-2.0`, push 2026-12-03.** Es la base de datos de
+transparencia del DSA, publicada por la Comisión Europea. **Modela la
+PRESENTACIÓN del motivo, no la DECISIÓN que lo origina.** Y a su lado,
+[`eu-dsa-transparency-db-sor-data-downloader`](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader)
+(1 ★, **Apache-2.0**), que sí es vendorizable para pruebas de ida y vuelta.
+
+⇒ 🔴 **Consecuencia para el falsador pre-registrado de esta KB (cycles 39/40):
+pedía un libro mayor de decisiones *permisivo, genérico y >100 ★*. Esto es
+copyleft, específico de dominio y de 55 ★ ⇒ NO CUMPLE NINGUNA DE LAS TRES. La
+nominación de producto SOBREVIVE por cuarto pass consecutivo — pero se reformula:
+el libro mayor existe, es del regulador, y modela el lado del RECEPTOR.**
+🟢 **Para un entregable propietario: se LEE EL ESQUEMA, no se vendoriza el código.**
+
+**Las fechas del Reglamento de IA, TODAS SECUNDARIAS** (`eur-lex` devuelve
+403/000 desde este entorno — confirmación enésima de `N143`):
+- deberes de transparencia del **Art. 50** aplicables desde **2026-08-02**
+  (avisar de interacción con IA y de contenido sintético);
+- prohibiciones del **Art. 5(1)(a),(b)** sobre manipulación y explotación de
+  menores;
+- **Art. 5(1)(ba),(bb)** —herramientas de creación sin salvaguardas frente a
+  imágenes sexualizadas de personas reales— **desde 2026-12-02, CINCO DÍAS
+  ANTES DE ESTE PASS**;
+- **alto riesgo DIFERIDO a 2027/2028** por la enmienda Ómnibus.
+
+⚠️ **«Chat Control»**: se reporta que la primera propuesta fue **rechazada el
+2026-03-26** por un voto, y que siguen versiones posteriores en discusión.
+**SECUNDARIO, una sola fuente.**
+
+**La pieza de ecosistema que esta región aporta al plano: el tier de transporte
+alojable es europeo en origen**
+(`jitsi-meet` Apache-2.0 **12.596 B** `eae52e200cd8`, `mumble` `NOASSERTION`
+1.578 B `b4648cb20ff9`), y **ambos siguen vivos con push 2026-12-07.**
+
+🟢 **La oportunidad, en una frase: EMEA es la única región donde el entregable
+NO es un clasificador sino un EXPEDIENTE — y el esquema contra el que validarlo
+es público desde hace cuatro días.** Véndelo con los campos que ninguna
+herramienta abierta produce: ventana de audio, modelo y versión, umbral, revisor
+humano, fundamento, vía de apelación, reloj de retención y **la casilla de si se
+conservó audio o sólo transcripción.**
+
+
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -1781,6 +1920,50 @@ con este hueco, y NO apliqué la receta de `energy` 33 (consultar EN EL IDIOMA c
 el nombre del instrumento). Sigue siendo el hueco más barato de cerrar que tiene
 gaming.** **Japón, Corea, Taiwán, Australia, ASEAN y Hong Kong: NO MEDIDOS** (el
 cycle 39 sí alcanzó Japón en su plano; yo no en el mío, y no lo revendo).
+
+
+#### 🆕 cycle 41 (2026-12-07) — el plano de la voz en vivo: **la región sin instrumento específico, y por eso la ÚNICA donde la postura la fija el OPERADOR — cuatro posturas medidas en políticas reales, visibles sólo en coreano**
+
+🟢 **LA PATA EN IDIOMA LOCAL PAGÓ, exactamente como el pase 36 de `energy-kb`
+predijo que pagaría.** La consulta en coreano
+(`게임 음성채팅 모니터링 개인정보 음성정보 생체정보 2026`) no devolvió derecho:
+devolvió **las políticas de privacidad de los operadores**, y ahí está el
+hallazgo. **Ninguna consulta en inglés las habría sacado.**
+
+| Postura | Operador | Vigencia | Lo que dice su propia política |
+|---|---|---|---|
+| **A. Recoger + transcribir + ejecutar** | **Riot Games KR** | rev. **2026-07-20** | recoge el contenido del chat de voz **y su transcripción** («음성을 텍스트 형태로 변환한 전사문을 포함함») con fines de cumplimiento, y declara un **derecho, NO un deber**, de monitorizar («모니터링할 수 있는 권리(의무는 아님)») |
+| **B. Sólo por denuncia** | **Valorant** | ⚠️ publicación antigua, **vigencia no confirmada** | **no monitoriza en tiempo real**; escucha y revisa el registro de voz **sólo si hay denuncia** |
+| **C. Consentimiento + proveedor nombrado** | **Among Us 3D** | efectiva **2026-04-07** | graba **sólo con consentimiento**, y parte de las grabaciones **puede enviarse a Modulate, Inc.** — el proveedor, nombrado en la política |
+| **D. Sin retención** | **Monstar Game** | efectiva **2026-07-27** | la voz se transmite en tiempo real y **no se graba ni se conserva** en los servidores de la compañía |
+
+⇒ ★★★ **Cuatro posturas, la misma tecnología, el mismo plano. La postura NO es
+una necesidad legal: es una DECISIÓN DE PRODUCTO — y es la palanca más barata
+que tiene un estudio, porque no cambia ni un modelo.** (Receta 132 la convierte
+en una sola bandera de configuración.)
+
+**El marco general de IA, que es lo único que sí hay:**
+- **Corea: Ley Marco de IA en vigor el 2026-01-22**, y el **MSIT** ha señalado
+  2026 como periodo piloto con **un año de gracia en las sanciones** ⇒ **ventana
+  de implantación real durante 2026.**
+- **Vietnam: Ley de IA efectiva el 2026-03-01.**
+- **Singapur y Japón** siguen con guías voluntarias sobre derecho existente.
+
+⛔ **HUECO DECLARADO Y ES GRANDE: no se localizó NINGÚN instrumento coreano ni
+japonés que trate la voz como dato biométrico.** Lo único que devolvió el canal
+fue **una patente** (KR102841377B1) sobre autenticación con datos biométricos en
+sistemas de juego. ⇒ **la capa JURÍDICA de APAC en este plano queda SIN MEDIR
+fuera de la ley general coreana.** Hay que cerrarlo contra la PIPC y la APPI.
+
+⚠️ **Contexto de APUESTAS, declarado como tal:** según el informe KPMG, **a
+2026-01-28 no se había registrado ninguna actividad legislativa o reguladora
+sobre IA en la industria del juego en los mercados APAC monitorizados.**
+**No aplica a videojuegos.**
+
+🟢 **La oportunidad, en una frase: APAC es donde se vende el CONMUTADOR, no el
+expediente.** Un estudio que opere en KR+JP+AU con cuatro posturas y un solo
+*build* ahorra tres mantenimientos — y la gracia sancionadora coreana da el
+calendario.
 
 
 ### LATAM
@@ -2265,6 +2448,61 @@ plano.** El cycle 39 dejó Argentina y México medidos para el suyo; **no import
 esa cobertura a este plano porque no es la misma pregunta.**
 
 
+#### 🆕 cycle 41 (2026-12-07) — el plano de la voz en vivo: **la ÚNICA región del mundo medida en este pass donde el chat de voz nace APAGADO POR LEY — y el reloj vence en 24 DÍAS**
+
+🟢 **SEGUNDA PATA EN IDIOMA LOCAL QUE PAGA EN ESTA FLOTA** (la primera fue el
+portugués en `energy-kb` pase 36, con ANEEL REN 1.175/2026). La consulta
+`moderação de voz jogos online LGPD biometria ANPD 2026 ECA Digital` sacó un
+deber que ninguna consulta en inglés devolvió.
+
+**El instrumento: ECA Digital — Lei 15.211/2025, EN VIGOR DESDE EL 2026-03-17.**
+
+- ★★★ **Art. 21: los juegos con mensajería de texto, VOZ o vídeo deben LIMITAR
+  LAS INTERACCIONES POR DEFECTO hasta que el responsable legal consienta**, con
+  **moderación activa** y barreras frente al contacto abusivo. ⇒ **el canal nace
+  cerrado. Es un requisito de producto, no una preferencia de política.**
+- **Aferición de edad, FASE 2: vence el 2026-12-31 — 24 DÍAS DESPUÉS DE ESTE
+  PASS — y cubre expresamente las plataformas de juegos en línea.**
+- **Biometría, y la ANPD marca preferencia:** prefiere soluciones
+  **minimizadoras** (credenciales verificables, **pruebas de conocimiento
+  cero**) y exige **justificación robusta** para usar biometría, sobre todo en
+  servicios de bajo riesgo. El reconocimiento **facial o de VOZ** se admite
+  combinado con **evaluación de impacto (RIPD) + consentimiento explícito del
+  responsable**, y se cita un **tope de retención de 30 días** para imágenes
+  biométricas. ⇒ **por LGPD la biometría de voz es DATO SENSIBLE: base legal
+  específica y salvaguardas reforzadas.**
+- **Exposición:** advertencia y multa de **hasta el 10% de la facturación en
+  Brasil, con tope de R$ 50 millones por infracción** (la ANPD aplica las dos
+  primeras sanciones; el resto, la vía judicial).
+- **Hay línea de base pública para comparar:** **CGI.br / Cetic.br** publicó en
+  **enero de 2026** un estudio de prácticas de aferición de edad en **25
+  servicios digitales** en Brasil.
+- ⚠️ **Loot boxes: las fuentes DISCREPAN** — una dice prohibición de venta en
+  juegos accesibles a menores, otra habla sólo de límites. **No resuelto.**
+
+🔴 **Y el riesgo de licencia de esta región es específico y es nuestro:** el
+**único corpus de toxicidad en portugués** del plano,
+[`joaoaleite/ToLD-Br`](https://github.com/joaoaleite/ToLD-Br) (53 ★), lleva el
+**dataset bajo CC BY-SA 4.0** (13.982 B · `53b9f9a85342`) y el código aparte en
+MIT (1.076 B · `8e8e5d11e639`). **ShareAlike sobre el corpus ⇒ argumento de
+copyleft sobre cualquier modelo afinado con él.** Y la insignia de GitHub decía
+`NOASSERTION`, **sin fichero de licencia en 6 nombres estándar × 2 ramas**: los
+ficheros se llaman `LICENSE_ToLD-Br.txt` y `LICENSE_code.txt`. **Sin leer el
+README habría publicado «sin licencia».**
+
+⚠️ **Procedencia: TODAS las fuentes brasileñas de esta sección son despachos de
+abogados y prensa. NO se localizó el texto del Decreto nº 12.880/2026 ni la guía
+final de la ANPD sobre biometría** (una fuente la esperaba para agosto de 2026).
+⛔ **Y LATAM FUERA DE BRASIL QUEDA SIN MEDIR en este plano** (México, Chile,
+Colombia, Argentina): **la pata `es-MX` se debe por SEXTO pase consecutivo en
+esta flota.**
+
+🟢 **La oportunidad, en una frase y con fecha: Brasil pide HOY lo que las otras
+tres regiones todavía no piden —el canal apagado por defecto— y el entregable no
+es la función sino la PRUEBA de que estaba apagado antes del consentimiento. Son
+24 días, el requisito es claro y la oferta abierta no lo cubre.** (Receta 133.)
+
+
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -2455,6 +2693,71 @@ desde el **1-ene-2027**. **Son 25 días desde la fecha de este pass, y es el ún
 plazo accionable que este plano tiene a corto.** ⛔ **Importe en dólares de la
 línea «Game Console»: NO VERIFICADO — `accessadvance.com` no resuelve desde esta
 sesión.**
+
+
+#### 🆕 cycle 41 (2026-12-07) — el plano de la voz en vivo: **la oferta abierta cubre OÍR y falta en JUSTIFICAR, por un factor de 602× — y el proveedor cerrado ya está integrado en el motor**
+
+**La razón que resume el plano, medida hoy en `search/repositories`:**
+
+| Paso | Consulta | Repos | Techo ★ |
+|---|---|---|---|
+| Atribuir (crea la exposición legal) | `speaker diarization` | **3.012** | **33.334** |
+| Motivar (lo que la ley exige) | `statement of reasons DSA` | **5** | **1** |
+
+★ **602× en volumen. ~1.960× en estrellas** (33.334 ★ de captura frente a 17 ★
+del artefacto on-plane más estrellado de moderación de voz).
+🔵 **Y la explicación fácil es falsa: el paso del medio es el TÉCNICAMENTE MÁS
+DIFÍCIL de los cuatro y tiene 4.859 repos. Lo difícil está hecho. Lo que no está
+hecho es lo que no tiene producto alrededor.**
+
+**El tier cerrado, que es donde está el producto:**
+- **Modulate / ToxMod** — nota de prensa **2026-08-19**: en *Rainbow Six Siege*,
+  **voz tóxica crítica −50%** y **toxicidad general de voz −30%**; Ubisoft
+  renovó. ⚠️ **cifras del propio proveedor.**
+- **GGWP** — texto en **18+ idiomas**, voz en **12**, ponderando cada mensaje
+  contra el historial del jugador.
+- **ActiveFence** — **rebautizado «Alice» en enero de 2026**; se posiciona en
+  apelaciones, avisos y reporte DSA en una sola consola.
+- ★★★ **Y el hallazgo de integración: la documentación de *Photon Voice 2* lista
+  a ToxMod y a GGWP como integraciones de moderación de voz.** ⇒ **el punto de
+  enganche del lado del MOTOR existe, está documentado, y es propietario en los
+  DOS extremos. No hay equivalente abierto de ese enganche: ese es el hueco
+  vendible, y es de ingeniería, no de modelo.**
+- ⚠️ **Precios contradictorios entre fuentes** (una: piloto gratis y luego
+  ~5.000 USD/mes; otra: sin precio público) y **el −43% de *Call of Duty*
+  (ToxMod + Community Sift) NO está verificado.**
+
+**El contexto de industria, con su procedencia:** se reporta ~90% de
+desarrolladores usando IA en algún punto del *pipeline*; Omdia señala el
+**rechazo creciente a la IA** como tendencia; KPMG espera la integración más
+profunda **entre bastidores** y no en contenido generado de cara al jugador;
+AlixPartners proyecta múltiplos de valoración 2-3× superiores para quien integre
+IA sobre IP fuerte (**es un pronóstico, no un resultado medido**); y se reportan
+**más de 10.000 despidos** en la industria en el primer semestre. ⚠️ **Casi todo
+son informes de consultora o prensa sectorial.**
+
+### 🔴 Huecos declarados del pass cycle 41
+
+1. ⛔ **EL MAYOR Y ES ESTRUCTURAL: `huggingface.co` NO RESUELVE (`ENOTFOUND`)
+   ⇒ CERO licencias de PESOS verificadas por bytes.** En un plano de IA la
+   licencia que decide el despliegue está en los pesos, no en el repo: **el
+   instrumento de esta KB es ciego justo al artefacto que importa.** Host nuevo
+   para la lista de bloqueados.
+2. ⚠️ `eur-lex.europa.eu` 403/000 ⇒ **todas las fechas EMEA son SECUNDARIAS.**
+3. ⚠️ `digital-services-act/transparency-database`: insignia `GPL-2.0` **sin
+   fichero de licencia en 9 nombres sondeados** ⇒ **no verificado por bytes**
+   (primer defecto de esta KB en dirección CONTRARIA al `NOASSERTION`).
+4. ⚠️ `Draupnir`: insignia `NONE` **sin fichero en 6 nombres** ⇒ veredicto de
+   lista de sondas, no hecho.
+5. ⛔ **APAC: sin instrumento coreano ni japonés sobre la voz como dato
+   biométrico.** La pata `ko` encontró **políticas de operador, no derecho.**
+6. ⛔ **LATAM fuera de Brasil SIN MEDIR** (México, Chile, Colombia, Argentina).
+   **`es-MX` se debe por SEXTO pase consecutivo.**
+7. ⚠️ **Brasil: sin Decreto nº 12.880/2026 ni guía final de la ANPD**; todas las
+   fuentes son despachos y prensa.
+8. ⚠️ **Activision/ToxMod es una INVESTIGACIÓN de abogados, NO una demanda.**
+9. ⚠️ **No se ejecutó ningún *pipeline* de voz:** la tesis de «sin plantilla» es
+   una inferencia de arquitectura legal, **no una medición.**
 
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**

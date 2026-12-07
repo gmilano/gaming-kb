@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -6471,3 +6471,108 @@ sólida que tiene gaming, y ya tiene tres planos de demanda apuntándole.***
 🧪 **FALSADOR PRE-REGISTRADO (el mismo que dejó el cycle 39, y lo mantengo
 abierto): un libro mayor de decisiones de cumplimiento, permisivo, genérico y
 >100 ★ en 12-24 meses mata esta generalización. ANOTA SI SE CUMPLE.**
+
+## 🏆 Pass 2026-12-07 (cycle 41) — el plano de **LA VOZ EN VIVO**: once piezas verificadas, nueve permisivas, y la **22ª lección: la licencia que decide si puedes desplegar no está en el repositorio — está en los PESOS, y los pesos viven en un host que este entorno no resuelve**
+
+**El plano, y la frontera declarada antes de enumerar.** El cycle 28 cubrió el
+*runtime de audio* (espacialización, oclusión, middleware de autoría): el sonido
+que el juego PRODUCE. Un pass anterior cubrió la *moderación de texto* y el
+deber del **DSA Art. 17** (`repos/foundations.md:543` dejó la fila 5, «Motivos»,
+en **0 repos**). Este pass pregunta la tercera cosa, que no es ninguna de las
+dos: **la PALABRA HABLADA DEL JUGADOR como objeto de un deber** — captar →
+transcribir → **ATRIBUIR (quién habló)** → clasificar → decidir → motivar →
+retener o borrar.
+
+**Censo de virginidad ANTES de buscar**, con `grep -rwFio` sobre **37.744
+líneas**: `voice chat` **0**, `voice moderation` **0**, `diarization` **0**,
+`pyannote` **0**, `wiretap` **0**, `two-party consent` **0**, `all-party
+consent` **0**, `CUBI` **0**, `voiceprint` **0**, `voice print` **0**, `speaker
+recognition` **0**, `speech-to-text` **0**, `trust and safety` **0**, `CSAM`
+**0**, `grooming` **0**, `hate speech` **0**, `VAD` **0**, `retention` **0**,
+`transparency database` **0**, `ToxMod` **0**, `Modulate` **0**.
+
+🔵 **Lo que NO era virgen se declara y se ATRIBUYE, una por una, en vez de
+callarse:** `moderación` **76** y `moderation` **35** (la capa de TEXTO, ya
+cubierta) · `Detoxify` **28** (ya tabulado: `agents/top.md:4095`,
+`agents/trending.md:1975`) · `toxicity` **22** · `Whisper` **58** (los tres
+repos ya tabulados en `repos/foundations.md:1629-1631`) · `Art. 17` **14** y
+`statement of reasons` **8** (el deber ya censado a 0 repos) · `chat de voz`
+**9** (el cruce **CVAA** voz↔texto, `intel/market.md:5030`) · `BIPA` **7**
+(`intel/market.md:4801-4805` — **y las cinco filas son de cara, iris o
+*virtual try-on*: NI UNA de voz**) · `ASR` **7** · `biométrico` **4**.
+⇒ **El plano es virgen exactamente donde importa: en la VOZ.**
+
+### ★★★ La tabla del plano, por paso del *pipeline* — y el paso que falta es el del medio
+
+Todas las licencias **leídas por bytes hoy** con `curl` + `wc -c` + `sha256sum`,
+y el `default_branch` resuelto en el endpoint de búsqueda ANTES de sondear
+`raw.githubusercontent.com`:
+
+| Paso | Repo | ★ | Licencia (byte-leída) | Veredicto |
+|---|---|---|---|---|
+| **1. Transporte** | [livekit/livekit](https://github.com/livekit/livekit) | **22.565** | **Apache-2.0** · 11.358 B · `cfc7749b96f6` | 🟢 **La zona de aterrizaje del plano.** SFU WebRTC autoalojable; da el `participant_id` del hablante **sin tocar su voz** (ver 22ª lección) |
+| **2. Captura / VAD** | [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | **10.838** | **MIT** · 1.075 B · `2e63e9a38b6e` | 🟢 Detección de actividad de voz, permisiva, viva (push 2026-11-26) |
+| **2b. Captura / VAD** | [dpirch/libfvad](https://github.com/dpirch/libfvad) | 611 | **BSD-3-Clause** · 1.543 B · `78b16d4e8039` | 🟡 El VAD de WebRTC extraído como librería; último push 2024-04-02 |
+| **3. Transcripción en vivo** | [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | **11.340** | **Apache-2.0** · **11.925 B** · `fb30c09cd8a8` | 🟢 Permisivo — ⚠️ **y su LICENSE es 568 B MÁS LARGO que el canónico: lleva el INVENTARIO de terceros dentro (ver 8ª forma)** |
+| **3b. Transcripción en vivo** | [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | **10.270** | **Apache-2.0** · 11.358 B · `cfc7749b96f6` | 🟢 STT de baja latencia con VAD integrado. ⚠️ `default_branch` = `master` |
+| **3c. Runtime multiplataforma** | [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | **16.489** | **Apache-2.0** · 11.358 B · `cfc7749b96f6` | 🟢 ASR/VAD/diarización en ONNX, *on-device*, sin servidor. ⚠️ `default_branch` = `master` |
+| **3d. Pila ASR completa** | [modelscope/FunASR](https://github.com/modelscope/FunASR) | **21.238** | **MIT** · 1.061 B · `f382b62dcc61` | 🟢 Permisivo en CÓDIGO; los pesos se publican aparte (ver hueco nº 1) |
+| **4. ATRIBUCIÓN (el medio)** | [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | **10.882** | **MIT** · 1.061 B · `a3b53644a76e` | 🔴 **Código MIT; los PESOS recomendados (`speaker-diarization-community-1`) se reportan CC-BY-4.0 y CON PUERTA (token + declaración de uso). NO VERIFICADO POR BYTES: `huggingface.co` NO RESUELVE desde este entorno** |
+| **4b. ATRIBUCIÓN en vivo** | [juanmc2005/diart](https://github.com/juanmc2005/diart) | **2.048** | **MIT** · 1.105 B · `e459a25bfc32` | 🟡 Diarización *streaming* — misma dependencia de pesos que pyannote |
+| **4c. ATRIBUCIÓN por lote** | [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | **5.678** | **BSD-2-Clause** · 1.303 B · `41b0e751cd07` | 🟡 Permisivo; push 2026-08-15 |
+| **5. Clasificación** | [unitaryai/detoxify](https://github.com/unitaryai/detoxify) | 1.320 | **Apache-2.0** (ya tabulado, cycle 33) | 🟢 **No es nuevo y se dice: ya estaba en esta KB.** Es de TEXTO, y aquí entra DESPUÉS del transcriptor |
+| **6. MOTIVACIÓN de la decisión** | — | — | — | 🔴🔴 **VACÍO. `statement of reasons DSA` = 5 repos en el mundo, el más estrellado tiene 1 ★** |
+
+### 🔴 La 22ª lección, y es la que cambia cómo esta KB mide: **el instrumento de esta casa lee el CÓDIGO, y en un plano de IA la licencia que decide si puedes desplegar está en los PESOS — que no están en el repositorio**
+
+`huggingface.co` **no resuelve desde este entorno** (`ENOTFOUND`, no 403: no es
+el proxy, es el dominio). Consecuencia medida, no supuesta: **de las once piezas
+de arriba, las once tienen su licencia de CÓDIGO byte-leída, y NINGUNA tiene su
+licencia de PESOS verificada.** `pyannote.audio` es **MIT** en 1.061 bytes que
+leí yo; sus pesos se reportan **CC-BY-4.0 y con puerta**, y eso es SECUNDARIO.
+⇒ **El repo es permisivo y el artefacto que se despliega puede no serlo.**
+Es la cuarta llegada de esta KB a la misma forma —el cycle 39 ya dijo «la
+insignia describe el CÓDIGO y el producto es el DATO»— y es la primera vez que
+la KB puede **nombrar el mecanismo**: el grant está partido por **host**, no por
+fichero ni por rama.
+
+### ★★ La 8ª forma de la taxonomía de licencias: **INVENTARÍA**
+
+`WhisperLiveKit` trae insignia `Apache-2.0` y un LICENSE de **11.925 B** —
+**568 B por encima del canónico 11.357**. Los 568 bytes no son el nombre del
+concedente: son una **lista de atribución de terceros** dentro del propio
+fichero de licencia (SimulWhisper Apache-2.0, SimulStreaming MIT, NeMo
+Apache-2.0, whisper_streaming MIT, silero-vad MIT, diart MIT). **El LICENSE
+lleva el SBOM adentro.**
+⇒ 🔴 **La forma cerrada del cycle 39 —«11.357 ± la longitud del nombre del
+concedente»— queda FALSADA TAL COMO ESTABA ESCRITA y se enmienda: un delta
+positivo puede ser un INVENTARIO DE ATRIBUCIÓN, no sólo un nombre.** Y sólo lo
+ve la longitud en bytes: la insignia de la API dice «Apache-2.0» a secas.
+**Formas, ahora OCHO: CONCEDE · APUNTA · SUPLEMENTA · PROHÍBE · NOMBRA ·
+DESENCAJA · TOPA · INVENTARÍA.**
+
+### 🔴 Dos señuelos nuevos, y el primero se come la cima del censo
+
+- **Señuelo nº 5 — el MCP de documentación del proveedor.** El resultado nº 1
+  por estrellas de `voice moderation in:name,description` es
+  [cometchat/docs-mcp](https://github.com/cometchat/docs-mcp) (**160 ★**,
+  Apache-2.0): **un servidor MCP de DOCUMENTACIÓN, no una herramienta de
+  moderación.** ⇒ **la cima de este plano por estrellas NO ESTÁ EN EL PLANO; el
+  artefacto más estrellado que sí lo está tiene 17 ★**
+  ([khoren93/debatr](https://github.com/khoren93/debatr), MIT, 1.072 B
+  `332a12620aaa`).
+- **Señuelo nº 6 — la granja SEO de nombres-de-log.** `moderation decision log`
+  devuelve repos MIT de **0 ★** con nombres de ensalada de palabras clave
+  (`searchable-game-job-logs-logs-gaming-typescript-a`,
+  `gaming-structured-logs-typescript`, `learning-game-moderation-logs`).
+  **No es software.** ⚠️ Y contaminan justo la consulta del único paso que la
+  ley exige: hay que contar a mano.
+
+🧪 **FALSADOR PRE-REGISTRADO, heredado del cycle 39/40 y NO CUMPLIDO todavía:**
+un libro mayor de decisiones de cumplimiento, **permisivo, genérico y >100 ★**
+mata la nominación de producto de esta KB. Lo que encontré este pass es el
+**`digital-services-act/transparency-database` de la Comisión Europea: 55 ★,
+GPL-2.0, específico de dominio, y modela la PRESENTACIÓN, no la DECISIÓN** ⇒
+**no cumple ninguna de las tres condiciones. La nominación SOBREVIVE, y por
+cuarta vez consecutiva, desde un plano sin relación con SBOM, aduana ni
+patentes.**

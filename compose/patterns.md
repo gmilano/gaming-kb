@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -7085,3 +7085,153 @@ contrastable por un perito económico, con las dos preguntas separadas.**
 🟢 **Ventaja de Globant, concreta: los estudios de la región están en el mismo
 huso horario que el foro, y este dossier es trabajo de ingeniería reproducible
 —`sha256`, SBOM, estado legal— no de opinión jurídica.**
+
+## 🆕 Receta 130: **El *pipeline* de voz SIN PLANTILLA, y el entregable es la PRUEBA DE AUSENCIA** (North America) — porque el deber no se dispara al oír, se dispara al IDENTIFICAR
+
+**El problema.** La COPPA enmendada (90 FR 16918, publicada 2025-04-22, efectiva
+2025-06-23, **cumplimiento pleno vencido el 2026-04-22**) mete las **huellas
+vocales** en «información personal», y BIPA las enumera desde siempre. **Pero el
+texto final de COPPA NO incluye «datos DERIVADOS de datos de voz» — esa
+redacción se propuso en el NPRM de 2024 y no quedó.** ⇒ **el deber se dispara en
+el paso de ATRIBUCIÓN, no en el de escucha.**
+
+**El cableado, pieza por pieza (todo permisivo, todo byte-verificado):**
+
+1. **Canal:** [`livekit/livekit`](https://github.com/livekit/livekit) (Apache-2.0,
+   11.358 B `cfc7749b96f6`), autoalojado.
+2. **🔴 LA DECISIÓN QUE ES TODA LA RECETA — la atribución sale del TRANSPORTE, no
+   de la VOZ:** usa el `participant_id` / identidad de sesión que ya emite el SFU.
+   **Misma función (saber quién habló), sin fabricar una plantilla biométrica.**
+3. **Puerta de voz:** [`snakers4/silero-vad`](https://github.com/snakers4/silero-vad)
+   (MIT, 1.075 B `2e63e9a38b6e`) — recorta silencio antes de transcribir.
+4. **Transcripción *on-device*:**
+   [`k2-fsa/sherpa-onnx`](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0,
+   11.358 B `cfc7749b96f6`, rama `master`) **o** `whisper.cpp` (MIT, ya tabulado
+   en `repos/foundations.md:1630`). On-device ⇒ **el audio no sale de la máquina.**
+5. **Clasificación:** [`unitaryai/detoxify`](https://github.com/unitaryai/detoxify)
+   (Apache-2.0, ya tabulado) sobre el TEXTO, nunca sobre la forma de onda.
+6. ⛔ **LO QUE NO SE DESPLIEGA EN TRÁFICO DE EE. UU.: `pyannote`, `diart`,
+   `whisper-diarization` ni ningún verificador de hablante.** Su CÓDIGO es
+   MIT/BSD y eso no es el problema: el problema es que su FUNCIÓN fabrica el dato
+   regulado. (Y sus **pesos** se reportan CC-BY-4.0 **con puerta** — no
+   verificado: ver hueco nº 1.)
+
+**EL ENTREGABLE, y es lo que se factura: una *atestación de ausencia de
+plantilla*.** No es un documento de opinión, es ingeniería reproducible:
+- el **SBOM** del servicio (`syft`, Apache-2.0, ya tabulado en esta KB),
+- un **test automatizado que falla si se carga cualquier modelo de *embedding* de
+  hablante** (lista de denegación por nombre de artefacto + hash),
+- el **diagrama de flujo del dato** mostrando que la identidad viene del canal,
+- y la **fecha de corte**: 2026-04-22 ya pasó ⇒ **esto no es una ventana de
+  preparación, es exposición de cumplimiento viva.**
+
+⚠️ **Límite declarado, y hay que decírselo al cliente: es una inferencia de
+arquitectura legal sobre el texto del reglamento, NO un dictamen y NO una
+medición.** *Delgado v. Meta* (resolución 2026-06-25, deniega el *summary
+judgment*) mantiene **viva** la cuestión voz/huella vocal ⇒ **el expediente se
+prepara para las DOS lecturas.**
+
+## 🆕 Receta 131: **El productor de *statement of reasons* para una decisión tomada sobre AUDIO** (EMEA) — el único paso del plano que la ley exige y la capa abierta no tiene
+
+**El problema.** El DSA Art. 17 obliga a entregar una motivación clara por cada
+acción de moderación. `statement of reasons DSA in:name,description` = **5 repos
+en el mundo, el más estrellado con 1 ★.** Y cuando la decisión se tomó sobre
+**audio**, la motivación tiene que explicar algo que el jugador no puede releer.
+
+**El cableado:**
+
+1. **Lee el ESQUEMA del regulador, no su código.**
+   [`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database)
+   (55 ★, insignia **GPL-2.0**, push 2026-12-03) es la base de datos de
+   transparencia de la propia Comisión. 🔴 **Es COPYLEFT ⇒ se LEE el modelo de
+   datos y los campos obligatorios; NO se vendoriza en el entregable.**
+2. **Prueba de ida y vuelta con el descargador permisivo:**
+   [`eu-dsa-transparency-db-sor-data-downloader`](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader)
+   (**Apache-2.0**) ⇒ genera, envía, descarga y compara. **Permisivo, así que
+   este sí entra en el producto.**
+3. **Campos que el expediente DEBE llevar y que ninguna herramienta abierta
+   produce hoy:** la **ventana de audio** exacta (inicio/fin, no el clip), el
+   **modelo y su versión** que puntuó, el **umbral** aplicado, si hubo
+   **revisor humano** y quién, el **fundamento** de la decisión, la **vía de
+   apelación** y **el reloj de retención con su borrado efectivo**.
+4. **Y el campo que nadie pone:** *¿se conservó audio, o sólo la transcripción y
+   la puntuación?* **Esa única casilla es la que decide si el expediente es
+   también un expediente biométrico.**
+
+⚠️ **Fechas EMEA, todas SECUNDARIAS (`eur-lex` devuelve 403/000 desde este
+entorno):** deberes de transparencia del Art. 50 del Reglamento de IA aplicables
+desde **2026-08-02**; prohibición del Art. 5(1)(ba),(bb) desde **2026-12-02**
+—**cinco días antes de este pass**—; alto riesgo **diferido a 2027/2028** por la
+enmienda Ómnibus. **Verifícalas antes de ponerlas en una propuesta.**
+
+## 🆕 Receta 132: **El conmutador de POSTURA DE VOZ, con las cuatro posturas medidas en políticas reales** (APAC) — una bandera de configuración en vez de cuatro *builds*
+
+**El hallazgo que la hace posible, y sólo apareció consultando en coreano:**
+cuatro operadores, la misma tecnología, **cuatro posturas distintas** declaradas
+en sus propias políticas:
+
+| Postura | Operador medido | Qué dice la política |
+|---|---|---|
+| **A. Recoger + transcribir + ejecutar** | **Riot Games KR** (rev. **2026-07-20**) | recoge el contenido del chat de voz **y su transcripción** («음성을 텍스트 형태로 변환한 전사문을 포함함») con fines de cumplimiento, y se reserva un **derecho, no un deber**, de monitorizar («모니터링할 수 있는 권리(의무는 아님)») |
+| **B. Sólo por denuncia** | **Valorant** (publicación antigua, vigencia **no confirmada**) | **no monitoriza en tiempo real**; revisa el registro de voz **sólo si hay denuncia** |
+| **C. Con consentimiento + proveedor** | **Among Us 3D** (efectiva **2026-04-07**) | graba **sólo con consentimiento** y declara que parte de las grabaciones **puede enviarse a Modulate, Inc.** |
+| **D. Sin retención** | **Monstar Game** (efectiva **2026-07-27**) | la voz se transmite en tiempo real y **no se graba ni se conserva** en servidores |
+
+**El entregable:** **una sola bandera de configuración, cuatro posturas, un solo
+*build*.** El mismo binario sale a KR, JP y AU sin tocar código; lo que cambia es
+(i) si se persiste audio, (ii) si se persiste transcripción, (iii) si hay salida
+a un tercero y cuál, (iv) el disparador (continuo vs denuncia). **Y cada postura
+lleva adjunta su propia atestación de retención.**
+
+**La ventana:** la **Ley Marco de IA de Corea entró en vigor el 2026-01-22** y el
+MSIT ha señalado 2026 como periodo piloto con **un año de gracia en las
+sanciones**; la **Ley de IA de Vietnam es efectiva desde el 2026-03-01**.
+⚠️ **Hueco declarado: NO se localizó instrumento coreano ni japonés que trate la
+voz como dato biométrico. Esto es una receta de PRODUCTO sostenida en políticas
+de operador, no en derecho medido.**
+
+## 🆕 Receta 133: **El *default-off* del Art. 21 con PRUEBA de que estaba apagado** (LATAM / Brasil) — y el reloj vence en 24 días
+
+**El problema.** El **ECA Digital (Lei 15.211/2025) está en vigor desde el
+2026-03-17**. Según el análisis consultado, su **Art. 21** obliga a que los
+juegos con mensajería de texto, voz o vídeo **limiten las interacciones POR
+DEFECTO hasta que el responsable legal consienta**, con moderación activa y
+barreras frente al contacto abusivo. **La fase 2 de aferición de edad vence el
+2026-12-31 — 24 días después de este pass — y cubre plataformas de juegos
+en línea.**
+
+**El cableado:**
+
+1. **El canal nace CERRADO.** En `livekit` eso es una política de *token*: el
+   participante menor recibe un *grant* **sin permiso de publicar audio** hasta
+   que el consentimiento del responsable esté registrado. **Apagado por omisión,
+   no por configuración del usuario.**
+2. **EL ENTREGABLE ES LA PRUEBA, NO LA FUNCIÓN:** un registro inmutable que
+   demuestre, para cada sesión, que **el canal estaba cerrado ANTES del
+   consentimiento** — sello de tiempo, sujeto del consentimiento, alcance y
+   versión del texto consentido. **La función la implementa cualquiera; la
+   prueba es lo que se audita.**
+3. ⛔ **NO uses estimación de edad biométrica como primera opción.** La ANPD
+   prefiere soluciones minimizadoras (**credenciales verificables, pruebas de
+   conocimiento cero**) y exige justificación robusta para biometría en
+   servicios de bajo riesgo; el reconocimiento facial o **de voz** se admite con
+   **RIPD + consentimiento explícito del responsable**, y se cita un **tope de
+   retención de 30 días** para imágenes biométricas.
+4. 🔴 **NO afines un clasificador sobre
+   [`joaoaleite/ToLD-Br`](https://github.com/joaoaleite/ToLD-Br) para un
+   entregable propietario sin dictamen:** es el **único corpus de toxicidad en
+   portugués** del plano y su dataset es **CC BY-SA 4.0** (13.982 B
+   `53b9f9a85342`), con el código aparte en MIT (1.076 B `8e8e5d11e639`).
+   **ShareAlike ⇒ argumento de copyleft sobre el modelo derivado.**
+
+**La exposición:** sanciones de advertencia y multa de **hasta el 10% de la
+facturación en Brasil, con tope de R$ 50 millones por infracción** (la ANPD
+aplica las dos primeras; el resto, la vía judicial).
+
+🟢 **Ventaja de Globant, concreta: Brasil es la ÚNICA región medida en este pass
+donde el chat de voz tiene un deber de APAGADO POR DEFECTO. Eso es un requisito
+de producto, no una preferencia de política — y el estudio que lo implemente con
+prueba auditable llega antes del 31 de diciembre con un entregable que las otras
+tres regiones todavía no piden.**
+⚠️ **Todas las fuentes brasileñas de esta receta son despachos y prensa; NO se
+localizó el Decreto nº 12.880/2026 ni la guía final de la ANPD.**

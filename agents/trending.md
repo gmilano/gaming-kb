@@ -1,8 +1,74 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
+
+## 🆕 2026-12-07 — pass cycle 41: **el plano de LA VOZ EN VIVO** — la capa agéntica de este plano existe para TEXTO, cae a 10 repos para VOZ, y la pieza más estrellada del censo es un MCP de documentación que no modera nada
+
+**Frontera con el cycle 28 y con el plano de texto, declarada antes de
+enumerar.** El cycle 28 midió el *runtime de audio* —el sonido que el juego
+produce—; el plano de texto midió la moderación del mensaje escrito y dejó el
+**DSA Art. 17 a 0 repos**. Este pass mide la **palabra hablada del jugador como
+objeto de un deber**. Censo previo con `grep -rwFio` sobre 37.744 líneas:
+`voice chat`, `voice moderation`, `diarization`, `pyannote`, `voiceprint`,
+`speaker recognition`, `wiretap`, `two-party consent`, `trust and safety`,
+`VAD`, `retention`, `ToxMod`, `Modulate` = **0 en las trece**.
+
+### ★★★ El censo agéntico del plano, por término, medido hoy en `search/repositories`
+
+| Consulta (`in:name,description`) | Repos | Lectura |
+|---|---|---|
+| `content moderation agent` | **120** | la capa agéntica de moderación EXISTE… |
+| `game moderation bot` | **132** | …y tiene variante de videojuegos… |
+| `moderation mcp server` | **58** | …y ya se mudó a MCP, como en el cycle 40 |
+| `trust safety agent LLM` | **23** | pero el vocabulario profesional del oficio casi no devuelve software |
+| **`voice agent moderation`** | **🔴 10** | **y para VOZ se cae por un factor de 12** |
+
+⇒ **La capa agéntica de este plano no es inexistente: es DE TEXTO. Cuando el
+objeto es la voz, desaparece.** Y eso encaja con lo que el *pipeline* dice: el
+agente entra DESPUÉS del transcriptor, y por eso el plano agéntico de la voz es
+en realidad el plano agéntico del texto con un `whisper` delante.
+
+### 🔴 La cima del censo no está en el plano — señuelo nº 5 de esta KB
+
+| Repo | ★ | Licencia | ¿Está en el plano? |
+|---|---|---|---|
+| [cometchat/docs-mcp](https://github.com/cometchat/docs-mcp) | **160** | Apache-2.0 | 🔴 **NO — es un MCP de DOCUMENTACIÓN de un proveedor** |
+| [bas3line/Gopher](https://github.com/bas3line/Gopher) | 88 | **sin licencia** (insignia `NONE`) | 🟡 no verificable para cliente |
+| [anjannair/Rufus-Discord-Bot](https://github.com/anjannair/Rufus-Discord-Bot) | 72 | GPL-3.0 | 🔴 copyleft + último push **2023-03-13** |
+| [khoren93/debatr](https://github.com/khoren93/debatr) | **17** | **MIT** · 1.072 B · `332a12620aaa` | 🟢 **el primero que SÍ está, y es el techo real del plano** |
+| [t0mer/Iris](https://github.com/t0mer/Iris) | 14 | MIT | 🟢 en el plano |
+| [Ju0x/discord-voicemessage-moderation](https://github.com/Ju0x/discord-voicemessage-moderation) | 9 | MIT | 🔴 **ARCHIVADO** |
+
+★★ **El salto es la noticia: de 33.334 ★ en el paso de CAPTURA
+([Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily),
+MIT 1.074 B `4a7c284ffd75`) a 17 ★ en el paso de MODERACIÓN = ~1.960×.** No es
+que falte software: es que el software está TODO en el extremo que no tiene
+deber.
+
+### 🟢 Lo permisivo, vivo y usable que SÍ salió (y es casi todo del extremo de captura)
+
+- [livekit/livekit](https://github.com/livekit/livekit) **22.565 ★** ·
+  Apache-2.0 · 11.358 B `cfc7749b96f6` · push **2026-12-07**
+- [modelscope/FunASR](https://github.com/modelscope/FunASR) **21.238 ★** ·
+  MIT 1.061 B `f382b62dcc61` · push 2026-12-07
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) **16.489 ★** ·
+  Apache-2.0 11.358 B `cfc7749b96f6` · ⚠️ rama `master`
+- [snakers4/silero-vad](https://github.com/snakers4/silero-vad) **10.838 ★** ·
+  MIT 1.075 B `2e63e9a38b6e`
+- [juanmc2005/diart](https://github.com/juanmc2005/diart) **2.048 ★** ·
+  MIT 1.105 B `e459a25bfc32`
+- [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
+  **3.368 ★** · Apache-2.0 **11.357 B `c71d239df917`** — ⚠️ **hash
+  byte-idéntico al que `energy-kb` registró para
+  `OpenESPI-GreenButton-Java` en el pase 36: confirmación CRUZADA ENTRE KBs**
+
+⚠️ **Y la advertencia que vale más que la lista:** las once licencias de arriba
+son de **CÓDIGO**. Las de **PESOS** viven en `huggingface.co`, que **no resuelve
+desde este entorno** (`ENOTFOUND`). `pyannote` es MIT en el repo y sus pesos se
+reportan **CC-BY-4.0 con puerta**: eso es SECUNDARIO y así queda etiquetado.
+
 
 ## 🆕 2026-12-06 — pass cycle 40: **el plano de LA PATENTE QUE LA LICENCIA NO DA** — la capa agéntica existe, es permisiva y está entera en MCP, pero las dos piezas más capaces del plano **exigen una clave de un tercero para responder**
 

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2304,3 +2304,49 @@ construirla es permisivo y excelente** (`ort` Apache-2.0 como orquestador,
 identificar el códec, `syft` Apache-2.0 para el inventario). **Lo que no existe
 es el libro mayor de la decisión — y es la tercera vez consecutiva que esta
 página llega a esa misma frase desde un plano distinto.**
+
+## 🏆 Pass 2026-12-07 (cycle 41) — el tier de **plataforma que escucha el canal del jugador**: cinco zonas de aterrizaje alojables para el TRANSPORTE, dos de ellas ilegibles para un escáner, y **cero para la DECISIÓN**
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza», y la
+primera en que el tier abierto es excelente en el extremo del CANAL y vacío en el
+extremo del EXPEDIENTE.** Todas las licencias leídas por bytes hoy, con el
+`default_branch` resuelto antes de sondear.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [livekit/livekit](https://github.com/livekit/livekit) | ✅ | **Apache-2.0** (11.358 B · `cfc7749b96f6`) | **22.565** | 🟢 **LA ZONA DE ATERRIZAJE RECOMENDADA.** SFU WebRTC autoalojable, permisivo de punta a punta ⇒ **vendorizable en un entregable propietario**. Y da el identificador de participante **por sesión**, que es exactamente la atribución que NO fabrica un dato biométrico (ver `compose/patterns.md`, Receta 130) |
+| [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | ✅ | **Apache-2.0** (**12.596 B** · `eae52e200cd8`) | **30.378** | 🟢 Permisivo y vivo (push 2026-12-07). ⚠️ **LICENSE 1.239 B por encima del canónico** — segunda aparición de la forma INVENTARÍA en este mismo pass |
+| [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | ✅ | 🟡 **`NOASSERTION`** (1.578 B · `b4648cb20ff9`; el cuerpo abre «Copyright (C) The Mumble Developers» — **familia BSD en sustancia**) | **8.455** | 🟢 **El servidor de voz clásico de los jugadores, y sigue vivo (push 2026-12-07).** ⚠️ **Ningún escáner lo clasifica: hay que leer el cuerpo a mano** |
+| [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | ✅ | 🔴 **`NOASSERTION`** (1.654 B · `ba8df3ebff76`) | **46.627** | ⚠️ **Una plataforma de 46k ★ cuya licencia NINGÚN escáner puede clasificar.** No la pongas en una ruta de entregable sin dictamen |
+| [discourse/discourse](https://github.com/discourse/discourse) | ✅ | 🔴 **GPL-2.0** (18.092 B · `8177f9751321`) | **48.168** | 🟡 **Es el único del tier que trae COLA DE MODERACIÓN de fábrica** — y es copyleft ⇒ sirve de referencia de diseño, no de base vendorizable |
+| [the-draupnir-project/Draupnir](https://github.com/the-draupnir-project/Draupnir) | ✅ | 🔴 insignia **`NONE`**, **sin fichero en 6 nombres sondeados** | 256 | 🔴 Bot de moderación de Matrix, vivo (push 2026-12-07), pero **el veredicto "sin licencia" es un veredicto de LISTA DE SONDAS, no un hecho** |
+
+### 🔴 El tier propietario, que es donde está el producto — y la integración con el motor está DOCUMENTADA en los dos extremos cerrados
+
+| Proveedor | Qué hace | Dato duro medido |
+|---|---|---|
+| **Modulate / ToxMod** | Moderación de voz en vivo | **Nota de prensa 2026-08-19: en *Rainbow Six Siege*, voz tóxica crítica −50% y toxicidad general de voz −30%; Ubisoft renovó.** ⚠️ Cifras del propio proveedor |
+| **GGWP** | Moderación de texto y voz | Texto en **18+ idiomas**, voz en **12**; pondera cada mensaje contra el historial del jugador |
+| **ActiveFence** | Confianza y seguridad multiplataforma | **Rebautizado «Alice» en enero de 2026.** Se posiciona en apelaciones, avisos y reporte DSA en una sola consola |
+
+★★★ **El hallazgo de integración, y vale más que los tres proveedores: la
+documentación de *Photon Voice 2* lista a ToxMod y a GGWP como integraciones de
+moderación de voz.** ⇒ **El punto de enganche del lado del MOTOR existe, está
+documentado y es PROPIETARIO EN LOS DOS EXTREMOS** (motor comercial + proveedor
+comercial). **No hay un equivalente abierto de ese enganche: eso es el hueco
+vendible, y es de ingeniería, no de modelo.**
+⚠️ **Precios en conflicto entre fuentes** (una dice piloto gratis y luego
+~5.000 USD/mes; otra dice que no publica precio) y **la cifra de −43% en *Call of
+Duty* NO está verificada**. Queda declarado, no resuelto.
+
+### 🔴 Veredicto de la página, y es el cuarto consecutivo
+
+**Para el TRANSPORTE de la voz hay cinco zonas de aterrizaje alojables y dos son
+permisivas de primera (LiveKit, Jitsi). Para la DECISIÓN y su MOTIVACIÓN hay
+CERO.** El sustrato para construirla es permisivo y excelente
+(`livekit` Apache-2.0 como canal, `sherpa-onnx` Apache-2.0 *on-device*,
+`silero-vad` MIT, `detoxify` Apache-2.0 ya tabulado), y **lo que no existe sigue
+siendo el libro mayor de la decisión — cuarta vez consecutiva que esta página
+llega a esa misma frase desde un plano distinto.** 🟢 **Y por primera vez hay un
+esquema oficial contra el que validarlo: el de la base de datos de transparencia
+del DSA de la Comisión (GPL-2.0 ⇒ se lee, no se vendoriza).**

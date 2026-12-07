@@ -1,8 +1,218 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 41 (2026-12-07): **el plano de LA VOZ EN VIVO — la palabra hablada del jugador como objeto de un deber, y el primer plano de esta KB donde el hueco de la capa abierta está en el MEDIO del *pipeline* y la razón del hueco es LEGAL, no técnica**
+
+**Frontera declarada antes de enumerar.** El cycle 28 midió el *runtime de
+audio* —el sonido que el juego PRODUCE—; el plano de texto midió el mensaje
+ESCRITO y dejó el DSA Art. 17 a 0 repos. Este pass pregunta la tercera cosa:
+**qué pasa con lo que el jugador DICE.** Censo previo con `grep -rwFio` sobre
+37.744 líneas: `voice chat`, `voice moderation`, `diarization`, `pyannote`,
+`voiceprint`, `speaker recognition`, `speech-to-text`, `wiretap`,
+`two-party consent`, `all-party consent`, `CUBI`, `trust and safety`, `VAD`,
+`retention`, `transparency database`, `ToxMod`, `Modulate`, `CSAM`, `grooming`,
+`hate speech` = **0 en las veinte**.
+
+### ★★★ PUERTA 16, LA PUERTA DEL CANAL COMPARTIDO — cuando la entrada de un deber es un canal y no un registro por autor, la capa abierta cubre los DOS EXTREMOS y falta en el MEDIO, y falta porque el medio fabrica un IDENTIFICADOR REGULADO
+
+**El enunciado.** La moderación de texto recibe el mensaje **ya atribuido**: el
+autor viene en el registro. La moderación de voz recibe **una mezcla**: antes de
+poder actuar hay que establecer **QUIÉN HABLÓ**. Ese paso —la atribución— no
+existe en el plano del texto, y es el único del plano de la voz que **fabrica un
+dato que la ley regula por sí mismo: una huella vocal.**
+
+**La medida, y es la razón que resume el pass:**
+
+| Paso | Consulta censada | Repos | Techo ★ |
+|---|---|---|---|
+| Extremo A — captar/transcribir | `voice activity detection` 854 · `game voice chat` 628 | **1.482** | **33.334** |
+| **MEDIO — atribuir** | `speaker diarization` **3.012** · `speaker verification` 1.303 · `voiceprint` 544 | **4.859** | 33.334 |
+| Extremo B — clasificar | `toxicity detection` (voz) 16 · `audio moderation` 149 | 165 | 407 |
+| **El deber — motivar** | **`statement of reasons DSA`** | **🔴 5** | **🔴 1** |
+
+★ **3.012 ÷ 5 = 602×. Y por estrellas, 33.334 ★ ÷ 17 ★ ≈ 1.960×.**
+🔵 **La explicación fácil —«transcribir es más fácil que motivar»— ES FALSA y el
+plano la refuta: el MEDIO es la pieza técnicamente más difícil de las cuatro
+(diarización en vivo, con solapes, en un canal de juego ruidoso) y tiene 4.859
+repos. Lo difícil está hecho. Lo que no está hecho es lo que no tiene producto
+alrededor: el expediente.**
+
+**La tríada de puertas de la flota queda así, y ahora es una herramienta de tres
+preguntas:**
+
+- **Gate 14** (`automotive-kb`, pase 31) — salida **difundida** ⇒ el tier abierto
+  cae en el **TRANSPORTE** y predice **ESTRELLAS**, no usabilidad.
+- **Puerta 15** (`energy-kb`, pase 36) — salida **cerrada por consentimiento** ⇒
+  cae en el **FORMATO** (el *parser*) y predice **USABILIDAD**, no estrellas.
+- **🆕 Puerta 16** (este pass) — entrada de **canal compartido** ⇒ cae en los
+  **DOS EXTREMOS**, el hueco está en la **ATRIBUCIÓN**, y **el hueco es LEGAL:
+  nadie publica el medio porque implementarlo fabrica el dato regulado.**
+
+⇒ 🟢 **REGLA DE ENCUADRE: no preguntes «¿se puede medir/leer/clasificar?». En un
+plano de canal compartido pregunta «¿CUÁL ES EL PASO QUE CONVIERTE UNA SEÑAL EN
+UNA PERSONA IDENTIFICADA?». Ese paso es donde está el deber, el riesgo y el
+dinero — y es el que la capa abierta deja a medias.**
+⚠️ **Nota de numeración, para que nadie cruce dos series: «Puerta 16» pertenece a
+la serie de la FLOTA (14 automotive, 15 energy). Esta KB tiene ADEMÁS un contador
+local propio, «Gate nº N» del catálogo de la flota, cuyo último valor era
+`nº 6` (cycle 36); este pass lo deja en `nº 7`. Son DOS series distintas.**
+
+### ★★★ LA CONVERGENCIA QUE SE VENDE: DOS INSTRUMENTOS DE EE. UU., INDEPENDIENTES, DEPENDEN DE LA MISMA DISTINCIÓN — **VOZ ≠ HUELLA VOCAL**
+
+**(1) COPPA enmendada.** El reglamento enmendado se publicó en el *Federal
+Register* el **2025-04-22** (90 FR 16918), fue **efectivo el 2025-06-23**, y el
+**cumplimiento pleno vencía el 2026-04-22 — ya PASÓ, y no consta prórroga.**
+Añade a «información personal» un **identificador biométrico utilizable para el
+reconocimiento automatizado o semiautomatizado de un individuo**, e incluye
+expresamente las **huellas vocales**.
+★★★ **Y el detalle de ingeniería que vale el pass: el texto final NO incluye
+«datos DERIVADOS de datos de voz, de marcha o faciales» — esa redacción se
+propuso en el NPRM de 2024 y NO quedó.**
+
+**(2) BIPA (Illinois).** La *voiceprint* está enumerada en la definición de
+identificador biométrico. Estado medido:
+- ***Delgado v. Meta***: resolución de **2026-06-25** que **DENIEGA** el
+  *summary judgment* de Meta, cuya tesis era que las grabaciones ordinarias caen
+  fuera de BIPA ⇒ **la distinción voz/huella vocal es la cuestión VIVA.**
+- ***Pena v. Cerence*** (N.D. Ill., 1:23-cv-02667, doc. 294): el núcleo del
+  litigio es si el dato «voiceprint» que recoge es información biométrica.
+- **Nueve demandas colectivas coordinadas** presentadas el **2026-05-11/14** en
+  el Distrito Norte de Illinois sobre entrenamiento de voz con IA (entre ellas
+  *Marin v. Alphabet*, *Amer v. ElevenLabs*, *Rogers v. NVIDIA*). ⚠️ Las fuentes
+  **discrepan en la lista de demandados**: verifica en el expediente.
+- ***Deyerler v. HireVue***: acuerdo de **3,75 M USD** (voz y cara).
+- ⚠️ **Activision / ToxMod: es una INVESTIGACIÓN DE ABOGADOS, NO una demanda
+  presentada.** No se puede citar como litigio. **Es, aun así, el único punto
+  del mapa donde voz + videojuego + BIPA se tocan.**
+
+⇒ 🟢 **REGLA DE DISEÑO, Y ES UN ENTREGABLE: transcribir y clasificar SIN
+construir una plantilla de hablante puede quedar fuera de la definición
+enmendada de COPPA (por la redacción «derivados» que NO entró); diarizar por
+huella vocal entra de lleno. LA DECISIÓN DE ARQUITECTURA ES LA DECISIÓN DE
+CUMPLIMIENTO — y vive justo en el paso del medio, que es donde la capa abierta
+está peor.** 🔵 **La atribución se puede sacar del TRANSPORTE (el
+`participant_id` de LiveKit) en vez de de la VOZ: misma función, sin dato
+biométrico.** ⚠️ **No ejecuté ningún *pipeline*: esto es una inferencia de
+arquitectura legal sobre el texto, NO una medición.**
+
+### 🔴🔴 EL CIEGO DEL INSTRUMENTO, Y ES ESTRUCTURAL: EN UN PLANO DE IA LA LICENCIA QUE DECIDE EL DESPLIEGUE ESTÁ EN LOS PESOS, Y LOS PESOS NO ESTÁN EN EL REPOSITORIO
+
+**`huggingface.co` NO RESUELVE desde este entorno (`ENOTFOUND` — no es 403, no
+es el proxy: es el dominio).** Consecuencia medida: **las once piezas tabuladas
+este pass tienen su licencia de CÓDIGO leída byte a byte, y NINGUNA tiene su
+licencia de PESOS verificada.**
+
+- `pyannote/pyannote-audio` = **MIT**, 1.061 B `a3b53644a76e` (leído por mí).
+- Sus pesos recomendados (`speaker-diarization-community-1`) se **reportan
+  CC-BY-4.0 y CON PUERTA** (token de HF + declaración de caso de uso).
+  **SECUNDARIO.**
+- Un *benchmark* en arXiv indica que unos pesos de segmentación **padres** de la
+  línea Sortformer de NVIDIA son **CC BY-NC 4.0** — **no** OpenMDW.
+  **SECUNDARIO.** ⇒ **CUARTO avistamiento de CC BY-NC sobre un artefacto de IA
+  en esta flota** (GREET en energy p34; `tire-tread-depth-estimator` en
+  automotive; `dsmr-reader` en energy p36; éste) **y el primero donde el riesgo
+  entra por LINAJE: el hijo puede ser permisivo y el padre no.**
+
+⇒ **Cuarta llegada a la forma del cycle 39 («la insignia describe el CÓDIGO; el
+producto es el DATO») y la primera vez que esta KB puede NOMBRAR EL MECANISMO:
+el grant está partido POR HOST.** Ni por fichero (cycle 33), ni por rama
+(cycle 40), ni por tipo de artefacto (`ToLD-Br`, este pass): **por host.**
+🟢 **REGLA: en cualquier plano de IA, el veredicto de licencia no está completo
+hasta haber leído la tarjeta del MODELO. Si el host no se alcanza, el veredicto
+se publica ETIQUETADO COMO INCOMPLETO — no se publica la licencia del código
+como si fuera la del sistema.**
+
+### ★★ OpenMDW-1.1: una licencia que NINGÚN escáner puede ver, por construcción
+
+**Publicada por la Linux Foundation el 2026-05-28**, cubre **pesos, datos,
+código y documentación en un solo grant permisivo**, y está **presentada a la
+OSI SIN aprobar todavía y NO está en la lista de licencias de SPDX.** NVIDIA la
+adopta en Cosmos, Isaac GR00T, Ising y Nemotron (⚠️ **el número de modelos
+discrepa entre fuentes**; una dice 19).
+⇒ 🔴 **Una licencia ausente de la lista SPDX sólo puede aparecer como
+`NOASSERTION`: es INVISIBLE para todo escáner, por construcción, no por
+descuido.** Es el complemento exacto de la regla heredada de `energy-kb`
+(«ante `NOASSERTION`, identificar la FAMILIA no basta, busca el NÚMERO»): **aquí
+ante `NOASSERTION` hay que buscar una licencia que ninguna lista conoce.**
+
+### 🟢 Correcciones que este pass hace a su propia KB y a la flota
+
+1. 🔴 **FALSADA, TAL COMO ESTABA ESCRITA, la forma cerrada del cycle 39**
+   («11.357 ± la longitud del nombre del concedente»): `WhisperLiveKit` trae
+   Apache-2.0 en **11.925 B** = canónico **+568 B de INVENTARIO DE ATRIBUCIÓN**
+   de terceros dentro del propio LICENSE, y `jitsi-meet` otro de **12.596 B**.
+   **Octava forma de la taxonomía: INVENTARÍA.** Formas: CONCEDE · APUNTA ·
+   SUPLEMENTA · PROHÍBE · NOMBRA · DESENCAJA · TOPA · **INVENTARÍA**.
+2. 🟢 **CERRADA la duda que dejó `energy-kb` sobre 11.358 / `cfc7749b96f6`:**
+   aparece en **TRES repos de este pass** (`livekit`, `sherpa-onnx`,
+   `RealtimeSTT`) y ya estaba registrada para `discostu105/lox` en energy ⇒
+   **CUATRO copias byte-idénticas en DOS KBs: es una SEGUNDA FORMA CANÓNICA, no
+   un artefacto.** Y `c71d239df917` @ 11.357 (`FluidAudio`) es byte-idéntico al
+   `OpenESPI-GreenButton-Java` de energy. **La longitud es una CLASE; sólo el
+   `sha256` es una IDENTIDAD — probado ahora entre industrias.**
+3. 🔴 **La nominación de producto de esta KB NO queda falsada, pero SE REFORMULA
+   y la nueva redacción es más fuerte.** No es «no existe un libro mayor de
+   decisiones»: **existe exactamente uno, lo publicó el REGULADOR
+   (`digital-services-act/transparency-database`, 55 ★, GPL-2.0, push
+   2026-12-03), y modela la PRESENTACIÓN del motivo, no la decisión.** El
+   falsador pre-registrado pedía *permisivo, genérico y >100 ★*: **no cumple
+   ninguna de las tres.** **La nominación sobrevive por CUARTO pass consecutivo.**
+4. ⚠️ **RE-CONFIRMADO, por medición, el aviso que esta KB ya traía: la consulta
+   regional genérica de la flota devuelve APUESTAS, no videojuegos.** Los cuatro
+   `AI gaming {región} 2026 adoption regulation players` devolvieron el informe
+   KPMG/AiR HUB «State of AI in Gaming 2026», **que es un *benchmark* de
+   *gambling***. ⇒ **la plantilla de la flota está mal para esta industria y hay
+   que decirlo cada pass hasta que se arregle.**
+5. ⚠️ **`gh api repos/{owner}/{repo}` está REHUSADO por el alcance de sesión;
+   sólo `search/repositories` alcanza repos no adjuntos** (y trae
+   `license.spdx_id`, `default_branch`, `archived`, `pushed_at`). **Control de
+   fabricación: `422 Validation Failed` ⇒ SEXTA confirmación de `1073-R7`.**
+6. ⚠️ **Resuelve `default_branch` ANTES de sondear `raw.githubusercontent.com`:**
+   `glin-profanity` lo tiene en **`release`**. Sondear sólo `main`/`master`
+   **fabrica veredictos falsos de «sin licencia»**.
+
+### 🔴 Gaps declarados del cycle 41
+
+1. ⛔ **EL MAYOR, Y ES ESTRUCTURAL: `huggingface.co` no resuelve (`ENOTFOUND`)
+   ⇒ CERO licencias de PESOS verificadas por bytes en todo el pass.** Host nuevo
+   para la lista de bloqueados de esta KB (junto a `eur-lex.europa.eu`,
+   `taxation-customs.ec.europa.eu`, `www.irs.gov`). **En un plano de IA este
+   hueco no es un detalle: es el hueco que cubre la decisión de despliegue.**
+2. ⚠️ `eur-lex.europa.eu` sigue en 403/000 ⇒ **todas las fechas EMEA de este
+   pass son SECUNDARIAS y están etiquetadas como tales.**
+3. ⚠️ `digital-services-act/transparency-database`: insignia `GPL-2.0` **sin
+   fichero de licencia en 9 nombres sondeados** ⇒ no verificado por bytes.
+4. ⚠️ `Draupnir`: insignia `NONE` **sin fichero en 6 nombres sondeados** ⇒
+   «sin licencia» es un veredicto de lista de sondas, no un hecho.
+5. ⛔ **No se localizó NINGÚN instrumento coreano ni japonés sobre la voz como
+   dato biométrico** — la pata `ko` encontró **políticas de operador, no
+   derecho**. La capa JURÍDICA de APAC en este plano queda **SIN MEDIR** fuera
+   de la ley general de IA de Corea.
+6. ⛔ **LATAM fuera de Brasil SIN MEDIR en este plano** (México, Chile,
+   Colombia, Argentina). **La pata `es-MX` se debe por SEXTO pase consecutivo
+   en esta flota.**
+7. ⚠️ **Brasil: no se localizó el texto del Decreto nº 12.880/2026 ni la guía
+   final de la ANPD sobre biometría** (una fuente la esperaba para agosto de
+   2026). **Todas las fuentes brasileñas son despachos y prensa, NO textos
+   oficiales.**
+8. ⚠️ **Activision/ToxMod es una investigación de abogados, NO una demanda.**
+   Los precios de proveedor **se contradicen entre fuentes**; el −43% de *Call
+   of Duty* **no está verificado**; el −50%/−30% de *Rainbow Six Siege* sale de
+   la **nota de prensa del propio proveedor**.
+9. ⚠️ **No se ejecutó ningún *pipeline* de voz.** La tesis «transcribir y
+   clasificar sin plantilla puede evitar la definición enmendada» es una
+   **inferencia de arquitectura legal**, no una medición.
+
+🧪 **FALSADOR PRE-REGISTRADO, HEREDADO Y MANTENIDO ABIERTO:** un libro mayor de
+decisiones de cumplimiento **permisivo, genérico y >100 ★** en 12-24 meses mata
+la nominación. **ANOTA SI SE CUMPLE.** 🆕 **Y uno nuevo, propio de la Puerta 16:
+si aparece un diarizador de *streaming* con PESOS permisivos (MIT/Apache/BSD, sin
+puerta) y >1.000 ★, la Puerta 16 predice que el medio deja de ser el hueco y que
+el cuello se mueve al paso 6. ANOTA SI SE CUMPLE.**
+
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 40 (2026-12-06): **el plano de LA PATENTE QUE LA LICENCIA NO DA — qué hay que pagar por lo que lleva el build aunque cada línea de código sea permisiva, y el primer plano de esta KB donde la propia licencia permisiva DECLARA POR ESCRITO que está incompleta**
 

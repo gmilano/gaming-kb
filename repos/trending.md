@@ -1,8 +1,108 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
+
+## 🆕 2026-12-07 — pass cycle 41: **el plano de la voz en vivo** — ★★★ **EL MISMO SHA256 APARECE EN DOS KBs DE ESTA FLOTA, Y UN REPO MUERTO CON 2,5× MÁS ESTRELLAS QUE EL VIVO ANUNCIA UNA LICENCIA QUE EL PROYECTO YA NO TIENE**
+
+### ★★★ La trampa de descubrimiento del pass, y es la fila más peligrosa que esta KB ha publicado
+
+Medido hoy, por bytes, en los dos árboles:
+
+| Repo | ★ | Insignia `license.spdx_id` | LICENSE leído | Último push |
+|---|---|---|---|---|
+| [matrix-org/synapse](https://github.com/matrix-org/synapse) | **12.086** | **`Apache-2.0`** | 10.174 B · `0d542e0c8804` | 🔴 **2024-04-26** |
+| [element-hq/synapse](https://github.com/element-hq/synapse) | **4.859** | **`AGPL-3.0`** | `LICENSE-AGPL-3.0` 34.523 B · `0d96a4ff68ad` | 🟢 **2026-12-07 (hoy)** |
+
+🔴 **El árbol MUERTO tiene 2,5× MÁS ESTRELLAS que el VIVO, y además anuncia
+`Apache-2.0` mientras el proyecto vivo es `AGPL-3.0`.** Un equipo que descubra
+Matrix/Synapse **por estrellas** aterriza en un repo que está (a) parado 2,5
+años y (b) etiquetado con una licencia permisiva que el proyecto **ya no tiene**.
+⇒ **Es el `T209` de `energy-kb` —«cuando un proyecto se reorganiza, forks y
+tutoriales apuntan al árbol archivado durante años»— reproducido en un dominio
+sin ninguna relación. Y aquí es PEOR: allí la licencia no cambió; aquí la mudanza
+la cambió de PERMISIVA a COPYLEFT.** 🟢 **REGLA: resuelve el repo vivo por la
+ORGANIZACIÓN, y vuelve a leer la licencia DESPUÉS de resolverlo. Las estrellas
+apuntan al árbol viejo y la licencia viaja con la mudanza.**
+
+### ★★★ Confirmación CRUZADA ENTRE KBs de dos huellas Apache: el mismo `sha256`, en dos industrias
+
+| `sha256` | Bytes | Repos de ESTE pass | Ya registrado en |
+|---|---|---|---|
+| **`cfc7749b96f6`** | **11.358** | `livekit/livekit`, `k2-fsa/sherpa-onnx`, `KoljaB/RealtimeSTT` — **TRES** | **`energy-kb` pase 36 (`discostu105/lox`)** ⇒ **CUATRO copias byte-idénticas en DOS KBs** |
+| **`c71d239df917`** | **11.357** | `FluidInference/FluidAudio` | **`energy-kb` pase 36 (`OpenESPI-GreenButton-Java`)** |
+
+⇒ 🟢 **Lo que el pase 36 de `energy-kb` dejó abierto queda CERRADO: 11.358 /
+`cfc7749b96f6` no era un artefacto de un repo suelto, es una SEGUNDA FORMA
+CANÓNICA reproducida** (un byte por encima del 11.357 de la primera). **La
+longitud sigue siendo una CLASE y sólo el `sha256` es una IDENTIDAD** — y esta
+vez la prueba viene de dos industrias distintas, no de dos repos vecinos.
+
+### ★★ La 8ª forma de la taxonomía: un LICENSE que lleva el SBOM adentro
+
+[QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)
+(**11.340 ★**), insignia `Apache-2.0`, LICENSE **11.925 B** `fb30c09cd8a8` =
+canónico **+568 B** de **inventario de atribución de terceros** (SimulWhisper
+Apache-2.0 · SimulStreaming MIT · NeMo Apache-2.0 · whisper_streaming MIT ·
+silero-vad MIT · diart MIT). ⇒ **FALSA la forma cerrada del cycle 39 tal como
+estaba escrita: el delta sobre 11.357 no es sólo el nombre del concedente.
+Nueva forma: INVENTARÍA.**
+
+### 🔴 El desierto de licencias de la capa de clasificación — y la pieza LATAM es la peor
+
+`toxicity detection in:name,description sort:stars`, los 8 primeros: **CUATRO
+sin licencia ninguna y uno `NOASSERTION`.**
+
+| Repo | ★ | Licencia | Nota |
+|---|---|---|---|
+| [DUT-lujunyu/ToxiCN](https://github.com/DUT-lujunyu/ToxiCN) | **130** | 🔴 **NINGUNA** (insignia `NONE`, sin fichero en 6 nombres × `main`) | **el nº 1 del censo no tiene licencia** |
+| [yuanzhe-jia/toxic-language-detection](https://github.com/yuanzhe-jia/toxic-language-detection) | 102 | **MIT** · `LICENSE.txt` 1.063 B `080f473001b0` | 🟢 usable |
+| [glincker/glin-profanity](https://github.com/glincker/glin-profanity) | 70 | **MIT** · 1.087 B `cf9b17822d1f` | ⚠️ **`default_branch` = `release`** (ni `main` ni `master`) |
+| [joaoaleite/ToLD-Br](https://github.com/joaoaleite/ToLD-Br) | 53 | 🔴 **PARTIDA: dataset CC BY-SA 4.0 + código MIT** | **ver abajo — es la fila LATAM** |
+
+### 🔴🔴 `ToLD-Br`: tercera confirmación del grant partido, y la PRIMERA entre DATASET y CÓDIGO
+
+`joaoaleite/ToLD-Br` (*Toxic Language Dataset for Brazilian Portuguese*) trae
+insignia **`NOASSERTION`** y **no tiene fichero de licencia en 6 nombres
+estándar × 2 ramas = 12 sondas**. Resuelto leyendo el README y verificado por
+bytes:
+
+- **`LICENSE_ToLD-Br.txt` → 13.982 B · `53b9f9a85342` · «Creative Commons
+  Attribution-ShareAlike 4.0 International Public License»** (el DATASET)
+- **`LICENSE_code.txt` → 1.076 B · `8e8e5d11e639` · «MIT License»** (el CÓDIGO)
+
+⇒ 🟢 **La regla del cycle 38 —«un veredicto *no hay licencia* no vale más que la
+lista de nombres de fichero con que se buscó»— se gana el sueldo aquí: habría
+publicado "sin licencia" sobre un dataset ShareAlike.** Los dos ficheros se
+llaman `LICENSE_ToLD-Br.txt` y `LICENSE_code.txt`: **nombres que ninguna lista
+de sondeo estándar contiene.**
+🔴 **Y el riesgo es real y es el de LATAM: CC BY-SA 4.0 sobre el ÚNICO corpus de
+toxicidad en portugués del plano ⇒ un modelo afinado sobre él arrastra un
+argumento de copyleft a un entregable propietario.**
+
+### 🟢 Las longitudes MIT de este pass: DIEZ clases distintas, y una colisión de longitud con hashes distintos
+
+1.061 `a3b53644a76e` (pyannote) · **1.061 `f382b62dcc61` (FunASR) ← misma
+longitud, hash distinto** · 1.062 `47b68ab1d753` · 1.063 `080f473001b0` ·
+1.072 `332a12620aaa` · 1.074 `4a7c284ffd75` · 1.075 `2e63e9a38b6e` ·
+1.076 `8e8e5d11e639` · 1.085 `a1ef9c09829e` · 1.087 `cf9b17822d1f` ·
+1.105 `e459a25bfc32`.
+
+### ⚠️ Hallazgo de instrumento que la flota entera debe heredar
+
+- 🔴 **`gh api repos/{owner}/{repo}` está REHUSADO por el alcance de la sesión**
+  para repos no adjuntos («GitHub access to this repository is not enabled for
+  this session»). **Sólo `gh api search/repositories` los alcanza** — y trae
+  `license.spdx_id`, `default_branch`, `archived` y `pushed_at`, que es todo lo
+  que hace falta. **No gastes un turno en el endpoint directo.**
+- 🟢 **Control de fabricación ejecutado otra vez: `repo:gmilano/voicemod-plane-does-not-exist-41`
+  → `422 Validation Failed`.** SEXTA confirmación de `1073-R7`: el 422 es un
+  discriminador POSITIVO y `curl -sI` sigue siendo inútil (403 para todo).
+- ⚠️ **Resuelve `default_branch` ANTES de sondear `raw.githubusercontent.com`.**
+  `glin-profanity` lo tiene en `release`: sondear sólo `main`/`master`
+  **fabrica veredictos falsos de "sin licencia"**.
+
 
 ## 🆕 2026-12-06 — pass cycle 40: **el plano de la patente que la licencia no da** — ★★★ **UNA LICENCIA PERMISIVA QUE DICE EN MAYÚSCULAS QUE NO CONCEDE EL DERECHO QUE CUESTA DINERO, Y TRES REPOS DONDE ESE DERECHO VIVE EN TRES SITIOS DISTINTOS**
 
