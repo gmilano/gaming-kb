@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -7235,3 +7235,261 @@ prueba auditable llega antes del 31 de diciembre con un entregable que las otras
 tres regiones todavía no piden.**
 ⚠️ **Todas las fuentes brasileñas de esta receta son despachos y prensa; NO se
 localizó el Decreto nº 12.880/2026 ni la guía final de la ANPD.**
+
+## 🆕 Recetas del pass cycle 42 (2026-12-08) — el plano del actor sintético
+
+**Numeración:** la serie llana de este fichero llegaba a **133** (ver la
+advertencia de numeración de la cabecera: las `P87`-`P95` son otra serie y
+colisionan en 87-95). **Estas recetas son `134`-`138` y no colisionan con
+nada.** Todas las piezas citadas están **verificadas en el cycle 42** con
+`search/repositories` (★/push) y con el grant **leído por bytes** en
+`raw.../HEAD/`.
+
+🔵 **El sustrato común de las cinco recetas, y es el hallazgo del pass:** la
+capa abierta cubre **capturar, fabricar, marcar, declarar y detectar** con grant
+permisivo, y **NO cubre registrar el permiso** (`voice cloning agent` **373** vs
+`likeness rights management` **0**). ⇒ **En las cinco recetas, el componente que
+hay que CONSTRUIR es el mismo: el expediente de consentimiento. Lo que cambia
+por región es QUÉ tiene que probar ese expediente.**
+
+### 🧩 Receta 134: **El expediente de consentimiento del intérprete, permisivo de punta a punta** (Global) — el componente que las otras cuatro recetas reutilizan
+
+**El problema.** Las cuatro regiones exigen prueba de consentimiento y no existe
+software abierto que la guarde (medido en el pass 42: el censo entero son repos
+de ★0-★2, uno de 2 KB, y dos que son el mismo proyecto duplicado en dos
+cuentas).
+
+**El cableado, con piezas verificadas:**
+
+1. **Captura del intérprete** — [`google-ai-edge/mediapipe`](https://github.com/google-ai-edge/mediapipe)
+   (★38.065, **Apache-2.0**, 12.331 B · `0e03e3911e0a`) para cara y pose.
+   🔴 **NO uses [`freemocap/freemocap`](https://github.com/freemocap/freemocap)
+   en un entregable propietario sin dictamen: es AGPL-3.0** (34.523 B ·
+   `0ad25db4bd1d`), copyleft de red.
+2. **Fabricación de la réplica** — [`resemble-ai/chatterbox`](https://github.com/resemble-ai/chatterbox)
+   (★28.560, **MIT**, 1.067 B · `c1e82fe06523`). Si el entregable embarca
+   binario y quieres concesión de patente expresa, usa
+   [`QwenLM/Qwen3-TTS`](https://github.com/QwenLM/Qwen3-TTS) (★14.963,
+   **Apache-2.0**).
+3. 🔴 **El expediente — ESTO SE CONSTRUYE.** Un registro con un asiento por
+   `(intérprete, uso autorizado, alcance temporal, contraprestación, estado de
+   revocación)`, firmado y con sellado de tiempo. Campos mínimos que salen de
+   medir las cuatro regiones: **descripción específica del uso** (NA), **fecha
+   de obtención anterior al uso** (China, México), **prueba de que no se recogió
+   en el alta inicial** (NA), **canal de revocación** (Dinamarca). Encaja como
+   módulo sobre [`pimcore/pimcore`](https://github.com/pimcore/pimcore) o
+   [`resourcespace/resourcespace`](https://github.com/resourcespace/resourcespace)
+   ⚠️ **con los dos avisos del pass: POCL cláusula 3.4 en Pimcore es puerta de
+   un solo sentido, y el `license.txt` de ResourceSpace no concede nada.**
+4. **Marcado de la salida** — [`facebookresearch/audioseal`](https://github.com/facebookresearch/audioseal)
+   (★814, **MIT**, 1.088 B · `b93be90515cc`) para audio;
+   [`facebookresearch/videoseal`](https://github.com/facebookresearch/videoseal)
+   (★834, **MIT**) para vídeo. 🟢 **Truco de proveedor único:**
+   [`resemble-ai/Perth`](https://github.com/resemble-ai/Perth) (★550, **MIT**)
+   es del mismo autor que Chatterbox ⇒ fabricar y marcar con un solo origen de
+   licencia.
+5. **Declaración de procedencia** — [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs)
+   (★464, push de hoy) firma un manifiesto C2PA que **apunta al asiento del
+   expediente**. ⚠️ **Es doble grant MIT *OR* Apache-2.0**, aunque la API diga
+   `Other`: los blobs son idénticos a los de `c2patool`, que la API sí badgea
+   `Apache-2.0`. **Elige el grant tú, no la insignia.**
+6. **Vigilancia** — [`laiyingxin2/DADF`](https://github.com/laiyingxin2/DADF)
+   (★462, **MIT**, 1.069 B · `5eabac9ffae4`) es **la única pieza de detección
+   permisiva y con push de 2026** del censo.
+
+🔴 **Dos piezas que NO entran en esta receta aunque tengan más estrellas que
+todas las de arriba:** [`myshell-ai/OpenVoice`](https://github.com/myshell-ai/OpenVoice)
+(★38.399) está **parada desde 2025-04-19**, y
+[`fishaudio/fish-speech`](https://github.com/fishaudio/fish-speech) (★34.068)
+lleva una **community license v1.0 fechada el 2026-10-13**, no OSI.
+🟡 Y [`SWivid/F5-TTS`](https://github.com/SWivid/F5-TTS): código MIT, **pesos
+`cc-by-nc-4.0`** ⇒ sólo con pesos propios.
+
+### 🧩 Receta 135: **El consentimiento que sobrevive a un arbitraje** (North America) — porque aquí el instrumento que obliga es un CONVENIO, no una ley
+
+**El disparador.** El **SAG-AFTRA Interactive Media Agreement** (ratificado
+**julio de 2025**, el que cerró la huelga de videojuegos de 2024-2025) exige
+consentimiento **escrito, «clear and conspicuous»**, en **documento separado o
+anexo firmado específicamente**, con **descripción específica del uso**, y —lo
+que rompe la mayoría de los flujos de alta— **prohíbe recogerlo en la
+contratación inicial para juegos futuros** en la mayoría de los usos. Tarifa
+**7,5× scale** para *Real Time Generation* (chatbot con la voz de la réplica
+dentro del juego). El intérprete puede **suspender el consentimiento durante una
+huelga**. La «IA tradicional» (reducción de ruido) está **excluida**.
+
+**El cableado.** Receta 134 + tres cosas específicas:
+
+1. **El asiento del expediente debe ser un DOCUMENTO SEPARADO exportable**, no
+   una fila en una tabla: lo que se discute en un arbitraje es un papel firmado.
+   Genera el PDF firmado y guarda su hash en el asiento.
+2. **Bandera de suspensión por huelga** en el modelo de datos, con efecto
+   inmediato sobre el *pipeline* de inferencia: si está activa, el
+   `chatterbox` no sirve esa voz. **Es una regla de producto, no de política.**
+3. **Contador de uso en tiempo real** separado del uso pregrabado, porque la
+   tarifa es 7,5× y la diferencia hay que poder probarla.
+
+⚠️ **EL ERROR QUE HAY QUE NO COMETER, y es el más fácil de este plano:** el
+convenio ratificado en **junio de 2026** (91,42% de los votos) es el de
+**TV/Theatrical**, **NO** el de videojuegos. El de videojuegos sigue siendo el
+de **julio de 2025**. Las dos noticias dicen «SAG-AFTRA aprueba IA».
+
+🔵 **Y el `NO FAKES Act` no es ley:** S.4591/H.R.8915 (2026-05-20) salió de
+Senate Judiciary por unanimidad, está en el calendario del Senado, y **Ted Cruz
+bloqueó el consentimiento unánime**. El **119º Congreso acaba el 2027-01-03**.
+⇒ **No construyas para el NO FAKES Act. Construye para el convenio, que ya
+obliga, y para el derecho estatal (Illinois metió las réplicas digitales en su
+Right of Publicity Act en 2024).**
+
+🟢 **Ventaja de Globant: NA es la única región medida donde el deber es
+contractual ⇒ el entregable no es un informe de cumplimiento, es un ARTEFACTO
+PROBATORIO. Eso se vende al *legal* del estudio, no al de compliance.**
+
+### 🧩 Receta 136: **El marcado del Art. 50 con la excepción artística declarada** (EMEA) — y el reloj ya venció
+
+**El disparador.** **EU AI Act Art. 50**, aplicable desde **2026-08-02** (el
+*Digital Omnibus* aplazó el Anexo III, **no** el Art. 50). Quien despliegue
+*deepfakes* debe **revelar** que el contenido es generado o manipulado; los
+proveedores deben incrustar **marcado legible por máquina**. 🔴 **La gracia para
+marcar lo que ya estaba en el mercado venció el 2026-12-02 — hace seis días.**
+Multas hasta **15 M€ o 3%** de la facturación mundial.
+
+**El cableado.** Receta 134, con el eslabón 4 y 5 como entregable principal:
+
+1. `audioseal` incrusta la marca **legible por máquina** en cada línea de voz
+   generada (payload de 16 bits).
+2. `c2pa-rs` emite el **manifiesto firmado** que declara la generación
+   artificial y apunta al asiento de consentimiento.
+3. 🔴 **El transcodificador del motor se come el manifiesto C2PA.** El
+   manifiesto es metadato y la marca de agua va en la señal ⇒ **hay que llevar
+   las dos**, y verificar después del *build*, no antes. Esta es la razón
+   técnica por la que el eslabón 4 y el 5 no son redundantes.
+4. **Declara la excepción artística POR ESCRITO en el expediente, caso por
+   caso.** Para obras «manifiestamente artísticas, creativas, satíricas o de
+   ficción» el deber se **reduce** a revelar la existencia del contenido sin
+   estorbar el disfrute. 🟡 **Es un régimen más ligero, NO una exención.**
+
+🔴 **El hueco de doctrina, y conviene decírselo al cliente antes de que lo
+pregunte: NADIE ha escrito cómo se aplica la excepción artística a un NPC
+GENERATIVO EN TIEMPO REAL.** Un *cinematic* es obra de ficción; un NPC que
+improvisa con una voz clonada y responde al jugador es obra de ficción **y**
+sistema interactivo a la vez. ⇒ **Trátalo como el caso más exigente (revelar) y
+documenta el razonamiento: es más barato que defenderlo después.**
+
+**Dinamarca, aparte.** El nuevo **§ 73a** del Copyright Act protege
+**apariencia, voz y movimientos** de toda persona física **sea cual sea su
+nacionalidad**, lo ilícito es **publicar** y se ejecuta por *takedown* de
+copyright/DSA. ⚠️ **Estado contradictorio en las fuentes** (¿aprobado el
+2026-12-03 con efecto 2027-01-01, o proyecto L 49 del 2026-10-08 pendiente?) y
+**`retsinformation.dk` da HTTP 000 desde este entorno.** 🔵 **Implicación de
+arquitectura que no depende del estado: el § 73a protege a extranjeros ⇒ un
+actor estadounidense puede accionar en Dinamarca. El canal de REVOCACIÓN del
+expediente (eslabón 7, que no existe en abierto) deja de ser opcional.**
+Irlanda ha dicho que piensa seguir el modelo.
+
+### 🧩 Receta 137: **La doble etiqueta china, y el aviso de consentimiento en la propia herramienta** (APAC)
+
+**El disparador.** **Deep Synthesis Provisions** (2023): **consentimiento previo
+y explícito** de la persona cuya imagen, voz o biometría se use, y —esto es lo
+que casi nadie implementa— **la herramienta que edita una cara o una voz debe
+AVISAR al usuario de que necesita el consentimiento separado de esa persona**.
+**Medidas de Etiquetado** (**2025-09-01**, norma **GB 45438-2025**): etiqueta
+**explícita** visible/audible **Y** etiqueta **implícita** en metadatos con
+**identificador de proveedor y de contenido**. 🔴 **Alcanza a proveedores de
+fuera que sirvan a usuarios en China.** Y una respuesta del **Tribunal Supremo
+Popular de mayo de 2025** considera infracción usar una voz procesada con IA sin
+permiso.
+
+**El cableado.** Receta 134, con dos componentes que ninguna otra región pide:
+
+1. **Doble etiqueta, no una.** La **implícita** la da `audioseal` + `c2pa-rs`
+   (metadato con proveedor e ID de contenido). La **explícita** es de PRODUCTO:
+   un aviso audible o visible en el propio juego. **No hay repo que te la dé: es
+   diseño de UI.**
+2. 🔴 **El aviso DENTRO de la herramienta de autoría.** Si el estudio expone a
+   sus artistas una herramienta interna que clona voces, esa herramienta debe
+   **pedir al usuario que acredite el consentimiento del titular**. ⇒ **Es un
+   gate en el editor, antes de la inferencia, y se conecta al expediente de la
+   Receta 134.** La mayoría de las arquitecturas ponen ese control en el
+   *pipeline* de publicación; aquí va en la **herramienta**.
+3. **Clasificación de lo no etiquetado** en los tres niveles de la norma
+   (metadato verificado / declaración del usuario / rastros detectados) para el
+   UGC del juego, si lo hay.
+
+**Japón, por la vía judicial.** El **Tribunal de Distrito de Tokio**
+(**2026-09-30**) desestimó la demanda de **Kenjiro Tsuda** contra una cuenta de
+TikTok que clonó su voz —la cuenta ya estaba cerrada— pero **reconoció
+expresamente que la voz puede estar protegida por derechos de publicidad**. El
+panel del **Ministerio de Justicia** aprobó directrices en borrador (julio 2026):
+usar IA para hacer una canción con la voz de alguien **puede infringir incluso
+si se indica el uso de IA y aunque no haya ánimo de lucro**. **Japan Actors
+Union**, directrices del **2026-10-15**: autorización, control del dato de voz,
+remuneración. 🔵 **Lectura para arquitectura: en Japón, DECLARAR que es IA no te
+exime. ⇒ el eslabón que vale aquí es el 3 (permiso), no el 4 (marca).** Es la
+región que más claramente invalida la estrategia de «etiqueto y listo».
+
+⚠️ **COREA: no se localizó nada.** Se buscó protección de voz/imagen de
+intérpretes en Corea y no apareció ni ley, ni sentencia, ni directriz sectorial.
+**No se concluye que no exista; se declara que no es localizable con términos en
+inglés desde este entorno.** Antes de una propuesta en Corea, búsqueda en
+coreano.
+
+### 🧩 Receta 138: **El entregable para la ÚNICA ley del mundo que nombra al actor de doblaje** (LATAM / México)
+
+**El disparador.** Reformas a la **Ley Federal del Derecho de Autor** (art.
+**87**) y a la **Ley Federal del Trabajo**: aprobadas por la Cámara de Diputados
+en **abril de 2026**, **publicadas en el DOF en mayo de 2026**, en vigor al día
+siguiente. El uso de voz o imagen mediante IA exige **autorización expresa,
+previa e informada** y genera **remuneración**. Alcance reportado:
+**locutores comerciales, actores de doblaje, narradores, cantantes, músicos y
+bailarines**. Multas reportadas de **hasta 40.000 días de salario**.
+
+**El cableado.** Receta 134, con dos campos que sólo México obliga a probar:
+
+1. **«Previa e informada» es una marca de TIEMPO y de CONTENIDO**: el asiento
+   tiene que probar que la autorización es **anterior** al uso y que el titular
+   **supo para qué**. ⇒ sellado de tiempo con tercero, no `created_at` de tu
+   base de datos.
+2. 🔴 **«Genera remuneración» convierte el expediente en un hecho CONTABLE.** El
+   asiento debe enlazar con el pago. **Es el único sitio de las cuatro regiones
+   donde el registro de consentimiento toca el libro mayor** ⇒ reutiliza el
+   camino del dinero del **cycle 20** y el payout al creador del **cycle 33**
+   en vez de construir otro.
+3. **Localización del doblaje como caso de primera clase**: México es el centro
+   del doblaje al español de la industria. Un juego que se dobla en México con
+   voces sintéticas cae en esta ley **aunque el estudio esté en otra región**.
+
+⚠️ **LA AMBIGÜEDAD QUE HAY QUE RESOLVER ANTES DE COMPROMETER ARQUITECTURA, y no
+se pudo cerrar en este pass:** *Heraldo de México* y *Los40* describen una
+**PROHIBICIÓN** del uso de IA en el doblaje (ligada al art. 29 de la Ley Federal
+de Cine y Audiovisual); las fuentes oficiales y legislativas describen un
+**régimen de autorización expresa y pago**. **`dof.gob.mx` da HTTP 000 desde
+este entorno y el texto publicado no se pudo leer.** 🔴 **La diferencia decide
+el proyecto: un régimen de consentimiento se cumple con el expediente de la
+Receta 134; una prohibición no se cumple con ningún software.** **Verificar en
+el DOF antes de prometer.**
+
+**Brasil, para encuadrar.** El **PL 2338/2023** lo aprobó el **Senado el
+2024-12-10** y a **2026-10-17** seguía sin dictamen del relator en la Comissão
+Especial de la Câmara; el relator **Aguinaldo Ribeiro** dijo el **2026-08-24**
+que la votación quedaba para después de las elecciones. **No es ley**, y el
+capítulo de derechos de autor está en disputa (**50+ entidades** del sector
+creativo reaccionaron en mayo de 2026). ⚠️ No se localizó nada específico sobre
+voz ni doblaje en el texto; `camara.leg.br` HTTP 000.
+
+🟢 **Ventaja de Globant, concreta: LATAM es la región donde este plano ya es
+DERECHO VIGENTE y no previsión — México tiene ley publicada mientras el NO FAKES
+Act sigue bloqueado en el Senado y el PL 2338 sigue parado. Un estudio que dobla
+al español en México necesita el expediente HOY, y el mismo artefacto sirve
+después para el convenio de SAG-AFTRA en NA y para el Art. 50 en EMEA. Se
+construye una vez por el mercado más obligado y se reutiliza en los otros
+tres.**
+
+🔵 **Y el argumento que cierra cualquiera de las cinco recetas, medido en el
+pass:** en este plano **el daño reputacional llega antes que la multa**. Aspyr
+retiró las voces de IA de Tomb Raider **en semanas** por un *cease and desist*
+de la propia actriz, no por una sanción; Embark empezó en **marzo de 2026** a
+sustituir las voces de IA de *Arc Raiders* por humanas y en **noviembre de 2026**
+reconoció que la crítica era justa. Reed Smith documenta *review-bombing* y
+**peor recomendación en los juegos que DECLARAN uso de IA generativa**. ⇒ **El
+expediente de consentimiento no se vende como cumplimiento: se vende como la
+única forma de poder DECLARAR sin que la declaración te cueste el lanzamiento.**

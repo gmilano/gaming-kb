@@ -1,8 +1,143 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
+
+## 🆕 2026-12-08 — pass cycle 42: **el plano del ACTOR SINTÉTICO** — la capa que FABRICA la réplica es 373 repos, la que REGISTRA EL PERMISO son 2, y el permiso es lo ÚNICO que regulan las cuatro regiones
+
+**Frontera con el cycle 41 y con el cycle 28, declarada antes de enumerar.** El
+cycle 28 midió el *runtime de audio* —el sonido que el juego PRODUCE—. El cycle
+41 midió **la voz del JUGADOR en vivo** como objeto de un deber de moderación.
+Este pass mide una tercera cosa que no es ninguna de las dos: **la voz y la
+imagen de la PERSONA QUE INTERPRETA** —el actor, el locutor, el que hace mocap—
+como objeto de un deber de *consentimiento*. No es moderación: es derecho de
+imagen, contrato laboral y derecho de autor. Censo previo con `grep -rwFio`
+sobre 38.799 líneas: `digital replica`, `replica digital`, `SAG-AFTRA`,
+`likeness`, `voice actor`, `actor de voz`, `performer`, `synthetic performer`,
+`motion capture`, `mocap`, `voice cloning`, `clonación de voz`,
+`consentimiento del actor` = **0 en las trece.**
+
+🔵 **Lo que NO era virgen se declara en vez de revenderse:** `TTS` **85 — es la
+capa técnica de síntesis, ya tabulada en el cycle 41**, `NO FAKES` 7, `deepfake`
+4, `doblaje` 4, `derecho de imagen` 3, `ELVIS Act` 2, `dubbing` 2,
+`right of publicity` 1, `residual` 1, `intérprete` 1.
+
+### ★★★ El censo agéntico del plano, por término, medido hoy en `search/repositories`
+
+| Consulta (`in:name,description`) | Repos | Lectura |
+|---|---|---|
+| `voice cloning agent` | **373** | la capa que FABRICA la réplica es abundante… |
+| `deepfake detection agent` | **101** | …la que la CAZA después existe… |
+| `voice watermark` | **81** | …la que la MARCA también… |
+| `synthetic performer` | **15** | …el término del oficio casi no devuelve software… |
+| `talent rights management` | **4** | …y de los 4, **dos son volcados de texto sin código** |
+| `digital replica consent` | **2** | |
+| `voice actor consent` | **2** | **y los 2 son el MISMO proyecto en dos cuentas distintas** |
+| **`likeness rights management`** | **🔴 0** | **y el registro de derechos de imagen no existe** |
+
+🔴 **373 → 2. Un factor de ~186× entre FABRICAR la réplica y REGISTRAR EL
+PERMISO.** Y el permiso no es un detalle del plano: es **lo único que las cuatro
+regiones regulan de verdad** (SAG-AFTRA exige consentimiento escrito; China
+exige consentimiento previo explícito; México exige autorización expresa, previa
+e informada; Dinamarca prohíbe publicar sin consentimiento). ⇒ **La capa abierta
+sabe hacer exactamente lo que la ley vigila, y no sabe documentar lo que la ley
+exige.**
+
+### 🔴 El censo de la capa de consentimiento, repo a repo — por qué «2» es peor que «0»
+
+Medido hoy, con `size` y `created_at` de la API:
+
+| Repo | ★ | Tamaño | Veredicto |
+|---|---|---|---|
+| [jsamuelkamau-dot/likenessguard](https://github.com/jsamuelkamau-dot/likenessguard) | **2** | 43.807 KB | El único con volumen real del censo. `NOASSERTION`, 2 forks, creado 2026-04-28. |
+| [joey-jam/Timbre](https://github.com/joey-jam/Timbre) | **0** | **2 KB** | «Voice performance rights registry» — **2 KB es un README, no un registro.** |
+| [danny-tonni/Timbre](https://github.com/danny-tonni/Timbre) | **0** | 24 KB | 🔴 **Misma descripción y MISMA fecha de creación (2026-03-22) que el anterior: es el mismo proyecto duplicado en dos cuentas.** Sin licencia. |
+| [jiggleangelo/vellumgrant](https://github.com/jiggleangelo/vellumgrant) | **0** | 78 KB | MIT. Se autodescribe **«AI-built»** en la propia descripción del repo. |
+
+🟢 **REGLA, y es nueva para esta página: cuando un `total_count` es de un dígito,
+NO basta con anotar el número — hay que abrir los repos y contar los
+DUPLICADOS.** Aquí el censo dice «2» y la realidad dice **«1 proyecto de 2 KB,
+publicado dos veces»**. Un conteo de 2 que son 1 engaña más que un 0 honesto,
+porque un 0 manda a construir y un 2 manda a evaluar algo que no existe.
+
+### ⚠️ Trampa de HOMÓNIMO del plano, y es la más caradura que esta KB ha medido
+
+`consent management` devuelve **1.087 repos** y **la cabeza entera de la
+distribución es consentimiento de COOKIES**, no de personas:
+
+| Repo | ★ | Licencia | Qué es realmente |
+|---|---|---|---|
+| [segmentio/consent-manager](https://github.com/segmentio/consent-manager) | 345 | MIT | plugin de consentimiento para `analytics.js` |
+| [hypershiphq/react-cookie-manager](https://github.com/hypershiphq/react-cookie-manager) | 281 | MIT | banner de cookies en React |
+| [MathRobin/Never-Consent](https://github.com/MathRobin/Never-Consent) | 257 | MIT | extensión para **rechazar** banners GDPR |
+| [cliqz-oss/re-consent](https://github.com/cliqz-oss/re-consent) | 105 | MPL-2.0 | extensión de gestión de banners |
+| [WordPress/wp-consent-level-api](https://github.com/WordPress/wp-consent-level-api) | 95 | GPL-2.0 | API de nivel de consentimiento para plugins WP |
+
+🔴 **Cero de los cinco tiene nada que ver con el consentimiento de un
+intérprete.** «Consent» en open source significa **cookies**. Un equipo que
+busque «consent management» para este plano aterriza en *widgets de banner
+GDPR* —otro objeto jurídico por completo— y concluirá que la capa existe.
+⇒ Se suma al registro de homónimos junto al `VAST` del cycle 33
+(*VAST-AI-Research* vs el spec del IAB) y el `ESRB` del cycle 31.
+
+🔵 **Y un segundo homónimo, de la misma consulta:** `provenance agent` devuelve
+**2.761** repos, pero es **linaje de DATOS** (data provenance), no procedencia de
+contenido. El término útil de este plano es `c2pa`, que devuelve **32**.
+
+🟡 **Y dos repos BASURA que `in:name,description` no filtra:**
+[jettbrains/-L-](https://github.com/jettbrains/-L-) (★178, GPL-3.0) es el texto
+de un *W3C Strategic Highlights* de 2019, y
+[Rastaman4e/-1](https://github.com/Rastaman4e/-1) (★84) son los **términos de
+servicio de NiceHash**. Los dos entran en el censo de `consent management` por
+contener la palabra en prosa. ⇒ **Un `total_count` incluye volcados de texto con
+estrellas; la popularidad no prueba que haya código.**
+
+### 🟢 La capa que SÍ se puede usar, y es la de FABRICAR y MARCAR (no la de consentir)
+
+Verificado hoy repo a repo, con la licencia leída por bytes en `raw.../HEAD/`:
+
+| Repo | ★ | Licencia (leída por bytes) | Último push | Para qué sirve en el plano |
+|---|---|---|---|---|
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | **28.560** | **MIT** (1.067 B · `c1e82fe06523`) | 2026-11-04 | 🟢 **La única pieza de CLONADO con grant permisivo de punta a punta.** Vendorizable. |
+| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | **14.963** | **Apache-2.0** | 2026-03-17 | Alternativa permisiva con patente concedida. |
+| [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) | 814 | **MIT** (1.088 B · `b93be90515cc`) | 2026-11-03 | Marca de agua de AUDIO, payload de 16 bits. |
+| [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | 834 | **MIT** (1.087 B · `a45a376fb0fc`) | 2026-11-10 | Lo mismo para VÍDEO. |
+| [resemble-ai/Perth](https://github.com/resemble-ai/Perth) | 550 | **MIT** (1.068 B · `4dfc4991c7c5`) | 2026-09-02 | Marca de agua de audio, del mismo autor que Chatterbox. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 464 | **MIT OR Apache-2.0** (ver trampa abajo) | **2026-12-08 (hoy)** | El manifiesto de procedencia C2PA. |
+| [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | 38.065 | **Apache-2.0** (12.331 B · `0e03e3911e0a`) | 2026-12-07 | Captura de landmarks de cara y pose. |
+| [laiyingxin2/DADF](https://github.com/laiyingxin2/DADF) | 462 | **MIT** (1.069 B · `5eabac9ffae4`) | 2026-01-06 | Detección de deepfake, permisiva y reciente. |
+
+🔴 **Las tres piezas que NO se pueden embarcar, y las tres tienen más estrellas
+que las que sí:**
+
+- [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) — **★38.399,
+  la pieza MÁS ESTRELLADA del plano, y su último push es 2025-04-19: lleva ~20
+  MESES PARADA.** Su `LICENSE` (1.057 B · `2d29d020b993`) **no tiene línea de
+  título**: empieza «Copyright 2024 MyShell.ai» y usa **comillas tipográficas**
+  (“Software”) en vez de ASCII. La insignia de la API dice `MIT` igualmente.
+- [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) — ★34.068.
+  Su `LICENSE` son **19.685 B** (`3109ed8be76e`) y es una **FISH AUDIO COMMUNITY
+  LICENSE AGREEMENT, «Version 1.0 — Last Updated: October 13, 2026»**. No es
+  OSI. API: `Other`. 🔴 **La licencia se actualizó hace menos de dos meses ⇒
+  quien la vendorizó antes tiene un grant DISTINTO del que hay hoy bajo el mismo
+  nombre de repo.**
+- [SCLBD/DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) — ★1.148, el
+  *benchmark* de referencia del plano. `LICENSE` de **43.107 B**
+  (`9610a424dece`), un grant propio de la Chinese University of Hong Kong,
+  Shenzhen. API: `NOASSERTION`. **El patrón de medir no es permisivo.**
+
+### 🔵 Lo que este pass NO reclama como nuevo
+
+[SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) (★15.736) tiene **código MIT**
+(1.068 B · `98230507a05c`) y **TODOS sus checkpoints en `cc-by-nc-4.0`** —
+medido en `src/f5_tts/infer/SHARED.md` (10.047 B · `5476805646eb`), incluidos los
+modelos comunitarios de finés, francés y alemán. **Eso es exactamente la 22ª
+lección del cycle 41 («la licencia que decide si puedes desplegar está en los
+PESOS»), reproducida en este plano. Se declara como CONFIRMACIÓN, no como
+hallazgo.** ⚠️ Y no pudo leerse en origen: **`huggingface.co` da HTTP 000 desde
+este entorno** (el proxy la rechaza), así que la licencia de los pesos se leyó
+en la *model card* del propio repo, no en el host de los pesos.
 
 ## 🆕 2026-12-07 — pass cycle 41: **el plano de LA VOZ EN VIVO** — la capa agéntica de este plano existe para TEXTO, cae a 10 repos para VOZ, y la pieza más estrellada del censo es un MCP de documentación que no modera nada
 

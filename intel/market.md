@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,65 @@ updated: 2026-12-07
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 42 (2026-12-08): **el plano del actor sintético es el primero de esta KB donde el instrumento que obliga en Norteamérica NO ES UNA LEY sino un CONVENIO COLECTIVO — y el primero en que LATAM va delante con norma PUBLICADA Y VIGENTE**
+
+**El plano.** De quién es la voz que el juego REPRODUCE, cuando la generó una
+máquina a partir de una persona real. No es el runtime de audio (cycle 28) ni la
+voz del jugador y su moderación (cycle 41): es **el intérprete** —actor, locutor,
+el que hace mocap— como titular de un derecho.
+
+### 🔴 Las cuatro regiones, y lo que las separa no es el nivel de avance sino la NATURALEZA DEL INSTRUMENTO
+
+| Región | Qué obliga HOY | Naturaleza | Estado | Cómo se cumple |
+|---|---|---|---|---|
+| **North America** | **SAG-AFTRA Interactive Media Agreement** (ratificado jul-2025) | 🔴 **convenio colectivo** | **en vigor** | papel firmado que aguante un arbitraje |
+| **EMEA** | **EU AI Act Art. 50** + **§ 73a** danés | ley | **aplicable desde 2026-08-02; gracia de marcado VENCIDA el 2026-12-02** | marcar la salida y declararlo |
+| **APAC** | **Deep Synthesis Provisions** (2023) + **Medidas de Etiquetado** (2025-09-01) · Japón: **sentencia** de Tokio (2026-09-30) | ley administrativa / **jurisprudencia** | **en vigor** | doble etiqueta + consentimiento previo |
+| **LATAM** | **Ley Federal del Derecho de Autor** de México, art. **87** | 🟢 **LEY PUBLICADA EN EL DOF** | 🟢 **vigente desde may-2026** | autorización previa **+ remuneración** |
+
+🟢 **El titular que contradice el prejuicio del sector: en este plano LATAM va
+DELANTE.** México tiene **ley publicada y vigente** que nombra expresamente a
+los **actores de doblaje**, mientras el **NO FAKES Act** federal estadounidense
+sigue **sin votación en el pleno** —bloqueado por el senador **Ted Cruz** en
+consentimiento unánime— y el **PL 2338/2023** brasileño sigue **parado en la
+Câmara**. Es la segunda vez que esta KB mide a LATAM en cabeza (la primera, el
+cycle 40 con el foro de patentes) y **la primera con norma en vigor y no con
+mera actividad**.
+
+🔴 **Y el dato que decide la arquitectura: el único eslabón que las CUATRO
+regiones vigilan es el CONSENTIMIENTO, y es exactamente el que la capa abierta
+no tiene.** Censo agéntico medido hoy: `voice cloning agent` **373**,
+`deepfake detection agent` **101**, `voice watermark` **81**, frente a
+`digital replica consent` **2**, `voice actor consent` **2** (y los dos son el
+mismo proyecto duplicado en dos cuentas) y `likeness rights management` **0**.
+⇒ **Un factor de ~186× entre fabricar la réplica y registrar el permiso.**
+
+### 🔵 El contexto de industria, y aquí el riesgo REPUTACIONAL llega antes que la multa
+
+- **Arc Raiders (Embark Studios)**: NPCs con voz TTS → reacción de jugadores y
+  desarrolladores; **en marzo de 2026 el estudio empezó a sustituir las voces de
+  IA por humanas**, y un vídeo de **noviembre de 2026** reconoció que la crítica
+  era justa.
+- **Tomb Raider**: una actriz descubrió que **Aspyr** había restaurado su
+  diálogo con un clon de IA **de su propia voz** sin pedírselo; *cease and
+  desist*, y Aspyr **retiró las voces en semanas**.
+- **Mecha BREAK**: reseñas de Steam contra su voz de IA.
+- **Reed Smith**: *review-bombing* a títulos con assets de IA, y **menos
+  recomendaciones** en los juegos que **declaran** uso de IA generativa.
+- **AlixPartners**: múltiplos de valoración **2-3× superiores** para quien
+  integre IA sobre IP fuerte. **Omdia**: el *backlash* de IA como tendencia
+  clave de 2026.
+- 🟡 **KPMG/UNLV, *State of AI in Gaming 2026*** (83 compañías): >80% usa genIA
+  para contenido e *insights*; **agéntica limitada** por compliance y seguridad
+  del jugador; **gobernanza 30/100**; ~1 de cada 5 con ROI real; **58,1% de los
+  reguladores** no cree que el sector pueda autogestionarse. ⚠️ **Ese informe
+  mide *gambling* mucho más que videojuegos: se cita por el índice, no por el
+  alcance** — la misma advertencia que esta KB arrastra desde el cycle 29.
+
+🔴 **Las dos cosas se leen juntas: Aspyr retiró en semanas por una carta, no por
+una multa, y Embark dio marcha atrás por el público, no por el Art. 50. ⇒ un
+entregable que sólo persiga el cumplimiento llega tarde al daño real.**
 
 ## 🔴 Lo que cambió — pass cycle 41 (2026-12-07): **el plano de la voz en vivo es el primero de esta KB donde las cuatro regiones regulan el MISMO acto físico con cuatro disparadores distintos — y en dos de ellas el disparador NO es escuchar, es IDENTIFICAR**
 
@@ -958,6 +1017,59 @@ promociones personalizadas o apuestas sugeridas**; **Carolina del Norte** exige
 documentar y divulgar el uso de sistemas de IA. **No aplica a videojuegos.**
 
 
+
+
+#### 🆕 cycle 42 (2026-12-08) — el plano del actor sintético: **la única región del mundo donde lo que obliga es un CONVENIO COLECTIVO, y por eso el entregable es un artefacto PROBATORIO y no un informe**
+
+**El instrumento vigente no es una ley: es el SAG-AFTRA Interactive Media
+Agreement**, ratificado en **julio de 2025** —el que cerró la huelga de
+videojuegos de 2024-2025—. Lo que exige, medido en los análisis de despacho:
+
+- consentimiento **escrito, «clear and conspicuous»**, en **documento separado o
+  anexo firmado específicamente** (no una cláusula en el alta);
+- **descripción específica del uso pretendido**;
+- 🔴 **prohibición de recogerlo en la contratación inicial para juegos futuros**
+  en la mayoría de los usos;
+- **7,5× scale** para *Real Time Generation* (chatbot con la voz de la réplica
+  dentro del juego);
+- **suspensión del consentimiento durante una huelga**;
+- «IA tradicional» (reducción de ruido) **excluida**.
+
+⚠️ **Corrección de registro, y es el error más fácil de este plano:** el convenio
+ratificado en **junio de 2026** (91,42% de los votos) es el de
+**TV/Theatrical**, **NO** el de videojuegos. Las dos noticias dicen «SAG-AFTRA
+aprueba IA». El contrato de videojuegos sigue siendo el de **julio de 2025**.
+
+**La ley federal NO está.** `NO FAKES Act of 2026` (**S.4591** / **H.R.8915**,
+presentados el **2026-05-20**): salió de Senate Judiciary **por unanimidad**,
+está en el calendario del Senado, y **el senador Ted Cruz bloqueó el
+consentimiento unánime** alegando libertad de expresión. Sin votación registrada
+en ninguna cámara a finales de octubre de 2026. **El 119º Congreso termina el
+2027-01-03** ⇒ o pasa antes, o hay que reintroducirlo. Mientras tanto gobiernan
+el **derecho estatal** (Illinois incorporó las réplicas digitales a su Right of
+Publicity Act, vigente desde agosto de 2024) y el **contrato**.
+
+**La oferta abierta de la región.** El sustrato de este plano es
+institucionalmente norteamericano: **Meta** publica las dos marcas de agua del
+plano ([`audioseal`](https://github.com/facebookresearch/audioseal) ★814 MIT,
+[`videoseal`](https://github.com/facebookresearch/videoseal) ★834 MIT),
+**Google** la captura ([`mediapipe`](https://github.com/google-ai-edge/mediapipe)
+★38.065 Apache-2.0), **Adobe/CAI** la procedencia
+([`c2pa-rs`](https://github.com/contentauth/c2pa-rs) ★464, doble grant MIT *OR*
+Apache-2.0) y **Resemble AI** el clonador permisivo
+([`chatterbox`](https://github.com/resemble-ai/chatterbox) ★28.560 MIT) junto a
+su propia marca de agua ([`Perth`](https://github.com/resemble-ai/Perth) ★550
+MIT). **Es la misma consolidación en instituciones NA que el cycle 25 midió en
+simulación.**
+
+🟢 **Oportunidad concreta:** vender el **expediente de consentimiento como
+artefacto probatorio** (Receta 135) —documento separado exportable, hash
+guardado, bandera de suspensión por huelga con efecto en el *pipeline* de
+inferencia, y contador que separe uso en tiempo real del pregrabado porque la
+tarifa es 7,5×—. 🔴 **El comprador aquí no es compliance: es el departamento
+legal del estudio, porque lo que se discute es un arbitraje sindical, no una
+multa administrativa.** Y es la región donde la oferta abierta es más fuerte y
+la obligación estatutaria más débil: **todo el peso está en el contrato.**
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -1474,6 +1586,59 @@ humano, fundamento, vía de apelación, reloj de retención y **la casilla de si
 conservó audio o sólo transcripción.**
 
 
+
+
+#### 🆕 cycle 42 (2026-12-08) — el plano del actor sintético: **la única región cuyo deber se cumple MARCANDO la salida — y el plazo de marcado venció hace SEIS DÍAS**
+
+**EU AI Act Art. 50**, aplicable desde **2026-08-02**. El *Digital Omnibus*
+aplazó el calendario del **Anexo III** (alto riesgo) pero **no** el Art. 50.
+
+- quien despliegue *deepfakes* de imagen, audio o vídeo debe **revelar que el
+  contenido es generado o manipulado artificialmente**;
+- los proveedores deben incrustar **marcado legible por máquina** en la salida
+  sintética;
+- 🔴 **la gracia para marcar los sistemas que ya estaban en el mercado corrió
+  hasta el 2026-12-02: VENCIÓ HACE SEIS DÍAS.** No queda plazo que planificar.
+- sanciones hasta **15 M€ o el 3%** de la facturación mundial;
+- 🟡 **la excepción que más importa a los videojuegos:** para obras
+  «manifiestamente artísticas, creativas, satíricas o de ficción» el deber se
+  **reduce** a revelar la existencia del contenido sin estorbar su disfrute.
+  **Régimen más ligero, NO exención.**
+
+🔴 **El hueco de doctrina del pass: nadie ha escrito cómo se aplica esa excepción
+a un NPC GENERATIVO EN TIEMPO REAL.** Un *cinematic* es obra de ficción; un NPC
+que improvisa con voz clonada y responde al jugador es obra de ficción **y**
+sistema interactivo a la vez. Ninguna de las fuentes consultadas lo resuelve.
+⇒ **Para un entregable: tratarlo como el caso exigente y documentar el
+razonamiento.**
+
+**Dinamarca, y es un instrumento de otra familia.** Una enmienda al Copyright
+Act introduce el **§ 73a**, que protege **apariencia, voz y movimientos** de
+toda persona física **con independencia de su nacionalidad**; lo ilícito es
+**PUBLICAR**, no fabricar; y se ejecuta por la vía del *takedown* de copyright y
+del **DSA**. ⚠️ **Estado contradictorio en las fuentes:** una dice que el
+Folketing lo **aprobó el 2026-12-03** con efecto **2027-01-01**; otras describen
+el proyecto **L 49**, presentado el **2026-10-08**, como pendiente. **No se pudo
+verificar: `retsinformation.dk` da HTTP 000 desde este entorno.** **Irlanda** ha
+señalado que piensa seguir el modelo danés.
+
+🔴 **Implicación de arquitectura que NO depende de cuál de las dos versiones sea
+cierta: el § 73a protege a extranjeros ⇒ un actor estadounidense puede accionar
+en Dinamarca contra un juego publicado allí.** El canal de **REVOCACIÓN** —el
+eslabón 7, que no existe en abierto— deja de ser una pieza opcional del
+expediente.
+
+**La oferta abierta de la región:** escasa como originadora. Europa consume la
+capa (Meta/Google/Adobe son NA; Qwen3-TTS es APAC) y aporta sobre todo el
+**marco**. La **European Games Developer Federation** centra sus prioridades de
+2026 en **IA liderada por humanos**, mercados justos y **soberanía europea**.
+
+🟢 **Oportunidad concreta:** vender el **paquete de marcado y declaración**
+(Receta 136) — `audioseal` para la marca en señal + `c2pa-rs` para el manifiesto
+firmado, **llevando las dos cosas porque el transcodificador del motor se come
+el metadato C2PA** y hay que verificar DESPUÉS del *build*. 🔴 **El argumento
+comercial es la fecha: el plazo ya venció, así que esto no se vende como
+preparación sino como REMEDIACIÓN, y eso cambia quién firma el presupuesto.**
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -1966,6 +2131,72 @@ expediente.** Un estudio que opere en KR+JP+AU con cuatro posturas y un solo
 calendario.
 
 
+
+
+#### 🆕 cycle 42 (2026-12-08) — el plano del actor sintético: **la región con el régimen más OPERATIVO del mundo (China) y la única donde DECLARAR que es IA no te exime (Japón) — y una pata entera que no se pudo medir**
+
+**China es, medido en este pass, la jurisdicción más operativa del planeta en
+este plano, y lo es desde antes que nadie:**
+
+- **Deep Synthesis Provisions (2023)**: exigen **consentimiento previo y
+  explícito** de la persona cuya imagen, voz o biometría se use en contenido
+  sintético; y —lo que casi ninguna arquitectura implementa— obligan a que **las
+  herramientas que editan una cara o una voz AVISEN al usuario de que debe
+  obtener el consentimiento separado de esa persona**. 🔴 **Eso pone el control
+  en el EDITOR, no en el *pipeline* de publicación.**
+- **Medidas de Etiquetado** (en vigor **2025-09-01**, norma **GB 45438-2025**):
+  **etiqueta explícita** visible o audible **Y etiqueta implícita** en los
+  metadatos, con **identificador del proveedor y del contenido**; las
+  plataformas clasifican lo no etiquetado en tres niveles (metadato verificado /
+  declaración del usuario / rastros detectados).
+- 🔴 **Alcanzan a proveedores de FUERA que sirvan a usuarios en China.**
+- Una respuesta del **Tribunal Supremo Popular de mayo de 2025** considera
+  **infracción** usar una voz procesada con IA sin permiso.
+- ⚠️ **No se localizó ninguna norma específica de VIDEOJUEGOS**: los deberes del
+  sector hay que inferirlos del régimen general. `cac.gov.cn` da **HTTP 000**
+  desde este entorno.
+
+**Japón llegó por la vía judicial, y su conclusión invalida la estrategia fácil:**
+
+- **Tribunal de Distrito de Tokio, 2026-09-30**: **desestimó** la demanda del
+  actor **Kenjiro Tsuda** contra una cuenta de TikTok que clonó su voz —porque
+  la cuenta ya estaba cerrada— pero **reconoció expresamente que la voz de una
+  persona puede estar protegida por derechos de publicidad**.
+- **Ministerio de Justicia**, panel de expertos: aprobó en términos generales
+  unas **directrices en borrador** (julio 2026) según las cuales usar IA para
+  hacer una canción con la voz de alguien **puede infringir sus derechos incluso
+  si se indica el uso de IA y aunque no haya ánimo de lucro**.
+- **Japan Actors Union**, directrices del **2026-10-15**: autorización, control
+  del dato de voz y remuneración adecuada.
+- 🔴 **Lectura de arquitectura: en Japón, ETIQUETAR no exime. ⇒ aquí el eslabón
+  que vale es el 3 (el permiso), no el 4 (la marca).** Es la región que más
+  claramente desmonta el «marco la salida y listo» que sirve en EMEA.
+
+**La oferta abierta de la región** es la única pata donde APAC origina y no sólo
+consume: [`QwenLM/Qwen3-TTS`](https://github.com/QwenLM/Qwen3-TTS) (★14.963,
+**Apache-2.0**) es una de las dos piezas de clonado permisivas del plano, y
+[`fishaudio/fish-speech`](https://github.com/fishaudio/fish-speech) (★34.068) es
+la segunda más estrellada —pero con **community license v1.0 fechada el
+2026-10-13**, no OSI—. El *benchmark* de detección del plano
+([`SCLBD/DeepfakeBench`](https://github.com/SCLBD/DeepfakeBench), ★1.148) es de
+**CUHK-Shenzhen** y lleva **grant propio de 43.107 B**, no permisivo.
+⇒ **APAC produce la capa y la produce con licencias que hay que leer.**
+
+⚠️ **PATA QUE FALTA, Y SE DECLARA EN VEZ DE CALLARSE: COREA.** Se buscó
+protección de voz e imagen de intérpretes en Corea y **no apareció nada
+relevante** —ni ley, ni sentencia, ni directriz sectorial—. **No se concluye que
+no exista: se declara que no es localizable con términos en inglés desde este
+entorno** y que haría falta búsqueda en coreano. Es un hueco de MEDICIÓN, no un
+hallazgo de ausencia, y afecta a una de las tres grandes economías de juego de
+la región.
+
+🟢 **Oportunidad concreta:** la **doble etiqueta + el gate en la herramienta de
+autoría** (Receta 137). La etiqueta implícita la dan `audioseal` y `c2pa-rs`; la
+**explícita es diseño de UI y no hay repo que la dé**; y el aviso de
+consentimiento **dentro del editor interno** es un requisito que ningún estudio
+occidental tiene implementado y que China exige desde 2023. 🔴 **Para un estudio
+que publique en China, esto no es una mejora: es condición de entrada, y aplica
+aunque el estudio esté fuera.**
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -2503,6 +2734,77 @@ es la función sino la PRUEBA de que estaba apagado antes del consentimiento. So
 24 días, el requisito es claro y la oferta abierta no lo cubre.** (Receta 133.)
 
 
+
+
+#### 🆕 cycle 42 (2026-12-08) — el plano del actor sintético: **la ÚNICA región del mundo medida en este pass con LEY PUBLICADA Y VIGENTE que nombra al actor de doblaje — y por primera vez LATAM no va por detrás, va primero**
+
+**México tiene ley, está publicada y está en vigor.** Reformas a la **Ley Federal
+del Derecho de Autor** (artículo **87**) y a la **Ley Federal del Trabajo**:
+aprobadas por la **Cámara de Diputados en abril de 2026**, **publicadas en el DOF
+en mayo de 2026** y en vigor **al día siguiente**.
+
+- el uso de **voz o imagen mediante IA** exige **autorización expresa, previa e
+  informada** del titular;
+- **genera remuneración**;
+- alcance reportado: **locutores comerciales, actores de doblaje, narradores,
+  cantantes, músicos y bailarines**;
+- multas reportadas de **hasta 40.000 días de salario**.
+
+🟢 **Compárese con las otras tres regiones y el orden se invierte:** el **NO
+FAKES Act** federal estadounidense sigue **bloqueado** (Ted Cruz objetó el
+consentimiento unánime) y el **PL 2338/2023** brasileño sigue **sin dictamen del
+relator**; Dinamarca está en estado **contradictorio** en las fuentes. **México
+es la única con norma vigente y publicada que nombra al oficio.** Es la segunda
+vez que esta KB mide a LATAM en cabeza —la primera fue el cycle 40 con el foro de
+patentes— y **la primera con derecho en vigor en lugar de actividad.**
+
+🔴 **Y el multiplicador que lo hace material para el sector: México es el centro
+del doblaje al español de la industria.** Un juego doblado en México con voces
+sintéticas **cae bajo esta ley aunque el estudio esté en otra región**. No es un
+mercado de destino: es un **eslabón de la cadena de producción** por el que pasa
+el audio en español de medio catálogo global.
+
+⚠️ **LA AMBIGÜEDAD QUE NO SE PUDO CERRAR Y QUE DECIDE EL PROYECTO.** Las fuentes
+se contradicen sobre la NATURALEZA de la norma:
+
+| Fuente | Qué dice |
+|---|---|
+| *Heraldo de México*, *Los40* | 🔴 **PROHIBICIÓN** del uso de IA en el doblaje, ligada al art. **29** de la Ley Federal de Cine y Audiovisual |
+| Fuentes oficiales y legislativas | 🟢 **Régimen de AUTORIZACIÓN EXPRESA + PAGO**, no prohibición total |
+
+**`dof.gob.mx` da HTTP 000 desde este entorno y el texto publicado no se pudo
+leer.** 🔴 **La diferencia no es matiz: un régimen de consentimiento se cumple
+con un expediente de consentimiento (Receta 138) y una prohibición no se cumple
+con ningún software.** ⇒ **Verificar en el DOF antes de comprometer arquitectura
+o prometer un entregable.**
+
+**Brasil, para encuadrar la región.** El **PL 2338/2023** fue aprobado por el
+**Senado el 2024-12-10**; a **2026-10-17** seguía esperando el dictamen del
+relator en la **Comissão Especial** de la Câmara, y el relator **Aguinaldo
+Ribeiro** declaró el **2026-08-24** que la votación quedaba para **después de las
+elecciones de octubre**. **No es ley.** El **capítulo de derechos de autor está
+en disputa**: más de **50 entidades** del sector creativo reaccionaron en mayo de
+2026 a la posibilidad de que se recortara. ⚠️ **No se localizó nada específico
+sobre voz, imagen ni doblaje en su texto**; `camara.leg.br` da HTTP 000.
+
+**Adopción y mercado.** **Bain** (ago-2026) sitúa el futuro del gaming
+latinoamericano en **adolescentes, compra directa y personalización con IA**. Un
+estudio presentado en **PGB Latam 2026** reporta que el consumidor
+latinoamericano está **más abierto a la IA en gaming de lo esperado**. En
+contraste, una advertencia del **PNUD** sobre el retraso de la región en
+adopción de IA sigue circulando. ⚠️ **Buena parte del material regional
+disponible es de *iGaming* (apuestas), no de videojuegos: se cita con la misma
+reserva que el informe KPMG/UNLV.**
+
+🟢 **Oportunidad concreta y es la más fuerte de las cuatro regiones:** construir
+el **expediente de consentimiento con sellado de tiempo de tercero y enlace
+CONTABLE al pago** (Receta 138). México es **el único sitio de las cuatro
+regiones donde el registro de consentimiento toca el libro mayor**, porque la
+norma obliga a remunerar ⇒ **se reutiliza el camino del dinero del cycle 20 y el
+payout al creador del cycle 33 en lugar de construir otro**. 🔴 **Y el argumento
+de secuencia: se construye UNA vez para el mercado más obligado (México, ya
+vigente) y el mismo artefacto sirve después para el convenio de SAG-AFTRA en NA
+y para el Art. 50 en EMEA.**
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -2736,6 +3038,100 @@ IA sobre IP fuerte (**es un pronóstico, no un resultado medido**); y se reporta
 **más de 10.000 despidos** en la industria en el primer semestre. ⚠️ **Casi todo
 son informes de consultora o prensa sectorial.**
 
+
+
+#### 🆕 cycle 42 (2026-12-08) — el plano del actor sintético: **la capa abierta sabe FABRICAR, MARCAR y DETECTAR, y no sabe CONSENTIR — un factor de ~186× en el único eslabón que las cuatro regiones vigilan**
+
+**El censo agéntico del plano, medido hoy en `search/repositories`:**
+
+| Eslabón | Consulta | Repos |
+|---|---|---|
+| Fabricar la réplica | `voice cloning agent` | **373** |
+| Detectar la réplica ajena | `deepfake detection agent` | **101** |
+| Marcar la salida | `voice watermark` | **81** |
+| Nombrar el oficio | `synthetic performer` | **15** |
+| Gestionar derechos de talento | `talent rights management` | **4** (dos son volcados de texto) |
+| Registrar el permiso | `digital replica consent` | **2** |
+| Registrar el permiso | `voice actor consent` | **2** (el mismo proyecto, dos cuentas) |
+| **Registrar derechos de imagen** | `likeness rights management` | **🔴 0** |
+
+🔴 **373 → 2. Y el permiso no es un detalle del plano: es lo ÚNICO que las
+cuatro regiones regulan de verdad.** SAG-AFTRA exige consentimiento escrito;
+China, consentimiento previo y explícito; México, autorización expresa, previa e
+informada; Dinamarca prohíbe publicar sin consentimiento. ⇒ **La capa abierta
+sabe hacer exactamente lo que la ley vigila y no sabe documentar lo que la ley
+exige.**
+
+🔵 **Y la razón del hueco es distinta de la del cycle 41, lo que lo hace más
+interesante.** Allí el hueco (motivar una decisión de moderación) era **legal**:
+la ley pedía un artefacto que nadie había construido. Aquí el hueco es **de
+INCENTIVO**: un registro de consentimientos **no mejora el producto de nadie**
+—no hace mejores voces ni mejores detectores—, sólo **reduce el riesgo de quien
+paga**. ⇒ **Es el primer plano de esta KB cuyo eslabón ausente no es difícil,
+es ABURRIDO.** Un expediente de consentimiento es un CRUD con firma, sellado de
+tiempo y política de retención. **Que no exista a 373 repos de distancia del
+clonador no es un problema técnico: es un problema de reparto del beneficio.**
+
+**El mapa de quién manda en cada eslabón** (y es casi todo norteamericano):
+
+| Eslabón | Quién lo publica | Pieza | Licencia |
+|---|---|---|---|
+| Capturar | **Google** | `mediapipe` ★38.065 | Apache-2.0 |
+| Capturar (cuerpo) | FreeMoCap Foundation | `freemocap` ★10.991 | 🔴 AGPL-3.0 |
+| Fabricar | **Resemble AI** (NA) | `chatterbox` ★28.560 | 🟢 MIT |
+| Fabricar | **Alibaba/Qwen** (APAC) | `Qwen3-TTS` ★14.963 | 🟢 Apache-2.0 |
+| Marcar | **Meta** | `audioseal` ★814 / `videoseal` ★834 | 🟢 MIT |
+| Declarar | **Adobe/CAI** | `c2pa-rs` ★464 | 🟢 MIT OR Apache-2.0 |
+| Detectar | un autor individual | `DADF` ★462 | 🟢 MIT |
+| **Consentir** | 🔴 **NADIE** | — | — |
+
+⚠️ **Tres homónimos y dos basuras que contaminan el censo de este plano, y
+conviene dejarlos escritos:** `consent management` devuelve **1.087** repos y la
+cabeza entera es **consentimiento de COOKIES** (segmentio ★345,
+react-cookie-manager ★281, Never-Consent ★257, re-consent ★105,
+wp-consent-level-api ★95) — **cero tienen que ver con un intérprete**;
+`provenance agent` devuelve **2.761** y es **linaje de DATOS**, no procedencia de
+contenido (el término útil, `c2pa`, devuelve **32**); y dentro de
+`consent management` entran dos **volcados de texto con estrellas**
+([jettbrains/-L-](https://github.com/jettbrains/-L-) ★178, un informe del W3C de
+2019, y [Rastaman4e/-1](https://github.com/Rastaman4e/-1) ★84, los términos de
+servicio de NiceHash). ⇒ **Un `total_count` no prueba que haya código, y la
+popularidad tampoco.**
+
+🟢 **La oportunidad global, en una frase:** las piezas para **capturar,
+fabricar, marcar, declarar y detectar** existen, son **permisivas** y se
+vendorizan; **el expediente de consentimiento hay que construirlo**, es **el
+mismo componente para las cuatro regiones** (sólo cambia qué debe probar), y es
+**la única pieza que ningún proveedor del mercado tiene incentivo para
+publicar**. **Quien lo construya una vez lo vende cuatro.**
+
+### 🔴 Huecos declarados del pass cycle 42
+
+1. 🔴 **CERO textos primarios leídos — SÉPTIMO PASS CONSECUTIVO con el mismo
+   defecto de red.** Medido host por host con `curl`: `eur-lex.europa.eu`
+   **000**, `sagaftra.org` **000**, `congress.gov` **000**,
+   `retsinformation.dk` **000**, `cac.gov.cn` **000**, `dof.gob.mx` **000**,
+   `camara.leg.br` **000**, `huggingface.co` **000** (el proxy los rechaza con
+   403). **Todo el apartado regulatorio viene de despachos y prensa
+   secundaria.**
+2. 🔴 **`huggingface.co` inalcanzable es un hueco MATERIAL:** la licencia de los
+   pesos de F5-TTS vive allí y se leyó en la *model card* del repo, no en el
+   host de los pesos.
+3. ⚠️ **Dinamarca sin resolver:** ¿aprobada el 2026-12-03 con efecto 2027-01-01,
+   o proyecto L 49 pendiente?
+4. ⚠️ **México sin resolver: ¿prohibición o autorización?** Es la ambigüedad más
+   cara que queda abierta, porque cambia el entregable.
+5. ⚠️ **COREA: pata regional entera no localizada.** Haría falta búsqueda en
+   coreano.
+6. 🔴 **La excepción artística del Art. 50 aplicada a NPCs generativos en tiempo
+   real: sin doctrina localizada.**
+7. 🟡 **El benchmark KPMG/UNLV mide *gambling* mucho más que videojuegos**; se
+   cita por el índice, no por el alcance.
+8. 🔴 **No se midió la pata de MOCAP FACIAL propietaria** (MetaHuman Animator,
+   Faceware): el plano se midió por la voz.
+9. ⚠️ **Discrepancia abierta con el cycle 41** en el blob SHA del AGPL de
+   `element-hq/synapse` (ver `repos/trending.md`): mismo tamaño, SHA distinto.
+   No se resuelve aquí.
 ### 🔴 Huecos declarados del pass cycle 41
 
 1. ⛔ **EL MAYOR Y ES ESTRUCTURAL: `huggingface.co` NO RESUELVE (`ENOTFOUND`)

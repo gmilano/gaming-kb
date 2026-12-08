@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2350,3 +2350,80 @@ siendo el libro mayor de la decisión — cuarta vez consecutiva que esta págin
 llega a esa misma frase desde un plano distinto.** 🟢 **Y por primera vez hay un
 esquema oficial contra el que validarlo: el de la base de datos de transparencia
 del DSA de la Comisión (GPL-2.0 ⇒ se lee, no se vendoriza).**
+
+## 🏆 Pass 2026-12-08 (cycle 42) — el tier de **plataforma que guarda el permiso del intérprete**: **cero zonas de aterrizaje**, y el QUINTO veredicto que esta página no había tenido — el catálogo abierto adyacente existe, es grande, y su fichero de licencia NO CONCEDE NADA
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza» para
+un plano, y la primera en que el fallo no está en la oferta ni en la licencia:
+está en que el fichero de licencia es un PUNTERO a una carpeta.**
+
+Lo que este plano necesita alojar no es la voz ni el modelo: es **el
+expediente** —quién consintió, a qué uso exacto, con qué fecha, por cuánto
+tiempo, con qué contraprestación, y cómo se revoca—. Medido hoy, **no existe
+ninguna plataforma abierta de eso**, y las adyacencias razonables (DAM, gestión
+de activos con *releases*) traen cada una su propio problema.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [pimcore/pimcore](https://github.com/pimcore/pimcore) | ✅ | 🔴 **POCL — «Pimcore Open Core License»** (`LICENSE.md` 24.927 B · `3d9dd8fecf26`); API: `NOASSERTION` | **3.895** | DAM/PIM maduro, la adyacencia más creíble para guardar el expediente junto al activo. 🔴 **Pero la cláusula 3.4 prohíbe expresamente (a) usar Pimcore GPLv3 junto a software POCL y (b) volver de POCL a GPLv3.** Eso no es una licencia dual cómoda: es una **puerta de un solo sentido**. Auditar ANTES de elegir edición, porque la elección no se puede revertir. |
+| [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | ✅ | 🔴 **el fichero de licencia NO CONCEDE NADA** — ver abajo | 101 | DAM abierto con push de **hoy** (2026-12-08). Funcionalmente apto para custodiar ficheros de consentimiento. 🔴 **Pero su grant es ilegible desde el árbol: no se puede dictaminar sin abrir `documentation/licenses/` fichero a fichero.** |
+| **Capa de consentimiento específica** | ❌ | — | — | 🔴 **CERO. El censo entero (`digital replica consent` 2, `voice actor consent` 2, `likeness rights management` 0) son repos de ★0-★2, uno de 2 KB y dos que son el mismo proyecto duplicado.** |
+| **CMPs de cookies** | ✅ | MIT / MPL-2.0 / GPL-2.0 | 345 / 281 / 95 | ⚠️ **TRAMPA, no solución.** `consent management` devuelve 1.087 repos y la cabeza entera es consentimiento de COOKIES (segmentio/consent-manager, react-cookie-manager, wp-consent-level-api). **Otro objeto jurídico por completo.** Un catálogo que parece cubrir el tier y no lo roza. |
+
+### ★★★ El quinto veredicto de esta página: un `LICENSE` que es una REDIRECCIÓN
+
+Esta página ha emitido antes cuatro veredictos distintos sobre un tier (hay zona
+de aterrizaje / la hay y es copyleft / no la hay / el canal devuelve resultados
+que pasan el filtro de popularidad y están vacíos). **Hoy aparece un quinto, y
+no es sobre la oferta: es sobre la LEGIBILIDAD del grant.**
+
+Medido ruta por ruta en `resourcespace/resourcespace`:
+
+| Ruta probada | HTTP |
+|---|---|
+| `LICENSE` | **404** |
+| `LICENSE.txt` | **404** |
+| `LICENSE.md` | **404** |
+| `COPYING` | **404** |
+| **`license.txt`** (en minúscula) | **200** |
+
+Y el contenido **completo** de ese fichero es una frase:
+
+> `Please see the "documentation/licenses" folder for all applicable licenses.`
+
+🔴 **Dos fallos encadenados, y conviene no confundirlos porque se arreglan
+distinto:**
+
+1. **El NOMBRE**: sólo existe en minúscula ⇒ un escáner sensible a mayúsculas no
+   encuentra nada y reporta «sin licencia». **Esto se arregla configurando el
+   escáner.**
+2. **El CONTENIDO**: el fichero que sí existe **no contiene ninguna concesión**,
+   sólo una redirección a una carpeta. **Esto NO lo arregla ningún escáner.**
+   Exige que una persona abra el árbol y lea los ficheros de esa carpeta uno a
+   uno — y para un DAM con dependencias, «todas las licencias aplicables» puede
+   ser una lista larga.
+
+🟢 **REGLA: `NOASSERTION` en la API tiene al menos tres causas distintas que
+esta flota venía mezclando — (a) doble grant estilo Rust sin `LICENSE` único
+(`c2pa-rs`, y aun así la API le da `Other` mientras a `c2patool` le da
+`Apache-2.0` con LOS MISMOS BLOBS), (b) licencia propia no OSI (`fish-speech`,
+`DeepfakeBench`, `pimcore`), y (c) fichero presente y VACÍO DE GRANT
+(`resourcespace`). Las tres se ven igual en la insignia y exigen tres acciones
+distintas.**
+
+### 🔵 Qué significa este tier para una propuesta, en una frase
+
+🔴 **No hay plataforma que comprar ni que alojar para el eslabón que la ley
+vigila.** Las cuatro regiones exigen prueba de consentimiento —SAG-AFTRA por
+contrato, China por norma administrativa, México por ley publicada, Dinamarca
+por la vía del copyright— y el mercado abierto ofrece **un DAM con grant
+ilegible, un DAM con licencia de puerta única, y una docena de banners de
+cookies**.
+
+🟢 **Ventaja concreta de Globant: el eslabón ausente es un CRUD con firma,
+sellado de tiempo y política de retención —no es investigación—, y encaja
+encima de Pimcore o ResourceSpace como módulo. Quien lo tenga construido y
+auditado llega a una propuesta de NA con el artefacto que el convenio de
+SAG-AFTRA exige por escrito, y a una de LATAM con el que la ley mexicana ya
+obliga a tener.** ⚠️ Con una condición previa, medida en este pass: **dictaminar
+POCL (cláusula 3.4) antes de elegir Pimcore, porque de POCL no se vuelve.**

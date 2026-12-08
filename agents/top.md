@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -6576,3 +6576,105 @@ GPL-2.0, específico de dominio, y modela la PRESENTACIÓN, no la DECISIÓN** �
 **no cumple ninguna de las tres condiciones. La nominación SOBREVIVE, y por
 cuarta vez consecutiva, desde un plano sin relación con SBOM, aduana ni
 patentes.**
+
+## 🏆 Pass 2026-12-08 (cycle 42) — el plano del **ACTOR SINTÉTICO**: ocho piezas verificadas y las OCHO permisivas, y la **23ª lección: el TAMAÑO EN BYTES de una licencia no es una IDENTIDAD — dos ficheros del mismo tamaño exacto pueden conceder cosas distintas, y una de las colisiones medidas es un simple REAJUSTE DE LÍNEA**
+
+**El plano.** El cycle 28 cubrió el *runtime de audio*. El cycle 41 cubrió **la
+voz del JUGADOR** y su deber de moderación. **Nunca se cubrió de quién es la voz
+que el juego REPRODUCE cuando la generó una máquina a partir de una persona
+real.** Censo de virginidad ANTES de buscar, sobre 38.799 líneas:
+`digital replica` **0**, `replica digital` **0**, `SAG-AFTRA` **0**, `likeness`
+**0**, `voice actor` **0**, `actor de voz` **0**, `performer` **0**,
+`synthetic performer` **0**, `motion capture` **0**, `mocap` **0**,
+`voice cloning` **0**, `clonación de voz` **0**, `consentimiento del actor`
+**0**. 🔵 **Lo que NO era virgen se declara en vez de revenderse:** `TTS` **85 —
+la capa técnica de síntesis ya estaba tabulada en el cycle 41**, `NO FAKES` 7,
+`deepfake` 4, `doblaje` 4, `derecho de imagen` 3, `ELVIS Act` 2, `dubbing` 2,
+`right of publicity` 1, `residual` 1.
+
+### ★★★ La 23ª lección, medida y verificada con `diff` — y corrige el MÉTODO de esta KB
+
+El cycle 39 cerró la huella Apache de esta flota en forma cerrada
+(`11.357 ± la longitud del nombre del concedente`) y los pases posteriores
+empezaron a escribir el tamaño en bytes **como si identificara el grant**. Hoy
+lo falsifico con dos colisiones exactas:
+
+| Colisión | Ficheros | Bytes | blob SHA | Qué los diferencia |
+|---|---|---|---|---|
+| **AGPL-3.0** | `freemocap/freemocap:LICENSE` vs `element-hq/synapse:LICENSE-AGPL-3.0` | **34.523 los dos** | `0ad25db4bd1d` vs `be3f7b28e564` | 🔴 **un REAJUSTE DE LÍNEA en las líneas 636-637: la palabra `by` cruza el salto. Se intercambian un espacio y un `\n` ⇒ los bytes se conservan EXACTOS.** |
+| **MIT** | `laiyingxin2/DADF` vs `Daisy-Zhang/Awesome-Deepfakes-Detection` | **1.069 los dos** | `5eabac9ffae4` vs `ec120c405ebd` | 🔴 **sólo la línea de copyright: `2023 tianrun-chen` y `2021 Daichi Zhang` miden lo mismo.** |
+
+🟢 **REGLA QUE ESTA PÁGINA ADOPTA DESDE HOY: el tamaño en bytes PREDICE la
+familia de la licencia; sólo el `blob SHA` la IDENTIFICA. Cuando dos filas
+empaten en bytes, no concluyas que es el mismo texto — descarga y `diff`.** La
+huella del cycle 39 sigue sirviendo para adivinar sin descargar; no sirve para
+afirmar identidad, y el propio cycle 39 nunca dijo que sirviera.
+
+### ★★★ Y la trampa que lo demuestra desde el otro lado: MISMOS BYTES, INSIGNIA DISTINTA
+
+| Repo | `LICENSE-MIT` | `LICENSE-APACHE` | `license.spdx_id` |
+|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 1.083 B · `e1e3bd7e9efe` | 11.335 B · `758d439916bc` | 🔴 **`Other`** |
+| [contentauth/c2patool](https://github.com/contentauth/c2patool) | 1.083 B · `e1e3bd7e9efe` | 11.335 B · `758d439916bc` | 🟢 **`Apache-2.0`** |
+
+🔴 **Blobs idénticos, veredictos distintos.** Los dos son doble grant **MIT *OR*
+Apache-2.0** al estilo Rust, y ninguno tiene `LICENSE` a secas (404 los dos).
+⇒ **La insignia no es función de los ficheros: es función del detector.**
+
+### 🟢 Los agentes y piezas del plano, verificados hoy en dos canales
+
+`search/repositories` para ★/push y `raw.../HEAD/` para el grant leído por bytes.
+
+| # | Pieza | ★ | Licencia (leída por bytes) | Push | Papel en el plano |
+|---|---|---|---|---|---|
+| 1 | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | **28.560** | **MIT** (1.067 B · `c1e82fe06523`) | 2026-11-04 | 🟢 **La pieza recomendada para FABRICAR la réplica.** Clona y es permisiva de punta a punta ⇒ vendorizable en entregable propietario. |
+| 2 | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | **14.963** | **Apache-2.0** | 2026-03-17 | Alternativa permisiva **con concesión de patente expresa** — preferible si el entregable embarca binario. |
+| 3 | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | **38.065** | **Apache-2.0** (12.331 B · `0e03e3911e0a`) | 2026-12-07 | Captura de landmarks de cara y pose del intérprete. |
+| 4 | [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) | 814 | **MIT** (1.088 B · `b93be90515cc`) | 2026-11-03 | Marca de agua de audio con payload de 16 bits. **El eslabón «marcar» del Art. 50.** |
+| 5 | [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | 834 | **MIT** (1.087 B · `a45a376fb0fc`) | 2026-11-10 | Lo mismo para vídeo. |
+| 6 | [resemble-ai/Perth](https://github.com/resemble-ai/Perth) | 550 | **MIT** (1.068 B · `4dfc4991c7c5`) | 2026-09-02 | Marca de audio del mismo autor que Chatterbox ⇒ un solo proveedor para fabricar y marcar. |
+| 7 | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 464 | **MIT OR Apache-2.0** (ver trampa arriba) | **2026-12-08 (hoy)** | El manifiesto firmado de procedencia. **El eslabón «declarar» del Art. 50.** |
+| 8 | [laiyingxin2/DADF](https://github.com/laiyingxin2/DADF) | 462 | **MIT** (1.069 B · `5eabac9ffae4`) | 2026-01-06 | 🟢 **La ÚNICA pieza de DETECCIÓN permisiva y con push de 2026 del censo.** |
+
+🔴 **Las piezas que NO se pueden embarcar, y tienen MÁS estrellas que las ocho de arriba:**
+
+| Pieza | ★ | Por qué no |
+|---|---|---|
+| [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | **38.399** | 🔴 **La MÁS ESTRELLADA del plano y PARADA desde 2025-04-19 (~20 meses).** Su `LICENSE` (1.057 B · `2d29d020b993`) **no tiene línea de título** —abre con «Copyright 2024 MyShell.ai»— y usa **comillas tipográficas**. La API la badgea `MIT` igualmente. |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | **34.068** | **FISH AUDIO COMMUNITY LICENSE AGREEMENT v1.0, «Last Updated: October 13, 2026»** (19.685 B · `3109ed8be76e`). No es OSI. 🔴 **Grant fechado hace ocho semanas ⇒ quien lo vendorizó antes tiene otro grant bajo el mismo nombre.** |
+| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | 15.736 | Código **MIT** (1.068 B · `98230507a05c`) y **TODOS los checkpoints `cc-by-nc-4.0`** (`src/f5_tts/infer/SHARED.md`, 10.047 B · `5476805646eb`), incluidos los comunitarios de finés, francés y alemán. 🔵 **Es la 22ª lección del cycle 41 reproducida: se declara como CONFIRMACIÓN, no como hallazgo.** |
+| [SCLBD/DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) | 1.148 | Grant propio de CUHK-Shenzhen (43.107 B · `9610a424dece`), `NOASSERTION`, **parado desde 2025-08-20.** El patrón de medir del plano no es permisivo. |
+| [freemocap/freemocap](https://github.com/freemocap/freemocap) | 10.991 | **AGPL-3.0** (34.523 B · `0ad25db4bd1d`). Mocap sin marcadores, vivo (push 2026-12-02), pero **copyleft de red** ⇒ fuera de un entregable propietario sin dictamen. |
+
+### 🔴 El agujero del plano, y es el eslabón que la ley vigila
+
+| Eslabón | Censo agéntico | Capa abierta |
+|---|---|---|
+| Fabricar la réplica | `voice cloning agent` **373** | 🟢 abundante |
+| Marcar la salida | `voice watermark` **81** | 🟢 resuelta |
+| Detectar réplicas ajenas | `deepfake detection agent` **101** | 🟡 literatura sí, despliegue casi no |
+| **REGISTRAR EL CONSENTIMIENTO** | `digital replica consent` **2** · `voice actor consent` **2** · `likeness rights management` **🔴 0** | 🔴 **NO EXISTE** |
+
+🔴 **373 → 2, un factor de ~186×, y los «2» son peor que un 0:** abiertos repo a
+repo, [joey-jam/Timbre](https://github.com/joey-jam/Timbre) pesa **2 KB** (un
+README, no un registro) y
+[danny-tonni/Timbre](https://github.com/danny-tonni/Timbre) tiene **la misma
+descripción y la misma fecha de creación (2026-03-22)** ⇒ **es el mismo proyecto
+duplicado en dos cuentas**. El único con volumen real es
+[likenessguard](https://github.com/jsamuelkamau-dot/likenessguard), con **★2** y
+`NOASSERTION`.
+
+⚠️ **Y el homónimo que lo esconde:** `consent management` devuelve **1.087**
+repos y **la cabeza entera es consentimiento de COOKIES** (segmentio ★345,
+react-cookie-manager ★281, Never-Consent ★257, re-consent ★105,
+wp-consent-level-api ★95). **Cero tienen que ver con un intérprete.** Un equipo
+que busque así concluirá que la capa existe. Se suma al registro de homónimos
+junto al `VAST` del cycle 33 y el `ESRB` del cycle 31.
+
+🟢 **Veredicto de composición para Globant: las ocho piezas de arriba cubren
+CAPTURAR, FABRICAR, MARCAR, DECLARAR y DETECTAR con grant permisivo. Lo que hay
+que CONSTRUIR —porque no existe y es el único eslabón que las cuatro regiones
+regulan— es el REGISTRO DE CONSENTIMIENTOS. Y es un CRUD con firma y
+retención, no investigación: el motivo de que no exista a 373 repos del clonador
+no es dificultad técnica, es que no mejora el producto de nadie, sólo reduce el
+riesgo del que paga.**

@@ -1,8 +1,152 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
+
+## 🆕 2026-12-08 — pass cycle 42: **el plano del actor sintético** — ★★★ **FALSIFICO LA HUELLA POR BYTES QUE ESTA FLOTA USA DESDE EL CYCLE 39: DOS LICENCIAS DEL MISMO TAMAÑO EXACTO NO SON LA MISMA LICENCIA, Y UNA DE LAS COLISIONES ES UN SIMPLE REAJUSTE DE LÍNEA**
+
+### ★★★ La 23ª lección, y corrige el método de esta KB, no el de un tercero
+
+El **cycle 39** cerró en forma cerrada la huella Apache de esta flota
+(`11.357 ± la longitud del nombre del concedente`) y desde entonces los pases
+escriben el tamaño en bytes como si **identificara** el grant. **Medido hoy, eso
+es falso.** Dos colisiones exactas, las dos verificadas descargando los dos
+ficheros y pasándoles `diff`:
+
+**Colisión 1 — AGPL-3.0, 34.523 B los dos, y el contenido DIFIERE:**
+
+| Repo | Fichero | Bytes | blob SHA |
+|---|---|---|---|
+| [freemocap/freemocap](https://github.com/freemocap/freemocap) | `LICENSE` | **34.523** | `0ad25db4bd1d` |
+| [element-hq/synapse](https://github.com/element-hq/synapse) | `LICENSE-AGPL-3.0` | **34.523** | `be3f7b28e564` |
+
+El `diff` da **exactamente dos líneas**, la 636 y la 637, y la diferencia es un
+**REAJUSTE DE LÍNEA** — una palabra que cruza el salto:
+
+```
+< it under the terms of the GNU Affero General Public License as published
+< by the Free Software Foundation, either version 3 of the License, or
+---
+> it under the terms of the GNU Affero General Public License as published by
+> the Free Software Foundation, either version 3 of the License, or
+```
+
+🔴 **`by` se mueve de la línea siguiente al final de la anterior. El número de
+bytes se conserva EXACTO porque sólo se intercambian un espacio y un `\n`.**
+⇒ **Un rewrap es invisible al contador de bytes y visible al SHA.**
+
+**Colisión 2 — MIT, 1.069 B los dos, y difieren SÓLO en el titular:**
+
+| Repo | Bytes | blob SHA | Línea de copyright |
+|---|---|---|---|
+| [laiyingxin2/DADF](https://github.com/laiyingxin2/DADF) | **1.069** | `5eabac9ffae4` | `Copyright (c) 2023 tianrun-chen` |
+| [Daisy-Zhang/Awesome-Deepfakes-Detection](https://github.com/Daisy-Zhang/Awesome-Deepfakes-Detection) | **1.069** | `ec120c405ebd` | `Copyright (c) 2021 Daichi Zhang` |
+
+🔴 **`2023 tianrun-chen` y `2021 Daichi Zhang` miden lo mismo.** La huella del
+cycle 39 (`base ± longitud del nombre`) **predice** este empate, y por eso
+mismo **no puede resolverlo**: dos concedentes distintos con nombres de igual
+longitud caen en el mismo bucket por construcción.
+
+🟢 **REGLA QUE SUSTITUYE A LA PRÁCTICA ACTUAL: el tamaño en bytes es un
+PREDICTOR de familia de licencia; el `blob SHA` es la única IDENTIDAD. Escribe
+los dos, y cuando dos filas empaten en bytes, NO concluyas que es el mismo
+texto: pásales `diff`.** La huella del cycle 39 sigue siendo válida para lo que
+hacía (adivinar la familia sin descargar); lo que no es válido es lo que los
+pases posteriores le añadieron por costumbre.
+
+⚠️ **Y una DIVERGENCIA CON EL REGISTRO DEL CYCLE 41 que no resuelvo, sólo
+señalo.** El cycle 41 anotó el AGPL de `element-hq/synapse` como
+**`LICENSE-AGPL-3.0` 34.523 B · `0d96a4ff68ad`**. Hoy mido el **mismo tamaño** y
+un **SHA distinto** (`be3f7b28e564`). Las dos lecturas no pueden ser ciertas a
+la vez sobre el mismo contenido. Causas posibles, sin poder elegir entre ellas
+desde aquí: el fichero cambió en `HEAD` entre el 7 y el 8 de diciembre, el cycle
+41 midió otra ruta o otro commit, o uno de los dos cálculos de SHA se hizo mal.
+🔵 **Se registra como discrepancia abierta, no como error de nadie — y es
+justamente el fallo que la regla de arriba sirve para detectar.**
+
+### ★★★ Segunda trampa del pass: BYTES IDÉNTICOS, INSIGNIA DISTINTA — la API da dos veredictos para el MISMO grant
+
+Los dos repos de referencia de C2PA, del mismo `contentauth`, llevan **los
+mismos dos ficheros, byte a byte y SHA a SHA**:
+
+| Repo | `LICENSE-MIT` | `LICENSE-APACHE` | `license.spdx_id` de la API | ★ |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 1.083 B · `e1e3bd7e9efe` | 11.335 B · `758d439916bc` | 🔴 **`Other` / NOASSERTION** | 464 |
+| [contentauth/c2patool](https://github.com/contentauth/c2patool) | 1.083 B · `e1e3bd7e9efe` | 11.335 B · `758d439916bc` | 🟢 **`Apache-2.0`** | 181 |
+
+🔴 **Los MISMOS blobs, y la API los clasifica distinto.** Ninguno de los dos
+tiene fichero `LICENSE` a secas (**HTTP 404** en los dos), y los dos son en
+realidad **doble grant MIT *OR* Apache-2.0** al estilo Rust. ⇒ **La insignia de
+la API no es una función de los ficheros de licencia: es una función del
+detector.** Quien elija entre `c2pa-rs` y `c2patool` *por la insignia* creerá
+que uno es permisivo y el otro «desconocido», cuando el derecho que conceden es
+idéntico.
+
+🔵 **Nota sobre la huella Apache del cycle 39:** este `LICENSE-APACHE` mide
+**11.335 B**, que son **22 bytes MENOS** que el `11.357` canónico de la flota.
+Es Apache-2.0 de Adobe sin apéndice de copyright relleno. Encaja con la forma
+del cycle 39 (`11.357 ± …`) y vuelve a demostrar lo de arriba: la forma acierta
+la familia y no identifica el fichero.
+
+### 🔴 Tercera trampa: un `LICENSE` que es un PUNTERO y no una CONCESIÓN
+
+[resourcespace/resourcespace](https://github.com/resourcespace/resourcespace)
+(★101, push de **hoy** 2026-12-08) es el DAM abierto más obvio como zona de
+aterrizaje de este plano. Medido fichero a fichero:
+
+| Ruta probada | HTTP |
+|---|---|
+| `LICENSE` | **404** |
+| `LICENSE.txt` | **404** |
+| `LICENSE.md` | **404** |
+| `COPYING` | **404** |
+| **`license.txt`** (minúscula) | **200** |
+
+Y el contenido completo de ese `license.txt` es **una sola frase**:
+
+> `Please see the "documentation/licenses" folder for all applicable licenses.`
+
+🔴 **El fichero de licencia no concede NADA: es una redirección a una carpeta.**
+La API dice `NOASSERTION`, y por una vez **la API tiene razón**. 🟢 **REGLA: un
+escáner de licencias puede fallar por DOS causas distintas que conviene no
+confundir — (a) el nombre del fichero (aquí, minúscula, que un escáner
+sensible a mayúsculas no encuentra) y (b) que el fichero exista y esté VACÍO DE
+GRANT. Esta segunda no la arregla ningún escáner: exige abrir el árbol.**
+
+### 🟡 Cuarta trampa: una licencia «community» que CAMBIÓ hace ocho semanas
+
+[fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) (★34.068, push
+de hoy) lleva un `LICENSE` de **19.685 B** (`3109ed8be76e`) titulado **FISH
+AUDIO COMMUNITY LICENSE AGREEMENT, «Version 1.0 — Last Updated: October 13,
+2026»**. API: `Other`. No es OSI y no es permisiva.
+
+🔴 **Lo accionable no es que sea restrictiva: es la FECHA.** Un grant fechado
+hace ocho semanas significa que **el repo que un equipo vendorizó en septiembre
+y el repo que tiene el mismo nombre hoy no conceden lo mismo**, y nada en la URL
+lo avisa. 🟢 **REGLA: cuando el `LICENSE` lleve número de versión y fecha —en
+vez de ser el texto canónico de una licencia conocida— anota la FECHA junto al
+SHA, porque es un documento que su autor puede revisar y revisará.**
+
+### 🔵 El resto del censo del plano, verificado y sin trampa
+
+| Repo | ★ | Licencia (leída por bytes) | Push | Papel |
+|---|---|---|---|---|
+| [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | 38.065 | Apache-2.0 (12.331 B · `0e03e3911e0a`) | 2026-12-07 | captura de cara/pose |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | 28.560 | MIT (1.067 B · `c1e82fe06523`) | 2026-11-04 | clonado permisivo |
+| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | 14.963 | Apache-2.0 | 2026-03-17 | clonado permisivo |
+| [freemocap/freemocap](https://github.com/freemocap/freemocap) | 10.991 | **AGPL-3.0** (34.523 B · `0ad25db4bd1d`) | 2026-12-02 | mocap sin marcadores — **copyleft de red** |
+| [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | 834 | MIT (1.087 B · `a45a376fb0fc`) | 2026-11-10 | marca de vídeo |
+| [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) | 814 | MIT (1.088 B · `b93be90515cc`) | 2026-11-03 | marca de audio |
+| [resemble-ai/Perth](https://github.com/resemble-ai/Perth) | 550 | MIT (1.068 B · `4dfc4991c7c5`) | 2026-09-02 | marca de audio |
+| [Daisy-Zhang/Awesome-Deepfakes-Detection](https://github.com/Daisy-Zhang/Awesome-Deepfakes-Detection) | 1.862 | MIT (1.069 B · `ec120c405ebd`) | **2025-09-02** | lista — **parada 15 meses** |
+| [SCLBD/DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) | 1.148 | **grant propio CUHK-Shenzhen** (43.107 B · `9610a424dece`) | **2025-08-20** | benchmark — **no permisivo y parado** |
+
+🔴 **El dato incómodo de la columna «Push»: la capa de DETECCIÓN tiene 16.548
+repos en el censo y su cabeza por estrellas son listas y benchmarks
+académicos, tres de ellos sin tocar desde 2024-2025.** La única pieza de
+detección permisiva y con push de 2026 del censo es `DADF` (★462). ⇒ **Para
+*detectar* hay literatura; para *desplegar* hay un repo.**
 
 ## 🆕 2026-12-07 — pass cycle 41: **el plano de la voz en vivo** — ★★★ **EL MISMO SHA256 APARECE EN DOS KBs DE ESTA FLOTA, Y UN REPO MUERTO CON 2,5× MÁS ESTRELLAS QUE EL VIVO ANUNCIA UNA LICENCIA QUE EL PROYECTO YA NO TIENE**
 

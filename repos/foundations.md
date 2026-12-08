@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -2957,3 +2957,76 @@ respecto existe en abierto — y el único artefacto que lo intenta lo publicó 
 regulador, bajo GPL-2.0, para recibir el informe, no para producirlo.**
 **Cuarta llegada consecutiva de esta KB a la misma frontera** (cycles 38, 39, 40
 y 41), y las cuatro desde planos sin relación entre sí.
+
+## 🏆 Pass 2026-12-08 (cycle 42) — fundaciones del **plano del actor sintético**: capturar al intérprete → fabricar la réplica → **REGISTRAR EL PERMISO** → marcar la salida → declarar la procedencia → detectar la réplica ajena → revocar
+
+**Virgen medido ANTES de abrir el plano**, sobre 38.799 líneas: `digital
+replica` **0**, `SAG-AFTRA` **0**, `likeness` **0**, `voice actor` **0**,
+`performer` **0**, `synthetic performer` **0**, `motion capture` **0**, `mocap`
+**0**, `voice cloning` **0**, `consentimiento del actor` **0**. 🔵 **Lo que NO
+era virgen se declara:** `TTS` **85 — la capa de síntesis ya estaba tabulada**
+desde el cycle 41 (es la razón por la que este pass NO vuelve a tabular motores
+TTS genéricos y sólo mira los que CLONAN una voz concreta), `NO FAKES` 7,
+`deepfake` 4, `doblaje` 4, `derecho de imagen` 3.
+
+### 🔴 El mapa de la capa, eslabón por eslabón — y el eslabón 3 está VACÍO
+
+| # | Eslabón | Repo fundacional | ★ | Licencia (leída por bytes) | Push |
+|---|---|---|---|---|---|
+| 1 | **Capturar** cara y pose | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | **38.065** | **Apache-2.0** (12.331 B · `0e03e3911e0a`) | 2026-12-07 |
+| 1b | **Capturar** cuerpo sin marcadores | [freemocap/freemocap](https://github.com/freemocap/freemocap) | 10.991 | 🔴 **AGPL-3.0** (34.523 B · `0ad25db4bd1d`) | 2026-12-02 |
+| 2 | **Fabricar** la réplica de voz | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | **28.560** | 🟢 **MIT** (1.067 B · `c1e82fe06523`) | 2026-11-04 |
+| 2b | **Fabricar**, alternativa con patente | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | **14.963** | 🟢 **Apache-2.0** | 2026-03-17 |
+| **3** | **REGISTRAR EL PERMISO** | 🔴 **NO EXISTE** — ver abajo | — | — | — |
+| 4 | **Marcar** el audio | [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) | 814 | **MIT** (1.088 B · `b93be90515cc`) | 2026-11-03 |
+| 4b | **Marcar** el vídeo | [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | 834 | **MIT** (1.087 B · `a45a376fb0fc`) | 2026-11-10 |
+| 4c | **Marcar**, del autor del clonador | [resemble-ai/Perth](https://github.com/resemble-ai/Perth) | 550 | **MIT** (1.068 B · `4dfc4991c7c5`) | 2026-09-02 |
+| 5 | **Declarar** la procedencia | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 464 | **MIT OR Apache-2.0** (1.083 B · `e1e3bd7e9efe` / 11.335 B · `758d439916bc`) | **2026-12-08** |
+| 5b | **Declarar**, CLI | [contentauth/c2patool](https://github.com/contentauth/c2patool) | 181 | **los MISMOS blobs** que el anterior | 2026-12-07 |
+| 6 | **Detectar** réplicas ajenas | [laiyingxin2/DADF](https://github.com/laiyingxin2/DADF) | 462 | **MIT** (1.069 B · `5eabac9ffae4`) | 2026-01-06 |
+| 7 | **Revocar / retirar** | 🔴 **NO EXISTE** software específico | — | — | — |
+
+🟢 **Son DIEZ repos verificados para cinco de los siete eslabones, y NUEVE de los
+diez son permisivos (el único no permisivo es `freemocap`, AGPL-3.0).** La capa de este plano es, técnicamente, **la mejor
+surtida que esta KB ha medido** — y aun así no resuelve el problema, por lo de
+abajo.
+
+### 🔴 El eslabón 3, medido repo a repo: por qué «2 resultados» es peor que «0»
+
+| Repo | ★ | `size` | `created_at` | Veredicto |
+|---|---|---|---|---|
+| [jsamuelkamau-dot/likenessguard](https://github.com/jsamuelkamau-dot/likenessguard) | **2** | 43.807 KB | 2026-04-28 | El único con volumen real. `NOASSERTION`, 2 forks. **Proyecto de referencia de un autor, no fundación.** |
+| [joey-jam/Timbre](https://github.com/joey-jam/Timbre) | 0 | **2 KB** | 2026-03-22 | «Voice performance rights registry». 🔴 **2 KB es un README.** |
+| [danny-tonni/Timbre](https://github.com/danny-tonni/Timbre) | 0 | 24 KB | **2026-03-22** | 🔴 **Misma descripción y misma fecha: el mismo proyecto en otra cuenta.** |
+| [jiggleangelo/vellumgrant](https://github.com/jiggleangelo/vellumgrant) | 0 | 78 KB | 2026-11-15 | MIT. Se autodescribe **«AI-built»**. |
+
+🔴 **El censo dice `digital replica consent` = 2 y `voice actor consent` = 2, y
+los segundos dos son UN proyecto publicado dos veces. `likeness rights
+management` = 0.** ⇒ **No hay fundación que adoptar en el eslabón 3. Hay que
+construirlo.**
+
+🟢 **REGLA NUEVA PARA ESTA PÁGINA: un `total_count` de un dígito no se anota, se
+AUDITA.** Abrir los repos, mirar `size` y `created_at`, y contar duplicados.
+«2» que son «1 de 2 KB» manda a evaluar algo que no existe; un «0» honesto manda
+a construir. **El conteo engañó más que el vacío.**
+
+### ⚠️ Lo que hay que NO adoptar, y por qué — cuatro grants leídos a mano
+
+| Repo | ★ | Grant medido | Veredicto |
+|---|---|---|---|
+| [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | **38.399** | `LICENSE` 1.057 B · `2d29d020b993`, **sin línea de título**, comillas tipográficas; API dice `MIT` | 🔴 **Parado desde 2025-04-19 (~20 meses). Es la pieza más estrellada del plano y la más muerta.** No es fundación: es arqueología. |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | **34.068** | **FISH AUDIO COMMUNITY LICENSE v1.0, «Last Updated: October 13, 2026»**, 19.685 B · `3109ed8be76e` | 🔴 No OSI, con tope de ingresos reportado. **Grant de hace ocho semanas bajo un nombre de repo que no cambió.** |
+| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | 15.736 | código **MIT** 1.068 B · `98230507a05c`; **checkpoints `cc-by-nc-4.0`** (`SHARED.md` 10.047 B · `5476805646eb`) | 🟡 Usable **sólo entrenando pesos propios**. 🔵 Confirma la 22ª lección del cycle 41, no la descubre. |
+| [SCLBD/DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) | 1.148 | grant propio CUHK-Shenzhen, 43.107 B · `9610a424dece` | 🔴 `NOASSERTION`, parado desde 2025-08-20. **El benchmark del plano no es permisivo.** |
+
+### 🔵 La advertencia de método que sale de estas fundaciones (la 23ª lección, en corto)
+
+Dos pares de ficheros de este pass **empatan en bytes y difieren en contenido**:
+`freemocap:LICENSE` y `synapse:LICENSE-AGPL-3.0` miden **34.523 B** los dos y
+difieren en un **reajuste de línea**; `DADF` y `Awesome-Deepfakes-Detection`
+miden **1.069 B** los dos y difieren sólo en el titular. ⇒ **En esta página, el
+tamaño en bytes queda como PREDICTOR de familia y el `blob SHA` como la única
+IDENTIDAD.** Y el caso inverso: `c2pa-rs` y `c2patool` llevan **los mismos dos
+blobs** y la API los badgea **`Other`** y **`Apache-2.0`** respectivamente.
+⚠️ Queda abierta una **discrepancia con el cycle 41**, que anotó el AGPL de
+`synapse` con SHA `0d96a4ff68ad` donde hoy mido `be3f7b28e564` al mismo tamaño.
