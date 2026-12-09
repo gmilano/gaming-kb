@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2427,3 +2427,66 @@ auditado llega a una propuesta de NA con el artefacto que el convenio de
 SAG-AFTRA exige por escrito, y a una de LATAM con el que la ley mexicana ya
 obliga a tener.** ⚠️ Con una condición previa, medida en este pass: **dictaminar
 POCL (cláusula 3.4) antes de elegir Pimcore, porque de POCL no se vuelve.**
+
+## 🏆 Pass 2026-12-09 (cycle 43) — el tier de **plataforma que sirve el anuncio y guarda el consentimiento**: cuatro zonas de aterrizaje alojables y reales, y el **SEXTO veredicto que esta página no había tenido — las zonas EXISTEN, son grandes y están TODAS del lado COPYLEFT, mientras el sustrato que se integra en ellas es permisivo**
+
+**Los cinco veredictos previos de esta página, para que el sexto se lea como lo
+que es:** cycle 37 *cinco zonas alojables, una resuelve el plano*; cycle 38
+*cuatro permisivas + una ShareAlike*; cycle 39 *cero zonas, tampoco la pieza
+propietaria*; cycle 40 *cero zonas, el canal devuelve resultados VACÍOS*;
+cycle 41 *cinco para el TRANSPORTE, cero para la DECISIÓN*; cycle 42 *cero
+zonas, y el catálogo adyacente no concede nada*. **El de hoy es nuevo: hay
+zonas, son de primera división, y la licencia te obliga a elegir.**
+
+### 🟢 Las cuatro zonas de aterrizaje, medidas el 2026-12-09
+
+| # | Plataforma | ★ | Forks | Licencia (leída por bytes) | Push | Qué te deja aterrizar |
+|---|---|---|---|---|---|---|
+| 1 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | **22.090** | 2.951 | 🔴 **GPL-3.0** (35.146 B · `676f9a4f3748`) | **2026-12-08** | 🥇 **La analítica alojable por uno mismo más adoptada del mundo.** Es el *Odoo* de este plano: sistema real, grande, extensible por *plugins*, y el sitio natural donde montar la IA encima. Rama por defecto `6.x-dev`. |
+| 2 | [plausible/analytics](https://github.com/plausible/analytics) | **30.064** | 1.965 | 🔴 **AGPL-3.0** | **2026-12-08** | La alternativa **sin cookies** — y por eso la única del tier cuyo modelo de datos NO necesita el eslabón 2 del plano. **AGPL: la cláusula de red alcanza al SaaS.** |
+| 3 | [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver) | 1.528 | 614 | 🔴 **GPL-2.0** (15.236 B · `6b45de9d91f0`) | **2026-12-08** | 🥇 **El único SERVIDOR DE ANUNCIOS abierto y vivo del plano.** 13 años de historia y push de ayer. Si el entregable tiene que *servir* el anuncio y no sólo subastarlo, esta es la pieza. |
+| 4 | [prebid/prebid-server](https://github.com/prebid/prebid-server) | 596 | **990** | 🟢 **Apache-2.0** (10.760 B · `9d130cc11efd`) | **2026-12-08** | La subasta alojable. **La ÚNICA permisiva del tier** — y es sustrato, no plataforma: no tiene interfaz ni almacén de cuenta. |
+
+⇒ ***!!! **EL SEXTO VEREDICTO, Y EXPLICA UN PATRÓN QUE `enterprise` AISLÓ HACE
+24 HORAS.** El pase 46 de `enterprise` concluyó que **la licencia sigue al MODELO
+DE NEGOCIO DEL FUNDADOR, no a la función del software.** Este tier lo confirma
+desde el lado opuesto y sin excepciones: **Matomo y Plausible VENDEN ALOJAMIENTO
+de su propio producto ⇒ GPL/AGPL. Revive vendía soporte ⇒ GPL-2.0. Prebid lo
+escribió un consorcio de redes publicitarias PARA QUE SUS MIEMBROS LO ADOPTARAN
+⇒ Apache-2.0.** Cuatro plataformas, cuatro licencias, **cero excepciones a la
+regla de `enterprise`, en una industria distinta y un plano distinto.*** !!!***
+
+📌 **Y la consecuencia práctica, que es la que va en el SOW: en este plano NO HAY
+PLATAFORMA PERMISIVA. Si el cliente exige entregable propietario cerrado, el tier
+de plataforma se cae entero y sólo queda el sustrato (fila 4) + construir la capa
+de producto. Si acepta copyleft alojado por él, la fila 1 le ahorra un año.**
+**Esta decisión hay que tomarla en la semana 1, no en la 10.**
+
+### 🔴 La quinta pieza del tier, y su insignia esconde la OCTAVA causa de `NOASSERTION` de esta flota
+
+| Pieza | ★ | Insignia de la API | Licencia REAL, leída por bytes | Por qué la insignia falla |
+|---|---|---|---|---|
+| [kiprotect/klaro](https://github.com/kiprotect/klaro) | **1.530** | 🔴 `NOASSERTION` | 🟢 **BSD-3-Clause** (1.658 B · `77e99125636b`) | 🔴 **El bloque de copyright tiene DOS líneas y la segunda DELEGA la lista de autores a un COMANDO: «Copyright (c) various authors obtainable by running `git shortlog -nse` or visiting https://github.com/KIProtect/klaro/graphs/contributors».** |
+
+⇒ ***!!! **OCTAVA CAUSA DE `NOASSERTION`, Y ES UNA CLASE NUEVA: no es una
+restricción (como el BUSL de `pipeboard`), no es un descargo profesional, no es
+un apéndice podado. **ES UNA LISTA DE TITULARES QUE NO SE PUEDE RESOLVER SIN
+EJECUTAR UN COMANDO.** La licencia es plenamente permisiva y la OBLIGACIÓN que
+impone —reproducir el aviso de copyright— **es literalmente insatisfacible desde
+el fichero**: hay que correr `git shortlog -nse` contra un commit fijado para
+saber qué aviso reproduces.*** !!!*** 📌 **Si entregas un `NOTICE` a un cliente
+con esta dependencia dentro, FIJA EL COMMIT y pega la salida del comando en el
+expediente; «various authors» no es un aviso de copyright.** ⚠️ **Además: push
+el 2025-03-27 ⇒ 20 meses sin actividad. Permisiva, sí; mantenida, no.**
+
+### ⚠️ Lo que este tier NO tiene, y es el agujero del plano
+
+🔴 **Ninguna de las cinco sabe nada de MONEDA VIRTUAL, de PROBABILIDAD DE CAJA ni
+de CONSENTIMIENTO PARENTAL.** Las cuatro zonas son de **publicidad y analítica
+web**; el deber de este plano en 2026-2027 cae sobre **la tienda dentro del
+juego**. ⇒ **el tier de plataforma de este plano resuelve el lado que ya estaba
+resuelto y no toca el lado que la ley acaba de crear.** 🔵 **Lo busqué
+explícitamente: `open source ad server self-hosted` ordenado por estrellas
+devuelve, tras Revive, un lanzador de Android TV y una libreta de direcciones de
+RustDesk ⇒ el canal se agota en una sola pieza. Es un resultado, no un fallo de
+búsqueda.**

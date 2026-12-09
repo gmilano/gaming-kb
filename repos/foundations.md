@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3030,3 +3030,62 @@ IDENTIDAD.** Y el caso inverso: `c2pa-rs` y `c2patool` llevan **los mismos dos
 blobs** y la API los badgea **`Other`** y **`Apache-2.0`** respectivamente.
 ⚠️ Queda abierta una **discrepancia con el cycle 41**, que anotó el AGPL de
 `synapse` con SHA `0d96a4ff68ad` donde hoy mido `be3f7b28e564` al mismo tamaño.
+
+## 🏆 Pass 2026-12-09 (cycle 43) — fundaciones del **plano del anuncio**: pedir el anuncio → transportar el consentimiento → **decidir qué se puede saber del jugador** → enseñar el PRECIO REAL → revelar la PROBABILIDAD → **probar que se reveló**
+
+**Los seis eslabones, y el censo de hoy puesto contra cada uno.** Medido el
+2026-12-09 con `search/repositories` (★/forks/push) y con el grant **leído por
+bytes** en `raw.../<default_branch>/`.
+
+| Eslabón | Repos del término | Estado de la capa abierta | Pieza de referencia |
+|---|---|---|---|
+| 1. Pedir el anuncio (subasta) | `prebid` **497** · `openrtb` **382** | 🟢 **resuelto y permisivo** | `prebid/Prebid.js` Apache-2.0 |
+| 2. Transportar el consentimiento | `consent management platform` **277** · `IAB TCF` **59** | 🟢 **resuelto, pero escrito para la WEB** | `orestbida/cookieconsent` MIT |
+| 3. Decidir qué se puede saber del jugador | `age assurance` **510** · `COPPA compliance` **48** | 🟡 **abundante y NO específico de juego** | — |
+| 4. **Enseñar el precio real de la moneda** | `virtual currency ledger game` **2** | 🔴 **NO EXISTE** | — |
+| 5. **Revelar la probabilidad** | `loot box odds` **6** · `loot box probability disclosure` **2** | 🔴 **NO EXISTE (techo: 1 ★)** | — |
+| 6. **Probar que se reveló** | `playwright dark pattern audit` **2** | 🔴 **NO EXISTE** | — |
+
+🔴 **La frontera cae entre el 3 y el 4, y es la misma frontera que el DFA europeo
+pone en su artículo de moneda virtual.** Los eslabones 1-3 los paga el que vende
+publicidad. Los eslabones 4-6 **sólo le quitan riesgo al que ya cobró.** ⇒ **de
+los seis eslabones de este plano, la capa abierta cubre tres y los tres son los
+que generan ingreso.**
+
+### 🟢 Las fundaciones, con el grant leído por bytes
+
+| # | Repo | ★ | Forks | Licencia (bytes · sha256-12) | Push | Papel |
+|---|---|---|---|---|---|---|
+| 1 | [prebid/Prebid.js](https://github.com/prebid/Prebid.js) | **1.624** | **2.441** | **Apache-2.0** (10.761 B · `20679359488d`) | **2026-12-08** | 🥇 **El sustrato de la subasta del lado cliente.** La pieza sobre la que se integra cualquier *header bidding*. **Apéndice podado.** |
+| 2 | [prebid/prebid-server](https://github.com/prebid/prebid-server) | 596 | **990** | **Apache-2.0** (10.760 B · `9d130cc11efd`) | **2026-12-08** | La subasta **alojable por uno mismo** (Go). **Es la zona de aterrizaje del plano** — ver `verticals/solutions.md`. |
+| 3 | [prebid/prebid-server-java](https://github.com/prebid/prebid-server-java) | 111 | **266** | **Apache-2.0** (10.760 B · `7c1bd24d6730`) | **2026-12-08** | La misma subasta en JVM. 🔵 **Mismos BYTES que la fila 2 y sha DISTINTO: su copyright sigue siendo `Rubicon Project`, no `PREBID.ORG`.** |
+| 4 | [InteractiveAdvertisingBureau/openrtb](https://github.com/InteractiveAdvertisingBureau/openrtb) | 531 | 218 | 🔴 **CC-BY-3.0 declarada SÓLO en el README** (insignia `NONE`, 404 en 10 nombres) | 2026-11-11 | El **esquema** de la petición de anuncio. **Sin concesión de patente.** |
+| 5 | [IAB…/GDPR-Transparency-and-Consent-Framework](https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework) | **955** | 370 | 🔴 **CC-BY-3.0 sólo en el README** | **2026-12-08** | La cadena de consentimiento europea (TCF). **El repo más estrellado de las fundaciones de este plano, y el que peor declara su licencia.** |
+| 6 | [IAB…/Global-Privacy-Platform](https://github.com/InteractiveAdvertisingBureau/Global-Privacy-Platform) | 129 | 53 | 🔴 **CC-BY-3.0 sólo en el README** | 2026-11-04 | El sucesor multi-jurisdicción del TCF (GPP). **Es el que un juego global necesitaría, y es el menos adoptado de los tres.** |
+| 7 | [InteractiveAdvertisingBureau/iabtcf-es](https://github.com/InteractiveAdvertisingBureau/iabtcf-es) | 156 | 102 | 🟢 **Apache-2.0** (11.361 B · `bdd1d336d8c3`) | 2026-11-03 | 🥇 **La pieza que RESUELVE la contradicción de las filas 4-6: es la IMPLEMENTACIÓN de referencia del TCF y SÍ lleva Apache-2.0 con concesión de patente.** Si hay que tocar cadenas de consentimiento, se toca aquí y no en el esquema. |
+| 8 | [orestbida/cookieconsent](https://github.com/orestbida/cookieconsent) | **5.802** | 511 | **MIT** (1.072 B · `e3cf4e09e007`) | **2026-12-05** | 🟢 **El recolector de consentimiento permisivo más adoptado**, sin dependencias. **Vendorizable en un entregable propietario.** |
+
+**Las ocho están vivas: las cuatro primeras y la fila 5 tienen push del
+2026-12-08, y ninguna supera los 35 días sin actividad.**
+
+### 🔴 La advertencia de integración que ningún recuento de estrellas muestra
+
+Las tres filas de Prebid tienen **MÁS FORKS QUE ESTRELLAS** (ratios 1,50 / 1,66
+/ **2,40**), y son las únicas tres del plano por encima de 1,0 — el resto va de
+0,65 a 0,07. **No es popularidad: es que el modelo de Prebid EXIGE que cada red
+publicitaria aporte su propio adaptador de puja como PR.** ⇒ ***!!! **INTEGRAR
+PREBID NO ES «INSTALARLO»: ES CONSEGUIR QUE TE MERGEEN UN ADAPTADOR AGUAS
+ARRIBA, Y ESO ES RIESGO DE CALENDARIO, NO DE INGENIERÍA. Presupuéstalo como
+trabajo de comunidad.*** !!!*** 📌 **El instrumento completo —y es portable a
+las doce industrias— está en `repos/trending.md` de este mismo pass.**
+
+### ⚠️ Lo que estas fundaciones NO cubren, dicho para que no se revenda
+
+1. 🔴 **Ninguna de las ocho sabe revelar una probabilidad.** El TCF/GPP
+   transporta *consentimiento*, no *odds*. El deber coreano y el japonés no
+   tienen aquí ni un eslabón.
+2. 🔴 **Ninguna de las ocho sabe enseñar el precio real de una moneda virtual**
+   —el artículo del DFA sobre moneda virtual no tiene implementación abierta.
+3. ⚠️ **Las filas 1-3 y 8 están escritas para la WEB**, no para un cliente de
+   juego nativo ni para una consola. **El puente a un SDK de juego no está
+   medido en este pass** y queda declarado como hueco.

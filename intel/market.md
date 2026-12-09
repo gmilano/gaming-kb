@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,64 @@ updated: 2026-12-08
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 43 (2026-12-09): **el plano del anuncio es el primero de esta KB donde las cuatro regiones eligen CUATRO PUNTOS DE CONTROL DISTINTOS sobre el mismo acto comercial — y el primero donde el orden habitual se INVIERTE DEL TODO: Brasil lleva 267 días de ley en vigor y la UE no tiene todavía ni un texto aprobado**
+
+**El plano.** El cycle 13 midió **el dato de edad** —quién es el jugador—. El
+cycle 33 midió **el pago al creador** —el dinero que sale—. Este pass mide el
+dinero que **ENTRA por la atención del jugador**, y qué hay que enseñarle o
+pedirle antes de cobrarle. Censo de virginidad sobre 40.225 líneas:
+`in-game advertising`, `ad tech`, `dark pattern`, `patrón oscuro`, `refund`,
+`reembolso`, `skin gambling`, `curfew`, `playtime limit`, `addiction`,
+`closed caption` = **0 en las once.**
+
+### 🔵 1. Un acto, cuatro puntos de control — la tabla que organiza el pass
+
+| Región | Qué controla | Instrumento | Estado al 2026-12-09 |
+|---|---|---|---|
+| **LATAM / Brasil** | 🔴 **la MECÁNICA y el PERFILADO** | Lei 15.211/2025, art. 20 + Decreto 12.880/2026 | 🟢 **VIGENTE desde 2026-03-17** |
+| **North America** | 🟡 **el CONSENTIMIENTO** (parental, *separado*) | regla COPPA enmendada (FTC) | 🟢 **EXIGIBLE desde 2026-04-22** |
+| **APAC** | 🟡 **la PROBABILIDAD** | Ley de Promoción de la Industria del Juego (KR) | 🟢 **VIGENTE desde 2024-03** |
+| **EMEA** | 🔵 **el PRECIO y el POR DEFECTO** | Digital Fairness Act, COM(2026) 1100 | 🔴 **SÓLO PROPUESTA** (2026-11-11) |
+
+⇒ ***!!! **EN LOS 42 PASSES ANTERIORES EMEA LLEGABA PRIMERO CON NORMA VIGENTE Y
+LATAM CERRABA LA LISTA. Aquí se invierte del todo, y el deber brasileño es además
+el MÁS DURO de los cuatro: los otros tres obligan a INFORMAR o a PEDIR PERMISO;
+Brasil PROHÍBE LA MECÁNICA.*** !!!***
+
+### 🔵 2. Y LATAM se parte por la mitad — corrección a 43 passes de esta KB
+
+**Brasil** reguló el anuncio y la mecánica. **México reguló la puerta y dejó el
+anuncio fuera a propósito**: su Decreto de entornos digitales seguros (**DOF
+2026-10-14**) trae verificación de edad y control parental, y **organizaciones
+civiles señalaron que NO regula el modelo de negocio ni la publicidad
+personalizada a menores**. Lo que sí lo haría —la reforma de la **LFPDPPP**— **la
+aprobó el Senado el 2026-10-20 y pasó a Diputados: NO es ley.** ⇒ **un juego que
+monetiza en Brasil y México necesita DOS perfiles, no una configuración
+«LATAM».** 🟢 **Paga la deuda de `es-MX` que esta KB arrastraba SEIS passes.**
+
+### 🔵 3. El censo: 1.228 repos del lado de quien cobra, 16 del lado del deber
+
+`google ads mcp` **714** · `meta ads mcp` **514** · `prebid` **497** ·
+`openrtb` **382** · `consent management platform` **277** — contra —
+`loot box odds` **6** (techo **1 ★**) · `consent agent gdpr llm` **4** ·
+`playwright dark pattern audit` **2** · `loot box probability disclosure` **2** ·
+`virtual currency ledger game` **2** · `parental consent sdk` **🔴 0**.
+**Factor 77×, y no es técnico: es de incentivo.** 🥇 **Y el giro: `gacha
+probability` devuelve 108 repos y son TODOS de lado jugador — la herramienta que
+el deber necesita ya existe, la escribió quien desconfía, y sirve para AUDITAR al
+publisher.**
+
+### 🔵 4. La 24ª lección: licenciado sin fichero de licencia
+
+**Las tres especificaciones normativas del plano** —`openrtb` (531 ★), el **TCF**
+(955 ★) y el **GPP** (129 ★)— tienen insignia `NONE`, dan **404 en diez nombres
+de fichero de licencia**, y **están licenciadas: CC-BY-3.0, declarada SÓLO EN
+PROSA DEL README.** Y la cláusula de conflicto remite a una **IPR Policy alojada
+en otro host**, que esta sesión no puede leer. ⇒ **licencia de CONTENIDO, sin
+concesión de patente, para el esquema que toda la industria implementa — mientras
+el implementador (`prebid`, `iabtcf-es`) sí lleva Apache-2.0.** 📌 **Se implementa
+contra la librería, NO contra el documento.**
 
 ## 🔴 Lo que cambió — pass cycle 42 (2026-12-08): **el plano del actor sintético es el primero de esta KB donde el instrumento que obliga en Norteamérica NO ES UNA LEY sino un CONVENIO COLECTIVO — y el primero en que LATAM va delante con norma PUBLICADA Y VIGENTE**
 
@@ -1070,6 +1128,53 @@ tarifa es 7,5×—. 🔴 **El comprador aquí no es compliance: es el departamen
 legal del estudio, porque lo que se discute es un arbitraje sindical, no una
 multa administrativa.** Y es la región donde la oferta abierta es más fuerte y
 la obligación estatutaria más débil: **todo el peso está en el contrato.**
+
+#### 🆕 cycle 43 (2026-12-09) — el plano del anuncio: **la única región de las cuatro donde el deber YA ES EXIGIBLE y lo que hay que entregar es una PRUEBA DE AUSENCIA — y el detalle que más dinero mueve es el peor sostenido del pass**
+
+**El instrumento, y es el único de los cuatro que ya tiene fecha de exigibilidad
+cumplida.** La **regla COPPA enmendada** de la FTC está **vigente desde el
+2025-06-23** y **exigible desde el 2026-04-22**. Lo que cambia respecto a la
+regla anterior: **el consentimiento parental para publicidad DIRIGIDA es
+SEPARADO** del consentimiento para el funcionamiento del servicio, igual que el
+de compartir datos del menor con terceros ⇒ **un tutor puede aceptar el juego y
+RECHAZAR la publicidad dirigida, y el sistema tiene que saber distinguirlo.**
+Encima va la capa de tienda: **Google Play Families exige que los anuncios vengan
+sólo de SDK auto-certificados para familias.**
+
+⚠️ **Y aquí va la advertencia más importante de esta región, escrita como
+advertencia y no como hecho:** la **exención de la publicidad CONTEXTUAL** —la
+idea de que un anuncio basado en el contenido y no en el dato del niño no
+necesita consentimiento— **es el eje económico de todo el eslabón NA, y la fuente
+que la afirma LA MARCA COMO INFERENCIA PROPIA.** Un análisis secundario lee así
+una declaración de la FTC de **febrero de 2026**, y otro apunta que la FTC
+**declinó modificar** el tratamiento de la publicidad contextual en la regla.
+🔴 **NO CITABLE sin verificación primaria. Es la afirmación más cara de esta
+región y la peor sostenida.**
+
+🔵 **Lo que NO es base de nada todavía:** la **`GAME Act of 2026`** (**S.4555**,
+presentada en el Senado el **2026-05-18**) prohibiría los anuncios dirigidos de
+apuestas deportivas a menores **un año después de su promulgación** — **es sólo
+un proyecto**. Y **COPPA 2.0**, que extendería la protección a adolescentes y
+limitaría más la publicidad dirigida, **sigue sin promulgarse.**
+
+**El sustrato abierto es NA y es el más fuerte de las cuatro regiones.** `prebid`
+lo gobierna **Prebid.org, Inc.** —consorcio estadounidense— y las tres piezas
+(`Prebid.js` **1.624 ★**, `prebid-server` 596, `prebid-server-java` 111) son
+**Apache-2.0**. La capa agéntica del plano es también mayoritariamente de origen
+NA y **MIT casi sin excepción**: `google ads mcp` **714 repos**, `meta ads mcp`
+**514**. **Es la misma consolidación institucional que el cycle 25 midió en
+simulación y el cycle 42 en voz.**
+
+🟢 **Oportunidad concreta:** vender **la PRUEBA DE AUSENCIA de publicidad
+dirigida** (Receta 142) — `prebid-server` alojado por el cliente en **modo
+contextual puro**, analítica sin cookies, y **un registro por petición de
+anuncio con la bandera de modo y el estado de consentimiento como artefacto
+probatorio**. 🔴 **El comprador aquí NO es marketing: es privacidad y legal,
+porque lo que se discute es una regla de la FTC ya exigible y una política de
+tienda que puede retirar el título.** Y es la región con la oferta abierta más
+fuerte y el deber **más estrecho** de los cuatro: **sólo cubre al menor de 13, y
+sólo el consentimiento.**
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -1639,6 +1744,58 @@ firmado, **llevando las dos cosas porque el transcodificador del motor se come
 el metadato C2PA** y hay que verificar DESPUÉS del *build*. 🔴 **El argumento
 comercial es la fecha: el plazo ya venció, así que esto no se vende como
 preparación sino como REMEDIACIÓN, y eso cambia quién firma el presupuesto.**
+
+#### 🆕 cycle 43 (2026-12-09) — el plano del anuncio: **la región que regula el PRECIO y el POR DEFECTO en vez del consentimiento — y la única de las cuatro que al cerrar este pass NO TIENE TODAVÍA NI UN TEXTO APROBADO**
+
+**El instrumento, y hay que decir su estado antes que su contenido.** El
+**Digital Fairness Act** es **UNA PROPUESTA**: la Comisión la adoptó el
+**2026-11-11** (**COM(2026) 1100**) y ahora empieza el procedimiento con
+Parlamento y Consejo. Su aplicación está prevista **12 meses después de una
+entrada en vigor que todavía no existe.** 🔴 **Esta KB venía anunciando el DFA
+desde el cycle 10 como «publicado el 2026-11-11»; la precisión que este pass
+añade es que PUBLICADO ≠ VIGENTE: es una propuesta legislativa, no derecho
+aplicable.**
+
+**Lo que el borrador pediría** —y es el único de los cuatro deberes que ataca el
+**precio** y el **estado por defecto** en vez del permiso—:
+
+| Exigencia del borrador | Qué obliga a construir |
+|---|---|
+| **Valor en dinero real** de lo comprado con moneda de pago | un libro de moneda virtual que guarde la base en euros **en el punto de compra** |
+| **Probabilidades** de las cajas **+ opción de desactivarlas** | el manifiesto firmado de la Receta 139 **+ un interruptor** |
+| **Cajas de pago PROHIBIDAS para menores**, igual que *pay-to-win* y *pay-to-progress* | segmentación por edad **en la lógica de tienda**, no en la de contenido |
+| **Moneda de pago APAGADA POR DEFECTO** hasta que un tutor la active | una bandera de *default-off* persistida con la decisión del **tutor** |
+| **Art. 10: patrones oscuros prohibidos**, con lista negra ampliable por la Comisión | un arnés de auditoría propio (`playwright dark pattern audit` = **2 repos**) |
+| **Art. 11: contenido de *influencer* etiquetado** como «advertisement» / «commercial collaboration» | cadena de etiquetado en campañas de creadores |
+| **Multas de hasta el 6 % del volumen de negocio mundial** | — |
+
+⚠️ **Todo lo anterior sale de comentarios de despachos sobre COM(2026) 1100 y
+parte de la prensa trabajaba sobre un BORRADOR FILTRADO. El texto no está leído
+—`eur-lex.europa.eu` está vetado por el proxy de esta sesión—. 🔴 Artículos,
+umbrales y porcentajes: NO CITABLES en un SOW sin verificación primaria.** 🔵 **Lo
+único en que coinciden todas las fuentes, y por tanto lo único que se le puede
+decir a un cliente: el DFA apunta explícitamente a cajas de recompensa, moneda
+virtual y diseño adictivo, y NO clasifica todas las cajas como juego de azar.**
+
+**EMEA es además la dueña de la infraestructura de consentimiento del plano**, y
+ahí está la 24ª lección del pass: el **TCF** —el marco de IAB Europe, **955 ★**,
+el repo más estrellado de las fundaciones de este plano— **declara su licencia
+CC-BY-3.0 SÓLO EN PROSA DEL README**, su insignia dice `NONE`, y **404 en los
+diez nombres de fichero sondeados**. Y la cláusula de conflicto remite a una
+**IPR Policy alojada en `iabtechlab.com`, host que esta sesión no puede leer.**
+⇒ **el marco de consentimiento que toda la industria europea implementa se
+distribuye bajo una licencia de CONTENIDO, sin concesión de patente, y la
+condición que manda sobre ella vive fuera del repositorio.**
+
+🟢 **Oportunidad concreta, y su encuadre es de VENTANA y no de obligación:**
+vender **el mostrador de precio real + el *default-off*** (Receta 141) durante
+los **12-24 meses** en que el cambio es barato, usando `orestbida/cookieconsent`
+(**5.802 ★ MIT**) como puerta y **`iabtcf-es` (Apache-2.0) y NO el esquema** para
+la cadena de consentimiento. 🔴 **El libro de moneda virtual hay que
+construirlo: `virtual currency ledger game` devuelve DOS repos en todo GitHub.**
+📌 **El argumento de venta no es la multa del 6 %: es que cambiar la tienda
+después del lanzamiento cuesta diez veces más que cablear la bandera antes.**
+
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -2197,6 +2354,61 @@ consentimiento **dentro del editor interno** es un requisito que ningún estudio
 occidental tiene implementado y que China exige desde 2023. 🔴 **Para un estudio
 que publique en China, esto no es una mejora: es condición de entrada, y aplica
 aunque el estudio esté fuera.**
+
+#### 🆕 cycle 43 (2026-12-09) — el plano del anuncio: **la única región cuyo deber lleva DOS AÑOS vigente — y la única de las cuatro cuyo INCUMPLIMIENTO está medido en literatura revisada por pares**
+
+**Los instrumentos.** **Corea**: la revelación de probabilidades es **deber
+LEGAL** desde la enmienda de **2023** a la **Ley de Promoción de la Industria del
+Juego**, en vigor desde **marzo de 2024**. **Japón**: no hay ley de *odds*; hay
+**autorregulación sectorial de más de una década**, y el **«compu gacha»**
+(combinar para completar) está **prohibido desde 2012**. **China**: revelación de
+tasas exigida por normativa desde **2016 o 2017 según la fuente** (las fuentes
+discrepan y no se resuelve).
+
+### 🥇 El dato que hace de esta región la venta más fácil de las cuatro
+
+Un estudio de 2026 publicado en las actas de **GachaCon 2026 (DiGRA)** mide la
+cumplimiento real en Japón: **sólo el 41,8 % de los juegos con cajas revelaba las
+probabilidades de TODAS las cajas identificadas**, y el estudio detecta **cuatro
+juegos con mecánicas de *compu gacha* presuntamente prohibidas** —prohibidas
+desde hace **catorce años**—.
+
+⇒ ***!!! **ES EL ÚNICO DE LOS CUATRO DEBERES DE ESTE PLANO CUYO INCUMPLIMIENTO
+ESTÁ CUANTIFICADO POR UNA FUENTE REVISADA POR PARES. Un estudio con catálogo en
+Japón tiene ~58 % de probabilidad de estar fallando YA. Eso no se vende como
+«preparémonos para una norma»: se vende como AUDITORÍA DE UNA OBLIGACIÓN QUE
+LLEVA DOS AÑOS CORRIENDO, y el presupuesto sale de riesgo, no de
+innovación.*** !!!*** ⚠️ **El estudio NO está leído en origen** (`dl.digra.org`
+falla en los dos canales): la cifra viene del resumen de búsqueda. **Grado
+secundario, y es la mejor fuente del pass.**
+
+🔴 **NO CITABLE:** un informe de cumplimiento del **GRAC coreano del 2026-07-10**
+—**~40 % de juegos cubiertos con fallo parcial y 14 % sin revelar nada**, más una
+enmienda pendiente que subiría las penas por revelación falsa— **es FUENTE ÚNICA
+de baja autoridad.** No entra en un SOW. 🔴 **Tampoco es citable nada de China en
+este plano:** una fuente dice que los menores sólo pueden jugar **20:00-21:00
+viernes, sábados, domingos y festivos**; otra describe **90 min en día de semana
+y 3 h en fin de semana** (régimen de 2019). Los **topes de gasto de menores por
+tramo de edad** vienen de un resumen secundario, y las *Medidas de Gestión de
+Juegos en Red* citadas **son un borrador de hace ~3 años**.
+
+🔵 **El contexto regulatorio de IA que sí tiene fecha**, por si el entregable lo
+cruza: el **acta marco de IA de Corea** entra en vigor en **enero de 2026** tras
+un año de transición; la **ley nacional de IA de Vietnam** en **marzo de 2026**;
+las **medidas chinas de etiquetado de contenido de IA** rigen desde **septiembre
+de 2025**. ⚠️ **Secundario, y ninguno es específico del anuncio.**
+
+🔴 **Y el hueco de método que esta región acumula: Corea y Japón NO se buscaron
+en su idioma con el NOMBRE DEL INSTRUMENTO** —novena vez que esta flota lo
+debe—. **Todo lo coreano y japonés de este pass está leído en inglés.**
+
+🟢 **Oportunidad concreta:** vender **la auditoría de revelación del catálogo
+propio** (Receta 140), con la metodología de
+[`ndroger1/loot-box-odds-audit`](https://github.com/ndroger1/loot-box-odds-audit)
+(MIT, **push del 2026-12-09**, y su piloto es precisamente **KR y GB**) y la
+partición del estudio de DiGRA como vara de medir. **El comprador es el dueño de
+la economía del juego, no cumplimiento: lo que se toca es la tabla de *drops*.**
+
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -2805,6 +3017,74 @@ payout al creador del cycle 33 en lugar de construir otro**. 🔴 **Y el argumen
 de secuencia: se construye UNA vez para el mercado más obligado (México, ya
 vigente) y el mismo artefacto sirve después para el convenio de SAG-AFTRA en NA
 y para el Art. 50 en EMEA.**
+
+#### 🆕 cycle 43 (2026-12-09) — el plano del anuncio: **la región con el deber MÁS DURO DEL MUNDO y VIGENTE desde hace 267 días — y la primera vez en 43 passes que esta KB tiene que declarar que LATAM NO ES UN BLOQUE**
+
+### 🟢 Brasil: el único de los cuatro deberes del plano que PROHÍBE LA MECÁNICA en vez de obligar a informar
+
+La **Lei nº 15.211/2025 («ECA Digital»)** está **EN VIGOR desde el 2026-03-17**.
+El plazo original era de un año; **el veto presidencial a ese dispositivo y la
+Medida Provisória nº 1.319/2025 lo bajaron a seis meses** (art. 41-A). La
+**regula el Decreto nº 12.880/2026** y la **fiscaliza la ANPD**, que publicó
+**orientaciones preliminares el 2026-03-20** con un cronograma inicial y abrió
+**segunda etapa de fiscalización en agosto de 2026**.
+
+| Qué hace | Detalle medido |
+|---|---|
+| 🔴 **Prohíbe la caja de recompensa** | **Art. 20**, en juegos **dirigidos a niños y adolescentes O DE PROBABLE ACCESO POR ELLOS** — el umbral no es la clasificación, es el acceso probable |
+| 🔴 **Prohíbe el perfilado publicitario de menores** | prohíbe dirigir publicidad comercial a menores mediante perfilado |
+| 🔴 **Prohíbe el análisis emocional y la AR / XR / VR con fin publicitario** | es la prohibición más específica de tecnología de las cuatro regiones |
+
+🟢 **Y el matiz oficial que es la clave del *pitch*: según el propio gobierno, la
+restricción recae sobre EL RECURSO y no sobre el juego, que puede existir en
+versión sin cajas.** ⇒ **no hay que retirar el título de Brasil: hay que poder
+APAGAR la mecánica por región. Eso es una capacidad de ingeniería, y es
+exactamente la que construye la Receta 143.**
+
+### 🆕 México: reguló LA PUERTA y dejó EL ANUNCIO fuera — a propósito
+
+El **Decreto para garantizar entornos digitales seguros para niñas, niños y
+adolescentes** se publicó en el **DOF el 2026-10-14**: obliga a **verificar la
+edad**, **clasificar contenidos por edad**, reforzar la **privacidad de las
+cuentas de menores** e incorporar **herramientas de supervisión parental**.
+🔴 **Y organizaciones civiles señalaron expresamente que NO regula el modelo de
+negocio ni la publicidad personalizada dirigida a niñas, niños y adolescentes.**
+
+Lo que **sí** lo haría está **en trámite**: la reforma de la **Ley Federal de
+Protección de Datos Personales en Posesión de los Particulares**, que exigiría
+**consentimiento expreso y por escrito de quien ejerce la patria potestad** y
+obligaría a **abstenerse de perfilado automatizado con fines de publicidad
+personalizada dirigida a menores**. **La aprobó el Senado el 2026-10-20 y pasó a
+la Cámara de Diputados: NO ES LEY.** ⚠️ **Hay además dos iniciativas sin aprobar**
+—una de abril de 2026 que añadiría reglas de publicidad a menores en la **Ley
+Federal de Protección al Consumidor** nombrando explícitamente **videojuegos**, y
+otra que daría a Gobernación la facultad de expedir criterios de clasificación de
+videojuegos—. **Son iniciativas.**
+
+⇒ ***!!! **DOS PAÍSES DE LA MISMA REGIÓN, EL MISMO AÑO, Y PUNTOS DE CONTROL
+OPUESTOS: Brasil prohíbe el perfilado y la mecánica; México regula la edad y deja
+el anuncio fuera, y lo hizo de forma señalada. ⇒ **ESTA KB NO PUEDE SEGUIR
+ESCRIBIENDO «LATAM» COMO UNA CONFIGURACIÓN.** Un juego que monetiza en Brasil y
+México necesita DOS perfiles.*** !!!*** 🟢 **Y con esto se paga la deuda de
+`es-MX` que esta KB arrastraba SEIS passes consecutivos.**
+
+🔵 **La dimensión del mercado, para el *pitch*:** el informe de **Xsolla y
+GamesBeat** previo a **gamescom latam** cuenta **más de 335 millones de jugadores
+en la región**, con **72,6 millones en México**. ⚠️ **Fuente de proveedor.** Y
+**Bain** publicó un *Gaming Report 2026* sobre **más de 5.300 jugadores
+encuestados** cuyo apartado de LATAM apunta a adolescentes, compra directa y
+personalización con IA — **no se pudo confirmar la cifra concreta de adopción**.
+
+🟢 **Oportunidad concreta, y es la mejor puerta de entrada de las cuatro
+regiones:** vender **el conmutador Brasil/México** (Receta 143). **LATAM es la
+región donde este plano ya es DERECHO VIGENTE y no previsión** —Brasil lleva
+**267 días** de ley en vigor mientras el DFA europeo no tiene texto aprobado— **y
+donde el deber es el MÁS DURO del mundo medido en este pass.** 📌 **Se construye
+una vez por el mercado más obligado y el mismo artefacto sirve después para COPPA
+en NA, para el deber coreano en APAC y para el DFA en EMEA.** 🔵 **Es la segunda
+vez consecutiva —cycle 42 y cycle 43— que LATAM es la puerta de entrada en vez de
+la última parada. Deja de ser una anomalía y empieza a ser un patrón.**
+
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -3155,6 +3435,136 @@ publicar**. **Quien lo construya una vez lo vende cuatro.**
 9. ⚠️ **No se ejecutó ningún *pipeline* de voz:** la tesis de «sin plantilla» es
    una inferencia de arquitectura legal, **no una medición.**
 
+
+
+#### 🆕 cycle 43 (2026-12-09) — el plano del anuncio: **la capa abierta sabe COMPRAR, SUBASTAR y CONSENTIR, y no sabe REVELAR NI PRECIAR — 1.228 repos de un lado y 16 del otro, y la herramienta que falta ya la escribió el JUGADOR para auditar al publisher**
+
+### El censo del plano, medido el 2026-12-09
+
+| Lado | Término | Repos | Techo ★ |
+|---|---|---|---|
+| Comprar el anuncio | `google ads mcp` | **714** | 9.040 |
+| Comprar el anuncio | `meta ads mcp` | **514** | 9.040 |
+| Subastarlo | `prebid` | 497 | 1.624 |
+| Esquema de la petición | `openrtb` | 382 | 531 |
+| Transportar consentimiento | `consent management platform` | 277 | 5.802 |
+| **Revelar la probabilidad** | `loot box odds` | **6** | **1** |
+| **Agente de consentimiento** | `consent agent gdpr llm` | **4** | — |
+| **Auditar patrón oscuro** | `playwright dark pattern audit` | **2** | — |
+| **Revelar la probabilidad** | `loot box probability disclosure` | **2** | — |
+| **Enseñar el precio real** | `virtual currency ledger game` | **2** | — |
+| **Consentimiento parental embarcable** | `parental consent sdk` | **🔴 0** | — |
+
+⇒ **1.228 contra 16: un factor de 77×.** Y el hueco **no es técnico** —imprimir
+«1.200 gemas = 9,99 €» es más fácil que subastar una impresión en 100 ms—: **es
+de incentivo.** Los eslabones 1-3 los paga quien vende publicidad; los eslabones
+4-6 **sólo le quitan riesgo a quien ya cobró.** 🔵 **Es la tercera aparición
+consecutiva en esta flota de la misma variable —¿quién se lleva el beneficio del
+eslabón?— tras el registro de consentimientos del cycle 42 y el Cap. VI del Data
+Act que midió `enterprise` el 2026-12-09.**
+
+### 🥇 El hallazgo del pass: la capa del deber existe, tiene 108 repos y apunta al revés
+
+`gacha probability` devuelve **108 repos** —18 veces la capa del deber— con techo
+de **10 ★**, y **los ocho primeros por estrellas son SIMULADORES DE LADO
+JUGADOR**: mapas del RNG de *Arknights*, Monte Carlo de *Zenless Zone Zero*,
+modelos de *Love Live*, simuladores de apertura de sobres. **Las tres piezas del
+mundo alineadas con el deber del publisher tienen CERO estrellas las tres.**
+
+⇒ ***!!! **EL SOFTWARE QUE MIDE LA PROBABILIDAD REAL DE UNA CAJA ESTÁ ESCRITO, ES
+PÚBLICO, Y ESTÁ EN MANOS DE QUIEN DESCONFÍA. Las *odds* de un estudio son
+auditables desde fuera HOY, por 108 proyectos, sin que ningún regulador lo pida.
+El riesgo de este plano no empieza con la multa: empieza con el *post* que
+compara las *odds* publicadas con las medidas.*** !!!*** 🔵 **Y encaja con el
+hallazgo reputacional del cycle 42: en estos planos el daño llega antes que la
+sanción.**
+
+### Mapa de actores y dimensión del mercado del anuncio dentro del juego
+
+**El número llega con 24× de dispersión y se imprime la discrepancia, no se
+resuelve.** Publicidad *in-game* global en 2026: **6,69 B USD** (Research and
+Markets, a 11,67 B en 2032, CAGR 9,4 %) · **10,4 B** (IMARC) · **11,65 B**
+(Business Research Insights) · **12,5 B** (The Business Research Company) ·
+**12,62 B** (SNS Insider) · **131,03 B** (Mordor, a 217,16 B en 2031) · **158,6 B**
+(Grand View, a 429,4 B en 2035). 🔴 **La más alta es 24 veces la más baja.** El
+racimo real está entre **10 y 13 B USD**; **las dos cifras de tres dígitos son
+casi con seguridad otro alcance** (publicidad *alrededor* del juego, no
+*dentro*). 📌 **Regla de esta KB desde el cycle 5 —«un número sin su muestra no
+es un número»— y este pass le añade: tampoco lo es sin su DEFINICIÓN DE
+ALCANCE.**
+
+**El mapa de actores:**
+
+| Capa | Quién la gobierna | Licencia | Lectura |
+|---|---|---|---|
+| Subasta (sustrato) | **Prebid.org, Inc.** (consorcio NA de redes) | 🟢 Apache-2.0 | permisiva **porque se escribió para que la adoptaran sus miembros** |
+| Especificación | **IAB Tech Lab** (NA) / **IAB Europe** (TCF) | 🔴 **CC-BY-3.0 en prosa del README** | licencia de **contenido**, **sin patente** |
+| Plataforma alojable | Matomo, Plausible, Revive | 🔴 **GPL-3.0 / AGPL-3.0 / GPL-2.0** | copyleft **porque venden alojamiento o soporte** |
+| Mediación en el juego | Propietaria (SDK de tienda) | ⛔ cerrada | **el eslabón donde cae el deber es el único cerrado** |
+
+⇒ ***!!! **CONFIRMA SIN EXCEPCIONES LA REGLA QUE `enterprise` AISLÓ EL
+2026-12-09 —la licencia sigue al MODELO DE NEGOCIO DEL FUNDADOR, no a la función
+del software— y la confirma en otra industria y otro plano: cuatro capas, cuatro
+regímenes, y cada uno se explica por quién cobraba.*** !!!***
+
+### 🔴 Huecos declarados del cycle 43
+
+1. ⛔ **CERO fuentes primarias leídas — 28º pass consecutivo de esta flota.** Y
+   el diagnóstico correcto, que esta flota llevaba 28 passes escribiendo mal:
+   `eur-lex.europa.eu`, `creativecommons.org` e `iabtechlab.com` dan
+   **`connect_rejected` HTTP 403 del proxy de salida** ⇒ **host NO PERMITIDO en
+   la red de la sesión, NO host caído.**
+2. 🥇 **NOMINACIÓN CERRADA tras 27 passes:** probé EUR-Lex por
+   `/legal-content/ES/TXT/PDF/` en vez de la ruta HTML. **Mismo `000`.** ⇒ **la
+   ruta nunca fue la variable. No repetirla como nominación; escalarla como
+   petición de entorno.**
+3. ⛔ **La IPR Policy del IAB Tech Lab NO está leída**, y es la que **prevalece**
+   sobre la CC-BY-3.0 de las tres especificaciones. **Probé los DOS canales
+   (`curl` 000, `WebFetch` ENOTFOUND) antes de declararlo.** **Es el hueco más
+   caro del pass.**
+4. ⛔ **El estudio de GachaCon 2026 / DiGRA (41,8 %) NO está leído en origen**
+   (`dl.digra.org` falla en los dos canales). **Es la única medición revisada por
+   pares del plano y queda en grado secundario.**
+5. 🔴 **El informe del GRAC del 2026-07-10 es fuente única de baja autoridad.**
+6. 🔴 **China sin resolver: dos relatos incompatibles** sobre el horario de
+   menores, topes de gasto de fuente secundaria, y las *Medidas de Gestión de
+   Juegos en Red* citadas **son un borrador de ~3 años.**
+7. ⚠️ **El texto del DFA no está leído**; artículos, umbrales y el 6 % son de
+   despachos, **y parte de la prensa trabajaba sobre un borrador filtrado.**
+8. ⚠️ **La exención de publicidad CONTEXTUAL bajo COPPA** la afirma una fuente
+   **que la marca como inferencia propia**, y es el eje económico de la pata NA.
+9. ⛔ **Corea y Japón NO buscados en su idioma con el nombre del instrumento**
+   (9ª vez que esta flota lo debe). **India, Oriente Medio y África sin medir**
+   (12º pass consecutivo para África).
+10. ⚠️ **El puente de la capa de consentimiento (escrita para la WEB) a un SDK de
+    juego nativo o de consola NO está medido.**
+11. ⚠️ **No se ejecutó ningún *pipeline* de anuncio ni se midió ninguna caja
+    real:** la tesis del «auditable desde fuera» es **una inferencia de
+    arquitectura a partir del censo, no una medición.**
+
+### 📌 Nominaciones para el cycle 44
+
+**(a)** 🥇🥇🥇 **CORRER EL RATIO FORKS÷ESTRELLAS SOBRE TODO EL CENSO DE ESTA KB.**
+Es el instrumento nuevo de este pass, **cuesta CERO llamadas extra** (los dos
+campos ya vienen en cada fila de `search/repositories`), y hoy separó limpiamente
+**un sustrato que exige aportar código aguas arriba** (las tres filas de Prebid,
+ratios 1,50-2,40) **de uno que sólo se instala** (0,07-0,65). **Aplica a las doce
+industrias y convierte un recuento de estrellas en una estimación de RIESGO DE
+CALENDARIO.**
+**(b)** 🥇🥇🥇 **CERRAR EL LIBRO DE MONEDA VIRTUAL**, que es el único eslabón de
+este plano con deber escrito (DFA) y **DOS repos en todo GitHub**. Es la
+nominación de PRODUCTO más clara que esta KB ha tenido desde el registro de
+consentimientos del cycle 42 — **y las dos son el mismo patrón: un CRUD aburrido
+que nadie construye porque no mejora el producto de nadie.**
+**(c)** 🥇🥇 **MEDIR UNA CAJA DE VERDAD.** Este pass afirma que las *odds* son
+auditables desde fuera por 108 proyectos públicos **sin haberlo hecho**. Correr
+uno de esos simuladores contra un título con *odds* publicadas **convertiría la
+mejor tesis del pass en una medición**, y es el entregable más vendible de la KB.
+**Además:** leer la **IPR Policy** y el **estudio de DiGRA** si el entorno los
+permite (huecos 3 y 4); **Corea y Japón en su idioma**; **India** (mercado
+grande, cero passes); el **puente web→SDK de juego** (hueco 10); y **verificar la
+procedencia de `irinabuht12-oss/google-ads-meta-ads-mcp`**, 9.040 ★ con un MIT
+sin titular.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

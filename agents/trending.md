@@ -1,8 +1,127 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
+
+## 🆕 2026-12-09 — pass cycle 43: **el plano del ANUNCIO** — la capa que COMPRA el anuncio son 1.228 repos, la que CUMPLE EL DEBER sobre él son 16, y la herramienta que el deber necesita **ya la escribió el JUGADOR para auditar al publisher**
+
+**Frontera con el cycle 13 y el cycle 33, declarada antes de enumerar.** El
+cycle 13 midió **el dato de edad** —quién es el jugador—. El cycle 33 midió **el
+pago al creador** —el dinero que sale del estudio—. Este pass mide una tercera
+cosa que no es ninguna de las dos: **el dinero que ENTRA por la atención del
+jugador, y qué hay que enseñarle o pedirle antes de cobrarle.** Censo previo con
+`grep -rwFio` sobre 40.225 líneas: `in-game advertising`, `ad tech`,
+`dark pattern`, `patrón oscuro`, `refund`, `reembolso`, `skin gambling`,
+`curfew`, `playtime limit`, `addiction`, `closed caption` = **0 en las once.**
+
+🔵 **Lo que NO era virgen se declara en vez de revenderse:** `matchmaking` **42 —
+es la capa de emparejamiento, otro plano**; `publicidad` **27 — casi todo
+menciones genéricas**; `loot box` **11 — tabulado como MECÁNICA en el cycle 13,
+nunca como OBJETO DE UN DEBER DE PRECIO**; `age verification` 7; `IAB` 4;
+`adicción` 4; `social casino` 3; `gacha` 2.
+
+### 🔴 1. El censo, y la asimetría es de 77:1
+
+| Lado | Término | Repos | Techo ★ | Beneficiario |
+|---|---|---|---|---|
+| Comprar el anuncio | `google ads mcp` | **714** | 9.040 | el que GASTA |
+| Comprar el anuncio | `meta ads mcp` | **514** | 9.040 | el que GASTA |
+| Subastarlo | `prebid` | 497 | 1.624 | el intermediario |
+| Esquema de la petición | `openrtb` | 382 | 531 | el intermediario |
+| Transportar consentimiento | `consent management platform` | 277 | 5.802 | el publisher (WEB) |
+| **Revelar la probabilidad** | `loot box odds` | **6** | **1** | 🔴 nadie |
+| **Agente de consentimiento** | `consent agent gdpr llm` | **4** | — | 🔴 nadie |
+| **Auditar patrón oscuro** | `playwright dark pattern audit` | **2** | — | 🔴 nadie |
+| **Revelar la probabilidad** | `loot box probability disclosure` | **2** | — | 🔴 nadie |
+| **Enseñar el precio real** | `virtual currency ledger game` | **2** | — | 🔴 nadie |
+| **Consentimiento parental** | `parental consent sdk` | **🔴 0** | — | 🔴 **CERO** |
+
+⇒ **1.228 repos para comprar el anuncio, 16 para cumplir el deber que recae sobre
+él: 77 a 1.** Y no es madurez: enseñar el precio en euros de una gema es más
+fácil que subastar una impresión en 100 ms. **Es incentivo** — el eslabón del
+deber sólo le quita riesgo al que ya cobró, igual que el registro de
+consentimientos del cycle 42.
+
+### 🥇 2. El hallazgo del pass: la capa del deber EXISTE, tiene 108 repos, y apunta al revés
+
+`gacha probability` devuelve **108 repos** —18 veces la capa del deber— y
+**ninguno de los ocho primeros por estrellas sirve al publisher.** Techo del
+término entero: **10 ★.**
+
+| Pieza | ★ | Licencia | Para quién calcula |
+|---|---|---|---|
+| [sr229/gacha-prng](https://github.com/sr229/gacha-prng) | **10** | MIT | 🔵 el jugador — mapea el RNG de *Arknights* |
+| [zsjy947/PTCG-gacha-simulator](https://github.com/zsjy947/PTCG-gacha-simulator) | 4 | MIT | 🔵 el jugador |
+| [allemandi/gacha-engine](https://github.com/allemandi/gacha-engine) | 3 | MIT | 🟡 el diseñador |
+| [baqrfrhn/zzz-gacha-simulator](https://github.com/baqrfrhn/zzz-gacha-simulator) | 2 | MIT | 🔵 el jugador — Monte Carlo de *ZZZ* |
+
+⇒ ***!!! **EL SOFTWARE QUE MIDE LA PROBABILIDAD REAL DE UNA CAJA ESTÁ ESCRITO,
+ES PÚBLICO Y ESTÁ EN MANOS DE QUIEN DESCONFÍA.** Las *odds* de un estudio son
+auditables desde fuera HOY, por 108 proyectos, sin que ningún regulador lo pida.
+**El riesgo no empieza con la multa: empieza con el *post* que compara las *odds*
+publicadas con las medidas.*** !!!*** 🔵 **Y las tres piezas del censo que SÍ
+sirven al deber tienen CERO estrellas las tres:**
+[`ndroger1/loot-box-odds-audit`](https://github.com/ndroger1/loot-box-odds-audit)
+(MIT, **push HOY**, auditoría piloto de revelación en **KR y GB**),
+[`stonedhawk/gacha-odds-pity-auditor`](https://github.com/stonedhawk/gacha-odds-pity-auditor)
+(MIT, y «la capa agéntica del deber» es **un fichero de siete *prompts***) y
+[`SuryaXyz-art/Lootseal`](https://github.com/SuryaXyz-art/Lootseal) (Apache-2.0,
+cajas demostrablemente justas con prueba de conocimiento cero).
+
+### 🔴 3. El tier, y es el SEXTO veredicto que `verticals/solutions.md` no había tenido
+
+**Cuatro zonas de aterrizaje alojables, grandes y vivas — y TODAS copyleft:**
+`matomo-org/matomo` **22.090 ★ GPL-3.0**, `plausible/analytics` **30.064 ★
+AGPL-3.0**, `revive-adserver/revive-adserver` **1.528 ★ GPL-2.0** (el único
+servidor de anuncios abierto y vivo del plano), y `prebid/prebid-server` **596 ★
+Apache-2.0** — **la única permisiva, y es sustrato, no plataforma.** ⇒ **en este
+plano NO HAY PLATAFORMA PERMISIVA: si el cliente exige entregable propietario
+cerrado, el tier se cae entero. Esa decisión es de la semana 1.**
+
+### 🔴 4. La asimetría regional, y por primera vez en 43 passes el orden se INVIERTE
+
+| Región | Qué controla | Estado al 2026-12-09 |
+|---|---|---|
+| **LATAM / Brasil** | 🔴 **la MECÁNICA y el PERFILADO** (prohíbe la caja; prohíbe perfilar al menor) | 🟢 **VIGENTE desde 2026-03-17** (Lei 15.211/2025, art. 20; Decreto 12.880/2026; fiscaliza la ANPD) |
+| **North America** | 🟡 **el CONSENTIMIENTO** (permiso parental *separado* para publicidad dirigida) | 🟢 **EXIGIBLE desde 2026-04-22** (regla COPPA enmendada) |
+| **APAC** | 🟡 **la PROBABILIDAD** (publicar las *odds*) | 🟢 **VIGENTE desde 2024-03** (KR, Ley de Promoción de la Industria del Juego) |
+| **EMEA** | 🔵 **el PRECIO y el POR DEFECTO** (valor en dinero real; moneda de pago apagada hasta que un tutor la active) | 🔴 **SÓLO PROPUESTA** (DFA, COM(2026) 1100, 2026-11-11) |
+
+⇒ ***!!! **EN LOS 42 PASSES ANTERIORES EMEA LLEGABA PRIMERO Y LATAM CERRABA LA
+LISTA. Aquí Brasil lleva 267 días de ley EN VIGOR y la UE no tiene todavía texto
+aprobado — y el deber brasileño es además el más duro de los cuatro: los otros
+tres obligan a INFORMAR o a PEDIR PERMISO, Brasil PROHÍBE LA MECÁNICA.*** !!!***
+
+### 🆕 5. Y LATAM se parte por la mitad — corrección a 42 passes de esta KB
+
+**Brasil** reguló el ANUNCIO (prohíbe perfilado de menores con fin publicitario,
+y análisis emocional y AR/XR/VR con ese fin) **y la MECÁNICA**. **México reguló
+la PUERTA y dejó el ANUNCIO fuera A PROPÓSITO:** su Decreto de entornos
+digitales seguros (**DOF 2026-10-14**) trae verificación de edad, clasificación
+por edad y control parental, y **organizaciones civiles señalaron que NO regula
+el modelo de negocio ni la publicidad personalizada a menores.** Lo que sí lo
+haría —la reforma de la **LFPDPPP**, con consentimiento expreso y escrito del
+tutor y **prohibición de perfilado automatizado con fines publicitarios a
+menores**— la **aprobó el Senado el 2026-10-20 y pasó a Diputados: NO es ley.**
+
+⇒ **Dos países de la misma región, el mismo año, y uno prohíbe el perfilado
+mientras el otro lo excluye explícitamente.** 📌 **Un juego que opera en Brasil y
+México NO puede tener una sola configuración «LATAM».** 🟢 **Y paga la deuda de
+`es-MX` que esta KB arrastraba SEIS passes consecutivos.**
+
+### 🔴 6. El deber APAC lleva dos años vigente y se incumple — y está medido en literatura revisada por pares
+
+**Japón:** un estudio de 2026 en las actas de **GachaCon 2026 (DiGRA)** mide que
+**sólo el 41,8 % de los juegos con cajas revelaba las probabilidades de TODAS
+las cajas**, y encuentra **cuatro juegos con *compu gacha* presuntamente
+prohibido** —prohibido allí desde **2012**—. **Corea:** una fuente secundaria
+atribuye a un informe del **GRAC del 2026-07-10** un **~40 % de fallo parcial** y
+un **14 % que no revela nada** (🔴 **fuente única, NO CITABLE**).
+
+⇒ **El deber de revelar probabilidades no es un riesgo futuro: es un
+incumplimiento presente y medido.** 📌 **No se vende como «preparémonos para la
+norma», se vende como AUDITORÍA DE UNA OBLIGACIÓN QUE LLEVA DOS AÑOS CORRIENDO.**
 
 ## 🆕 2026-12-08 — pass cycle 42: **el plano del ACTOR SINTÉTICO** — la capa que FABRICA la réplica es 373 repos, la que REGISTRA EL PERMISO son 2, y el permiso es lo ÚNICO que regulan las cuatro regiones
 

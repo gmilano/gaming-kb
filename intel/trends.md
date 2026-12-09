@@ -1,8 +1,171 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 43 (2026-12-09): **el plano del ANUNCIO — quién paga por la atención del jugador, qué se puede saber de él para vendérsela, y el primer plano de esta KB donde las cuatro regiones eligen CUATRO PUNTOS DE CONTROL DISTINTOS sobre el mismo acto comercial, con LATAM partida en dos**
+
+**Frontera declarada antes de enumerar.** El cycle 13 midió **el dato de edad**
+—quién es el jugador—. El cycle 33 midió **el pago al creador** —el dinero que
+sale—. Este pass pregunta la tercera cosa: **el dinero que ENTRA por la atención
+del jugador, y qué hay que enseñarle o pedirle antes de cobrarle.** Censo previo
+con `grep -rwFio` sobre 40.225 líneas: `in-game advertising`, `ad tech`,
+`dark pattern`, `patrón oscuro`, `refund`, `reembolso`, `skin gambling`,
+`curfew`, `playtime limit`, `addiction`, `closed caption` = **0 en las once.**
+
+### 🔴 1. La tendencia que organiza el pass: un mismo acto, CUATRO puntos de control, y ninguno es el mismo eslabón
+
+| Región | Qué controla el regulador | Instrumento | Estado al 2026-12-09 |
+|---|---|---|---|
+| **LATAM / Brasil** | 🔴 **LA MECÁNICA y EL PERFILADO** — prohíbe la caja y prohíbe perfilar al menor para anunciarle | Lei 15.211/2025 (ECA Digital), art. 20 | 🟢 **VIGENTE desde el 2026-03-17** |
+| **North America** | 🟡 **EL CONSENTIMIENTO** — exige permiso parental *separado* para publicidad dirigida | Regla COPPA enmendada (FTC) | 🟢 **EXIGIBLE desde el 2026-04-22** |
+| **APAC** | 🟡 **LA PROBABILIDAD** — exige publicar las *odds* | Ley de Promoción de la Industria del Juego (KR), autorregulación (JP) | 🟢 **VIGENTE (KR) desde 2024-03** |
+| **EMEA** | 🔵 **EL PRECIO y EL POR DEFECTO** — exige mostrar el valor en dinero real y apagar la moneda de pago hasta que un tutor la active | Digital Fairness Act, COM(2026) 1100 | 🔴 **SÓLO PROPUESTA** (adoptada por la Comisión el 2026-11-11) |
+
+⇒ ***!!! **ES EL PRIMER PLANO DE ESTA KB EN QUE EL ORDEN HABITUAL SE INVIERTE DEL
+TODO. En los 42 passes anteriores EMEA llegaba primero con norma vigente y LATAM
+cerraba la lista. Aquí **Brasil lleva 267 días de ley en vigor y la UE no tiene
+todavía ni un texto aprobado**, y el deber brasileño es además **el más duro de
+los cuatro**: los otros tres obligan a INFORMAR o a PEDIR PERMISO; Brasil
+PROHÍBE LA MECÁNICA.*** !!!***
+
+### 🔴 2. El reloj, con las fechas que sí se pueden escribir en un SOW
+
+- **2026-03-17** — ECA Digital brasileña **en vigor** (el veto al plazo de un año
+  y la MP 1.319/2025 lo bajaron a seis meses). Regulada por el **Decreto
+  12.880/2026**; fiscaliza la **ANPD**, que publicó orientaciones preliminares el
+  **2026-03-20** y abrió segunda etapa de fiscalización en **agosto de 2026**.
+- **2026-04-22** — fecha de cumplimiento de la **regla COPPA enmendada** (vigente
+  desde 2025-06-23). **Consentimiento parental SEPARADO para publicidad dirigida
+  y para compartir datos del menor con terceros.**
+- **2026-10-14** — México publica en el DOF el **Decreto de entornos digitales
+  seguros** (verificación de edad, clasificación por edad, privacidad de cuentas
+  de menores, control parental).
+- **2026-11-11** — la Comisión adopta la **propuesta** de Digital Fairness Act.
+  **Aplicación prevista: 12 meses tras su entrada en vigor**, que aún no existe.
+- **2029-01-01** — *Change Date* del BUSL-1.1 de `pipeboard-co/meta-ads-mcp`,
+  la pieza de 1.406 ★ que **no se puede alojar** para un cliente hasta entonces.
+
+### 🔴 3. La tendencia más incómoda del pass: el deber APAC lleva dos años vigente y se cumple a medias — y está MEDIDO en literatura revisada por pares
+
+- **Japón** (autorregulación desde hace más de una década): un estudio de 2026
+  publicado en las actas de **GachaCon 2026 (DiGRA)** encuentra que **sólo el
+  41,8 % de los juegos con cajas revelaba las probabilidades de TODAS las cajas
+  identificadas**, y detecta **cuatro juegos con mecánicas de *compu gacha*
+  presuntamente prohibidas** —prohibidas en Japón desde **2012**—.
+- **Corea** (deber LEGAL desde **marzo de 2024**): una fuente secundaria atribuye
+  a un informe de cumplimiento del **GRAC del 2026-07-10** que **~40 % de los
+  juegos cubiertos falla parcialmente** la revelación y **14 % no revela nada**.
+  🔴 **NO CITABLE: fuente única y de baja autoridad** (ver huecos).
+
+⇒ ***!!! **LA LECTURA COMERCIAL, Y ES LA MEJOR DE ESTE PASS: el deber de revelar
+probabilidades NO es un riesgo futuro, es un INCUMPLIMIENTO PRESENTE Y MEDIDO.
+Un estudio con catálogo en Corea o Japón tiene, según la única medición revisada
+por pares que existe, **~58 % de probabilidad de estar fallando ya**. Eso no se
+vende como «preparémonos para la norma»: se vende como auditoría de una
+obligación que lleva dos años corriendo.*** !!!***
+
+### 🔴 4. La capa abierta de este plano existe, es grande, y está entera del lado de QUIEN COBRA
+
+Medido hoy, un término por fila con `search/repositories`:
+`google ads mcp` **714** · `meta ads mcp` **514** · `prebid` **497** ·
+`openrtb` **382** · `consent management platform` **277**
+— contra —
+`loot box odds` **6** (techo **1 ★**) · `consent agent gdpr llm` **4** ·
+`playwright dark pattern audit` **2** · `loot box probability disclosure` **2** ·
+`virtual currency ledger game` **2** · `parental consent sdk` **🔴 0**.
+
+🔴 **1.228 repos para COMPRAR el anuncio; 16 para cumplir los deberes que recaen
+sobre él.** Y el hueco no es de madurez técnica: **enseñar el precio en euros de
+una gema es más fácil que subastar un impression en 100 ms.** Es de incentivo,
+exactamente como el registro de consentimientos del cycle 42: **sólo le quita
+riesgo al que ya cobró.**
+
+### 🆕 5. Y el giro que no estaba previsto: la herramienta del deber YA EXISTE, la escribió el JUGADOR, y apunta al publisher
+
+`gacha probability` devuelve **108 repos** — ocho veces la capa del deber. **Son
+todos de lado jugador**, y el techo del término son **10 ★**: mapas del RNG de
+*Arknights*, Monte Carlo de *Zenless Zone Zero*, modelos de *Love Live*,
+simuladores de apertura de sobres. ⇒ ***!!! **EL SOFTWARE QUE MIDE LA
+PROBABILIDAD REAL DE UNA CAJA ESTÁ ESCRITO, ES PÚBLICO Y ESTÁ EN MANOS DE QUIEN
+DESCONFÍA. La probabilidad de un estudio es AUDITABLE DESDE FUERA hoy, por 108
+proyectos, sin que ningún regulador se lo pida. El riesgo no empieza con la
+multa: empieza con el *post* que compara las *odds* publicadas con las
+medidas.*** !!!*** 🔵 **Y cuadra con el hallazgo reputacional del cycle 42: en
+este plano el daño llega antes que la sanción.**
+
+### 🆕 6. CORRECCIÓN A ESTA KB: LATAM no es un bloque en este plano, y se parte por la mitad
+
+Esta KB ha tratado LATAM como una unidad en los 42 passes anteriores. **En este
+plano no lo es, y la diferencia es de punto de control:**
+
+- **Brasil** reguló **el anuncio y la mecánica**: prohíbe el perfilado de menores
+  con fines publicitarios, prohíbe el análisis emocional y la realidad
+  aumentada/extendida/virtual con ese fin, y **prohíbe la caja de recompensa** en
+  juegos dirigidos a menores o de probable acceso por ellos.
+- **México** reguló **la puerta y NO el anuncio**, y lo hizo de forma explícita:
+  el Decreto del 2026-10-14 trae verificación de edad y control parental, y
+  **organizaciones civiles señalaron que NO regula el modelo de negocio ni la
+  publicidad personalizada dirigida a menores.** Lo que sí lo haría —la reforma
+  de la **LFPDPPP**, que obliga a consentimiento expreso y escrito del tutor y
+  **prohíbe el perfilado automatizado con fines de publicidad personalizada a
+  menores**— la **aprobó el Senado el 2026-10-20 y pasó a Diputados: NO es ley.**
+
+⇒ **Dos países de la misma región, el mismo año, y uno prohíbe el perfilado
+mientras el otro lo deja fuera a propósito.** 📌 **Consecuencia operativa: un
+juego que opera en Brasil y México NO puede tener una sola configuración
+«LATAM». Y paga la deuda de `es-MX` que esta KB arrastraba SEIS passes.**
+
+### 🔵 7. El número del plano, y llega con 24× de dispersión — se imprime la discrepancia, no se resuelve
+
+Tamaño del mercado global de publicidad *in-game* en 2026, según los informes
+publicados: **6,69 B USD** (Research and Markets) · **10,4 B** (IMARC) ·
+**11,65 B** (Business Research Insights) · **12,5 B** (The Business Research
+Company) · **12,62 B** (SNS Insider) · **131,03 B** (Mordor) · **158,6 B**
+(Grand View). ⇒ **la cifra más alta es 24 VECES la más baja.** 🔴 **No se elige
+una.** El racimo real está entre **10 y 13 B USD**; las dos cifras de tres
+dígitos son casi con seguridad otro alcance (publicidad *alrededor* del juego,
+no *dentro*). 📌 **Regla de la KB desde el cycle 5 —«un número sin su muestra no
+es un número»— y aquí hay que añadir: tampoco lo es sin su DEFINICIÓN DE
+ALCANCE.**
+
+### 🔴 8. Lo que NO es citable de este pass (no heredar como hechos)
+
+1. ⛔ **CERO fuentes primarias leídas, 28º pass consecutivo de esta flota.**
+   `eur-lex.europa.eu` **HTTP 000**, `creativecommons.org` **000**,
+   `iabtechlab.com` **000** — y los tres dan **403 `connect_rejected` del proxy
+   de salida**, es decir **host no permitido**, no host caído.
+2. 🥇 **Y pago la nominación que la flota llevaba 27 passes repitiendo:**
+   «probad EUR-Lex por una ruta distinta de la HTML». **Lo hice:
+   `/legal-content/ES/TXT/PDF/` da el MISMO 000 que la ruta HTML.** ⇒ **la ruta
+   NUNCA fue la variable; el host está vetado en el entorno. NOMINACIÓN CERRADA:
+   no la repitáis, escaladla como petición de entorno.**
+3. ⛔ **La IPR Policy del IAB Tech Lab NO está leída** —y es la que *prevalece*
+   sobre la CC-BY-3.0 de las tres especificaciones. **Probé los DOS canales
+   (`curl` 000 y `WebFetch` ENOTFOUND) antes de declararlo**, según la regla del
+   cycle 24/33. Es el hueco más caro del pass.
+4. ⛔ **El estudio de GachaCon 2026 (41,8 %) NO está leído en origen**
+   (`dl.digra.org` falla en los dos canales): la cifra viene del resumen de
+   búsqueda. **Es la única medición revisada por pares del plano y está en grado
+   secundario.**
+5. 🔴 **El informe del GRAC del 2026-07-10 (~40 % de fallo parcial, 14 % sin
+   revelar) es FUENTE ÚNICA de baja autoridad.** No entra en un SOW.
+6. 🔴 **China: las fuentes se CONTRADICEN y no lo resuelvo.** Una dice 20:00-21:00
+   viernes, sábados, domingos y festivos; otra describe 90 min en día de semana y
+   3 h en fin de semana (régimen de 2019). Los topes de gasto de menores por
+   tramo de edad vienen de un resumen secundario, y las *Medidas de Gestión de
+   Juegos en Red* citadas **son un BORRADOR de hace ~3 años**.
+7. ⚠️ **Nada de la propuesta DFA es derecho.** Artículos, umbrales y el 6 % de
+   multa salen de comentarios de despachos sobre **COM(2026) 1100**, y parte de
+   la prensa trabajaba sobre un **borrador filtrado**. **El texto no está leído.**
+8. ⚠️ **La exención de publicidad CONTEXTUAL bajo COPPA** (que no necesitaría
+   consentimiento) la afirma un análisis secundario **que la marca como
+   inferencia propia**. Es el detalle que más dinero mueve del eslabón NA y es el
+   peor sostenido.
+9. ⛔ **Sin medir: India, Oriente Medio y África** (12º pass consecutivo para
+   África), y **Corea y Japón NO buscados en su idioma con el nombre del
+   instrumento** (9ª vez que esta flota lo debe).
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 42 (2026-12-08): **el plano del ACTOR SINTÉTICO — la voz y la cara del INTÉRPRETE como objeto de un deber, y el primer plano de esta KB donde el instrumento que obliga en Norteamérica no es una LEY sino un CONVENIO COLECTIVO**
 

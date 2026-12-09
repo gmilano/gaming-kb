@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -7493,3 +7493,245 @@ reconoció que la crítica era justa. Reed Smith documenta *review-bombing* y
 **peor recomendación en los juegos que DECLARAN uso de IA generativa**. ⇒ **El
 expediente de consentimiento no se vende como cumplimiento: se vende como la
 única forma de poder DECLARAR sin que la declaración te cueste el lanzamiento.**
+
+## 🆕 Recetas del pass cycle 43 (2026-12-09) — el plano del anuncio
+
+**Numeración:** la serie llana de este fichero llegaba a **138** (ver la
+advertencia de numeración de la cabecera: las `P87`-`P95` son otra serie y
+colisionan en 87-95). **Estas recetas son `139`-`143` y no colisionan con nada.**
+Todas las piezas citadas están **verificadas en el cycle 43** con
+`search/repositories` (★/forks/push) y con el grant **leído por bytes** en
+`raw.../<default_branch>/`.
+
+🔵 **El sustrato común de las cinco, y es el hallazgo del pass:** la capa abierta
+cubre **pedir el anuncio, subastarlo y transportar el consentimiento** con grant
+permisivo (`prebid` **497** repos, `openrtb` **382**, `consent management
+platform` **277**), y **NO cubre enseñar el precio real, revelar la probabilidad
+ni probar que se reveló** (`virtual currency ledger game` **2**, `loot box odds`
+**6** con techo de **1 ★**, `playwright dark pattern audit` **2**,
+`parental consent sdk` **🔴 0**). **1.228 repos del lado de quien cobra, 16 del
+lado del deber.**
+
+🔴 **Y la restricción que condiciona las cinco: en este plano NO HAY PLATAFORMA
+PERMISIVA.** Las cuatro zonas de aterrizaje son `matomo` (GPL-3.0), `plausible`
+(AGPL-3.0), `revive-adserver` (GPL-2.0) y `prebid-server` (Apache-2.0, pero es
+sustrato sin interfaz). **Decidir copyleft-alojado-por-el-cliente contra
+construir-encima-del-sustrato es una decisión de la SEMANA 1.**
+
+### 🧩 Receta 139: **El manifiesto de probabilidad firmado, permisivo de punta a punta** (Global) — el componente que las otras cuatro reutilizan
+
+**Por qué no se puede comprar hecho:** `loot box probability disclosure` devuelve
+**2 repos** y `loot box odds` **6, con techo de 1 ★**. **Las tres piezas del
+mundo alineadas con el deber tienen CERO estrellas las tres.** No hay producto.
+
+**Las piezas, y las tres son permisivas:**
+
+| Rol | Pieza | ★ | Licencia (bytes · sha) |
+|---|---|---|---|
+| Prueba de que la tirada fue justa | [SuryaXyz-art/Lootseal](https://github.com/SuryaXyz-art/Lootseal) | 0 | **Apache-2.0** (11.357 B · `c71d239df917`) |
+| Metodología de auditoría de la revelación | [ndroger1/loot-box-odds-audit](https://github.com/ndroger1/loot-box-odds-audit) | 0 | **MIT** (1.068 B · `c1192291abb3`) |
+| Coste de *pity*, tasas y fragmentos | [stonedhawk/gacha-odds-pity-auditor](https://github.com/stonedhawk/gacha-odds-pity-auditor) | 0 | **MIT** (1.069 B · `a4e2f98ad4c3`) |
+
+**Cómo se cablea:**
+
+1. **La tabla de *drops* del juego deja de ser configuración y pasa a ser un
+   ARTEFACTO VERSIONADO.** Un YAML/JSON por versión de juego, con la tasa por
+   ítem, el *pity* y el techo duro. **Esto es trabajo de ingeniería de economía,
+   no de cumplimiento, y es el 70 % del esfuerzo.**
+2. **Se firma y se sella.** `sha256` del manifiesto + firma + fecha. El patrón
+   del expediente del cycle 42 vale tal cual: **documento separado, exportable,
+   hash guardado.**
+3. **Se publica en el formato que cada región pide** (ver recetas 140 y 141:
+   Corea y Japón piden la probabilidad; el DFA pide además el PRECIO REAL).
+4. **Se demuestra con `Lootseal`** que la tirada servida corresponde al
+   manifiesto publicado —prueba de conocimiento cero— **para no tener que abrir
+   el RNG.**
+5. 🥇 **Y el paso que ninguna otra receta de esta KB había tenido: se corre
+   CONTRA UNO MISMO el arsenal del adversario.** `gacha probability` son **108
+   repos públicos de simuladores de lado jugador** (`sr229/gacha-prng`,
+   `baqrfrhn/zzz-gacha-simulator`, `allemandi/gacha-engine`). **Se usan como
+   banco de pruebas: si un simulador público mide una tasa distinta a la
+   publicada, eso saldrá a la luz lo haga el estudio o lo haga un jugador.**
+
+**Entregable:** el manifiesto firmado + el arnés de re-medición + el informe de
+desviación. 🟢 **Se construye UNA vez y lo reutilizan las cuatro regiones.**
+
+### 🧩 Receta 140: **El auditor de un deber que lleva DOS AÑOS corriendo** (APAC) — y la cifra de incumplimiento ya está publicada
+
+**El encuadre, y es lo que la hace vendible mañana:** el deber coreano de revelar
+probabilidades es **LEY desde marzo de 2024** (enmienda de 2023 a la Ley de
+Promoción de la Industria del Juego). Japón lleva **más de una década** de
+autorregulación y **prohibió el *compu gacha* en 2012**. Y la única medición
+revisada por pares que existe —actas de **GachaCon 2026 (DiGRA)**— encuentra que
+**sólo el 41,8 % de los juegos con cajas revelaba las probabilidades de TODAS
+las cajas**, y detecta **cuatro juegos con *compu gacha* presuntamente
+prohibido**.
+
+⇒ **No se vende «preparación para una norma futura». Se vende AUDITORÍA DE UN
+INCUMPLIMIENTO PRESENTE Y MEDIDO.** Un estudio con catálogo en KR/JP tiene,
+según esa cifra, **~58 % de probabilidad de estar fallando ya.**
+
+**Cómo se cablea:** se toma la metodología de
+[`ndroger1/loot-box-odds-audit`](https://github.com/ndroger1/loot-box-odds-audit)
+(MIT, **push del 2026-12-09**, y su piloto es precisamente sobre **KR y GB**) →
+se aplica al catálogo propio título por título → **se clasifica cada caja en
+«revela todas / revela algunas / no revela»**, que es exactamente la partición
+del estudio de DiGRA → se cierra el hueco con el manifiesto de la Receta 139.
+
+**Entregable:** la matriz título × caja × estado de revelación, con la referencia
+del estudio como vara de medir, y el plan de cierre priorizado por ingreso.
+⚠️ **El informe del GRAC del 2026-07-10 (~40 % de fallo parcial, 14 % sin
+revelar) es FUENTE ÚNICA de baja autoridad: NO entra en el SOW como cifra.**
+🔴 **Y la pata china NO se puede escribir: las fuentes se contradicen sobre
+horarios y los topes de gasto por tramo de edad vienen de resúmenes
+secundarios.**
+
+### 🧩 Receta 141: **El mostrador de PRECIO REAL de la moneda virtual, con la moneda APAGADA por defecto** (EMEA) — el artículo del DFA que no tiene implementación abierta
+
+**El encuadre honesto, y hay que decirlo en la primera línea de la propuesta:**
+el **Digital Fairness Act** es **SÓLO UNA PROPUESTA** —la Comisión la adoptó el
+**2026-11-11** (COM(2026) 1100)— y su aplicación está prevista **12 meses
+después de una entrada en vigor que aún no existe**. **No se vende como
+obligación. Se vende como la ventana de 12-24 meses en que el cambio es barato.**
+
+**Lo que el borrador pediría, según los comentarios disponibles:** mostrar **el
+valor en dinero real** de lo que se compra con moneda de pago; **probabilidades**
+de las cajas y **opción de desactivarlas**; **prohibición de cajas de pago,
+pay-to-win y pay-to-progress para menores**; **moneda de pago APAGADA POR
+DEFECTO hasta que un tutor la active**; prohibición de patrones oscuros (art. 10)
+y etiquetado de contenido comercial de *influencers* (art. 11). **Multas de
+hasta el 6 % del volumen de negocio mundial.**
+
+**Cómo se cablea, y las dos piezas de consentimiento SÍ son permisivas:**
+
+| Rol | Pieza | ★ | Licencia |
+|---|---|---|---|
+| Puerta de consentimiento embarcable | [orestbida/cookieconsent](https://github.com/orestbida/cookieconsent) | **5.802** | **MIT** (1.072 B · `e3cf4e09e007`) |
+| Cadena de consentimiento TCF | [IAB…/iabtcf-es](https://github.com/InteractiveAdvertisingBureau/iabtcf-es) | 156 | **Apache-2.0** (11.361 B · `bdd1d336d8c3`) |
+| Libro de moneda virtual | 🔴 **NO EXISTE** (`virtual currency ledger game` = **2**) | — | **hay que construirlo** |
+
+1. **El libro de moneda se construye, y es el núcleo del entregable.** Cada
+   unidad de moneda de pago guarda **su base en dinero real** (precio del lote ÷
+   unidades), para poder imprimir «1.200 gemas = 9,99 €» **en el punto de
+   compra**, no en una página de ayuda.
+2. **La bandera de *default-off*** se cablea con `cookieconsent` como puerta y se
+   **persiste con la decisión del tutor**, no con la del jugador.
+3. **La cadena TCF se emite con `iabtcf-es`, NO con el esquema.** 🔴 **Y esto es
+   la 24ª lección del pass: `openrtb`, el TCF y el GPP llevan **CC-BY-3.0
+   declarada SÓLO en prosa del README**, que es licencia de CONTENIDO, **sin
+   concesión de patente** — mientras `iabtcf-es` lleva Apache-2.0 de verdad.
+   **Se implementa contra la librería, no contra el documento.**
+4. **El art. 10 (patrones oscuros) se verifica con un arnés propio:**
+   `playwright dark pattern audit` devuelve **2 repos** ⇒ no hay herramienta;
+   se escribe el arnés sobre Playwright y se versiona con el manifiesto.
+
+### 🧩 Receta 142: **La PRUEBA de que el anuncio era contextual** (North America) — porque aquí el deber ya es exigible y lo que se audita es una NEGATIVA
+
+**El encuadre:** la **regla COPPA enmendada** está **vigente desde 2025-06-23 y
+es exigible desde el 2026-04-22**. Exige **consentimiento parental SEPARADO**
+para publicidad dirigida y para compartir datos del menor con terceros. Google
+Play Families añade que **los anuncios deben venir sólo de SDK auto-certificados
+para familias**.
+
+⇒ **El entregable no es «servimos anuncios bien»: es la PRUEBA DE AUSENCIA de
+publicidad dirigida sin consentimiento separado.** Es la misma forma que la
+Receta 130 (plano de la voz): **el deber se cumple demostrando que algo NO
+ocurrió.**
+
+**Cómo se cablea:**
+
+1. **`prebid/prebid-server`** (596 ★, **Apache-2.0**, 10.760 B · `9d130cc11efd`)
+   **alojado por uno mismo** y configurado en **modo contextual puro**: sin
+   identificadores de usuario, sin segmentos, sin *cookie matching*. **Es la
+   única pieza permisiva del tier de plataforma y por eso es la base.**
+2. **La analítica va sin cookies con `plausible/analytics`** (30.064 ★) —
+   ⚠️ **AGPL-3.0: la cláusula de red alcanza al servicio, hay que alojarla del
+   lado del cliente y decirlo en el SOW**— o con `matomo` (GPL-3.0) si hace falta
+   extensibilidad por *plugins*.
+3. **Cada petición de anuncio se registra con la bandera de modo y el estado de
+   consentimiento**, y el registro es el artefacto probatorio.
+4. **Se declara la cadena de SDK** y se comprueba la auto-certificación Families.
+
+⚠️ **Y el riesgo que hay que escribir en la propuesta, no esconder: la supuesta
+exención de la publicidad CONTEXTUAL bajo COPPA —el eje de esta receta— la
+afirma un análisis secundario QUE LA MARCA COMO INFERENCIA PROPIA.** **Es el
+detalle que más dinero mueve de la pata NA y el peor sostenido del pass.** 🔴 **Se
+entrega con verificación legal local; no se afirma.** 🔵 **La `GAME Act of 2026`
+(S.4555, presentada el 2026-05-18, anuncios de apuestas deportivas a menores)
+**sigue siendo sólo un proyecto**: no es base de nada.
+
+### 🧩 Receta 143: **El conmutador Brasil / México, porque LATAM NO es un bloque** (LATAM) — una bandera de configuración en vez de dos *builds*
+
+**La corrección que esta receta materializa:** esta KB trató LATAM como una
+unidad en 42 passes. **En este plano se parte por la mitad, y por el PUNTO DE
+CONTROL:**
+
+| | **Brasil** | **México** |
+|---|---|---|
+| Instrumento | **Lei 15.211/2025 (ECA Digital)**, Decreto **12.880/2026** | **Decreto de entornos digitales seguros** |
+| Estado | 🟢 **VIGENTE desde 2026-03-17** | 🟢 **Publicado en DOF 2026-10-14** |
+| Caja de recompensa | 🔴 **PROHIBIDA** (art. 20) en juegos dirigidos a menores **o de probable acceso por ellos** | ⚪ no regulada |
+| Perfilado para publicidad a menores | 🔴 **PROHIBIDO**, y también el **análisis emocional** y la **AR/XR/VR** con ese fin | ⚪ **NO regulado — y organizaciones civiles lo señalaron expresamente** |
+| Verificación de edad | sí | 🟢 **sí, es el eje del decreto** |
+| Fiscaliza | **ANPD** (orientaciones preliminares 2026-03-20; 2ª etapa agosto 2026) | — |
+
+**Cómo se cablea, y es UNA bandera, no dos juegos:**
+
+1. **`region_profile = BR | MX`**, resuelto por jurisdicción de la cuenta.
+2. **En `BR`: la caja se APAGA** —y el patrón que el propio gobierno brasileño
+   avaló es clave para el *pitch*: **«la restricción recae sobre el RECURSO, no
+   sobre el juego, que puede existir en versión sin cajas»** ⇒ **no hay que
+   retirar el título, hay que poder desactivar la mecánica por región.** Eso es
+   exactamente la capacidad que construye la Receta 139.
+3. **En `BR`: el perfilado publicitario de menores se apaga**, y con él el
+   análisis emocional y cualquier pieza AR/XR/VR con fin publicitario.
+   **`prebid-server` en modo contextual (Receta 142) ya sirve para esto: la misma
+   configuración cubre COPPA y el ECA Digital.** 🥇 **Es la sinergia del pass.**
+4. **En `MX`: se monta la puerta de edad y la clasificación**, y **el perfilado
+   queda LEGALMENTE PERMITIDO hoy** — ⚠️ **pero la reforma de la LFPDPPP que lo
+   prohibiría la aprobó el Senado el 2026-10-20 y pasó a Diputados. Se construye
+   la bandera `MX` CON el apagado ya cableado y desactivado**, para que la
+   entrada en vigor sea un cambio de configuración y no un proyecto.
+
+🟢 **Ventaja de Globant, concreta:** **LATAM es la región donde este plano ya es
+DERECHO VIGENTE y no previsión** —Brasil lleva **267 días** de ley en vigor
+mientras el DFA europeo no tiene texto aprobado—, y es **el deber más duro de
+los cuatro**, porque los otros tres obligan a *informar* o a *pedir permiso* y
+Brasil **prohíbe la mecánica**. **Un estudio que monetiza en Brasil necesita el
+conmutador HOY, y el mismo artefacto sirve después para COPPA en NA, para el
+deber coreano en APAC y para el DFA en EMEA. Se construye una vez por el mercado
+más obligado y se reutiliza en los otros tres.** 🔵 **Es el mismo argumento que
+cerró el cycle 42, y es la segunda vez consecutiva que LATAM es la puerta de
+entrada en vez de la última parada.**
+
+### 🧭 Lo que **NO** hay que proponer en este plano (medido en el cycle 43)
+
+1. ⛔ **NO proponer [`pipeboard-co/meta-ads-mcp`](https://github.com/pipeboard-co/meta-ads-mcp)
+   (1.406 ★) para un servicio gestionado.** Es **BUSL-1.1** —insignia
+   `NOASSERTION`— y su *Additional Use Grant* excluye expresamente «offering the
+   Licensed Work to third parties on a hosted or embedded basis which competes
+   with the Licensor's commercial offerings», que es **literalmente** lo que hace
+   una consultoría que lo despliega para un cliente. **Apache-2.0 sólo a partir
+   del 2029-01-01.**
+2. ⛔ **NO implementar contra `openrtb`, el TCF ni el GPP como si fueran código
+   permisivo.** Los tres llevan **CC-BY-3.0 declarada sólo en prosa del README**
+   —licencia de CONTENIDO, **sin concesión de patente**— y una cláusula por la
+   que **la IPR Policy del IAB Tech Lab PREVALECE** sobre ella para miembros.
+   **Se implementa contra `iabtcf-es` (Apache-2.0).**
+3. ⚠️ **NO entregar un `NOTICE` que contenga `kiprotect/klaro` sin fijar el
+   commit.** Su BSD-3-Clause delega los titulares a `git shortlog -nse`:
+   «various authors» **no es un aviso de copyright**. Y lleva **20 meses sin
+   push**.
+4. ⚠️ **NO meter [`irinabuht12-oss/google-ads-meta-ads-mcp`](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp)
+   (9.040 ★) en un entregable sin diligencia de procedencia:** creado el
+   2026-04-06 y su MIT es **la más corta del censo (1.056 B) porque la línea de
+   copyright dice `(c) 2026` SIN TITULAR**.
+5. ⛔ **NO prometer «una configuración LATAM».** Brasil prohíbe el perfilado y la
+   caja; México los deja fuera a propósito. **Son dos perfiles.**
+6. ⛔ **NO citar el DFA como obligación vigente.** Es propuesta del 2026-11-11;
+   artículos y el 6 % salen de comentarios de despachos y **parte de la prensa
+   trabajaba sobre un borrador filtrado. El texto no está leído.**
+7. ⛔ **NO presupuestar Prebid como «instalación».** Ratio forks/estrellas
+   **1,50-2,40**: su modelo exige que cada red aporte su adaptador **como PR
+   aguas arriba**. **Es riesgo de calendario, y se presupuesta como trabajo de
+   comunidad.**

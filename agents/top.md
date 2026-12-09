@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -6678,3 +6678,141 @@ regulan— es el REGISTRO DE CONSENTIMIENTOS. Y es un CRUD con firma y
 retención, no investigación: el motivo de que no exista a 373 repos del clonador
 no es dificultad técnica, es que no mejora el producto de nadie, sólo reduce el
 riesgo del que paga.**
+
+## 🏆 Pass 2026-12-09 (cycle 43) — el plano del **ANUNCIO**: trece piezas verificadas, doce permisivas, y la **24ª lección: una especificación puede estar LICENCIADA Y NO TENER FICHERO DE LICENCIA — las tres que gobiernan este plano llevan CC-BY-3.0 declarada SÓLO EN PROSA DEL README, invisible a la insignia de la API y a una sonda de diez nombres de fichero, y la política que PREVALECE sobre ella vive en OTRO HOST**
+
+**El plano.** El cycle 13 cubrió **el dato de edad**. El cycle 33 cubrió **el pago
+al creador**. El cycle 42 cubrió **de quién es la voz**. **Nunca se cubrió quién
+paga por la ATENCIÓN del jugador, qué se puede saber de él para vendérsela, y
+qué hay que enseñarle antes de cobrarle.** Censo de virginidad ANTES de buscar,
+con `grep -rwFio` sobre 40.225 líneas: `in-game advertising` **0**,
+`ad tech` **0**, `dark pattern` **0**, `patrón oscuro` **0**, `refund` **0**,
+`reembolso` **0**, `skin gambling` **0**, `curfew` **0**, `playtime limit` **0**,
+`addiction` **0**, `closed caption` **0**. 🔵 **Lo que NO era virgen se declara
+en vez de revenderse:** `matchmaking` 42 — **es la capa de emparejamiento, otro
+plano**; `publicidad` 27 — **casi todo menciones genéricas, no la capa de
+anuncio**; `loot box` 11 — **tabulado como MECÁNICA en el cycle 13, nunca como
+OBJETO DE UN DEBER DE PRECIO**; `age verification` 7; `IAB` 4; `gacha` 2;
+`social casino` 3; `adicción` 4.
+
+### ★★★ La 24ª lección, y paga en su PRIMER uso el instrumento que `enterprise` nominó el 2026-12-09
+
+El pase 46 de `enterprise` cerró con una nominación: **buscar restricciones
+incorporadas POR REFERENCIA** porque un `LICENSE` canónico al byte puede estar
+restringido desde otro fichero. **La corrí aquí y devolvió el caso SIMÉTRICO y
+peor: no es un `LICENSE` canónico con restricciones escondidas, es un repo SIN
+`LICENSE` que SÍ ESTÁ LICENCIADO.**
+
+Las tres especificaciones normativas que definen cómo se pide un anuncio y cómo
+viaja el consentimiento en toda la industria:
+
+| Especificación | ★ | `license.spdx_id` de la API | Sonda de 10 nombres de fichero | Licencia REAL, y dónde vive |
+|---|---|---|---|---|
+| [InteractiveAdvertisingBureau/openrtb](https://github.com/InteractiveAdvertisingBureau/openrtb) | **531** | 🔴 `NONE` | 🔴 **404 en los 10** | 🟢 **CC-BY-3.0**, línea 46 del `README.md` |
+| [IAB…/GDPR-Transparency-and-Consent-Framework](https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework) | **955** | 🔴 `NONE` | 🔴 **404 en los 10** | 🟢 **CC-BY-3.0**, línea 46 del `README.md` |
+| [IAB…/Global-Privacy-Platform](https://github.com/InteractiveAdvertisingBureau/Global-Privacy-Platform) | **129** | 🔴 `NONE` | 🔴 **404 en los 10** | 🟢 **CC-BY-3.0**, línea 26 del `README.md` |
+
+**Los 10 nombres sondeados, para que el veredicto valga lo que vale (19ª lección,
+cycle 38):** `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING`,
+`NOTICE`, `license.md`, `License.md`, `LICENSE-APACHE`, `LICENSE-MIT`. **404 los
+treinta (10 ficheros × 3 repos).**
+
+🔴 **Y el agravante, que es lo que la hace una lección y no una curiosidad.** Los
+tres README añaden, tras la concesión CC-BY, la misma cláusula de conflicto: si
+quien contribuye es miembro del IAB Tech Lab, **«the IPR Policy will control in
+the event of a conflict between the Creative Commons Attribution 3.0 License and
+the IPR Policy»** — y esa política **no está en el repositorio: es una URL a
+`iabtechlab.com`**. ⇒ ***!!! **LA CONDICIÓN QUE MANDA SOBRE LA LICENCIA NO ESTÁ
+EN EL REPOSITORIO NI EN NINGÚN FICHERO: ESTÁ EN UN SITIO WEB DE TERCEROS. El
+pase 46 de `enterprise` encontró términos incorporados desde OTRO FICHERO DEL
+MISMO REPO; esto los incorpora desde OTRO HOST, y el host NO SE PUEDE LEER desde
+este entorno (ver el hueco nº 3 de `intel/trends.md`).*** !!!***
+
+🔵 **Y una distinción que un SOW tiene que recoger: CC-BY-3.0 es una licencia de
+CONTENIDO, no de software.** No es aprobada por la OSI para código y **no
+concede patente**. El implementador permisivo de este plano (Prebid, Apache-2.0)
+**sí** trae concesión expresa de patente; **la especificación que ese código
+habla, no.** ⇒ **se puede ejecutar el código y NO se puede redistribuir el
+esquema con garantía de patente. Son dos regímenes distintos en la misma
+petición HTTP.**
+
+### 🔴 El hallazgo que organiza el pass: la capa abierta sirve a QUIEN COBRA, no a quien DEBE
+
+Medido hoy con `search/repositories`, un término por fila:
+
+| Lado del plano | Término | Repos | Techo de ★ | Quién es el beneficiario |
+|---|---|---|---|---|
+| **Comprar / optimizar anuncio** | `google ads mcp` | **714** | 9.040 | 🟢 el que GASTA |
+| **Comprar / optimizar anuncio** | `meta ads mcp` | **514** | 9.040 | 🟢 el que GASTA |
+| Subasta / mediación | `prebid` | **497** | 1.624 | 🟢 el intermediario |
+| Transporte de consentimiento | `consent management platform` | **277** | 5.802 | 🟡 el publisher, pero para la WEB |
+| **Cumplir el deber de consentimiento con un agente** | `consent agent gdpr llm` | **4** | — | 🔴 nadie |
+| **Auditar un patrón oscuro** | `playwright dark pattern audit` | **2** | — | 🔴 nadie |
+| **Revelar la probabilidad (deber del publisher)** | `loot box odds` | **6** | **1** | 🔴 nadie |
+| **Revelar la probabilidad (deber del publisher)** | `loot box probability disclosure` | **2** | — | 🔴 nadie |
+| **Enseñar el precio real (deber del DFA)** | `virtual currency ledger game` | **2** | — | 🔴 nadie |
+| Consentimiento parental embarcable | `parental consent sdk` | **🔴 0** | — | 🔴 **CERO ABSOLUTO** |
+
+⇒ ***!!! **1.228 REPOS PARA COMPRAR EL ANUNCIO Y SEIS PARA CUMPLIR EL DEBER QUE
+RECAE SOBRE ÉL. Y la asimetría no es de madurez: `google ads mcp` y
+`loot box odds` llevan el MISMO tiempo siendo posibles. Es que el primero le
+AHORRA DINERO a quien lo escribe y el segundo sólo le QUITA RIESGO a quien
+paga.*** !!!*** 🔵 **Es la misma variable que `enterprise` aisló el 2026-12-09
+—¿dónde enchufa el beneficiario lo que el deber le entrega?— y aquí sale por
+tercera vez en esta flota: el beneficiario del deber de revelar es el JUGADOR, y
+el jugador no despliega software del publisher.**
+
+### ★★★ Y el giro: el jugador YA CONSTRUYÓ la herramienta que la ley le va a exigir al publisher — pero apuntando al revés
+
+`gacha probability` devuelve **108 repos**. Parecía la capa que faltaba. **No lo
+es: los ocho primeros por estrellas son SIMULADORES DE LADO JUGADOR**, y el
+techo del término entero son **10 ★**.
+
+| Pieza | ★ | Licencia | Para quién calcula |
+|---|---|---|---|
+| [sr229/gacha-prng](https://github.com/sr229/gacha-prng) | **10** | MIT (1.069 B · `bc2f78f12fae`) | 🔵 **el jugador** — mapea la distribución del RNG de *Arknights* |
+| [zsjy947/PTCG-gacha-simulator](https://github.com/zsjy947/PTCG-gacha-simulator) | 4 | MIT | 🔵 **el jugador** — simula apertura de sobres |
+| [allemandi/gacha-engine](https://github.com/allemandi/gacha-engine) | 3 | MIT | 🟡 **el diseñador** — simula tasas y *rate-ups* |
+| [baqrfrhn/zzz-gacha-simulator](https://github.com/baqrfrhn/zzz-gacha-simulator) | 2 | MIT | 🔵 **el jugador** — Monte Carlo de *Zenless Zone Zero* |
+
+⇒ ***!!! **LA CAPA ABIERTA DE ESTE PLANO EXISTE, ES NUMEROSA Y ESTÁ ENTERA DEL
+LADO DEL QUE DESCONFÍA. El jugador escribió 108 repos para AVERIGUAR la
+probabilidad que el publisher no publica; el publisher tiene 6 para PUBLICARLA.
+El software de cumplimiento de este plano ya está escrito — por la parte
+contraria, y como instrumento de auditoría.*** !!!*** 📌 **Para un estudio esto
+no es una anécdota: significa que la probabilidad real de su caja ES MEDIBLE
+DESDE FUERA por 108 proyectos públicos, antes de que ningún regulador se lo
+pida.**
+
+### 🟢 Las piezas del plano, verificadas hoy en dos canales
+
+`search/repositories` para ★/forks/push y `raw.../<default_branch>/` para el
+grant **leído por bytes**. Las trece están vivas y medidas el 2026-12-09.
+
+| # | Pieza | ★ | Licencia (leída por bytes) | Push | Papel en el plano |
+|---|---|---|---|---|---|
+| 1 | [irinabuht12-oss/google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) | **9.040** | **MIT** (1.056 B · `1126322e2cc8`) | 2026-10-27 | Google Ads + Meta Ads + GA en un solo MCP. ⚠️ **Procedencia sin confirmar: creado 2026-04-06, y su MIT es la más corta del censo porque la línea de copyright dice `(c) 2026` SIN TITULAR.** No la pondría en un entregable sin diligencia. |
+| 2 | [gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server) | 370 | **MIT** (1.065 B · `d196573ef3ea`) | 2026-08-05 | Meta Ads por MCP, titular nombrado (`Gomarble`). |
+| 3 | [proxy-intell/facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) | 337 | **MIT** (1.069 B · `cec524ede17d`) | **2026-12-08** | 🟢 **La pieza de INTELIGENCIA COMPETITIVA del plano:** lee la Ad Library pública de Meta. Útil para el *pitch*, no para el deber. |
+| 4 | [kLOsk/adloop](https://github.com/kLOsk/adloop) | 308 | **MIT** (1.069 B · `90ce1c79f238`) | **2026-12-07** | Google Ads + Microsoft Advertising. Push de anteayer. |
+| 5 | [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) | 147 | **MIT** (1.091 B · `4e7c938b3bdd`) | 2026-08-05 | Análisis de rendimiento de Google Ads. |
+| 6 | [amekala/ads-mcp](https://github.com/amekala/ads-mcp) | 111 | **MIT** (1.070 B · `23b3584d1a31`) | **2026-12-03** | Multi-red: Google, Meta, LinkedIn. |
+| 7 | [mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) | 97 | **MIT** (1.065 B · `dcb8a8daee81`) | 2026-10-19 | Marketing API v25.0, 135 herramientas. |
+| 8 | [ndroger1/loot-box-odds-audit](https://github.com/ndroger1/loot-box-odds-audit) | **0** | **MIT** (1.068 B · `c1192291abb3`) | **2026-12-09 (HOY)** | 🥇 **La pieza más alineada con el deber de TODO el censo, y tiene CERO estrellas.** Auditoría piloto de cómo los juegos de iPhone más taquilleros revelan probabilidades en **KR y GB**. Capstone académico, con push de hoy. |
+| 9 | [stonedhawk/gacha-odds-pity-auditor](https://github.com/stonedhawk/gacha-odds-pity-auditor) | **0** | **MIT** (1.069 B · `a4e2f98ad4c3`) | 2026-10-19 | Siete *system prompts* para diseñadores de economía: coste de *pity*, tasas, fragmentos. **Es la capa agéntica del deber, y es un fichero de prompts.** |
+| 10 | [SuryaXyz-art/Lootseal](https://github.com/SuryaXyz-art/Lootseal) | **0** | **Apache-2.0** (11.357 B · `c71d239df917`) | 2026-10-19 | Cajas y tiradas **demostrablemente justas** con prueba de conocimiento cero. 🔵 **Su licencia es la plantilla Apache SIN RELLENAR — ver la metrología en `repos/trending.md`.** |
+| 11 | [sr229/gacha-prng](https://github.com/sr229/gacha-prng) | 10 | **MIT** (1.069 B · `bc2f78f12fae`) | 2025-02-20 | Lado jugador. **Sin push en 22 meses.** |
+| 12 | [allemandi/gacha-engine](https://github.com/allemandi/gacha-engine) | 3 | **MIT** | **2026-12-08** | *Toolkit* tipado de tasas; el único del grupo *gacha* con push de ayer. |
+
+🔴 **La pieza que NO se puede alojar para un cliente, y tiene más estrellas que once de las doce de arriba:**
+
+| Pieza | ★ | Insignia de la API | Licencia REAL, leída por bytes | Por qué importa |
+|---|---|---|---|---|
+| [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) | **1.406** | 🔴 `NOASSERTION` | 🔴 **BUSL-1.1** (3.851 B · `13677beb67db`), licenciante **ARTELL SOLUÇÕES TECNOLÓGICAS LTDA**, *Change Date* **2029-01-01**, *Change License* Apache-2.0 | ⛔ **El *Additional Use Grant* permite uso en producción EXCEPTO «offering the Licensed Work to third parties on a hosted or embedded basis which competes with the Licensor's commercial offerings».** Es exactamente lo que hace una consultoría que lo despliega como servicio gestionado. **NO EMBARCABLE, y la insignia no lo dice.** |
+
+⇒ **Séptima causa de `NOASSERTION` documentada por esta flota** (`enterprise`
+cerró en seis el 2026-12-09), **y la primera que es una licencia de FUENTE
+DISPONIBLE con fecha de conversión.** 🔵 **Sondeé también la incorporación por
+referencia sobre este repo (`LICENSE-ADDITIONAL-TERMS.md`, `COMMERCIAL.md`,
+`TRADEMARKS.md`, `ADDITIONAL_TERMS.md`, `NOTICE`): 404 los cinco ⇒ aquí la
+restricción está ENTERA en el `LICENSE`, al contrario que en `offramp`.**
