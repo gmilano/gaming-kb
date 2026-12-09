@@ -3089,3 +3089,152 @@ las doce industrias— está en `repos/trending.md` de este mismo pass.**
 3. ⚠️ **Las filas 1-3 y 8 están escritas para la WEB**, no para un cliente de
    juego nativo ni para una consola. **El puente a un SDK de juego no está
    medido en este pass** y queda declarado como hueco.
+
+## 🏆 Pass 2026-12-09 (cycle 44) — fundaciones del **plano de la cuenta robada**: comprobar si la credencial ya está filtrada → resistir el relleno → **PROBAR QUIÉN INICIA LA SESIÓN** → vigilar la sesión viva → **DEVOLVER LA CUENTA A SU DUEÑO** → avisar al regulador
+
+**Virgen medido ANTES de abrir el plano**, con `grep -rwFio` sobre 41.600
+líneas: `passkey` **0**, `WebAuthn` **0**, `MFA` **0**, `credential stuffing`
+**0**, `account takeover` **0**, `account recovery` **0**, `password reset`
+**0**, `CAPTCHA` **0**, `rate limit` **0**, `PCI DSS` **0**, `NIS2` **0**,
+`CERT-In` **0**. 🔵 **No virgen, y se declara:** `Keycloak` **18**, `OIDC`
+**18**, `Ory` **13**, `Zitadel` **11**, `authentik` **9**, `SuperTokens` **6** —
+**el tier de plataforma ya estaba tabulado; lo que no estaba medido es el DEBER
+sobre la cuenta ni el eslabón de DEVOLUCIÓN.**
+
+### Los seis eslabones, y el quinto está VACÍO
+
+| # | Eslabón | Pieza fundacional | Licencia (byte-leída, `tr -d`) | ★ | Estado |
+|---|---|---|---|---|---|
+| 1 | **¿La credencial ya está filtrada?** | [`HaveIBeenPwned/PwnedPasswordsDownloader`](https://github.com/HaveIBeenPwned/PwnedPasswordsDownloader) | **BSD-3-Clause** (1.522 B / 226 pal.) | 1.378 | 🥇 resuelto, y **en local**: baja el corpus y lo consulta sin mandar la credencial del jugador a un tercero |
+| 2 | **Resistir el relleno** | [`crowdsecurity/crowdsec`](https://github.com/crowdsecurity/crowdsec) | **MIT** (1.070 B / 168 pal.) | 16.000 | 🥇 resuelto, permisivo y colaborativo |
+| 2b | **Resistir el relleno (capa HTTP)** | [`owasp-modsecurity/ModSecurity`](https://github.com/owasp-modsecurity/ModSecurity) + [`coreruleset/coreruleset`](https://github.com/coreruleset/coreruleset) | **Apache-2.0** (11.357 / 11.347 B) | 9.912 + 3.395 | 🥇 resuelto. Se despliegan **juntos**: motor + reglas |
+| 2c | **Encarecer el intento** | [`TecharoHQ/anubis`](https://github.com/TecharoHQ/anubis) · [`altcha-org/altcha`](https://github.com/altcha-org/altcha) | **MIT** (1.067 / 1.095 B) | 24.712 + 2.948 | 🥇 resuelto. Prueba-de-trabajo sin terceros |
+| 3 | **Probar quién inicia sesión** | [`go-webauthn/webauthn`](https://github.com/go-webauthn/webauthn) · [`MasterKale/SimpleWebAuthn`](https://github.com/MasterKale/SimpleWebAuthn) · [`webauthn4j/webauthn4j`](https://github.com/webauthn4j/webauthn4j) | **BSD-3-Clause** / **MIT** / **Apache-2.0** | 1.372 / 2.413 / 601 | 🥇 **resuelto en CUATRO lenguajes y todo permisivo** (Go, TS, Java, Python) |
+| 4 | **Vigilar la sesión viva** | [`openbao/openbao`](https://github.com/openbao/openbao) | **MPL-2.0** (15.958 B / 2.351 pal.) | 9.530 | 🟢 resuelto para la **custodia de la clave de firma**; la decisión de revocar sigue siendo del backend del juego |
+| 5 | **DEVOLVER la cuenta a su dueño** | — | — | — | 🔴 **VACÍO. Ver abajo: es el hallazgo del pass** |
+| 6 | **Avisar al regulador** | — | — | — | 🔴 **VACÍO.** Ningún repo del censo emite el aviso de 24 h / 72 h / 6 h / 4 h. Ver `intel/market.md` |
+
+### 🔴 El eslabón 5 está vacío, y lo medí con tres instrumentos antes de decirlo
+
+**No es que no haya buscado.** Denominadores de `search/repositories`, medidos el
+**2026-12-09T01:49Z**:
+
+| Consulta | `total_count` |
+|---|---|
+| `passkey` | **6.489** |
+| `webauthn` | **4.649** |
+| `bot detection` | **9.021** |
+| `account recovery` | **1.712** |
+| `account takeover` | **710** |
+| `rate limiting login` | **438** |
+| `credential stuffing` | **353** |
+| `game account security` | **75** |
+
+⇒ ***!!! **11.138 REPOS NOMBRAN EL INICIO DE SESIÓN (passkey + webauthn) Y 353 EL
+RELLENO DE CREDENCIALES: UNA RAZÓN DE 31 A 1. Y la intersección con videojuegos
+son 75.** Pero el número que importa es el de `account recovery`: **1.712, y al
+abrirlos NO HAY UN SOLO PRODUCTO.*** !!!***
+
+**Qué hay realmente en esos 1.712**, leído uno por uno en los primeros
+resultados: recuperación de **monedero cripto** por frase semilla y guardianes
+(p. ej. `UniPassID/SocialRecoveryInterface`, una implementación de referencia de
+ERC-7093 — problema distinto), **prototipos académicos** (`yokeshk02/goldred`,
+un puntuador de riesgo para mesas de ayuda universitarias;
+`DeepikaR10/GovRecovery`, que su propio README declara *«synthetic
+demonstration prototype — not production government identity infrastructure»*) y
+**estudios de caso FICTICIOS que no son software**
+(`itsanitarose/Social-Engineering-MFA-Recovery`, cuya regla central —*«no
+independent identity verification, no MFA reset»*— es una política, no un
+binario).
+
+⇒ **CERO herramientas abiertas, mantenidas y de producción para verificar la
+identidad de quien pide recuperar una cuenta.** 📌 **Y es el eslabón por el que
+pasó la pérdida medida de este plano** (ver `intel/trends.md`, tendencia 5).
+
+### 🥇 La respuesta más madura del sector al eslabón 5 es AMPUTARLO, y hay dos testigos
+
+- **GitHub** lo escribe en su política de recuperación de cuenta: *«GitHub does
+  not support any other means of account recovery, including social or ID
+  verification, by members of GitHub's staff»*, y **da la razón**: proteger la
+  cuenta del acceso no autorizado **por ingeniería social**.
+- **Microsoft** está **retirando la autenticación por SMS y la recuperación de
+  cuenta** como opción de la cuenta personal de Microsoft —la misma que
+  autentica Xbox— según reportes de **mayo de 2026**.
+
+⇒ ***!!! **LAS DOS CASAS QUE MÁS CUENTAS CUSTODIAN NO HAN ASEGURADO LA MESA DE
+RECUPERACIÓN: LA HAN CERRADO. Cuando el único arreglo conocido de un eslabón es
+suprimir el eslabón, lo que falta no es una herramienta, es un DISEÑO — y eso es
+exactamente lo que un estudio compra a una consultora.*** !!!***
+⚠️ **Y tiene un coste que hay que decirle al cliente en la misma frase: sin mesa
+de recuperación, el jugador que pierde el segundo factor PIERDE LA CUENTA Y EL
+INVENTARIO.** El eslabón 5 no es un hueco de software: es una decisión de
+producto con un perjudicado.
+
+### 🟡 El tier de juego, releído hoy — y un repo que la sonda de vida de esta flota declara VIVO sin serlo
+
+| Repo | Licencia | ★ | `pushed_at` | Nota |
+|---|---|---|---|---|
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | **Apache-2.0** | 13.836 | 2026-12-04 | 🥇 ya tabulado por passes anteriores; **confirmado vivo y permisivo hoy** |
+| [`rivet-dev/rivet`](https://github.com/rivet-dev/rivet) | **Apache-2.0** | 7.049 | 2026-12-09 | 🥇 **y su slug canónico CAMBIÓ de dueño: ver abajo** |
+| [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | **Apache-2.0** (11.345 B / 1.579 pal.) | 3.428 | 2026-07-12 | 🟡 **no archivado pero 5 meses sin push** (medido el 2026-12-09) |
+| [`TaloDev/backend`](https://github.com/TaloDev/backend) | **MIT** | 107 | 2026-12-04 | 🟢 vivo. Rama por defecto **`develop`**, no `main` |
+
+### 🔴 Corrección a `1078-R1`, la sonda de vida que la flota lleva CUATRO passes confirmando
+
+`enterprise` ancló `git ls-remote --exit-code <url> HEAD` como sonda de
+existencia, con 4 passes y 0 falsos positivos. **Sigue siendo cierta para lo que
+mide, y hoy encontré lo que NO mide.**
+
+| Slug | `git ls-remote --exit-code` | `search/repositories` con `repo:` |
+|---|---|---|
+| `rivet-gg/rivet` | **exit 0 ⇒ VIVO** | **HTTP 422 Validation Failed** — «the resources do not exist» |
+| `rivet-dev/rivet` | exit 0 ⇒ VIVO | `total_count=1` |
+
+⇒ ***!!! **`git ls-remote` SIGUE EL REDIRECCIONAMIENTO DE UN REPOSITORIO
+RENOMBRADO Y NO LO DICE: declara VIVO un slug que ya no existe de forma
+canónica. La sonda prueba que un slug es ALCANZABLE, no que sea CANÓNICO.*** !!!***
+📌 **Regla `2044-R3`, y cierra el `2046-R4` de `enterprise` («ningún slug de
+memoria») con el instrumento que lo detecta: el renombrado se ve en
+`search/repositories`, y se ve como un ERROR 422, NO como un resultado vacío.
+Un 422 en una consulta `repo:` bien formada es la FIRMA DE UN SLUG MOVIDO.**
+⚠️ **`curl` contra el slug viejo devolvió 403 —respuesta del proxy, no de
+GitHub— así que ese canal no sirve para distinguirlo. Son dos canales, no tres.**
+
+### 🔵 El tier de plataforma releído, con DOS `NOASSERTION` nuevas y una plantilla compartida
+
+El tier ya estaba en esta KB, pero **ningún pass había leído sus licencias en
+bytes.** Al hacerlo salieron dos insignias que no son lo que parecen:
+
+| Plataforma | Insignia API | Lo que dice el fichero |
+|---|---|---|
+| [`goauthentik/authentik`](https://github.com/goauthentik/authentik) (26.605 ★) | **NOASSERTION** | `LICENSE` de **1.870 B / 284 pal.** que **enumera CUATRO regímenes**: raíz, `website/` bajo **CC BY-SA 4.0**, `authentik/enterprise/` bajo licencia propia, y todo el JavaScript de cliente bajo **«MIT Expat»** |
+| [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core) (15.350 ★) | **NOASSERTION** | `LICENSE.md` de **10.732 B / 1.572 pal.** con carve-out de `ee/` y de componentes de terceros |
+
+**Y los dos carve-outs EXISTEN** (los sondeé por la ruta que el propio fichero
+declara, no por la que yo supuse — el primer intento dio 404 por usar rutas
+inventadas):
+
+- `authentik/enterprise/LICENSE` → **HTTP 200**, 2.803 B / 431 pal.
+- `ee/LICENSE.md` → **HTTP 200**, 2.240 B / 333 pal.
+
+⇒ ***!!! **LOS DOS ABREN CON LA MISMA FRASE, PALABRA POR PALABRA: «This software
+and associated documentation files (the "Software") may only be used in
+production, if you (and any entity that you represent) have agreed to, and are
+in compliance with, the [X] Subscription Terms of Service». DOS PROVEEDORES
+INDEPENDIENTES, EL MISMO INSTRUMENTO COPIADO. La licencia de núcleo abierto no
+se redacta: SE REUTILIZA.*** !!!***
+📌 **Para un estudio la consecuencia es de una línea: el subdirectorio
+`enterprise/` de `authentik` y el `ee/` de `supertokens` NO SE PUEDEN USAR EN
+PRODUCCIÓN sin contrato de suscripción, por mucho que la insignia del
+repositorio no diga nada.** 🔵 **Es la misma clase que el carve-out `ee/` de
+PostHog que esta KB ya tenía fichado — pero ahora con el TEXTO leído y con la
+prueba de que es una plantilla que circula entre proveedores.**
+
+| Resto del tier, releído hoy | Licencia (API + byte-read donde aplica) | ★ | `pushed_at` |
+|---|---|---|---|
+| [`keycloak/keycloak`](https://github.com/keycloak/keycloak) | **Apache-2.0** | 38.296 | 2026-12-08 |
+| [`authelia/authelia`](https://github.com/authelia/authelia) | **Apache-2.0** (11.338 B) | 29.871 | 2026-12-09 |
+| [`zitadel/zitadel`](https://github.com/zitadel/zitadel) | 🔴 **AGPL-3.0** | 15.744 | 2026-12-08 |
+| [`casdoor/casdoor`](https://github.com/casdoor/casdoor) | **Apache-2.0** | 15.058 | 2026-12-07 |
+| [`logto-io/logto`](https://github.com/logto-io/logto) | **MPL-2.0** | 15.040 | 2026-12-09 |
+| [`ory/kratos`](https://github.com/ory/kratos) | **Apache-2.0** | 14.035 | 2026-07-29 — **4 meses sin push** al 2026-12-09 |

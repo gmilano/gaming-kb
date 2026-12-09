@@ -4,6 +4,137 @@ region: Global
 updated: 2026-12-09
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 44 (2026-12-09): **el plano de LA CUENTA ROBADA — la cuenta del jugador y el inventario que lleva dentro como objeto de un deber, y el primer plano de esta KB donde las cuatro regiones ponen el deber en los DOS EXTREMOS del suceso y la pérdida medida ocurre EN EL MEDIO, en un eslabón que no regula NADIE y para el que no existe software abierto**
+
+**Frontera declarada antes de enumerar.** El cycle 13 midió **el dato de edad**
+—quién es el jugador—. El cycle 20, **el camino del dinero** hacia dentro. El
+cycle 33, **el pago al creador** —el dinero que sale—. El cycle 43, **el
+anuncio** —el dinero que entra por su atención—. Este pass mide la quinta cosa:
+**qué pasa cuando otro entra como el jugador y se lleva un inventario que tiene
+precio de reventa.** Censo previo con `grep -rwFio` sobre 41.600 líneas:
+`passkey` **0**, `WebAuthn` **0**, `MFA` **0**, `credential stuffing` **0**,
+`account takeover` **0**, `account recovery` **0**, `password reset` **0**,
+`recovery` **0**, `social engineer` **0**, `CAPTCHA` **0**, `rate limit` **0**,
+`PCI DSS` **0**, `NIS2` **0**, `CERT-In` **0**, `SIM swap` **0**, `2FA` **1**.
+🔵 **No virgen, y es el sustrato, no el deber:** `Keycloak` **18**, `OIDC`
+**18**, `Ory` **13**, `Zitadel` **11**, `authentik` **9**, `SuperTokens` **6**.
+
+### 🔴 1. La tendencia que organiza el pass: el deber está en los dos EXTREMOS y la pérdida está en el MEDIO
+
+Las cuatro regiones legislan el mismo suceso —alguien entra en la cuenta de otro
+y se lleva lo que hay— **en momentos distintos de su línea de tiempo**, y hay un
+momento que **ninguna** legisla.
+
+| Momento del suceso | ¿Quién pone deber ahí? |
+|---|---|
+| **Antes: el inicio de sesión** | 🔵 **North America** — NY DFS obliga a MFA |
+| **Durante: la sesión viva y la salida del valor** | 🥇 **sólo LATAM / Brasil** — reautenticación al cobrar |
+| **El medio: la RECUPERACIÓN de la cuenta** | 🔴 **NADIE** |
+| **Después: contarlo** | 🔵 **EMEA y APAC** — relojes de 1 h a 72 h |
+
+⇒ ***!!! **ES EL PRIMER PLANO DE ESTA KB CON UN AGUJERO REGULATORIO EN EL CENTRO
+DE LA LÍNEA DE TIEMPO, NO EN UN EXTREMO NI EN UNA REGIÓN. Y es el agujero por el
+que pasó la pérdida que el pass pudo medir.*** !!!***
+
+### 🔴 2. El reloj, con las fechas que sí se pueden escribir en un SOW
+
+| Región | Instrumento | Reloj | Estado |
+|---|---|---|---|
+| **North America** | **NY DFS 23 NYCRR 500.12** | MFA para **cualquier individuo que acceda a cualquier sistema de información** | **VIGENTE desde el 1-nov-2025** (fase final de un despliegue que empezó en nov-2023). Exenciones limitadas por umbrales de plantilla/ingresos/activos |
+| **North America** | **PCI DSS v4.0.1** | 8.4.2 (MFA a todo acceso al entorno de datos de tarjeta), 6.4.3 (scripts de página de pago) | **OBLIGATORIOS desde el 31-mar-2025**; v4.0.1 es la única versión activa |
+| **EMEA** | **GDPR** | 72 h a la autoridad | vigente |
+| **EMEA** | **NIS2** | **aviso temprano 24 h → notificación 72 h → informe final ~1 mes** | vigente, en cascada de tres etapas |
+| **APAC / China** | **Medidas de la CAC sobre notificación de incidentes de seguridad de red** | **1 h** si es infraestructura crítica · **4 h** el resto de operadores de red desde nivel «relativamente grave» | **VIGENTE desde el 1-nov-2025**. Un operador de juego cae casi seguro en las 4 h |
+| **APAC / India** | **Directivas CERT-In** | **6 h** desde que se advierte el incidente | directivas 28-abr-2022, **efectivas 27-jun-2022**. Retención de registros 180 días en jurisdicción india |
+| **APAC / Corea** | **Ley de Redes, art. 48-3** | **24 h** desde el conocimiento, a MSIT/KISA; los hechos descubiertos después tienen su propia ventana de 24 h | vigente. **Hasta 30 M KRW** por incumplir una orden correctiva reincidente |
+| **LATAM / Brasil** | **Portaria SPA/MF 722/2024** | **reautenticación multifactor y biométrica** a intervalos definidos, tras inactividad prolongada, al cambiar datos de registro y **en el cobro sobre umbrales de riesgo** | publicada **3-may-2024**. Sistemas y centros de datos **en Brasil**; certificación por laboratorio acreditado por la SPA |
+| **LATAM / Brasil** | **Res. CD/ANPD 15/2024** | **3 días hábiles** a la ANPD y a los titulares | vigente |
+| **LATAM / México** | **nueva LFPDPPP** | 🔴 **el deber de notificar brechas NO está confirmado** | publicada 20-mar-2025, vigente 21-mar-2025, **INAI suprimido**; reglamentación secundaria **sin emitir** |
+
+### 🔴 3. La tendencia más incómoda: la capa abierta resuelve 5 de 6 eslabones y falla justo en el que cuesta la cuenta
+
+Los seis eslabones del plano (detalle en `repos/foundations.md`): comprobar si la
+credencial ya está filtrada → resistir el relleno → **probar quién inicia
+sesión** → vigilar la sesión viva → **DEVOLVER la cuenta a su dueño** → avisar al
+regulador.
+
+**Resueltos y permisivos:** el 1 ([`PwnedPasswordsDownloader`](https://github.com/HaveIBeenPwned/PwnedPasswordsDownloader),
+BSD-3, y **en local**: no manda la credencial del jugador a un tercero), el 2
+([`crowdsec`](https://github.com/crowdsecurity/crowdsec) MIT ·
+[`ModSecurity`](https://github.com/owasp-modsecurity/ModSecurity) +
+[`coreruleset`](https://github.com/coreruleset/coreruleset) Apache-2.0 ·
+[`anubis`](https://github.com/TecharoHQ/anubis) y
+[`altcha`](https://github.com/altcha-org/altcha) MIT), el 3 (**cuatro lenguajes,
+todo permisivo**: Go BSD-3, TS MIT, Java Apache-2.0, Python BSD-3) y el 4
+([`openbao`](https://github.com/openbao/openbao) MPL-2.0).
+
+**Eslabón 5: CERO.** Y no por no buscar — `account recovery` da **1.712** repos
+y al abrirlos son **recuperación de monedero cripto**, **prototipos que se
+declaran prototipos en su propio README** y **estudios de caso ficticios que no
+son software**. **Eslabón 6: CERO** — ningún repo del censo emite el aviso de
+1 h / 4 h / 6 h / 24 h / 72 h / 3 días hábiles.
+
+### 🔴 4. La proporción del plano: 31 a 1 entre probar quién eres y resistir al que te suplanta
+
+Denominadores de `search/repositories`, **medidos el 2026-12-09T01:49Z**:
+`passkey` **6.489** + `webauthn` **4.649** = **11.138** · `bot detection`
+**9.021** · `account recovery` **1.712** · `account takeover` **710** ·
+`rate limiting login` **438** · `credential stuffing` **353** ·
+`game account security` **75** · `passkey game` **19**.
+⇒ **31 repos que prueban quién eres por cada 1 que resiste al relleno**, y la
+intersección con videojuegos son **75**.
+
+### 🆕 5. El giro que no estaba previsto: el estado del arte del eslabón 5 es AMPUTARLO
+
+**Las dos casas que más cuentas custodian del mundo no aseguraron la mesa de
+recuperación: la cerraron.** **GitHub** lo escribe como política —*«GitHub does
+not support any other means of account recovery, including social or ID
+verification, by members of GitHub's staff»*— y **da el motivo: la ingeniería
+social**. **Microsoft** está **retirando SMS y la recuperación de cuenta** de la
+cuenta personal que autentica **Xbox** (reportes de **mayo de 2026**).
+
+🥇 **Y encaja con la evidencia del plano: en PSN los compromisos reportados se
+consiguieron PERSUADIENDO AL SOPORTE de que reiniciara las protecciones, no
+derrotando el passkey.** El factor resistente a *phishing* **funcionó**; la mesa
+de ayuda fue el camino.
+⚠️ **El coste de amputar hay que decirlo en la misma frase: sin mesa de
+recuperación, el jugador que pierde el segundo factor PIERDE LA CUENTA Y EL
+INVENTARIO.** ⇒ **la pregunta de arquitectura no es «qué plataforma elijo» sino
+«qué le pasa al jugador que pierde el factor», y eso se decide en producto.**
+
+### 🔴 6. CORRECCIÓN A ESTA KB: el orden habitual se invierte por CUARTA vez en siete passes
+
+Esta KB arrancó asumiendo que LATAM va detrás en norma. **Los cycles 38, 40, 42 y
+ahora 44 lo contradicen**, y el 44 con el instrumento más fino del plano:
+**Portaria SPA/MF 722/2024 de Brasil es la única norma del mundo medida en este
+pass que obliga a reautenticar EN EL MOMENTO EN QUE EL VALOR SALE de la cuenta**,
+y lleva **más de dos años publicada** (3-may-2024). Norteamérica obliga a cerrar
+la puerta; EMEA y APAC obligan a contar que entraron; **sólo Brasil vuelve a
+preguntar «¿eres tú?» cuando el jugador cobra.**
+📌 **Ya no es una excepción: es un patrón de cuatro observaciones. Dejar de
+escribir «LATAM va detrás» como premisa.**
+
+### 🔵 7. El tier de passkeys en consola, y el que falta es el que más inventario custodia
+
+**PlayStation** (PS4/PS5/web) ✅ · **Nintendo** ✅ (hasta **10 passkeys** por
+cuenta) · **Xbox**/cuenta Microsoft ✅ (desde **may-2024**) · **Steam** ❌ **al
+22-oct-2026**, sigue con Steam Guard y recuperación por correo.
+⚠️ **La fila de Steam es SECUNDARIA ÚNICA y no verificada en fuente de Valve: no
+entra en un SOW sin comprobarla.** 🔵 **Si se confirma, es el titular comercial
+del plano:** la tienda con los inventarios de mayor precio de reventa del mundo
+abierto sería la única de las cuatro sin el factor resistente a *phishing*.
+
+### 🔴 8. Lo que NO es citable de este pass (no heredar como hechos)
+
+1. ⛔ **Steam sin passkeys al 22-oct-2026** — secundaria única, sin confirmación de Valve.
+2. ⛔ **La fecha del aviso de Square Enix / FFXIV (19-oct-2026)** — secundaria única, y existe un aviso casi idéntico de **octubre de 2022** que parte de la cobertura de 2026 puede estar confundiendo. El **contenido** del aviso sí es oficial (Lodestone): restricción de cuentas comprometidas, correo con instrucciones de reinicio y **advertencia de posible reinicio de TODAS las contraseñas**. **Lo que no está confirmado es CUÁNDO.**
+3. ⛔ **El texto exacto de Portaria SPA/MF 722/2024** (intervalos de reautenticación, umbrales de cobro): de resúmenes de despachos; **el Anexo IV no está leído**. Es la afirmación más valiosa del pass y la menos verificada (`2044-G1`).
+4. ⛔ **El deber de notificación de brechas en México** — ver tendencia 2: **no confirmado** que sobreviviera al texto final; reglamentación secundaria sin emitir (`2044-G2`).
+5. ⛔ **Los umbrales de severidad chinos** («relativamente grave»): las fuentes los traducen distinto y el texto oficial no está leído, así que **qué mete exactamente a un operador de juego en las 4 h es conjetura** (`2044-G3`).
+6. ⛔ **Quién recibe el aviso coreano** (MSIT, KISA o ambos): las secundarias discrepan; Decreto de Aplicación art. 58-2 no leído.
+7. ⛔ **Las cifras de volumen de relleno de credenciales contra gaming**: una secundaria cita **9 compromisos en el 1S-2026 del ITRC frente a 22 en el 1S-2025**, y otra un «casi 10.000 millones de intentos» de Akamai que **en realidad cubre jul-2018 a jun-2020**. **Discrepancia impresa, no resuelta; ninguna de las dos entra en un entregable.**
+8. ⛔ **El dump de 274.000 credenciales de Ubisoft y Rockstar**: una fuente de inteligencia lo juzga **«casi con certeza» combolists agregadas, no una brecha directa**. No es evidencia de compromiso de esos editores.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 43 (2026-12-09): **el plano del ANUNCIO — quién paga por la atención del jugador, qué se puede saber de él para vendérsela, y el primer plano de esta KB donde las cuatro regiones eligen CUATRO PUNTOS DE CONTROL DISTINTOS sobre el mismo acto comercial, con LATAM partida en dos**
 
 **Frontera declarada antes de enumerar.** El cycle 13 midió **el dato de edad**

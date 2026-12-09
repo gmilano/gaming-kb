@@ -4,6 +4,140 @@ region: Global
 updated: 2026-12-09
 ---
 
+## 🆕 2026-12-09 — pass cycle 44: **el plano de LA CUENTA ROBADA** — 11.138 repos nombran el INICIO DE SESIÓN, 353 el RELLENO DE CREDENCIALES y **1.712 la RECUPERACIÓN sin que haya UN SOLO PRODUCTO entre ellos** — y las cuatro regiones ponen el deber en los dos EXTREMOS del suceso mientras la pérdida medida ocurre EN EL MEDIO
+
+**Frontera con los cycles 13, 20, 33 y 43, declarada antes de enumerar.** El
+cycle 13 midió **el dato de edad** —quién es el jugador—. El cycle 20, **el
+camino del dinero** hacia dentro. El cycle 33, **el pago al creador** —el dinero
+que sale—. El cycle 43, **el anuncio** —el dinero que entra por su atención—.
+Este pass mide la quinta cosa: **la CUENTA como objeto de valor y de deber.** No
+quién es el jugador, no cuánto paga: **qué pasa cuando otro entra como él y se
+lleva un inventario que tiene precio de reventa.** Censo previo con `grep -rwFio`
+sobre 41.600 líneas: `passkey` **0**, `WebAuthn` **0**, `MFA` **0**,
+`credential stuffing` **0**, `account takeover` **0**, `account recovery` **0**,
+`password reset` **0**, `recovery` **0**, `social engineer` **0**, `CAPTCHA`
+**0**, `rate limit` **0**, `PCI DSS` **0**, `NIS2` **0**, `CERT-In` **0**,
+`SIM swap` **0**, `2FA` **1**. 🔵 **No virgen, y es el sustrato:** `Keycloak`
+**18**, `OIDC` **18**, `Ory` **13**, `Zitadel` **11**, `authentik` **9**,
+`SuperTokens` **6**.
+
+### ★★★ 1. La forma del plano: 31 a 1 entre autenticar y defender, y un cero donde está la pérdida
+
+Denominadores de `search/repositories`, medidos el **2026-12-09T01:49Z**:
+
+| Capa | Consulta | `total_count` |
+|---|---|---|
+| **Autenticar** | `passkey` + `webauthn` | **11.138** |
+| **Encarecer el intento** | `bot detection` | 9.021 |
+| **Devolver la cuenta** | `account recovery` | 1.712 |
+| **Defender del relleno** | `account takeover` | 710 |
+| | `rate limiting login` | 438 |
+| | `credential stuffing` | **353** |
+| **Intersección con videojuegos** | `game account security` | **75** |
+| | `passkey game` | **19** |
+
+⇒ **31 repos que prueban quién eres por cada 1 que resiste al que te suplanta.**
+Y los **1.712** de recuperación, abiertos uno por uno, **no contienen un solo
+producto**: son recuperación de **monedero cripto** por frase semilla
+(`UniPassID/SocialRecoveryInterface`, referencia de ERC-7093), **prototipos**
+que se declaran prototipos en su propio README
+(`DeepikaR10/GovRecovery`: *«synthetic demonstration prototype — not production
+government identity infrastructure»*; `yokeshk02/goldred`, puntuador de riesgo
+para mesas de ayuda universitarias) y **estudios de caso FICTICIOS que no son
+software** (`itsanitarose/Social-Engineering-MFA-Recovery`).
+
+### ★★★ 2. El deber, y está puesto en los DOS EXTREMOS del suceso — nunca en el medio
+
+Esta es la asimetría del pass, y es la primera vez que esta KB la ve con esta
+forma: **las cuatro regiones legislan el MISMO suceso en momentos distintos, y
+ninguna legisla el momento por el que se pierde la cuenta.**
+
+| Región | Dónde pone el deber | Instrumento y reloj |
+|---|---|---|
+| **North America** | 🔵 **EN EL INICIO DE SESIÓN**, antes de que pase nada | **NY DFS 23 NYCRR 500.12**: MFA para **cualquier individuo que acceda a cualquier sistema de información**, en vigor desde el **1-nov-2025**. **PCI DSS v4.0.1**: requisitos futuros **obligatorios desde el 31-mar-2025** (8.4.2 MFA al entorno de datos de tarjeta; 6.4.3 scripts de página de pago) |
+| **EMEA** | 🔵 **EN EL DESPUÉS** | **GDPR** 72 h · **NIS2** en cascada: **aviso temprano 24 h → notificación 72 h → informe final ~1 mes** |
+| **APAC** | 🔵 **EN EL DESPUÉS, y es el reloj más corto del mundo** | **China**, Medidas de la CAC en vigor **1-nov-2025**: **1 h** si es infraestructura crítica, **4 h** el resto de operadores de red desde nivel «relativamente grave» — **un operador de juego cae casi seguro en las 4 h**. **India**, CERT-In: **6 h** desde que se advierte (directivas 28-abr-2022, efectivas 27-jun-2022). **Corea**, Ley de Redes art. 48-3: **24 h** desde el conocimiento, a MSIT/KISA, multa de hasta **30 M KRW** por reincidencia |
+| **LATAM** | 🥇 **EL ÚNICO QUE LO PONE DONDE EL VALOR SALE** | **Brasil**, **Portaria SPA/MF 722/2024** (publicada 3-may-2024): **reautenticación multifactor y biométrica** a intervalos definidos, **tras inactividad prolongada**, **al cambiar datos de registro** y **en el cobro (cash-out) por encima de umbrales de riesgo**. Además **ANPD Res. CD/ANPD 15/2024: 3 días hábiles** |
+
+⇒ ***!!! **NORTEAMÉRICA OBLIGA A CERRAR LA PUERTA; EMEA Y APAC OBLIGAN A CONTAR
+QUE ENTRARON; BRASIL ES EL ÚNICO QUE OBLIGA A VOLVER A PREGUNTAR «¿ERES TÚ?» EN
+EL MOMENTO EN QUE EL VALOR SALE DE LA CUENTA. Y la mesa de recuperación —por la
+que pasó la pérdida medida— no la regula NADIE.*** !!!***
+🔵 **Y vuelve a invertirse el orden habitual de esta KB, por cuarta vez en siete
+passes (cycles 38, 40, 42, 44): el instrumento más fino del plano es de LATAM y
+lleva más de dos años publicado.**
+
+### ★★★ 3. El giro: el estado del arte del eslabón que falta es AMPUTARLO
+
+**Las dos casas que más cuentas custodian del mundo no aseguraron la mesa de
+recuperación: la cerraron.**
+
+- **GitHub**, en su política de recuperación: *«GitHub does not support any other
+  means of account recovery, including social or ID verification, by members of
+  GitHub's staff»* — y declara el motivo: **la ingeniería social**.
+- **Microsoft** está **retirando SMS y la recuperación de cuenta** de la cuenta
+  personal de Microsoft, la misma que autentica **Xbox** (reportes de **mayo de
+  2026**).
+
+⚠️ **Y el coste hay que decirlo en la misma frase: sin mesa de recuperación, el
+jugador que pierde el segundo factor pierde la cuenta Y EL INVENTARIO.** No es
+un hueco de software: es una decisión de producto con un perjudicado concreto.
+
+### 🔴 4. El tier de passkeys en consola: tres de cuatro lo tienen, y el que falta es el que más inventario custodia
+
+| Plataforma | Passkeys | Fuente |
+|---|---|---|
+| **PlayStation** (PS4, PS5, web) | ✅ | página de soporte propia de Sony |
+| **Nintendo** | ✅ hasta **10 passkeys por cuenta** | análisis de proveedor (Corbado, act. sep-2026) |
+| **Xbox** / cuenta Microsoft | ✅ desde **may-2024** | Microsoft |
+| **Steam** | ❌ **no, al 22-oct-2026** — sigue con Steam Guard y recuperación por correo | **secundaria única, NO verificada en fuente de Valve** |
+
+⚠️ **La fila de Steam es de GRADO SECUNDARIO y de fuente única** (un sitio de
+noticias técnicas citando a su vez a un foro). **No se escribe en un SOW sin
+comprobarlo en la documentación de Valve.** 🔵 **Pero si se confirma, es el
+titular comercial del plano:** la tienda que custodia los inventarios de mayor
+precio de reventa del mundo abierto es la única de las cuatro que no ofrece el
+factor resistente a *phishing*.
+
+### 🔴 5. La pérdida medida de este plano NO pasó por la autenticación
+
+El caso que el pass encontró con más detalle —**Square Enix / Final Fantasy
+XIV**— es relleno de credenciales: la compañía **restringe los accesos de las
+cuentas que cree comprometidas** y manda correo con instrucciones de reinicio, y
+advierte de que **podría forzar un reinicio de contraseña a TODAS las cuentas**
+si los intentos siguen subiendo (aviso oficial en Lodestone).
+⚠️ **La FECHA de ese aviso no está confirmada:** una secundaria lo fecha el
+**19-oct-2026** y existe un aviso muy parecido de **octubre de 2022**; parte de
+la cobertura de 2026 puede estar mezclando los dos. **Se imprime la duda, no se
+resuelve.**
+🥇 **Y lo que sí es consistente en las fuentes: en PSN los compromisos reportados
+se consiguieron PERSUADIENDO AL SOPORTE de que reiniciara las protecciones, no
+derrotando el passkey.** ⇒ **el factor resistente a phishing funcionó y la mesa
+de ayuda fue el camino.** Es exactamente el eslabón 5 de
+`repos/foundations.md`, y es el que no tiene ni norma ni software.
+
+### 🔵 6. Lo que NO es citable de este pass (no heredar como hechos)
+
+1. ⛔ **La fila de Steam** (sin passkeys al 22-oct-2026): secundaria única, no
+   verificada en Valve.
+2. ⛔ **La fecha del aviso de Square Enix** (19-oct-2026): secundaria única y con
+   un precedente de 2022 que la cobertura puede estar confundiendo.
+3. ⛔ **El texto exacto de Portaria SPA/MF 722/2024** sobre intervalos de
+   reautenticación y umbrales de cobro: **sale de resúmenes de despachos, el
+   Anexo IV no está leído.** Es la afirmación más valiosa del pass y la menos
+   verificada (`2044-G1`).
+4. ⛔ **El deber de notificación de brechas en México:** la nueva LFPDPPP se
+   publicó el **20-mar-2025** y rige desde el **21-mar-2025**, con el **INAI
+   suprimido** y sus funciones en la Secretaría Anticorrupción y Buen Gobierno;
+   **pero si el deber de notificar brechas sobrevivió al texto final NO ESTÁ
+   CONFIRMADO** —una fuente lo describe como propuesta previa— y **la
+   reglamentación secundaria sigue sin emitirse**. **Hueco declarado, no dato.**
+5. ⛔ **Los umbrales de severidad chinos** («relativamente grave»): las fuentes
+   los traducen distinto; el nivel exacto que mete a un operador de juego en las
+   4 h **no está leído en el texto oficial**.
+6. ⛔ **Quién recibe el aviso coreano** (MSIT, KISA o ambos): las secundarias
+   discrepan y el Decreto de Aplicación art. 58-2 no está leído.
+
 ## 🆕 2026-12-09 — pass cycle 43: **el plano del ANUNCIO** — la capa que COMPRA el anuncio son 1.228 repos, la que CUMPLE EL DEBER sobre él son 16, y la herramienta que el deber necesita **ya la escribió el JUGADOR para auditar al publisher**
 
 **Frontera con el cycle 13 y el cycle 33, declarada antes de enumerar.** El

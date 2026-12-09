@@ -2490,3 +2490,81 @@ explícitamente: `open source ad server self-hosted` ordenado por estrellas
 devuelve, tras Revive, un lanzador de Android TV y una libreta de direcciones de
 RustDesk ⇒ el canal se agota en una sola pieza. Es un resultado, no un fallo de
 búsqueda.**
+
+## 🏆 Pass 2026-12-09 (cycle 44) — el tier de **plataforma que custodia la cuenta del jugador**: **ocho zonas de aterrizaje alojables y reales, el tier más ABUNDANTE que esta página ha medido en 44 passes** — y aun así **ninguna cubre el eslabón por el que se pierde la cuenta**, porque la licencia no sigue a la función sino a **CÓMO VENDE EL FUNDADOR**, y aquí eso tiene TRES formas, no dos
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza» y la
+primera en que el tier es ABUNDANTE Y GRANDE a la vez** —ocho sistemas, el menor
+de 9.092 ★, el mayor de 38.296—. **Es una reproducción del veredicto del cycle
+33** (*«el tier abierto es ABUNDANTE y aun así NO RESUELVE EL PROBLEMA»*), no un
+veredicto nuevo, y se declara como reproducción.
+
+| Plataforma | Alojable | Licencia (byte-leída, receta `tr -d '[:space:]'`) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [`keycloak/keycloak`](https://github.com/keycloak/keycloak) | ✅ | **Apache-2.0** | 38.296 | 🥇 **la zona de aterrizaje por defecto.** WebAuthn nativo, OIDC, federación. Permisiva de punta a punta |
+| [`authelia/authelia`](https://github.com/authelia/authelia) | ✅ | **Apache-2.0** (11.338 B / 1.578 pal.) | 29.871 | 🥇 se pone **DELANTE** de un backend que no sabe autenticar. La vía de menor obra en un juego ya construido |
+| [`goauthentik/authentik`](https://github.com/goauthentik/authentik) | ✅ | 🔴 **NOASSERTION** → raíz + `website/` **CC BY-SA 4.0** + `authentik/enterprise/` **de pago** + JS de cliente **MIT Expat** | 26.605 | 🟡 **usable, pero `authentik/enterprise/` exige SUSCRIPCIÓN para producción** (2.803 B leídos). Cuatro regímenes en un repo |
+| [`zitadel/zitadel`](https://github.com/zitadel/zitadel) | ✅ | 🔴 **AGPL-3.0** | 15.744 | 🟡 completa y moderna, **pero copyleft de red sobre el servicio de identidad del juego** |
+| [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core) | ✅ | 🔴 **NOASSERTION** → `LICENSE.md` 10.732 B con carve-out `ee/` **de pago** (2.240 B leídos) | 15.350 | 🟡 núcleo usable; **el directorio `ee/` no se puede usar en producción sin contrato** |
+| [`casdoor/casdoor`](https://github.com/casdoor/casdoor) | ✅ | **Apache-2.0** | 15.058 | 🥇 permisiva, y la que mejor cubre **múltiples proveedores sociales** de golpe |
+| [`logto-io/logto`](https://github.com/logto-io/logto) | ✅ | **MPL-2.0** | 15.040 | 🟢 copyleft **por fichero**: integrable sin contaminar el juego si no se modifican sus fuentes |
+| [`teamhanko/hanko`](https://github.com/teamhanko/hanko) | ✅ | 🔴 **AGPL-3.0** el backend + **MIT** el widget (1.067 B × 2, `raw` idénticos) | 9.092 | 🟡 **la más centrada en passkeys del tier, y la de frontera más peligrosa:** el componente que empotras es MIT, **el servidor que valida la firma es AGPL** |
+
+🟢 **Las OCHO están vivas**: `pushed_at` entre **2026-12-07 y 2026-12-09** salvo
+ninguna excepción; los ocho slugs resueltos por código de salida.
+🔵 **Cuatro permisivas de verdad** (Keycloak, Authelia, Casdoor, +Logto como
+MPL), **dos copyleft de red** (Zitadel, backend de Hanko) y **dos permisivas con
+subdirectorio de pago** (authentik, SuperTokens).
+
+### 🥇 La variable oculta: la licencia sigue al MODELO DE VENTA, y en identidad tiene TRES formas
+
+El pase 46 de `enterprise` (2026-12-09) rompió una racha y concluyó que **«la
+licencia sigue al modelo de negocio del fundador, no a la función del
+software»**, con dos cubos: *se vende con soporte ⇒ copyleft* / *se escribió
+para que lo adoptara un distribuidor ⇒ Apache*. **Lo corrí en este tier y la
+regla se sostiene, pero los cubos son TRES:**
+
+| Cómo monetiza el dueño | Forma de licencia | Testigos medidos hoy |
+|---|---|---|
+| **No monetiza el producto** (lo patrocina un distribuidor o una fundación) | **Apache-2.0 limpia** | Keycloak (Red Hat), Authelia, Casdoor |
+| **Vende el ALOJAMIENTO del mismo software** (nube propia) | **AGPL-3.0** — el copyleft de red ES el foso | Zitadel, backend de Hanko |
+| **Vende FUNCIONES del mismo software** | **permisiva + subdirectorio de pago** | authentik (`enterprise/`), SuperTokens (`ee/`) |
+
+⇒ ***!!! **EL TERCER CUBO NO ESTABA EN LA REGLA DE `enterprise` Y ES EL MÁS
+PELIGROSO DE LOS TRES PARA UNA CONSULTORA, porque es el único cuya insignia de
+licencia NO AVISA: AGPL se ve en la insignia y se descarta en diez segundos; un
+`ee/` de pago dentro de un repo que la API etiqueta `NOASSERTION` sólo se ve
+LEYENDO EL FICHERO.*** !!!***
+📌 **Sonda de una línea para las doce industrias: si la insignia dice
+`NOASSERTION` y el `LICENSE` contiene la frase `may only be used in production`,
+hay una puerta de pago. Las dos que medí hoy comparten esa frase palabra por
+palabra.**
+
+### 🔴 Lo que NINGUNA de las ocho resuelve
+
+**Las ocho autentican. Ninguna DEVUELVE.** Busqué en las ocho la función de
+**verificación de identidad para recuperación asistida** —la mesa a la que
+escribe el jugador que perdió el segundo factor— y el resultado es cero: ofrecen
+**reinicio por correo, códigos de respaldo y flujos de auto-servicio**, que son
+exactamente los eslabones que la ingeniería social ataca. **Ninguna ofrece un
+procedimiento de verificación del solicitante, ni un expediente de la decisión,
+ni una pista de auditoría de quién autorizó el reinicio.**
+
+⇒ **El tier abierto cubre cinco de los seis eslabones del plano
+(`repos/foundations.md`) y deja fuera el quinto, que es por donde se pierde la
+cuenta.** 📌 **Para un estudio esto es presupuestable: la zona de aterrizaje es
+gratis y madura; el procedimiento de devolución es TRABAJO A MEDIDA, y hoy no
+hay nada abierto de donde partir.**
+
+### 🔵 Veredicto para `verticals/`: la primera vez que el hueco de esta página NO es de software
+
+Las cinco veces anteriores que esta página encontró un hueco, el hueco era un
+**producto que nadie había escrito**. Este es distinto: **las dos casas que más
+cuentas custodian del mundo —GitHub y Microsoft— no escribieron la herramienta
+que falta: SUPRIMIERON EL ESLABÓN.** GitHub declara por política que su personal
+no recupera cuentas *«including social or ID verification»* y da como motivo la
+ingeniería social; Microsoft está retirando SMS y recuperación de la cuenta
+personal que autentica Xbox (reportes de mayo de 2026).
+⇒ **Cuando el estado del arte de un eslabón es amputarlo, la pregunta de
+arquitectura ya no es «qué plataforma elijo» sino «qué le pasa al jugador que
+pierde el factor» — y eso se decide en producto, no en infraestructura.**

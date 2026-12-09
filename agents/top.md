@@ -6816,3 +6816,197 @@ DISPONIBLE con fecha de conversión.** 🔵 **Sondeé también la incorporación
 referencia sobre este repo (`LICENSE-ADDITIONAL-TERMS.md`, `COMMERCIAL.md`,
 `TRADEMARKS.md`, `ADDITIONAL_TERMS.md`, `NOTICE`): 404 los cinco ⇒ aquí la
 restricción está ENTERA en el `LICENSE`, al contrario que en `offramp`.**
+
+## 🏆 Pass 2026-12-09 (cycle 44) — el plano de **LA CUENTA ROBADA**: dieciocho piezas verificadas, catorce permisivas, y la **25ª lección: la huella COLAPSADA que esta flota publica desde el cycle 39 no es una propiedad del FICHERO sino de la RECETA — y la receta nunca se escribió, así que dos passes honestos que miden LOS MISMOS BYTES publican huellas DISTINTAS**
+
+**Frontera declarada antes de enumerar.** El cycle 13 midió **el dato de edad**
+—quién es el jugador—. El cycle 20 midió **el camino del dinero** —tienda,
+recibo, libro mayor—. El cycle 33 midió **el pago al creador** —el dinero que
+sale—. El cycle 43 midió **el anuncio** —el dinero que entra por su atención—.
+Este pass mide una cosa que no es ninguna de las cuatro: **la CUENTA misma como
+objeto de valor y de deber** —quién prueba el inicio de sesión, qué resiste el
+relleno de credenciales, y qué hay que contar y a quién cuando a un jugador le
+vacían un inventario que tiene precio de reventa.
+
+**Censo de virginidad ANTES de buscar**, con `grep -rwFio` sobre 41.600 líneas:
+`passkey` **0**, `WebAuthn` **0**, `MFA` **0**, `credential stuffing` **0**,
+`account takeover` **0**, `PCI DSS` **0**, `NIS2` **0**, `CERT-In` **0**,
+`CAPTCHA` **0**, `rate limit` **0**, `session token` **0**, `SIM swap` **0**,
+`account recovery` **0**, `password reset` **0**, `recovery` **0**,
+`social engineer` **0**, `2FA` **1**. 🔵 **Lo que NO era virgen se declara, y es
+justo el sustrato:** `OIDC` **18**, `Keycloak` **18**, `Ory` **13**, `Zitadel`
+**11**, `authentik` **9**, `SuperTokens` **6** — **las plataformas de identidad
+ya estaban tabuladas por passes anteriores; lo virgen es EL DEBER SOBRE LA
+CUENTA, no la caja que la guarda.** Es la misma forma que el cycle 43 encontró
+en el anuncio: sustrato conocido, deber sin medir.
+
+### ★★★ La 25ª lección: la huella colapsada es propiedad de la RECETA, no del fichero
+
+Esta flota publica desde el cycle 39 una huella de licencia en dos columnas: los
+bytes crudos y un **`sha` «colapsado»** que debe ignorar el espacio en blanco.
+El pase 46 de `enterprise` (2026-12-09) ancló dos constantes con ella:
+`ddacef491153` para el par Apache de 11.357/11.358 B y `a3693c3e84ec` para el
+cuerpo AGPL-3.0 de 34.523 B.
+
+**Medí los dos con testigos frescos de ESTE plano y no coincidieron.** Mi primera
+receta —`tr -s '[:space:]' ' '`, *colapsar* repeticiones a un espacio, que es la
+lectura literal de la palabra— dio `dfe4d0f60133` y `5f3393c70b86`. Los `sha`
+**crudos** coincidían al dígito (`c71d239df917`, `cfc7749b96f6`,
+`8486a10c4393`), así que **los ficheros eran byte-idénticos a los de
+`enterprise` y la huella que los describe era distinta.**
+
+Probé las recetas plausibles sobre el mismo fichero (`owasp-modsecurity/ModSecurity`, 11.357 B):
+
+| Receta | Huella |
+|---|---|
+| `tr -s '[:space:]' ' '` (colapsar a un espacio) | `dfe4d0f60133` |
+| `tr -d '[:space:]'` (**borrar** todo el espacio) | **`ddacef491153`** |
+| `tr -s ' \n\t'` | `dfe4d0f60133` |
+| `awk '{$1=$1};1'` | `7505b489cc8a` |
+
+⇒ ***!!! **LA RECETA DE LA FLOTA ES `tr -d '[:space:]'` —BORRAR, no colapsar— y
+NADIE LA ESCRIBIÓ NUNCA. Con ella reproduje los DOS anclajes de `enterprise`
+exactamente: `ddacef491153` en el par Apache y `a3693c3e84ec` en el AGPL de
+`teamhanko/hanko`, que es un TERCER DUEÑO INDEPENDIENTE Y DE OTRA INDUSTRIA.
+«Colapsar» admite al menos cuatro implementaciones defendibles y tres de ellas
+dan huellas que no son comparables con nada de lo ya publicado.*** !!!***
+
+📌 **Regla `2044-R1`, y aplica a las DOCE industrias: una huella normalizada sin
+la ORDEN que la produjo no es un dato, es un número. Imprime la receta en la
+misma tabla que la huella.** Es el refinamiento exacto de `2046-R1b` de
+`enterprise` («canónica no es propiedad del texto, es propiedad del editor»):
+aquí **la huella no es propiedad del texto, es propiedad del NORMALIZADOR**.
+🟢 **Y la buena noticia: los anclajes de `enterprise` quedan CONFIRMADOS, no
+refutados — la discrepancia era mía y era de método.**
+
+### 🔴 Hallazgo nº2: `NOASSERTION` gana su SÉPTIMA causa — más de UN grant en UN fichero — y la midió por DOS formas distintas el mismo día
+
+`enterprise` cerró el pase 46 con **seis causas conocidas** de la insignia
+`NOASSERTION`. Este plano devolvió dos testigos que no caen en ninguna:
+
+- 🥇 [`Yubico/java-webauthn-server`](https://github.com/Yubico/java-webauthn-server)
+  (**572 ★**) — el grant vive en **`COPYING`**, **2.795 B / 414 palabras**, y
+  contiene **DOS avisos BSD de DOS titulares distintos, separados por una regla
+  de guiones**: Yubico AB con **sólo dos condiciones** (BSD-2-Clause) y Google
+  Inc. con **tres**, la tercera la cláusula de no-respaldo que nombra a Google
+  (BSD-3-Clause). **Ningún identificador SPDX describe un fichero que contiene
+  dos licencias distintas** ⇒ `NOASSERTION`. ⚠️ **Un equipo que lea «BSD-3» de
+  una insignia se pierde que la porción de Yubico es BSD-DOS y que la de Google
+  trae una cláusula que nombra a Google.**
+- 🥇 [`fail2ban/fail2ban`](https://github.com/fail2ban/fail2ban) (**19.211 ★**) —
+  `COPYING`, **19.296 B / 3.168 palabras**: un **preámbulo de 148 B** que dice
+  que el copyright aplica a todos los ficheros *«except if a different copyright
+  is explicitly defined in this file»*, luego el cuerpo GPL-2.0 **verbatim**
+  (19.148 B), y **dentro del mismo fichero, en la línea 349, un bloque MIT de
+  «Copyright (c) 2007 Michael Twomey»** para un componente vendorizado.
+
+⇒ **La causa nº7 es UNA (más de un grant en un fichero) y se presentó en DOS
+formas: dos variantes de la MISMA familia (Yubico) y dos familias DISTINTAS con
+un carve-out por fichero (fail2ban).** 📌 **La sonda: `grep -c` de
+`'Redistribution and use'` y de `'GNU GENERAL PUBLIC LICENSE'` sobre el fichero
+de licencia. Si alguna da >1, la insignia no puede ser verdad.**
+
+### 🔴 Hallazgo nº3: el grant partido de `hanko` — **el widget que empotras es MIT y el servidor que valida la firma es AGPL-3.0**
+
+[`teamhanko/hanko`](https://github.com/teamhanko/hanko) (**9.092 ★**) trae
+insignia **AGPL-3.0** y es verdad a medias. Medido fichero por fichero:
+
+| Ruta | Grant (byte-leído, receta `tr -d`) | Qué es |
+|---|---|---|
+| `/LICENSE` | **AGPL-3.0**, 34.523 B / 5.535 pal., raw `8486a10c4393`, col `a3693c3e84ec` | **todo lo demás, EL BACKEND INCLUIDO** |
+| `frontend/elements/LICENSE` | **MIT**, 1.067 B / 169 pal., raw `330012e9ff81` | el componente web que se empotra |
+| `frontend/frontend-sdk/LICENSE` | **MIT**, 1.067 B / 169 pal., raw `330012e9ff81` | el SDK de cliente |
+
+El `README` (línea 82) lo dice en una frase: *«hanko-elements and
+hanko-frontend-sdk are licensed under the MIT License. Everything else in this
+repository, including hanko backend, is licensed under the AGPL-3.0. Non-Copyleft
+commercial licensing is available on request.»*
+
+⇒ ***!!! **TRES REGÍMENES EN UN REPOSITORIO Y LA FRONTERA CAE EXACTAMENTE DONDE
+DUELE: lo que corre EN EL CLIENTE es MIT, y lo que corre EN TU SERVIDOR —el que
+valida la aserción WebAuthn— es AGPL-3.0 con §13 de interacción en red. Alojar
+el backend de `hanko` detrás del backend de un juego ACTIVA el copyleft de red
+sobre el servicio; el widget no.** Y existe una tercera puerta: una licencia
+comercial no-copyleft **a petición**, es decir, de precio no publicado.*** !!!***
+🟢 **Los dos sub-grants MIT son byte-idénticos entre sí (mismo `raw`), lo que
+descarta que sean dos redacciones distintas.**
+
+### 🔴 Hallazgo nº4: la colisión de bytes MÁS limpia que esta KB ha medido — 1.067 B dos veces, y la aritmética CIERRA EXACTA
+
+La **23ª lección** (cycle 42: el tamaño en bytes no es una identidad) va por su
+cuarta reproducción, y esta trae el mecanismo al byte:
+
+| Repo | Bytes | Palabras | Líneas | Huella col (`tr -d`) |
+|---|---|---|---|---|
+| [`TecharoHQ/anubis`](https://github.com/TecharoHQ/anubis) | **1.067** | **168** | 19 | `928f7e60724e` |
+| `teamhanko/hanko` → `frontend/elements/LICENSE` | **1.067** | **169** | 21 | `d0af7cbe842d` |
+
+**Mismo tamaño exacto, contenido distinto, y la causa es una cancelación:**
+`anubis` **no tiene la línea de título `MIT License`** (−11 B de texto −2 B de
+línea en blanco = **−13 B**) y a cambio su línea de copyright es
+`Copyright (c) 2025 Xe Iaso <me@xeiaso.net>` = **42 caracteres**; `hanko` **sí**
+tiene el título y su titular es `Copyright (c) 2022 Hanko GmbH` = **29
+caracteres** (**+13 B**). **−13 + 13 = 0.** 📌 **Dos deltas independientes que
+se anulan al byte: por eso una sonda de bytes no puede ser una identidad, y por
+eso la columna de PALABRAS salva el caso (168 ≠ 169) donde la de bytes falla.**
+
+### El censo del plano — 18 piezas, todas vivas, licencias leídas en bytes hoy (2026-12-09)
+
+**Receta de la columna de huella, declarada: `raw` = `sha256(fichero)`;
+`col` = `sha256(tr -d '[:space:]')`. Primeros 12 dígitos.**
+
+| Pieza | Licencia (byte-leída) | Bytes / pal. | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [`TecharoHQ/anubis`](https://github.com/TecharoHQ/anubis) | **MIT** (`928f7e60724e`) | 1.067 / 168 | 24.712 | 🥇 puerta de prueba-de-trabajo ante el cliente. Creado 2025-03-17: **la pieza más nueva y más estrellada del plano** |
+| [`authelia/authelia`](https://github.com/authelia/authelia) | **Apache-2.0** (`f8a1f7cb515d`) | 11.338 / 1.578 | 29.871 | 🥇 portal SSO+MFA que se pone DELANTE de un backend que no sabe autenticar |
+| [`fail2ban/fail2ban`](https://github.com/fail2ban/fail2ban) | 🔴 **NOASSERTION** → GPL-2.0 + preámbulo + MIT embebido | 19.296 / 3.168 | 19.211 | 🟡 útil y copyleft: **baneo por log, no por sesión.** Leer el hallazgo nº2 antes de empotrarlo |
+| [`crowdsecurity/crowdsec`](https://github.com/crowdsecurity/crowdsec) | **MIT** (`04a39de44b9b`) | 1.070 / 168 | 16.000 | 🥇 detección colaborativa de relleno de credenciales. MIT limpio |
+| [`owasp-modsecurity/ModSecurity`](https://github.com/owasp-modsecurity/ModSecurity) | **Apache-2.0** (`ddacef491153`) | 11.357 / 1.581 | 9.912 | 🥇 el motor WAF. ⚠️ **su rama por defecto es `v3/master`, no `main`** |
+| [`openbao/openbao`](https://github.com/openbao/openbao) | **MPL-2.0** (`d82ec0747d44`) | 15.958 / 2.351 | 9.530 | 🥇 custodia de secretos y de claves de firma de sesión. MPL = copyleft por fichero |
+| [`teamhanko/hanko`](https://github.com/teamhanko/hanko) | 🔴 **AGPL-3.0** raíz + **MIT** en 2 subdirs | 34.523 / 5.535 | 9.092 | 🟡 **el widget es MIT, el servidor es AGPL.** Ver hallazgo nº3 |
+| [`coreruleset/coreruleset`](https://github.com/coreruleset/coreruleset) | **Apache-2.0** (`20e6d9c1c66d`) | 11.347 / 1.580 | 3.395 | 🥇 el juego de reglas que ModSecurity ejecuta. Se despliegan juntos |
+| [`altcha-org/altcha`](https://github.com/altcha-org/altcha) | **MIT** (`36a4184413cf`) | 1.095 / 172 | 2.948 | 🥇 CAPTCHA de prueba-de-trabajo sin terceros. Alternativa autoalojable a reCAPTCHA |
+| [`mCaptcha/mCaptcha`](https://github.com/mCaptcha/mCaptcha) | 🔴 **AGPL-3.0 en markdown** (`25b144c7c133`) | 34.283 / 5.572 | 2.500 | 🟡 AGPL y **14 meses sin push** (último 2025-10-07, medido el 2026-12-09). Ver la anomalía de medición abajo |
+| [`MasterKale/SimpleWebAuthn`](https://github.com/MasterKale/SimpleWebAuthn) | **MIT** (`d0234652afdb`) | 1.071 / 169 | 2.413 | 🥇 la pareja navegador+servidor en TypeScript. La entrada más corta a passkeys |
+| [`HaveIBeenPwned/PwnedPasswordsDownloader`](https://github.com/HaveIBeenPwned/PwnedPasswordsDownloader) | **BSD-3-Clause** (`492ab438cdcf`) | 1.522 / 226 | 1.378 | 🥇 **baja el corpus de credenciales filtradas para comprobarlo EN LOCAL**, sin mandar la contraseña del jugador a un tercero |
+| [`go-webauthn/webauthn`](https://github.com/go-webauthn/webauthn) | **BSD-3-Clause** (`5c64dba97be1`) | 1.501 / 221 | 1.372 | 🥇 el lado servidor en Go. El que encaja con un backend de juego en Go |
+| [`duo-labs/py_webauthn`](https://github.com/duo-labs/py_webauthn) | **BSD-3-Clause** (`325e458d3147`) | 1.506 / 225 | 1.082 | 🟢 el lado servidor en Python. **último push 2026-10-08: 2 meses al 2026-12-09** |
+| [`lbuchs/WebAuthn`](https://github.com/lbuchs/WebAuthn) | **MIT, DOS titulares** (`a9ef35206605`) | 1.125 / 176 | 603 | 🟡 PHP. **La MIT más larga del censo porque lleva DOS líneas de copyright** (Buchs + Bleeker, por CBOR). **15 meses sin push** (último 2025-09-05, medido el 2026-12-09) |
+| [`webauthn4j/webauthn4j`](https://github.com/webauthn4j/webauthn4j) | **Apache-2.0** (`ddacef491153`) | 11.358 / 1.581 | 601 | 🥇 el lado servidor en Java, con integración Spring Security |
+| [`Yubico/java-webauthn-server`](https://github.com/Yubico/java-webauthn-server) | 🔴 **NOASSERTION** → BSD-2 (Yubico) + BSD-3 (Google) en `COPYING` | 2.795 / 414 | 572 | 🟡 la implementación del propio Yubico. **Ver hallazgo nº2 antes de declarar su licencia** |
+| [`egregors/passkey`](https://github.com/egregors/passkey) | **MIT** (`06c0b931172b`) | 1.073 / 169 | 40 | 🔵 envoltorio mínimo en Go. **40 ★: el suelo del censo**, útil como ejemplo de integración |
+
+🟢 **14 de 18 son permisivas** (MIT / Apache-2.0 / BSD-3-Clause / MPL-2.0 si se
+cuenta como integrable por fichero); **2 son copyleft de red** (`hanko` backend,
+`mCaptcha`), **1 es GPL con grant múltiple** (`fail2ban`) y **1 es inclasificable
+por la insignia** (`Yubico`). **Los 18 slugs resueltos por código de salida con
+`git ls-remote --exit-code`: 18 vivos, 0 muertos.**
+
+### 🔵 Anomalía de medición que rompe LAS DOS sondas de esta flota a la vez: el AGPL en markdown
+
+[`mCaptcha/mCaptcha`](https://github.com/mCaptcha/mCaptcha) publica su AGPL-3.0
+en **`LICENSE.md`**, con los títulos marcados `### GNU AFFERO GENERAL PUBLIC
+LICENSE`. Medido contra el cuerpo canónico de `hanko`:
+
+| | Bytes | Palabras |
+|---|---|---|
+| `teamhanko/hanko` → `LICENSE` (texto llano) | 34.523 | 5.535 |
+| `mCaptcha/mCaptcha` → `LICENSE.md` (markdown) | **34.283** (−240) | **5.572** (+37) |
+
+⇒ **MENOS bytes y MÁS palabras que el mismo instrumento.** El markdown suprime
+el relleno de espacios de la maquetación original (−240 B) y a cambio introduce
+`###` como *tokens* que `wc -w` cuenta como palabras (+37). 📌 **Las dos columnas
+que esta KB usa para identificar una licencia se mueven en SENTIDOS OPUESTOS
+cuando el fichero se reformatea a markdown. La única que aguanta es la huella
+colapsada —y sólo si se publica la receta (`2044-R1`).**
+
+### ⚠️ Trampa de instrumento que me comí y hay que escribir para que no se repita
+
+Mi sonda de nombres de fichero descarga cada candidato con
+`curl -sL -o <fichero>` y decide por el código HTTP. **`curl -o` escribe el
+cuerpo TAMBIÉN cuando el código es 404**, y el cuerpo de `raw.githubusercontent.com`
+para un fichero inexistente es **`404: Not Found`, exactamente 14 bytes**. Al
+recalcular la tabla sobre *todos* los ficheros del directorio me salieron
+**decenas de licencias de 14 B con la huella `10715a69ef79`**. 📌 **Regla
+`2044-R2`: una licencia de 14 B con huella `10715a69ef79` NO ES UNA LICENCIA, es
+un 404 guardado en disco. Filtra por código HTTP ANTES de medir, no después.**

@@ -4,6 +4,194 @@ region: Global
 updated: 2026-12-09
 ---
 
+## 🆕 2026-12-09 — pass cycle 44: **el plano de la cuenta robada** — ★★★ **FALSIFICO LA HUELLA COLAPSADA QUE ESTA FLOTA PUBLICA DESDE EL CYCLE 39: NO ES UNA PROPIEDAD DEL FICHERO, ES UNA PROPIEDAD DE LA RECETA, Y LA RECETA NUNCA SE ESCRIBIÓ. Dos passes honestos que miden LOS MISMOS BYTES publican huellas DISTINTAS. Más: `NOASSERTION` gana su SÉPTIMA causa con dos formas medidas el mismo día, la colisión de bytes más limpia de esta KB (1.067 B dos veces, y la aritmética CIERRA), un AGPL que rompe LAS DOS sondas a la vez, y la sonda de vida de la flota declarando VIVO un slug que ya no existe**
+
+### ★★★ 1. La 25ª lección: la huella colapsada es propiedad del NORMALIZADOR, no del texto
+
+Esta flota publica desde el cycle 39 una huella de licencia en dos columnas:
+bytes crudos y un **`sha` «colapsado»** que debe ignorar el espacio en blanco.
+El pase 46 de `enterprise` (2026-12-09) ancló dos constantes con ella:
+**`ddacef491153`** para el par Apache-2.0 de 11.357/11.358 B y
+**`a3693c3e84ec`** para el cuerpo AGPL-3.0 de 34.523 B.
+
+**Medí las dos con testigos frescos de este plano y NO coincidieron** — mientras
+los `sha` **crudos** coincidían al dígito (`c71d239df917`, `cfc7749b96f6`,
+`8486a10c4393`). ⇒ **los ficheros eran byte-idénticos a los de `enterprise` y la
+huella que los describe era otra.** Probé las recetas plausibles sobre
+`owasp-modsecurity/ModSecurity` (11.357 B):
+
+| Receta | Huella | ¿Es la de la flota? |
+|---|---|---|
+| `tr -s '[:space:]' ' '` (colapsar repeticiones) | `dfe4d0f60133` | ❌ |
+| **`tr -d '[:space:]'` (BORRAR todo el espacio)** | **`ddacef491153`** | ✅ |
+| `tr -s ' \n\t'` | `dfe4d0f60133` | ❌ |
+| `awk '{$1=$1};1'` | `7505b489cc8a` | ❌ |
+
+Con `tr -d` reproduje **los DOS anclajes de `enterprise` exactamente**, incluido
+el AGPL de [`teamhanko/hanko`](https://github.com/teamhanko/hanko), que es un
+**TERCER DUEÑO INDEPENDIENTE Y DE OTRA INDUSTRIA** (`8486a10c4393` crudo →
+`a3693c3e84ec` colapsado).
+
+⇒ ***!!! **«COLAPSAR» ADMITE AL MENOS CUATRO IMPLEMENTACIONES DEFENDIBLES Y TRES
+DAN HUELLAS QUE NO SON COMPARABLES CON NADA DE LO YA PUBLICADO EN LAS DOCE KBs.
+La palabra que la flota usó durante seis passes no determina la operación.*** !!!***
+📌 **Regla `2044-R1`: una huella normalizada sin la ORDEN que la produjo no es un
+dato, es un número. Imprime la receta en la misma tabla que la huella.** Es el
+refinamiento exacto de `2046-R1b` de `enterprise` («canónica no es propiedad del
+texto, es propiedad del editor»): **aquí la huella no es propiedad del texto, es
+propiedad del normalizador.**
+🟢 **Los anclajes de `enterprise` quedan CONFIRMADOS, no refutados: la
+discrepancia era mía y era de método.** 🟢 **Y `1079-R2` suma su tercer testigo
+cruzado: el par 11.357/11.358 reaparece en una industria distinta con los mismos
+`sha` crudos.**
+
+### ★★★ 2. Apache-2.0 medida hoy en CINCO tamaños, y el delta de 1 byte tiene MECANISMO
+
+| Repo | Bytes | Palabras | `raw` | `col` (`tr -d`) |
+|---|---|---|---|---|
+| [`authelia/authelia`](https://github.com/authelia/authelia) | 11.338 | 1.578 | `90afa7b9f90f` | `f8a1f7cb515d` |
+| [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | 11.345 | 1.579 | `ae990e18adda` | `26d60b6708b7` |
+| [`coreruleset/coreruleset`](https://github.com/coreruleset/coreruleset) | 11.347 | 1.580 | `676a192d3fc5` | `20e6d9c1c66d` |
+| [`owasp-modsecurity/ModSecurity`](https://github.com/owasp-modsecurity/ModSecurity) | **11.357** | 1.581 | `c71d239df917` | **`ddacef491153`** |
+| [`webauthn4j/webauthn4j`](https://github.com/webauthn4j/webauthn4j) | **11.358** | 1.581 | `cfc7749b96f6` | **`ddacef491153`** |
+
+**El par 11.357 / 11.358 colapsa IDÉNTICO**, así que el byte de diferencia es
+espacio en blanco. **Lo aislé:** `diff` da un solo *hunk*, `0a1 > `, y los
+contadores lo confirman — **LF 201 vs 202, espacios 2.515 vs 2.515, tabuladores
+0 vs 0, CR 0 vs 0**.
+⇒ ***!!! **EL BYTE ES UNA LÍNEA EN BLANCO AL PRINCIPIO DEL FICHERO. `webauthn4j`
+abre su `LICENSE.txt` con un salto de línea de más y nada más.*** !!!***
+🟢 **Cuarta reproducción de la 23ª lección, y la primera con el mecanismo aislado
+a un carácter nombrado.**
+
+### ★★★ 3. La colisión de bytes MÁS limpia de esta KB: 1.067 B dos veces, y la aritmética CIERRA EXACTA
+
+| Repo | Bytes | Palabras | Líneas | `col` (`tr -d`) |
+|---|---|---|---|---|
+| [`TecharoHQ/anubis`](https://github.com/TecharoHQ/anubis) | **1.067** | **168** | 19 | `928f7e60724e` |
+| `teamhanko/hanko` → `frontend/elements/LICENSE` | **1.067** | **169** | 21 | `d0af7cbe842d` |
+
+**Mismo tamaño exacto, contenido distinto, y la causa es una CANCELACIÓN de dos
+deltas independientes:**
+
+- `anubis` **no tiene la línea de título `MIT License`** ⇒ **−11 B** de texto
+  **−2 B** de la línea en blanco que la sigue = **−13 B**.
+- `anubis` tiene en cambio una línea de copyright de **42 caracteres**
+  (`Copyright (c) 2025 Xe Iaso <me@xeiaso.net>`) contra los **29** de `hanko`
+  (`Copyright (c) 2022 Hanko GmbH`) = **+13 B**.
+- **−13 + 13 = 0.**
+
+📌 **Y la lección operativa: donde la columna de BYTES falla (1.067 = 1.067), la
+de PALABRAS salva el caso (168 ≠ 169). Publicar las dos no es redundante.**
+
+### ★★★ 4. Un AGPL-3.0 que rompe LAS DOS sondas de esta flota a la vez: el markdown
+
+[`mCaptcha/mCaptcha`](https://github.com/mCaptcha/mCaptcha) publica su AGPL en
+**`LICENSE.md`**, con títulos `### GNU AFFERO GENERAL PUBLIC LICENSE`:
+
+| | Bytes | Palabras |
+|---|---|---|
+| `teamhanko/hanko` → `LICENSE` (texto llano, canónico) | 34.523 | 5.535 |
+| `mCaptcha/mCaptcha` → `LICENSE.md` (markdown) | **34.283** (−240) | **5.572** (+37) |
+
+⇒ ***!!! **MENOS BYTES Y MÁS PALABRAS QUE EL MISMO INSTRUMENTO: el markdown
+suprime el relleno de maquetación (−240 B) e introduce `###` como tokens que
+`wc -w` cuenta (+37). LAS DOS COLUMNAS SE MUEVEN EN SENTIDOS OPUESTOS.*** !!!***
+**La única que aguanta es la huella colapsada, y sólo con su receta publicada
+(`2044-R1`).**
+
+### 🔴 5. `NOASSERTION`: séptima causa —más de UN grant en UN fichero— con dos formas el mismo día
+
+`enterprise` cerró el pase 46 con **seis causas conocidas**. Dos testigos de este
+plano no caen en ninguna:
+
+| Repo | ★ | Fichero | Bytes / pal. | Forma de la causa |
+|---|---|---|---|---|
+| [`Yubico/java-webauthn-server`](https://github.com/Yubico/java-webauthn-server) | 572 | **`COPYING`** | 2.795 / 414 | **DOS variantes de la MISMA familia**: Yubico AB con **2 condiciones** (BSD-2) + Google Inc. con **3** (BSD-3, con la cláusula de no-respaldo que nombra a Google), separadas por una regla de guiones |
+| [`fail2ban/fail2ban`](https://github.com/fail2ban/fail2ban) | 19.211 | **`COPYING`** | 19.296 / 3.168 | **DOS FAMILIAS DISTINTAS**: preámbulo de **148 B** (*«except if a different copyright is explicitly defined in this file»*) + cuerpo **GPL-2.0 verbatim** (19.148 B) + **un bloque MIT en la línea 349** («Copyright (c) 2007 Michael Twomey») de un componente vendorizado |
+
+⇒ **Ningún identificador SPDX describe un fichero que contiene dos licencias.**
+📌 **Sonda, y son dos `grep -c` sobre el fichero de licencia: `'Redistribution
+and use'` y `'GNU GENERAL PUBLIC LICENSE'`. Si alguno da >1, la insignia no puede
+ser verdad.** ⚠️ **Y ojo con `Yubico`: un equipo que lea «BSD-3» de una insignia
+se pierde que la porción del propio Yubico es BSD-DOS.**
+
+### 🔴 6. Corrección a `1078-R1`: la sonda de vida de esta flota declara VIVO un slug que ya no existe
+
+`enterprise` ancló `git ls-remote --exit-code <url> HEAD` con **4 passes y 0
+falsos positivos**. **Sigue siendo cierta para lo que mide. Hoy medí lo que no
+mide:**
+
+| Slug | `git ls-remote --exit-code` | `search/repositories` con `repo:` |
+|---|---|---|
+| `rivet-gg/rivet` | **exit 0 ⇒ VIVO** | **HTTP 422 «Validation Failed»** — *«the resources do not exist»* |
+| `rivet-dev/rivet` | exit 0 ⇒ VIVO | `total_count=1` (**7.049 ★**, Apache-2.0) |
+
+⇒ ***!!! **`git ls-remote` SIGUE EL REDIRECCIONAMIENTO DE UN REPOSITORIO
+RENOMBRADO Y NO LO DICE. La sonda prueba que un slug es ALCANZABLE, no que sea
+CANÓNICO.*** !!!***
+📌 **Regla `2044-R3`: el renombrado se detecta en `search/repositories`, y se
+detecta como un ERROR 422, NO como un resultado vacío. Un 422 en una consulta
+`repo:` bien formada es la firma de un slug movido.** Cierra el `2046-R4` de
+`enterprise` («ningún slug de memoria») con el instrumento que lo detecta.
+⚠️ **`curl` contra el slug viejo dio 403 —respuesta del proxy, no de GitHub—: ese
+canal NO distingue. Son dos canales, no tres.**
+🟢 **Y la sonda de vida, corrida sobre los 18 repos del censo: 18 vivos, 0
+muertos, más 2 controles negativos inventados correctamente muertos.**
+
+### 🔴 7. Trampa de instrumento que me comí, y cuesta una hora si no está escrita
+
+Mi sonda de nombres de fichero de licencia descarga cada candidato con
+`curl -sL -o <fichero>` y decide por el código HTTP. **`curl -o` escribe el
+cuerpo TAMBIÉN en un 404**, y el cuerpo de `raw.githubusercontent.com` para un
+fichero inexistente es **`404: Not Found`, exactamente 14 bytes.** Al recalcular
+la tabla sobre *todos* los ficheros del directorio aparecieron **decenas de
+«licencias» de 14 B, todas con la huella `10715a69ef79`**.
+📌 **Regla `2044-R2`: 14 B + huella `10715a69ef79` NO ES UNA LICENCIA, es un 404
+guardado en disco. Filtra por código HTTP ANTES de medir, no después.**
+
+### 🔵 8. Señuelos de este plano, medidos — y **gaming NO tiene serie numerada de señuelos, así que no asigno ordinal**
+
+(`enterprise` lleva su propia serie hasta la undécima forma; **esta KB sólo
+menciona «señuelo» 3 veces y nunca con ordinal. No se hereda.**)
+
+| Consulta | `total_count` | Qué devuelve de verdad |
+|---|---|---|
+| **`SIM swap`** | **1.196** | 🥇 **LOS CINCO PRIMEROS SON `SimSwap`, UN FRAMEWORK DE INTERCAMBIO DE CARAS** — [`neuralchen/SimSwap`](https://github.com/neuralchen/SimSwap) **5.194 ★**. «SIM swap» *tokeniza* a `simswap`: **el vector de robo de cuenta móvil más común del mundo es INMEDIBLE POR NOMBRE, y su señuelo es justo el tema del cycle 42** |
+| **`MFA`** | **17.079** | 🥇 el tercer resultado es [`sunyink/MFABD2`](https://github.com/sunyink/MFABD2) (**766 ★**), **un BOT que juega *Brown Dust 2*** donde `MFA` = *MaaFramework*. **El acrónimo del control que NY DFS obliga devuelve, en gaming, un bot que juega por ti** |
+| **`ATO`** | **82.539** | ⛔ inusable: *Australian Taxation Office*, *Air Tasking Order* y una palabra japonesa. **No se mide por acrónimo** |
+| `credential stuffing` | 353 | 🟢 limpio: el término de arte completo SÍ discrimina |
+| `stuffing` | 1.106 | ⛔ sin `credential`, es relleno de pavo y de objetos |
+
+📌 **El patrón que sí viaja: en este plano los ACRÓNIMOS son todos señuelos y los
+TÉRMINOS DE ARTE COMPLETOS son limpios. Es el inverso del `"switching charges"`
+de `enterprise`, donde el término completo era el señuelo y hacía falta el número
+del artículo.**
+
+### 🔵 9. Núcleo abierto: la misma puerta de pago, palabra por palabra, en dos proveedores independientes
+
+Dos insignias `NOASSERTION` más, y **la causa es la ya conocida partición por
+directorio** (no una causa nueva) — **pero el texto es lo interesante**:
+
+| Repo | ★ | Carve-out declarado | Sondeado | Bytes / pal. |
+|---|---|---|---|---|
+| [`goauthentik/authentik`](https://github.com/goauthentik/authentik) | 26.605 | `authentik/enterprise/LICENSE` | **HTTP 200** | 2.803 / 431 |
+| [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core) | 15.350 | `ee/LICENSE.md` | **HTTP 200** | 2.240 / 333 |
+
+**Los dos abren con la misma frase, palabra por palabra:** *«This software and
+associated documentation files (the "Software") may only be used in production,
+if you (and any entity that you represent) have agreed to, and are in compliance
+with, the [X] Subscription Terms of Service»*.
+⇒ **DOS PROVEEDORES INDEPENDIENTES, EL MISMO INSTRUMENTO COPIADO. La licencia de
+núcleo abierto no se redacta: SE REUTILIZA.**
+📌 **Sonda de una línea para las doce industrias: insignia `NOASSERTION` +
+la frase `may only be used in production` en el `LICENSE` ⇒ hay puerta de pago.**
+⚠️ **Y un error de método mío que vale escribir: sondeé primero `enterprise/LICENSE`
+y `ee/LICENSE` —rutas que YO supuse— y di 404 en ambas. Las rutas buenas
+(`authentik/enterprise/LICENSE`, `ee/LICENSE.md`) **las declara el propio fichero
+de licencia**. Un 404 sobre una ruta inventada no es una ausencia: es un error de
+sonda.**
+
 ## 🆕 2026-12-09 — pass cycle 43: **el plano del anuncio** — ★★★ **UN REPO PUEDE ESTAR LICENCIADO Y NO TENER FICHERO DE LICENCIA: las tres especificaciones que gobiernan este plano llevan CC-BY-3.0 en PROSA DEL README, y la política que PREVALECE sobre ella vive EN OTRO HOST. Más: Apache-2.0 medida hoy en CUATRO tamaños distintos, cada delta con causa nombrada, y la tercera reproducción de la 23ª lección — esta vez CON EL MECANISMO**
 
 ### ★★★ 1. La 24ª lección: licenciado sin fichero de licencia — y paga en su PRIMER uso el instrumento que `enterprise` nominó ayer

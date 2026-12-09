@@ -7735,3 +7735,218 @@ entrada en vez de la última parada.**
    **1,50-2,40**: su modelo exige que cada red aporte su adaptador **como PR
    aguas arriba**. **Es riesgo de calendario, y se presupuesta como trabajo de
    comunidad.**
+
+## 🆕 Recetas del pass cycle 44 (2026-12-09) — el plano de la cuenta robada
+
+**Las cinco comparten el componente de la Receta 144.** Todas las piezas tienen
+licencia **leída en bytes** el 2026-12-09 con la receta
+`col = sha256(tr -d '[:space:]')` — ver `agents/top.md` → cycle 44.
+⚠️ **Regla transversal a las cinco: NO alojar el backend de
+[`teamhanko/hanko`](https://github.com/teamhanko/hanko).** Su widget es MIT pero
+**el servidor que valida la aserción es AGPL-3.0** con §13 de interacción en red.
+Donde haga falta un servidor de passkeys, las cinco recetas usan
+[`keycloak/keycloak`](https://github.com/keycloak/keycloak) (**Apache-2.0**,
+38.296 ★) o una librería permisiva empotrada.
+
+### 🧩 Receta 144: **El expediente de la cuenta comprometida, permisivo de punta a punta** (Global) — el componente que las otras cuatro reutilizan
+
+**Problema.** Cuando a un jugador le vacían el inventario hay que poder
+responder cuatro preguntas con pruebas, y los relojes regulatorios empiezan a
+correr entre **1 hora y 3 días hábiles** según la región: *¿cuándo entró?*,
+*¿con qué factor?*, *¿la credencial ya estaba filtrada?*, *¿quién autorizó el
+reinicio?*
+
+**Montaje, todo permisivo:**
+
+1. **Puerta de autenticación** — [`keycloak/keycloak`](https://github.com/keycloak/keycloak)
+   (**Apache-2.0**, 38.296 ★) con WebAuthn nativo, **o**
+   [`authelia/authelia`](https://github.com/authelia/authelia) (**Apache-2.0**,
+   11.338 B / 1.578 pal., 29.871 ★) si el juego ya está construido y no se
+   quiere tocar: Authelia se pone **delante**.
+2. **Librería de passkeys en el lenguaje del backend** —
+   [`go-webauthn/webauthn`](https://github.com/go-webauthn/webauthn) (**BSD-3**,
+   1.501 B) en Go · [`MasterKale/SimpleWebAuthn`](https://github.com/MasterKale/SimpleWebAuthn)
+   (**MIT**, 1.071 B) en TS · [`webauthn4j/webauthn4j`](https://github.com/webauthn4j/webauthn4j)
+   (**Apache-2.0**, 11.358 B) en Java · [`duo-labs/py_webauthn`](https://github.com/duo-labs/py_webauthn)
+   (**BSD-3**, 1.506 B) en Python.
+3. **Comprobación de credencial filtrada EN LOCAL** —
+   [`HaveIBeenPwned/PwnedPasswordsDownloader`](https://github.com/HaveIBeenPwned/PwnedPasswordsDownloader)
+   (**BSD-3**, 1.522 B). **Se baja el corpus y se consulta dentro del
+   perímetro**: nunca sale la credencial del jugador hacia un tercero. Es la
+   pieza que convierte un control de seguridad en un control **de privacidad**.
+4. **Resistencia al relleno** — [`crowdsecurity/crowdsec`](https://github.com/crowdsecurity/crowdsec)
+   (**MIT**, 1.070 B) para la decisión, con
+   [`owasp-modsecurity/ModSecurity`](https://github.com/owasp-modsecurity/ModSecurity)
+   + [`coreruleset/coreruleset`](https://github.com/coreruleset/coreruleset)
+   (**Apache-2.0** los dos) en el borde HTTP. ⚠️ **La rama por defecto de
+   ModSecurity es `v3/master`, no `main`: fija la referencia en el `Dockerfile`
+   o la reconstrucción te cambia de versión mayor.**
+5. **Encarecer el intento sin terceros** — [`TecharoHQ/anubis`](https://github.com/TecharoHQ/anubis)
+   (**MIT**, 1.067 B, 24.712 ★) o [`altcha-org/altcha`](https://github.com/altcha-org/altcha)
+   (**MIT**, 1.095 B) delante del formulario de acceso y **del de recuperación**.
+6. **Custodia de la clave de firma de sesión** —
+   [`openbao/openbao`](https://github.com/openbao/openbao) (**MPL-2.0**,
+   15.958 B). MPL es copyleft **por fichero**: integrable sin contaminar el
+   juego si no se modifican sus fuentes.
+
+**Entregable.** Un expediente por incidente con: sello de tiempo de detección
+(**el que arranca los relojes**), factor usado en cada sesión, veredicto de
+credencial filtrada, decisiones de CrowdSec aplicadas, **y la pista de auditoría
+de cualquier reinicio de factor con quién lo autorizó**. ⚠️ **Ese último campo
+hay que construirlo: ninguna de las ocho plataformas del tier lo trae** (ver
+`verticals/solutions.md` → cycle 44).
+
+### 🧩 Receta 145: **El MFA universal del 500.12, y la parte que la gente olvida es «cualquier individuo»** (North America) — el deber ya venció
+
+**Disparador.** **NY DFS 23 NYCRR 500.12** exige MFA para **cualquier individuo
+que acceda a cualquier sistema de información** de la entidad cubierta,
+**vigente desde el 1-nov-2025** — es decir, **el plazo ya pasó**. Y **PCI DSS
+v4.0.1** tiene sus requisitos futuros **obligatorios desde el 31-mar-2025**
+(8.4.2 MFA a todo acceso al entorno de datos de tarjeta; 6.4.3 scripts de
+página de pago).
+
+**Por qué es una receta y no una casilla.** El error de alcance que se repite:
+se despliega MFA **para el jugador** y se deja fuera **al operador de soporte, al
+administrador de la herramienta de live-ops y al becario de QA con acceso a la
+consola de cuentas** — que es exactamente «cualquier individuo». La norma
+**no distingue por tipo de usuario, ubicación ni tipo de información**.
+
+**Montaje.** La Receta 144, más: inventario de *toda* ruta de acceso humana
+(consola de administración, panel de soporte, túnel de base de datos, SSH de
+producción), cada una detrás de Keycloak o Authelia; **y descartar SMS y push
+como factor primario**, que la guía del propio NYDFS (jul-2025) señala como más
+débiles. **Para el interno, llave de hardware; para el jugador, passkey.**
+
+**Entregable.** Matriz «ruta de acceso × individuo × factor», con la excepción
+por umbral documentada si la entidad la invoca (existe exención limitada por
+plantilla/ingresos/activos). ⚠️ **El NYDFS publicó FAQs de MFA (18-23) el
+10-dic-2025 y las REVISÓ en feb-2026: el texto de esas FAQs NO está leído en
+este pass** (`2044-G4`). **Verificar antes de firmar.**
+
+### 🧩 Receta 146: **La cascada de 24/72 horas de NIS2, y lo que hay que tener ANTES de la hora 0** (EMEA)
+
+**Disparador.** **NIS2** exige una cascada de tres etapas: **aviso temprano a
+las 24 h → notificación a las 72 h → informe final a ~1 mes**, más las **72 h**
+del GDPR a la autoridad de protección de datos. **Dos relojes, dos
+destinatarios, un mismo suceso.**
+
+**La trampa de calendario.** El aviso de 24 h no pide el alcance confirmado: pide
+**que avises**. Lo que mata el plazo no es la investigación, es **no tener el
+sello de tiempo de detección ni a quién llamar**. **Se prepara antes, no
+durante.**
+
+**Montaje.** La Receta 144, más: un **campo de «primera detección» inmutable**
+(escrito por CrowdSec/ModSecurity, no por una persona), una **plantilla de aviso
+temprano pre-rellenada** con los datos que no cambian (entidad, sector,
+contacto, sistemas), y un **árbol de decisión de doble destinatario** que
+distinga incidente de seguridad de red (NIS2) de brecha de datos personales
+(GDPR) — **la mayoría de robos de cuenta son los dos a la vez**.
+
+**Entregable.** Carpeta de respuesta con los tres documentos de la cascada en
+borrador y un ensayo cronometrado. 🔵 **El valor de venta no es el software: es
+que el cliente haya hecho el ensayo antes del incidente.**
+
+### 🧩 Receta 147: **El conmutador de reloj APAC, porque son TRES relojes distintos y el más corto es de 1 hora** (APAC)
+
+**Disparador.** Un estudio que publica en China, India y Corea tiene **tres
+obligaciones de notificación distintas sobre el mismo suceso**:
+
+| Jurisdicción | Reloj | Desde |
+|---|---|---|
+| **China** (Medidas de la CAC) | **1 h** si es infraestructura crítica · **4 h** el resto de operadores de red desde «relativamente grave» | **1-nov-2025** |
+| **India** (CERT-In) | **6 h** desde que se advierte | **27-jun-2022** |
+| **Corea** (Ley de Redes art. 48-3) | **24 h** desde el conocimiento, a MSIT/KISA | vigente |
+
+**Montaje.** La Receta 144, más **una bandera de configuración por
+jurisdicción** —no tres *builds*— que fije: ventana de notificación, autoridad
+destinataria, idioma del aviso y **retención de registros** (India exige **180
+días en jurisdicción india**). El disparador es el mismo evento de detección; lo
+que cambia es el temporizador y el destinatario.
+
+**Entregable.** Un servicio de notificación con el reloj como dato de
+configuración y un registro de envíos. ⚠️ **Dos cosas NO están verificadas y van
+en el documento como supuestos: el umbral exacto que mete a un operador de juego
+en las 4 h chinas** (las fuentes traducen «relativamente grave» de formas
+distintas) **y si el destinatario coreano es MSIT, KISA o ambos**. 🔵 **Corea
+tiene precedente de ejecución: la brecha de KT en 2025 se reportó tres días
+después de detectarla y la prensa lo citó como incumplimiento del plazo de 24 h.**
+
+### 🧩 Receta 148: **La reautenticación en el COBRO, que es el único deber del mundo puesto donde el valor sale** (LATAM / Brasil)
+
+**Disparador.** **Portaria SPA/MF 722/2024** (publicada **3-may-2024**) exige
+**reautenticación multifactor y biométrica** del apostador **a intervalos
+definidos**, **tras inactividad prolongada**, **al cambiar datos de registro** y
+**en el cobro por encima de umbrales de riesgo**. Más **ANPD Res. 15/2024: 3
+días hábiles** para notificar. Y los **sistemas y centros de datos deben estar
+en Brasil**, con certificación por **laboratorio acreditado por la SPA**.
+
+**Por qué es la receta más valiosa del pass.** Es el **único** instrumento
+medido que pone el deber **en el momento en que el valor sale de la cuenta** —
+no en el acceso, no en el después. **Para cualquier juego con economía real, ese
+es el punto donde la pérdida se consuma.**
+
+**Montaje.** La Receta 144, más: un **punto de control de reautenticación en el
+cobro y en el cambio de datos de registro**, con el umbral **en configuración**
+(no en código, porque lo fija el perfil de riesgo); **temporizador de inactividad**
+que fuerce reautenticación; y despliegue **dentro de Brasil** para la residencia
+de datos. La biometría obliga a un proveedor externo: **no hay pieza abierta de
+verificación biométrica en el censo de este plano, y se presupuesta como
+licencia de tercero.**
+
+**Entregable.** El punto de control, el registro de reautenticaciones por evento
+de cobro y el expediente para el laboratorio acreditado.
+⚠️ **El texto exacto de los intervalos y umbrales sale de resúmenes de
+despachos: el Anexo IV de la Portaria NO está leído (`2044-G1`). Es la
+afirmación más valiosa de este pass y la menos verificada — se entrega como
+supuesto declarado, y se verifica en el Diário Oficial antes de firmar.**
+⛔ **Y NO prometer «una configuración LATAM»: México va por otro camino** (nueva
+LFPDPPP desde el 21-mar-2025, **INAI suprimido**, y **el deber de notificar
+brechas sin confirmar**). **Son dos perfiles, no un bloque.**
+
+### 🧭 Lo que **NO** hay que proponer en este plano (medido en el cycle 44)
+
+1. ⛔ **NO alojar el backend de [`teamhanko/hanko`](https://github.com/teamhanko/hanko)
+   (9.092 ★) creyendo que es MIT.** Medido fichero por fichero: `frontend/elements`
+   y `frontend/frontend-sdk` son **MIT** (1.067 B cada uno, `raw` idénticos) y
+   **todo lo demás, el backend incluido, es AGPL-3.0** (34.523 B). **El widget que
+   empotras es permisivo; el servidor que valida la firma activa copyleft de red.**
+   La licencia no-copyleft existe **«a petición»**, es decir, de precio no publicado.
+2. ⛔ **NO usar `authentik/enterprise/` ni el `ee/` de SuperTokens en un
+   entregable.** Los dos ficheros, leídos (**2.803 B** y **2.240 B**), abren con la
+   misma frase palabra por palabra: *«may only be used in production, if you …
+   have agreed to … the Subscription Terms of Service»*. **Es una puerta de pago
+   que la insignia del repositorio NO muestra** (las dos dan `NOASSERTION`).
+3. ⚠️ **NO declarar la licencia de [`Yubico/java-webauthn-server`](https://github.com/Yubico/java-webauthn-server)
+   desde una insignia.** Su `COPYING` (2.795 B) contiene **DOS avisos BSD de dos
+   titulares**: Yubico con **2 condiciones** y Google con **3**, incluida la
+   cláusula de no-respaldo que nombra a Google. Hay **permisivas** usables en
+   cuatro lenguajes: úsalas y ahórrate el dictamen.
+4. ⚠️ **NO empotrar [`fail2ban/fail2ban`](https://github.com/fail2ban/fail2ban)
+   (19.211 ★) sin leer su `COPYING`.** Son **19.296 B** con un preámbulo de 148 B
+   que carve-outea por fichero, cuerpo **GPL-2.0** y **un bloque MIT de un
+   tercero en la línea 349**. Además **banea por LOG, no por sesión**: no es un
+   control de robo de cuenta, es un control de fuerza bruta.
+5. 🟡 **NO presupuestar [`mCaptcha/mCaptcha`](https://github.com/mCaptcha/mCaptcha)
+   como alternativa viva:** **AGPL-3.0** y **14 meses sin push** (último
+   2025-10-07, medido el 2026-12-09). Para la misma función hay **dos MIT vivas**
+   (`anubis`, `altcha`).
+6. 🟡 **NO dar [`googleforgames/open-match`](https://github.com/googleforgames/open-match)
+   por mantenido:** Apache-2.0 y no archivado, pero **5 meses sin push**
+   (2026-07-12, medido el 2026-12-09). Igual
+   [`ory/kratos`](https://github.com/ory/kratos): **4 meses** (2026-07-29).
+7. ⛔ **NO prometer una herramienta abierta de recuperación asistida de cuenta.**
+   Medido: `account recovery` da **1.712** repos y **ninguno es un producto** —
+   son monederos cripto, prototipos autodeclarados y **estudios de caso
+   ficticios**. **Las ocho plataformas del tier ofrecen reinicio por correo y
+   códigos de respaldo, que es justo lo que la ingeniería social ataca.** Si el
+   cliente lo pide, **es trabajo a medida y se presupuesta como tal.**
+8. ⛔ **NO vender «passkeys y ya está».** La pérdida medida de este plano **no
+   pasó por la autenticación**: en PSN se consiguió **persuadiendo al soporte**
+   de reiniciar las protecciones. **El passkey aguantó.** Un proyecto que
+   despliegue passkeys y deje la mesa de recuperación como estaba **no mueve el
+   riesgo, lo desplaza**.
+9. ⚠️ **NO citar como vigente el deber mexicano de notificar brechas** ni **el
+   texto exacto del Anexo IV de la Portaria 722** (`2044-G1`, `2044-G2`), ni las
+   cifras de volumen de relleno de credenciales contra gaming: la mejor
+   secundaria mezcla **9 incidentes del ITRC en el 1S-2026** con un **«casi
+   10.000 millones de intentos» de Akamai que cubre jul-2018–jun-2020**.
