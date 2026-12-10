@@ -229,9 +229,26 @@ El cycle 45 nominó escribir `video game` en las consultas regionales porque
   enlaces.** ⇒ **El remedio FUNCIONA y es PARCIAL. Hay que escribir
   `video game` y además descartar a mano.**
 
+🆕 **`ruido #60` — LA COLISIÓN DE SENTIDO, QUE ES UNA CLASE DISTINTA DE LA DE
+MERCADO Y NO ESTABA EN LA SERIE.** Los `#56`-`#59` del cycle 45 miden tokens que
+colisionan con **otro mercado** (`gaming`/apuestas, `playtime`, `screentime`,
+`curfew`). **`#60` mide un token que colisiona CONSIGO MISMO:** `key` significa
+**credencial** (*Web API key*, contraseña) y **derecho** (la clave que el jugador
+canjea), **y los dos sentidos viven en los mismos repos.** Medido:
+`license key management` = **195** repos cuyo primero por estrellas es
+[`chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020`](https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020)
+(**330 ★, robótica FTC, sin fichero de licencia**) y cuyo quinto es
+`Rastaman4e/-1`; `cd key activation server` = **1** repo y es ruido.
+🔵 **Control positivo que lo separa:** `"game key" steam` = **34**, techo 7 ★ —
+**el censo honesto del plano, dos órdenes de magnitud por debajo del
+contaminado.** ⚠️ **Remedio: en este plano NO se puede censar por `key` a
+secas; hay que anclar el sentido (`game key`, `product key`, `cd key`) y leer
+las filas.**
+
 📌 **Generalización que lego:** el ruido no lo causa que el término sea
 regulatorio, **lo causa que las letras formen un token corriente en OTRO
-mercado más grande** — aquí, el de las apuestas. **Es la `Tendencia 124` de
+mercado más grande** — aquí, el de las apuestas. **Y con `#60` la serie gana una
+segunda clase: el token que colisiona en SENTIDO dentro del MISMO mercado.** **Es la `Tendencia 124` de
 `enterprise` confirmada en una industria distinta y en el canal WEB, no sólo en
 el de repositorios.** ⚠️ **Y en este plano se suma una segunda colisión, de
 sentido y no de mercado: `key` = CREDENCIAL vs `key` = DERECHO** (ver
