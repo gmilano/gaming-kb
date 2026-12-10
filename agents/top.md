@@ -7101,3 +7101,73 @@ venta: aquí no se vende integración, se vende CONSTRUCCIÓN, porque no hay nad
 permisivo que haga lo que la norma pide. Es el caso contrario al plano del píxel
 («integra contra la interfaz, no vendorices el motor») y el mismo que el cycle 26
 encontró en el expediente: norma vigente y detallada, y nada que elegir.**
+
+## 🏆 Pass 2026-12-10 (cycle 46) — el plano de **LA LLAVE**: veinte piezas verificadas por bytes, quince permisivas, y la **27ª lección: el ESPACIO EN BLANCO es una variable de licencia — un retorno de carro por línea (+21 B) hace que una sonda de bytes declare MANIPULADO un MIT impecable de 14.718 ★, y en el mismo pass dos Apache-2.0 que difieren en 1 B conceden exactamente lo mismo; las dos mitades son el MISMO defecto de instrumento**
+
+**El plano.** El cycle 20 cubrió *el camino del dinero* hacia dentro; el 33, *el
+pago al creador*; el 45, *el reloj de la sesión*. **Nunca se cubrió el objeto
+que da derecho a jugar y que se puede PASAR A OTRO: la clave de activación.**
+Censo de virginidad ANTES de buscar, sobre 44.397 líneas: `CD key` **0**,
+`activation key` **0**, `grey market` **0**, `G2A` **0**, `key reseller` **0**,
+`clave de activación` **0**, `UsedSoft` **0**, `Vernor` **0**,
+`mercado secundario` **0**, `agotamiento` **1**. 🔵 **Lo que NO era virgen se
+declara:** `reventa` 13 (cycle 30, preservación), `loot box` 29 y `gacha` 46
+(cycle 43, revelación de probabilidad), `skin` 4.
+
+### La capa agéntica del plano: existe, es MIT y está entera del lado que FABRICA
+
+| Agente / MCP | Repo | Licencia (bytes) | ★ | push | Eslabón |
+|---|---|---|---|---|---|
+| `steamworks-mcp` | [wazzapsenk/steamworks-mcp](https://github.com/wazzapsenk/steamworks-mcp) | **MIT** 1.073 B ✅ | 17 | 2026-11-04 | 1-2: *depots*, *builds*, DLC, anuncios y claves de comunidad |
+| `mcp-server-steam` | [dsp/mcp-server-steam](https://github.com/dsp/mcp-server-steam) | **MIT** 1.074 B ✅ | 29 | 2026-11-30 | lectura de la Web API |
+| `steam-mcp` | [Praeses0/steam-mcp](https://github.com/Praeses0/steam-mcp) | **MIT** 1.065 B ✅ | 16 | 2026-03-23 | catálogo y precio |
+| `steam-showcase-studio` | [Laz1do/steam-showcase-studio](https://github.com/Laz1do/steam-showcase-studio) | **MIT** 1.063 B ✅ | 45 | 2026-12-10 | escaparate; el más estrellado |
+| `cs2-map-mcp` | [Rmgs123/cs2-map-mcp](https://github.com/Rmgs123/cs2-map-mcp) | **MIT** 1.064 B ✅ | 35 | 2026-11-16 | contenido; adyacente |
+| `billr` | [ethanplusai/billr](https://github.com/ethanplusai/billr) | **Apache-2.0** (insignia) | 26 | 2026-12-07 | 3: el único que toca el cobro |
+
+✅ **Las cinco MIT dan `1057` exacto con el modelo del `2046-R2` ⇒ ninguna ha
+tocado el texto de su licencia. Riesgo de licencia de la capa agéntica: nulo y
+MEDIDO.** ⚠️ **`IOxee/CyberKeyPredator` (MIT, 1.059 B ✅, 3 ★, muerto desde
+2023-11-21) aparece en el censo por su NOMBRE y no por su función: no lo cuento
+como pieza del plano.** Es la trampa del token `key`, que en este plano significa
+**credencial** o **derecho** según la línea (ver `2046-R5`).
+
+### 🔴 Los tres eslabones sin capa agéntica, dichos como ausencia MEDIDA
+
+| Eslabón | Consulta | `total_count` | Techo | Licencias |
+|---|---|---|---|---|
+| 4. Canjear una sola vez | `voucher code redemption single use` | **1** | **0 ★** | MIT |
+| 5. Revocar la fraudulenta | `chargeback dispute management` | **26** | **1 ★** | **0 de 4 leídas** |
+| 6. Transferir / revender | — | **0** | — | el eslabón REGULADO no tiene software |
+
+📌 **129 maneras abiertas de apuntar un agente a donde la llave se fabrica; UNA
+de contabilizar su canje.** Es la asimetría que `enterprise` midió en su
+`pase 48` con otros números, **reproducida en una tercera industria**: el agente
+llega primero a la palanca y nunca al libro mayor.
+
+### La 27ª lección, con las dos mitades medidas el mismo día
+
+1. **CRLF.** [`JosefNemec/Playnite`](https://github.com/JosefNemec/Playnite)
+   (MIT, 14.718 ★) mide 1.089 B con **21 `CR`**; `1089 − 21 − 11 = 1057`
+   exacto. **Una sonda de bytes que no normalice `CR` lo declara manipulado.** Y
+   el sesgo no es aleatorio: **golpea a las herramientas de ESCRITORIO en
+   WINDOWS**, que en esta industria son el lanzador, el gestor de biblioteca y
+   el *tooling* de modding.
+2. **El byte suelto.** [`juspay/hyperswitch`](https://github.com/juspay/hyperswitch)
+   **11.358 B** y [`killbill/killbill`](https://github.com/killbill/killbill) /
+   [`sigstore/cosign`](https://github.com/sigstore/cosign) **11.357 B** dan la
+   **misma** norma y el **mismo** sha de cuerpo. **Norma igual + crudo distinto
+   ⇒ sólo espacio en blanco.**
+
+⇒ **Las dos son el mismo defecto: medir licencias por bytes sin decidir primero
+qué se hace con el espacio en blanco.** 🟢 **Y el converso, que es lo que
+salva la técnica: con `CR` normalizado y el titular en BYTES, el modelo explica
+10 de 10 ficheros MIT con residuo 0.**
+
+### ⚠️ Lo que NO afirmo de esta capa
+
+- **Que `steamworks-mcp` lleve un libro mayor de claves.** Su README evidencia
+  las superficies donde las claves se piden y se anuncian, y un escáner de
+  *secretos*. **Un libro mayor no lo leí, así que no lo digo.**
+- **Que `LANCommander` (MIT, 507 ★) gestione claves.** Su README sólo menciona
+  `key` en la insignia de licencia (`2046-G4`).

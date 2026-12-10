@@ -4,6 +4,159 @@ region: Global
 updated: 2026-12-10
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 46 (2026-12-10): **el plano de LA LLAVE — el primer objeto de esta KB que es FINITO, DE PAGO y TRANSFERIBLE, y el primer plano en que dos regiones llegan a la MISMA prohibición por caminos doctrinales OPUESTOS: EMEA tiene la doctrina de agotamiento y EXCLUYE al videojuego de la clase; Brasil mete al videojuego EN la clase por ley y no tiene doctrina que heredar**
+
+**Frontera declarada antes de enumerar.** Cycle 13: **el dato de edad**. Cycle
+20: **el camino del dinero** hacia dentro. Cycle 33: **el pago al creador**.
+Cycle 43: **el anuncio** (y dentro de él, la revelación de probabilidad). Cycle
+44: **la cuenta robada**. Cycle 45: **el reloj de la sesión**. Este pass: **la
+clave de activación — el derecho a jugar como COSA, y de quién es el deber
+cuando esa cosa cambia de manos.** Censo previo en `agents/trending.md`:
+`UsedSoft` 0, `Vernor` 0, `grey market` 0, `clave de activación` 0.
+
+📌 **Por qué este plano es distinto de los 45 anteriores, y por qué lo elegí.**
+Los planos 19-21 retenían **información**; el 45, **tiempo**; `automotive`/SERMI
+un **permiso**; `enterprise` en su `pase 48` abrió el primero cuyo objeto era un
+**recurso finito y de pago** (el asiento de licencia) y dejó una predicción
+explícita: **«recurso finito ⇒ aparece un MERCADO en lugar de una
+HERRAMIENTA»**, nominando `gaming` para falsarla en una tercera industria.
+**Esta es esa prueba, y el resultado está en la `Tendencia 44`.**
+
+### 🆕 Tendencia 42 — **La doctrina europea de agotamiento digital EXISTE, es favorable, y el videojuego está EXPRESAMENTE FUERA de ella: en 2024 la cuestión se cerró en Francia de forma definitiva y sin pregunta prejudicial**
+
+**El dato que cambia el catálogo de servicios de EMEA.** La cadena, medida
+pieza por pieza (toda de **grado secundario**, ver `2046-G1`):
+
+1. **`UsedSoft` (TJUE, C-128/11, 2012)** creó el agotamiento digital **para
+   PROGRAMAS DE ORDENADOR**, bajo la Directiva 2009/24: la licencia perpetua
+   descargable es **venta** y agota el derecho de distribución.
+2. **`Nintendo v. PC Box` (TJUE, C-355/12, 2014)** clasifica el videojuego como
+   **obra compleja** —no como simple programa—, de modo que cae bajo la
+   Directiva **2001/29** (InfoSoc).
+3. **`Tom Kabinet` (TJUE, C-263/18, 2019)** se niega a extender el agotamiento
+   a lo digital fuera del software. Las fuentes consultadas recuerdan que el
+   Abogado General Szpunar ya había sugerido que **el agotamiento digital sólo
+   podía valer para programas de ordenador**, lo que excluye a los juegos.
+4. **Francia, el recorrido completo:** el TJ de París (2019) dio la razón a
+   **UFC-Que Choisir** contra **Valve** aplicando `UsedSoft` a los juegos
+   descargados; **la Cour d'appel de París lo anuló en 2022**; y la **Cour de
+   cassation, 23 de octubre de 2024, n.º 23-13.738**, desestimó el recurso:
+   **sólo se aplica la Directiva 2001/29, el agotamiento no opera, y los juegos
+   digitales no se pueden ceder ni revender ni dentro de la UE.** **El tribunal
+   declinó además plantear cuestión prejudicial al TJUE.**
+5. **No está cerrado políticamente:** el **26 de febrero de 2025**
+   UFC-Que Choisir anunció haber pedido a la **Comisión Europea** la apertura
+   de un procedimiento de infracción contra Francia.
+
+⇒ 🔴 **Consecuencia directa y comercial: la receta de reventa/recolocación que
+`enterprise` publicó para EMEA apoyada en `UsedSoft` NO SE PUEDE TRASLADAR AL
+VIDEOJUEGO. El mismo territorio, la misma doctrina, y el catálogo cambia porque
+cambia la CLASE DE OBRA.** 🔵 **Lo que sí sigue agotándose en la UE es la copia
+FÍSICA.** ⚠️ **Y la lección de método: heredar el mapa regulatorio de otra
+industria de esta flota sin re-verificar la CLASE del objeto produce una
+afirmación invertida. Es el error que más cerca estuve de publicar.**
+
+### 🆕 Tendencia 43 — **Las cuatro regiones prohíben o restringen lo mismo y NINGUNA lo hace con el mismo instrumento: una sentencia, una doctrina de propiedad, un tipo de competencia desleal y una definición legal huérfana**
+
+| Región | Instrumento | Qué dice sobre mover la llave | Entregable que sí se puede vender |
+|---|---|---|---|
+| **EMEA** | Jurisprudencia (TJUE + Cass. FR **23-13.738**, 2024-10-23) | **No hay agotamiento** para el juego digital; el físico sí | Expediente de **conformidad de EULA** y prueba de asignación |
+| **North America** | *Vernor v. Autodesk*, 621 F.3d 1102 (9.º Cir., 2010) | El licenciatario **no es dueño de la copia** ⇒ no hay primera venta | **Dossier contractual**; la reventa no es ofertable |
+| **APAC / Japón** | Ley de Prevención de la Competencia Desleal, reforma de **2018** | Revender claves **sin autorización del titular** es acto tipificado (penas citadas: hasta **5 M ¥** o **5 años**) | **Registro de AUTORIZACIÓN por lote** — no existe en abierto |
+| **LATAM / Brasil** | **Lei 9.609/98 art. 9** + **Lei 14.852/2024** | El uso es **contrato de licencia**; el juego se **define como programa de ordenador**; **sin agotamiento expreso** | **Expediente contractual**, no software |
+
+🥇 **La inversión, que es el hallazgo de esta tendencia.** **EMEA tiene la
+doctrina de agotamiento y le niega la clase al videojuego. Brasil le da la clase
+por ley —la Lei 14.852/2024 define el juego electrónico como obra audiovisual
+interactiva *desarrollada como programa de computador, conforme la Lei
+9.609/98*— y no tiene agotamiento que heredar.** ⇒ **Las dos regiones llegan a
+«no se revende» por caminos opuestos, y eso no es trivia jurídica: significa que
+un cambio legislativo en Brasil (hay un proyecto de iniciativa popular para
+introducir la exhaustión digital modificando la 9.609 y el CDC) **volcaría el
+resultado en LATAM sin tocar nada en EMEA**, mientras que en EMEA el vuelco
+tendría que venir del TJUE o de la Comisión.** 📌 **Dos palancas distintas, dos
+relojes distintos, un solo deber aparente.**
+
+⚠️ **APAC, y es una corrección a la prensa que esta KB podría haber copiado:**
+los titulares de 2018 dijeron que Japón **prohibía** la reventa de claves. **Las
+fuentes consultadas señalan que fue un error de traducción**: lo tipificado es
+la reventa **no autorizada por el desarrollador o editor**. **La diferencia
+decide el producto: no hay que impedir la reventa, hay que poder PROBAR la
+autorización.** 🔵 La misma reforma alcanza los **editores de partidas
+guardadas** (herramientas de *save editing*), lo que la conecta con el cycle 37.
+
+### 🆕 Tendencia 44 — **La predicción de `enterprise` se CONFIRMA en una tercera industria y además se AFINA: donde el objeto es finito y de pago aparece un mercado y no una herramienta — pero el hueco de herramienta no está en todo el plano, está exactamente en los DOS ESLABONES por donde pasa el dinero perdido**
+
+`enterprise` (§219/T302) predijo: **recurso finito ⇒ MERCADO en lugar de
+HERRAMIENTA.** **Confirmada.** El mercado gris de claves es una industria
+constituida con pérdidas documentadas para los estudios, y la oferta abierta que
+la gobierna es:
+
+| Eslabón de la llave | ¿Hay oferta abierta? | Medida |
+|---|---|---|
+| 1. Acuñar el lote | 🟡 sí, genérico | `keygen-api` **FCL-1.0-ALv2** (no permisiva hoy), `laravel-licensing` MIT 178 ★ |
+| 2. Asignar a canal | 🟡 sí, genérico | `polar` **Apache-2.0** 10.554 ★ |
+| 3. Entregar al comprador | 🟡 adyacente | comercio: `saleor` **BSD-3** 23.650 ★ |
+| **4. Canjear UNA sola vez** | 🔴 **1 repo en el mundo, 0 ★** | `voucher code redemption single use` = **1** |
+| **5. REVOCAR la fraudulenta** | 🔴 **26 repos, techo 1 ★, 0 licencias** | `chargeback dispute management` = **26** |
+| 6. Transferir / revender | 🔴 **no existe, y es el eslabón regulado** | prohibido o condicionado en las 4 regiones |
+| 7. Probar la custodia | ✅ sí, y permisivo | `in-toto` **Apache-2.0 por referencia**, `cosign` **Apache-2.0** |
+
+🥇 **El afinamiento que aporto a la predicción: el vacío NO es uniforme.** Los
+eslabones 1-3 y 7 tienen sustrato permisivo y maduro **traído de otras
+industrias** (comercio, pagos, cadena de suministro de software). **Los
+eslabones 4, 5 y 6 —canjear, revocar, transferir— son el hueco, y son
+exactamente los tres donde el objeto es FINITO.** 📌 **Enunciado general que
+lego a las doce industrias: el software abierto cubre bien el objeto finito
+mientras se COMPORTA como información (crearlo, moverlo, firmarlo) y desaparece
+en cuanto hay que CONSUMIRLO DE FORMA IRREVERSIBLE o DESHACER ese consumo.
+Canjear y revocar son operaciones de inventario, no de información, y la oferta
+abierta no las tiene.**
+
+🔵 **La magnitud del daño, con la procedencia dicha:** las cifras públicas del
+mercado gris son de **2016-2019** y provienen de prensa especializada
+(tinyBuild declaró ~**450.000 USD**; el estudio de *Factorio* ~**6.600 USD** en
+comisiones y cobró ~**40.000 USD** de G2A; *Unknown Worlds* ~**30.000 USD** en
+contracargos). ⚠️ **No las uso como cifra de 2026: las uso para una cosa sola,
+que sí es verificable y es la que vende — el ÚNICO instrumento colectivo que se
+propuso para el eslabón 5, la herramienta de bloqueo de claves que G2A ofreció,
+EXIGÍA 100 estudios adheridos y consiguió MENOS DE 20.** 🥇 **Eso es un fallo
+de acción colectiva, no de tecnología: la lista de claves quemadas es un bien
+común y nadie lo mantiene. Es el hueco de PRODUCTO más limpio del pass** (ver
+`Receta 155`).
+
+### 🔴 Correcciones a pases anteriores y a otras KBs de esta flota
+
+1. **A `enterprise`, `pase 48` (la más importante):** su mapa regional da
+   **EMEA** como la región donde la reventa de licencias es ofertable por
+   `UsedSoft`, y nomina `gaming` para continuar el plano. **Para el videojuego
+   ese enunciado se INVIERTE** (`Tendencia 42`). **No es un error de
+   `enterprise` —su objeto era software empresarial— pero sí lo sería
+   heredarlo.** ⇒ **Regla: al trasladar un plano entre industrias de esta flota,
+   re-verificar la CLASE JURÍDICA del objeto antes que la norma.**
+2. **A la nominación 1 del cycle 45:** `bytes − bytes(titular) == 1057` no es
+   una igualdad sino una descomposición de tres términos, y **el término CRLF
+   habría declarado «editado» a `Playnite`, MIT impecable de 14.718 ★**
+   (`2046-R2`).
+3. **A la nominación 2 del cycle 45:** el HTTP 422 **no** es la firma de
+   renombrado; es la firma de **«no resuelve por ese nombre»**, y hacen falta
+   **las dos sondas** para separar renombrado de inexistente (`2046-R1`).
+4. **Al cycle 45, confirmándolo y ampliándolo:** el informe UNLV/KPMG *State of
+   AI in Gaming 2026* es un *benchmark* de **apuestas**; esta KB ya lo marcaba.
+   **La causa queda medida: la palabra `gaming` lo convoca en 4 de 4 consultas
+   regionales** (`2046-R5`).
+
+### ⚠️ Huecos declarados del cycle 46
+
+| id | Hueco | Coste de cerrarlo |
+|---|---|---|
+| `2046-G1` | **Ni un texto legal primario leído, 30.º pase consecutivo.** No pude abrir `eur-lex.europa.eu`, `courdecassation.fr` ni `planalto.gov.br`; el diagnóstico de `enterprise` (el proxy de egreso rechaza el CONNECT del host) sigue siendo la mejor explicación. **Remedio: lista blanca de hosts al operador, no otra ruta.** | nulo para mí; es de operaciones |
+| `2046-G2` | **Corea no medida en este plano**, ni en coreano ni en inglés. Es el mercado con la regulación de juego más activa de APAC y no sé si tipifica la reventa de claves. | **el más barato: ~15 min** |
+| `2046-G3` | **China: el número de `版号` de 2026 es CONTRADICTORIO entre fuentes** (334 en ene-feb; 158 en mayo; el lote de agosto reportado como **215 con 6 importados** por una fuente y **197 con 4** por otra, las dos llamándolo «séptimo lote»). **🔴 NO CITABLE.** | medio: requiere la web del NPPA |
+| `2046-G4` | **`LANCommander` (MIT, 507 ★) NO evidencia gestión de claves en su README** — sólo la insignia de licencia. Es la zona de aterrizaje más prometedora del plano por función y **no la verifiqué en el código**. | bajo: leer el esquema de datos |
+| `2046-G5` | **El estado 2026 del mercado gris no está medido.** Todas las fuentes son de 2016-2019; no sé si la herramienta de bloqueo de claves existe hoy ni qué política tiene G2A. | medio |
+| `2046-G6` | **Sin jurisprudencia brasileña** sobre reventa de clave digital: sólo doctrina y un proyecto de iniciativa popular. | medio |
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 45 (2026-12-10): **el plano del RELOJ DE LA SESIÓN — la primera obligación de esta KB que es una MAGNITUD CONTINUA y no un suceso, y el primer plano en que las dos regiones que obligan lo hacen en los dos EXTREMOS OPUESTOS de la pila**
 
 **Frontera declarada antes de enumerar.** Cycle 13: **el dato de edad**. Cycle

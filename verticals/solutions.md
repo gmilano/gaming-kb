@@ -2608,3 +2608,66 @@ tutor** con el ajuste más protector por defecto. **En Norteamérica no hay
 obligado.** 📌 **Quien construya el puente tiene que decidir en qué lado vive el
 contador, y esa decisión la fija la jurisdicción del jugador, no la arquitectura
 — que es exactamente el eslabón 4, el que tiene cero repos.**
+
+## 🏆 Pass 2026-12-10 (cycle 46) — el tier de **plataforma que custodia la llave**: **cuatro zonas de aterrizaje alojables y reales, tres de ellas permisivas**, y el **OCTAVO veredicto que esta página no había tenido — las zonas cubren el plano COMPLETO menos los dos eslabones donde el objeto se CONSUME, y la que mejor los cubriría es la única que no se puede revender como servicio**
+
+**Octava vez que esta página mira «plataforma que se aloja y se personaliza», y
+la primera en que el tier abierto es ADECUADO en función y queda cortado por
+los TÉRMINOS, no por la capacidad.** Las cuatro zonas existen, están vivas y se
+alojan; **lo que decide cuál llega a producción es la licencia, y en dos de las
+cuatro la insignia de GitHub dice lo contrario de lo que dice el fichero.**
+
+| Zona de aterrizaje | Repo | Licencia (leída en bytes) | ★ | push | Cubre eslabones | ¿Globant puede construir encima? |
+|---|---|---|---|---|---|---|
+| **Merchant of record que emite claves** | [polarsource/polar](https://github.com/polarsource/polar) | ✅ **Apache-2.0** (10.764 B) | 10.554 | 2026-12-10 | 1, 2, 3 | ✅ **sí, sin reservas** |
+| **Comercio con producto digital** | [saleor/saleor](https://github.com/saleor/saleor) | ✅ **BSD-3-Clause** (insignia) | 23.650 | 2026-12-10 | 2, 3, (4 vía *gift card*) | ✅ sí |
+| **Comercio con reserva** | [medusajs/medusa](https://github.com/medusajs/medusa) | 🟡 **MIT + reserva *Enterprise*** (1.402 B) | 37.732 | 2026-12-10 | 2, 3 | 🟡 sí, **excluyendo** los materiales de `ENTERPRISE-LICENSE.md` |
+| **Servidor de licencias y claves** | [keygen-sh/keygen-api](https://github.com/keygen-sh/keygen-api) | 🔴 **FCL-1.0-ALv2** (4.217 B) | 1.654 | 2026-12-09 | **1, 2, 3, 4, 5** | ⚠️ **sólo para el uso INTERNO del cliente; NO como servicio** |
+
+### 🥇 El octavo veredicto, enunciado
+
+**La pieza que cubre los cinco primeros eslabones —incluidos el canje único y la
+revocación, que son el hueco de todo el plano— existe, está viva y tiene
+1.654 ★. Y es la única de las cuatro que NO se puede ofrecer como servicio
+gestionado**, porque su *Competing Use* prohíbe exactamente eso: poner el
+software a disposición de otros en un producto comercial que ofrezca
+funcionalidad *«igual o sustancialmente similar»*.
+
+📌 **La consecuencia práctica, y es la decisión de arquitectura del plano:**
+
+- ✅ **Encargo de tipo «montamos el licenciamiento DEL CLIENTE»:** `keygen-api`
+  es la respuesta, por *«internal use and access»*, y además **toda versión con
+  ≥ 2 años es Apache-2.0**, lo que da una salida limpia si el cliente quiere
+  independencia de términos.
+- 🔴 **Encargo de tipo «Globant opera la plataforma de claves para N
+  clientes»:** `keygen-api` **queda fuera**, y entonces el plano se arma sobre
+  `polar` (Apache-2.0) **y hay que ESCRIBIR los eslabones 4 y 5**, porque
+  ninguna de las zonas permisivas los trae.
+
+⇒ **El mismo deber, el mismo cliente, y la mitad del catálogo cambia según
+quién OPERA la plataforma. No según la región: según el modelo de entrega.** 🔵
+**Es la primera vez en ocho pases que lo que parte el tier no es la frontera
+copyleft ni la geografía, sino la cláusula de uso competidor.**
+
+### Las zonas que hacen el trabajo adyacente y no son del plano
+
+| Zona | Repo | Licencia | ★ | Por qué no es del plano |
+|---|---|---|---|---|
+| Distribución auto-alojada | [LANCommander/LANCommander](https://github.com/LANCommander/LANCommander) | ✅ **MIT** (1.069 B ✅) | 507 | **La más prometedora por función y su README no evidencia claves** (`2046-G4`) |
+| Biblioteca auto-alojada | [Phalcode/gamevault-backend](https://github.com/Phalcode/gamevault-backend) | ⚠️ `NOASSERTION` (no leído) | 337 | sirve la biblioteca, no la titularidad |
+| Biblioteca de cliente | [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | ✅ **MIT** (1.089 B, CRLF) | 14.718 | vive en el escritorio del jugador |
+| Bóveda de claves personal | [MatthieuTinnes/SteamKeyVault](https://github.com/MatthieuTinnes/SteamKeyVault) | 🔴 **AGPL-3.0** (34.523 B) | 2 | del lado del JUGADOR, y contagiosa |
+
+⚠️ **El tier «del lado del jugador» es real y es inservible para un estudio:**
+`SteamKeyVault` (AGPL-3.0, 2 ★) y `AbelSniffel/SteamKM` (GPL-3.0, 2 ★) guardan
+las claves que **el jugador** ha comprado. **Resuelven el problema simétrico y
+opuesto al del cliente, y los dos son copyleft.**
+
+### 🔴 Lo que NINGUNA zona de aterrizaje hace, en las cuatro regiones
+
+**Probar que una transferencia de llave fue AUTORIZADA.** Es lo que Japón
+convirtió en el eje de su tipo penal desde 2018 (*reventa no autorizada*), lo
+que una EULA europea tiene que poder demostrar tras la
+**Cass. 23-10-2024 n.º 23-13.738**, y lo que en Brasil decide un contrato y no
+una ley. **Cero zonas de aterrizaje, cero repos, en las doce industrias de esta
+flota.** ⇒ `Receta 157`.

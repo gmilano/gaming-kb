@@ -3284,3 +3284,87 @@ Decreto 147/2024 de Vietnam puede residir** — porque ya tiene cuenta, sesión 
 almacenamiento por usuario y es agnóstica del motor. **No lo implementa; es el
 sitio donde se implementa.*** Esa frase es la recomendación de arquitectura del
 plano, y es la única del pass que no lleva un «pero».
+
+## 🏆 Pass 2026-12-10 (cycle 46) — fundaciones del **plano de la llave**: acuñar el lote → asignar al canal → entregar al comprador → **CANJEAR UNA SOLA VEZ** → **REVOCAR LA FRAUDULENTA** → transferir → probar la custodia
+
+**Los siete eslabones, con la oferta abierta medida y la licencia leída en
+bytes.** 🔵 **El sustrato de los eslabones 1-3 y 7 viene ENTERO de otras
+industrias** (licenciamiento genérico, comercio, pagos, cadena de suministro de
+software): **no hay ni una pieza nacida en videojuegos en todo el plano.**
+
+### Tier 1 — Acuñar y gobernar el lote de claves
+
+| Repo | Licencia (leída en bytes) | ★ | push | Nota |
+|---|---|---|---|---|
+| [keygen-sh/keygen-api](https://github.com/keygen-sh/keygen-api) | 🔴 **FCL-1.0-ALv2** (4.217 B) — insignia dice `NOASSERTION` | 1.654 | 2026-12-09 | **el único servidor maduro del plano, y NO es permisivo hoy** |
+| [masterix21/laravel-licensing](https://github.com/masterix21/laravel-licensing) | ✅ **MIT** (1.092 B = 1057+10−5) | 178 | 2026-12-07 | librería, no servicio; PHP/Laravel |
+| [tabloy/keygate](https://github.com/tabloy/keygate) | 🟡 **AGPL-3.0** (35.507 B) | 298 | 2026-12-10 | el más vivo del tier y el más contagioso |
+| [DevLeoko/license-gate](https://github.com/DevLeoko/license-gate) | ⚠️ `NOASSERTION` (no leído) | 145 | 2025-05-19 | **sin medir: no lo recomiendo sin leer bytes** |
+
+🥇 **La lectura que decide el encargo, verificada palabra por palabra en los
+4.217 B de `keygen-api`:** *Permitted Purpose* es todo fin que no sea
+*Competing Use*; *Competing Use* es ponerlo a disposición de otros en un
+producto o servicio comercial que **lo sustituya** o que ofrezca **funcionalidad
+igual o sustancialmente similar**; y los fines permitidos **incluyen
+expresamente** *«for your internal use and access»*. Más la cláusula de
+**licencia futura**: *«We hereby irrevocably grant you an additional license …
+under the Apache License, Version 2.0, that is effective on the **second
+anniversary** of the date we make the Software available.»*
+⇒ ✅ **SÍ: desplegarlo para el licenciamiento propio del cliente.**
+⇒ 🔴 **NO: revenderlo como servicio de licenciamiento.**
+⇒ 🟢 **Y toda versión con ≥ 2 años de antigüedad es Apache-2.0 lisa.**
+
+### Tier 2-3 — Asignar al canal y entregar
+
+| Repo | Licencia (bytes) | ★ | push | Nota |
+|---|---|---|---|---|
+| [polarsource/polar](https://github.com/polarsource/polar) | ✅ **Apache-2.0** (10.764 B) | 10.554 | 2026-12-10 | *merchant of record* que **emite claves de licencia**; la mejor zona de aterrizaje 1-4 |
+| [saleor/saleor](https://github.com/saleor/saleor) | ✅ **BSD-3-Clause** (insignia) | 23.650 | 2026-12-10 | comercio; sus *gift cards* son el primitivo más cercano a una llave |
+| [medusajs/medusa](https://github.com/medusajs/medusa) | 🟡 **MIT con reserva *Enterprise*** (1.402 B) — insignia `NOASSERTION` | 37.732 | 2026-12-10 | MIT real, con un subconjunto nombrado fuera |
+| [vendurehq/vendure](https://github.com/vendurehq/vendure) | 🔴 **GPLv3 o *Vendure Commercial License*** (1.861 B) — insignia `NOASSERTION` | 8.646 | 2026-12-10 | **slug renombrado**: se citaba `vendure-ecommerce/vendure` |
+
+⚠️ **`polar` rompe LAS DOS huellas de Apache de esta flota** (10.764 B; cuerpo
+normalizado 9.683 B frente a los 9.131 B canónicos). **Es Apache-2.0 por
+insignia y por token, pero su fichero NO es la plantilla: 552 B de más sin causa
+aislada.** 📌 **No es el caso de `netbox` de `enterprise` (apéndice ausente,
+cuerpo exacto). Queda como medida publicada, no como anomalía resuelta.**
+
+### 🔴 Tier 4-5 — Canjear una sola vez y revocar: el hueco, medido
+
+- `voucher code redemption single use` ⇒ **1 repo en todo GitHub**
+  ([parler-haut-interagir-librement/access-codes](https://github.com/parler-haut-interagir-librement/access-codes), MIT, **0 ★**).
+- `chargeback dispute management` ⇒ **26 repos, techo 1 ★, y de los cuatro
+  primeros NINGUNO declara licencia.**
+- 🟡 **Lo que sí existe, traído de pagos:**
+  [juspay/hyperswitch](https://github.com/juspay/hyperswitch) (**Apache-2.0**,
+  11.358 B, 46.421 ★) orquesta disputas y contracargos, y
+  [killbill/killbill](https://github.com/killbill/killbill) (**Apache-2.0**,
+  11.357 B, 5.886 ★) lleva la facturación. **Ninguno de los dos sabe lo que es
+  una clave de juego: el enlace entre el contracargo y la llave a quemar hay
+  que escribirlo** (`Receta 155`).
+
+### Tier 7 — Probar la custodia (el único eslabón sobrado)
+
+| Repo | Licencia (bytes) | ★ | push |
+|---|---|---|---|
+| [sigstore/cosign](https://github.com/sigstore/cosign) | ✅ **Apache-2.0** (11.357 B → `d97fc22f2be3`) | 6.515 | 2026-12-10 |
+| [in-toto/in-toto](https://github.com/in-toto/in-toto) | ✅ **Apache-2.0 POR REFERENCIA** (560 B) — insignia `NOASSERTION` | 1.064 | 2026-08-27 |
+
+🥇 **`in-toto` es el converso exacto del caso `netbox` de `enterprise`:** allí
+estaba el **cuerpo** sin el apéndice; aquí está el **apéndice** sin el cuerpo —
+`Copyright 2018 New York University` + *«Licensed under the Apache License,
+Version 2.0»* + la URL, y nada más. 🟢 **Regla nueva: `NOASSERTION` + fichero
+< 1 KB + ese token ⇒ Apache-2.0 concedida POR REFERENCIA, y es utilizable.**
+Tratarlo como «sin licencia» descarta un repo de procedencia de 1.064 ★ que
+este plano necesita. 📌 **Regla `2046-R4` de esta KB, y cierra el `2048-R4` de
+`enterprise` por el otro extremo del mismo fichero.**
+
+### Lo que NO hay en el sustrato, y no es silencio
+
+**Ninguna pieza de este plano nació en videojuegos.** Las zonas de aterrizaje
+funcionalmente más cercanas —
+[LANCommander/LANCommander](https://github.com/LANCommander/LANCommander)
+(**MIT**, 1.069 B ✅, 507 ★, push 2026-12-10) y
+[Phalcode/gamevault-backend](https://github.com/Phalcode/gamevault-backend)
+(`NOASSERTION`, 337 ★) — **distribuyen juegos, y en el README de LANCommander la
+palabra `key` sólo aparece en la insignia de licencia** (`2046-G4`).

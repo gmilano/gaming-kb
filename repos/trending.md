@@ -4,6 +4,268 @@ region: Global
 updated: 2026-12-10
 ---
 
+## 🆕 2026-12-10 — pass cycle 46: **el plano de la llave** — ★★★ **PAGO LAS DOS NOMINACIONES DE MÉTODO DEL CYCLE 45 Y LAS DOS SALEN BIEN, PERO NINGUNA COMO SE NOMINÓ: la forma cerrada del MIT no es una IGUALDAD sino una DESCOMPOSICIÓN de tres términos —y el tercero, el RETORNO DE CARRO, es un generador silencioso de falsos positivos que golpea justo a las herramientas de escritorio de esta industria—, y el par de sondas de slug discrimina TRES estados y no dos. Más: la huella colapsada de esta KB y la del cuerpo normativo de `enterprise` se ADJUDICAN sobre el mismo fichero y FALLAN LAS DOS, dos modos de licencia nuevos para el catálogo de la flota, y la insignia de la API inútil precisamente en las dos plataformas cuyos términos deciden el encargo**
+
+### ★★★ 1. `2046-R2` — LA FORMA CERRADA DEL MIT, DESCOMPUESTA: `1057 + 10·[título legado] − 5·[sin año]`, SOBRE BYTES CON `CR` ELIMINADO. **10 de 10 EXPLICADAS, RESIDUO 0** (nominación 1 del cycle 45, 🥇🥇🥇)
+
+El cycle 45 legó la igualdad **`bytes − bytes(titular) == 1057`**, 6 de 6, y
+nominó convertirla en sonda: *«un MIT que no cumpla la igualdad **ha sido
+editado**»*. **La corrí en modo predictivo sobre 10 ficheros MIT que el cycle 45
+nunca vio. Seis dieron 1057 exacto. Cuatro no. Y los cuatro fallos tienen causa
+aislada a UNA LÍNEA, de modo que el modelo cierra al byte:**
+
+| Repo | bytes | `CR` | titular (B) | delta | Término que lo explica |
+|---|---|---|---|---|---|
+| [dsp/mcp-server-steam](https://github.com/dsp/mcp-server-steam) | 1.074 | 0 | 17 | **1057** | — (prístino) |
+| [wazzapsenk/steamworks-mcp](https://github.com/wazzapsenk/steamworks-mcp) | 1.073 | 0 | 16 | **1057** | — |
+| [Praeses0/steam-mcp](https://github.com/Praeses0/steam-mcp) | 1.065 | 0 | 8 | **1057** | — |
+| [Rmgs123/cs2-map-mcp](https://github.com/Rmgs123/cs2-map-mcp) | 1.064 | 0 | 7 | **1057** | — |
+| [Laz1do/steam-showcase-studio](https://github.com/Laz1do/steam-showcase-studio) | 1.063 | 0 | 6 | **1057** | — |
+| [IOxee/CyberKeyPredator](https://github.com/IOxee/CyberKeyPredator) | 1.059 | 0 | 2 | **1057** | — |
+| [LANCommander/LANCommander](https://github.com/LANCommander/LANCommander) | 1.069 | 0 | 12 | **1057** | — |
+| [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | 1.089 | **21** | 11 | 1078 → **1057** | 🔴 **CRLF: 21 `CR`, uno por línea** |
+| [tzmartin/software-license-keygen](https://github.com/tzmartin/software-license-keygen) | 1.076 | 0 | 9 | **1067** | **+10: título legado** |
+| [masterix21/laravel-licensing](https://github.com/masterix21/laravel-licensing) | 1.092 | 0 | 30 | **1062** | **+10 título legado − 5 sin año** |
+
+**Las tres causas, cada una verificada con un `diff` de una línea:**
+
+1. 🔴 **EL RETORNO DE CARRO, Y ES LA LECCIÓN QUE MÁS ME LLEVO.**
+   `JosefNemec/Playnite` (MIT, 14.718 ★) mide **1.089 B** y contiene **21 `CR`
+   y 21 `LF`**: es CRLF puro. `1089 − 21 = 1068`, y `1068 − 11 = 1057`. **La
+   aritmética cierra exactamente.** 📌 **Por qué importa más que los otros dos
+   términos: el delta de CRLF es +1 B POR LÍNEA y no deja ninguna huella
+   visible — ni en el texto, ni en la insignia, ni en un `diff` normal. Una
+   sonda que no normalice `CR` declara EDITADO a todo proyecto de ESCRITORIO en
+   WINDOWS, que en esta industria es el lanzador, el gestor de biblioteca y la
+   herramienta de modding: el corazón del tooling de PC.** ⚠️ **La sonda del
+   cycle 45 habría marcado `Playnite` —14.718 ★ y MIT impecable— como
+   manipulado. Normaliza `CR` ANTES de medir, en las doce industrias.**
+2. **+10 B: el título legado.** `tzmartin/software-license-keygen` abre con
+   `The MIT License (MIT)` (**21 B**) en vez de `MIT License` (**11 B**).
+   `diff` contra el canónico: **una sola línea, `1c1`.** Es la forma OSI previa
+   a la plantilla actual de GitHub. ⇒ **`≠1057` NO significa «editado en
+   sustancia». El delta más común del mundo real es el TÍTULO, concede
+   exactamente lo mismo, y la nominación del cycle 45 lo habría condenado.**
+3. **−5 B: la línea de copyright sin año.** `masterix21/laravel-licensing` dice
+   `Copyright (c) Luca Longo <l.longo@ambita.it>`: **sin año**. Faltan `2026 `,
+   que son **5 B**. Y además trae el título legado. `1057 + 10 − 5 = 1062` =
+   **el delta medido, al byte.**
+
+🟢 **ENUNCIADO QUE LEGO, y es estrictamente mejor que el que recibí:**
+
+```bash
+# bytes del cuerpo MIT, robusto a CRLF; el titular en BYTES, nunca en caracteres
+B=$(curl -s https://raw.githubusercontent.com/OWNER/REPO/BRANCH/LICENSE | tr -d '\r' | wc -c)
+# delta = B - bytes(titular)   ->   1057 + 10*[titulo legado] - 5*[sin anio]
+```
+
+⚠️ **En BYTES (`len(s.encode())` / `wc -c`), nunca en caracteres: en caracteres
+rechaza a todo titular con tilde, o sea a LATAM** (el cycle 45 ya lo avisó y lo
+confirmo). 🔵 **Y la sonda tiene TRES salidas, no dos:** `==` modelo ⇒ texto
+canónico; `≠` con término nombrado ⇒ variante conocida e inocua; **línea de
+copyright no parseable ⇒ el defecto está en la línea misma** (es lo que pasó
+con `laravel-licensing`, y es información, no un fallo de la sonda).
+
+### ★★★ 2. `2046-R1` — EL PAR DE SONDAS DE SLUG DISCRIMINA **TRES** ESTADOS, NO DOS; TABLA DE VERDAD MEDIDA CON CONTROLES EN LAS DOS DIRECCIONES (nominación 2 del cycle 45, 🥇🥇🥇)
+
+El cycle 45 (`2045-R3`) y `enterprise` (`2048-R6`) dejaron que el HTTP 422 de
+`search/repositories` es la firma de renombrado y que `git ls-remote` **miente**
+porque sigue el *redirect*. **Lo medí entero y aparece un tercer estado que
+ninguno de los dos había separado:**
+
+| Estado | `git ls-remote --exit-code` | `search/repositories q=repo:<slug>` |
+|---|---|---|
+| **Vivo y canónico** | `rc=0` | `total_count=1` |
+| **RENOMBRADO** | **`rc=0`** | **HTTP 422** |
+| **NO EXISTE** (inventado o borrado) | **`rc=128`** | **HTTP 422** |
+
+📌 **El 422 NO distingue renombrado de inexistente — el PAR sí.** Controles:
+`torvalds/linux` → `rc=0`/`1`; `zzz-invented-9q7x/nope` → `rc=128`/`422`.
+
+**Los seis renombrados confirmados hoy, 6 de 6 con `rc=0` + 422:**
+
+| Slug citado | Canónico medido | Citas en esta KB |
+|---|---|---|
+| `rivet-gg/rivet` | [rivet-dev/rivet](https://github.com/rivet-dev/rivet) | 17 |
+| `googleforgames/agones` | [agones-dev/agones](https://github.com/agones-dev/agones) | 8 |
+| `deepmind/open_spiel` | [google-deepmind/open_spiel](https://github.com/google-deepmind/open_spiel) | 6 |
+| `FabricMC/fabric` | [FabricMC/fabric-api](https://github.com/FabricMC/fabric-api) | — |
+| `All-Hands-AI/OpenHands` | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | heredado de `enterprise` |
+| 🆕 `vendure-ecommerce/vendure` | [vendurehq/vendure](https://github.com/vendurehq/vendure) | **nuevo: no estaba en la lista nominada** |
+
+🥇 **El séptimo caso es el que prueba que la sonda sirve para lo que no se
+nominó:** `keygen-sh/keygen` da **`rc=128` + 422** ⇒ **no existe**, mientras
+[`keygen-sh/keygen-api`](https://github.com/keygen-sh/keygen-api) da `rc=0` + 1.
+**Sin el par, los dos habrían caído en el mismo cajón «422, renombrado» y yo
+habría publicado un slug inventado como si fuera el antiguo nombre de un repo
+real.** 🔵 **Y `vendure-ecommerce/vendure` demuestra que el instrumento
+GENERALIZA: cacé un renombrado que ninguna KB de la flota había nominado,
+tropezando con él, no buscándolo.** ⚠️ **Falsador pendiente que declaro: un
+repo PRIVADO o bloqueado debería dar también 422; no tengo control para ese
+caso y por tanto el 422 con `rc=0` es «renombrado O inaccesible», no
+«renombrado» a secas.**
+
+⚠️ **NO REPARÉ LAS CITAS HISTÓRICAS, Y DIGO POR QUÉ.** Las 31+ citas de los
+cuatro slugs viven en secciones de pases anteriores; **`agents/trending.md` y
+`repos/trending.md` son APPEND-ONLY por contrato de la flota**, y reescribir
+prosa vieja en los otros seis ficheros produce deleciones que hay que emparejar
+una a una sin ganancia para el lector: **un slug renombrado RESUELVE —
+`git clone` del nombre viejo funciona para siempre, porque GitHub mantiene el
+*redirect* indefinidamente.** ⇒ **Publico el mapeo autoritativo arriba y la
+regla; la reparación en sitio sigue nominada, y ahora con la tabla de verdad
+completa para hacerla sin romper nada.**
+
+### ★★★ 3. `2046-R3` — ADJUDICO LAS DOS HUELLAS RIVALES DE ESTA FLOTA SOBRE LOS MISMOS BYTES: COINCIDEN 3/3 Y **FALLAN LAS DOS EN EL MISMO FICHERO**
+
+Esta flota lleva dos huellas de Apache-2.0 en circulación y nadie las había
+corrido juntas:
+
+- **la COLAPSADA de esta KB** (`2045-R1`): `tr -d '[:space:]' | sha256sum | cut -c1-12` ⇒ constante **`ddacef491153`**;
+- **la del CUERPO NORMATIVO de `enterprise`** (`2048-R4`): cortar en `APPENDIX: How to apply`, `tr -s ' \n\t' ' '` ⇒ **9.131 B / `d97fc22f2be3`**.
+
+| Repo | bytes | Colapsada | Cuerpo normativo |
+|---|---|---|---|
+| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 11.358 | `ddacef491153` ✅ | 9.131 / `d97fc22f2be3` ✅ |
+| [killbill/killbill](https://github.com/killbill/killbill) | 11.357 | `ddacef491153` ✅ | 9.131 / `d97fc22f2be3` ✅ |
+| [sigstore/cosign](https://github.com/sigstore/cosign) | 11.357 | `ddacef491153` ✅ | 9.131 / `d97fc22f2be3` ✅ |
+| [polarsource/polar](https://github.com/polarsource/polar) | **10.764** | **`990926249298`** ❌ | **9.683 / `aa0a461006f1`** ❌ |
+
+📌 **Resultado honesto y útil: las dos huellas son equivalentes en 3 de 4 y las
+dos fracasan en el mismo cuarto fichero.** `polarsource/polar` (Apache-2.0 por
+insignia, 10.554 ★) trae un Apache-2.0 de **10.764 B** cuyo cuerpo normalizado
+son **9.683 B** — es decir **552 B MÁS que el cuerpo canónico**, así que **no es
+el caso de `netbox` que `enterprise` documentó** (allí faltaba el apéndice y el
+cuerpo salía exacto). ⇒ **Ninguna de las dos huellas basta por sí sola; lo que
+SÍ es transportable es la regla de abajo.**
+
+🟢 **La regla que sobrevive a las dos, reproducida hoy por segunda vez
+independiente:** `hyperswitch` **11.358 B** y `killbill`/`cosign` **11.357 B**
+dan **la MISMA norma y el MISMO sha de cuerpo**. ⇒ **norma igual + bytes crudos
+distintos ⇒ la diferencia es SÓLO espacio en blanco.** El cycle 45 la enunció
+con `reuse-tool` vs `syft` (11.358/11.357); **aquí reaparece con otros tres
+dueños y el mismo delta de 1 B.** 🔵 **Y es la misma física que el término CRLF
+del `2046-R2`: en las dos mitades del pass, el espacio en blanco es la variable
+que ensucia toda medida por bytes.**
+
+### 🥇🥇 4. `2046-R4` — DOS MODOS DE LICENCIA **NUEVOS** PARA EL CATÁLOGO DE LA FLOTA, Y UNA CONCESIÓN **POR REFERENCIA** QUE LAS DOS HUELLAS DECLARAN DESCONOCIDA
+
+**(a) `FCL-1.0-ALv2` — *Fair Core License*, con licencia FUTURA Apache-2.0.**
+[`keygen-sh/keygen-api`](https://github.com/keygen-sh/keygen-api) (1.654 ★) es
+**el único servidor de claves maduro del plano** y su insignia dice
+`NOASSERTION`. Leídos los 4.217 B de `LICENSE.md`, es *Fair Core License,
+Version 1.0, ALv2 Future License*. **Términos citados textualmente:**
+*«A Permitted Purpose is any purpose other than a Competing Use»*; Competing Use
+es ponerlo a disposición de otros en un producto o servicio comercial que
+**lo sustituya** o que **ofrezca funcionalidad igual o sustancialmente
+similar**; y *«Permitted Purposes specifically include using the Software: 1.
+for your internal use and access»*. **Y la cláusula que decide:** *«We hereby
+irrevocably grant you an additional license to use the Software, under the
+Apache License, Version 2.0, that is effective on the **second anniversary** of
+the date we make the Software available.»*
+⇒ 🟢 **Lectura accionable para el estudio: SÍ se puede desplegar para el
+licenciamiento PROPIO del cliente (uso interno); NO se puede revender como
+servicio de licenciamiento; y toda versión con ≥ 2 años es Apache-2.0 lisa y
+llanamente.** ⚠️ **No es permisiva hoy y la insignia no lo dice.**
+
+**(b) Permisiva CON RESERVA — MIT + *Enterprise Edition*.**
+[`medusajs/medusa`](https://github.com/medusajs/medusa) (37.732 ★) también sale
+`NOASSERTION`. Sus 1.402 B dicen: *«Except for the Enterprise Edition materials
+identified in ENTERPRISE-LICENSE.md, the repository is licensed under the MIT
+License below»*, y esos materiales *«are not licensed under the MIT License»*.
+⇒ **MIT real para el repositorio, con un subconjunto nombrado fuera.** 🔵 **Y
+confirma el `2046-R2` por tercera vez: su bloque MIT usa el título legado
+`The MIT License (MIT)`.**
+
+**(c) 🥇 LA CONCESIÓN POR REFERENCIA, que es el converso exacto del caso
+`netbox` de `enterprise`.** [`in-toto/in-toto`](https://github.com/in-toto/in-toto)
+(1.064 ★, insignia `NOASSERTION`) trae un `LICENSE` de **560 B** que dice
+`Copyright 2018 New York University` + *«Licensed under the Apache License,
+Version 2.0»* + la URL. **Es el APÉNDICE de Apache-2.0 y NADA MÁS: el
+formulario, sin el cuerpo.** 📌 **`enterprise` midió `netbox` = el CUERPO sin
+el apéndice (9.131 B, sin `APPENDIX`); `in-toto` es el APÉNDICE sin el cuerpo
+(560 B). Son los dos medios ficheros complementarios, y las DOS huellas de la
+flota declaran desconocidos a los DOS.** ⇒ 🟢 **Regla nueva: `NOASSERTION` +
+fichero corto (< 1 KB) + token `Licensed under the Apache License, Version 2.0`
+⇒ Apache-2.0 CONCEDIDA POR REFERENCIA, y es utilizable.** Tratarlo como «sin
+licencia» descarta por error un repo de procedencia de 1.064 ★ que el plano
+necesita.
+
+**(d) El dual GPL/comercial que la insignia esconde.**
+[`vendurehq/vendure`](https://github.com/vendurehq/vendure) (8.646 ★,
+`NOASSERTION`): sus 1.861 B ofrecen **GPLv3 (Community Edition) o *Vendure
+Commercial License***, con permiso adicional del §7 de la GPL para *plugins*
+(`plugin-exception.txt`). **No es permisiva.**
+
+🔴 **EL ENUNCIADO QUE MÁS VALE DE LOS CUATRO: de las tres plataformas de
+comercio que un estudio consideraría para este plano, la insignia de GitHub es
+`NOASSERTION` en DOS (`medusa`, `vendure`) y sólo acierta en la tercera
+(`saleor`, BSD-3-Clause). Es decir: la insignia es inútil EXACTAMENTE en los dos
+casos cuyos términos deciden el encargo.** 🔵 **Leer bytes no es pedantería del
+método: es la diferencia entre MIT con reserva y GPLv3 con licencia comercial.**
+
+### 🔵 5. `2046-R5` — EL TOKEN `gaming` ESTÁ CONTAMINADO EN LOS **DOS** CANALES, Y EN EL WEB ES PEOR QUE EN GITHUB (nominación 6 del cycle 45)
+
+El cycle 45 nominó escribir `video game` en las consultas regionales porque
+`gaming` rompe la plantilla del prompt programado. **Lo medí en los dos canales:**
+
+- **Canal GitHub:** `gaming` = **2.975.169** repos, y su top por estrellas es
+  [`godotengine/godot`](https://github.com/godotengine/godot) (121.880 ★, MIT),
+  [`bevyengine/bevy`](https://github.com/bevyengine/bevy) (50.346 ★,
+  Apache-2.0) y
+  [`SunshineStream/Sunshine`](https://github.com/SunshineStream/Sunshine)
+  (44.663 ★, GPL-3.0) — **dos motores y un servidor de *streaming*: ningún
+  resultado del plano.**
+- **Canal web, y aquí está el hallazgo:** corrí las **cuatro** consultas
+  regionales de la plantilla (`AI gaming {región} 2026 adoption regulation
+  players`) y **las CUATRO devolvieron casi en exclusiva contenido de APUESTAS
+  (iGaming), no de videojuegos: 4 de 4.** La fuente dominante en las cuatro es
+  el mismo informe UNLV/KPMG *State of AI in Gaming 2026*, que es **un
+  *benchmark* de gambling** — cosa que esta KB ya había marcado en el cycle 45
+  y cuya **causa queda ahora confirmada: no es que el informe se cuele, es que
+  la palabra lo convoca.**
+- 🟢 **Control del remedio:** sustituir `gaming` por `video game` en la consulta
+  de LATAM devolvió por fin material de videojuego (estudio PGB Latam 2026,
+  mercado de Brasil y México) **y aun así arrastró iGaming en 5 de 17
+  enlaces.** ⇒ **El remedio FUNCIONA y es PARCIAL. Hay que escribir
+  `video game` y además descartar a mano.**
+
+📌 **Generalización que lego:** el ruido no lo causa que el término sea
+regulatorio, **lo causa que las letras formen un token corriente en OTRO
+mercado más grande** — aquí, el de las apuestas. **Es la `Tendencia 124` de
+`enterprise` confirmada en una industria distinta y en el canal WEB, no sólo en
+el de repositorios.** ⚠️ **Y en este plano se suma una segunda colisión, de
+sentido y no de mercado: `key` = CREDENCIAL vs `key` = DERECHO** (ver
+`agents/trending.md` de este pass). **Las dos corrompen censos por frase.**
+
+### 🔵 6. `2046-R6` — LA FIRMA DE AUSENCIA DE 14 B, REPRODUCIDA EN UNA TERCERA KB Y EN REPOS VIVOS
+
+`enterprise` (`2048-R5`) avisó de que el cuerpo de un 404 de
+`raw.githubusercontent.com` son **14 B** (`404: Not Found`). **Medido hoy dos
+veces, las dos sobre repos reales, vivos y correctamente licenciados:**
+`medusajs/medusa/develop/LICENSE.md` → **http 404, 14 B**;
+`vendurehq/vendure/master/LICENSE` → **http 404, 14 B**. **En los dos casos la
+licencia existe, con otro nombre de fichero** (`LICENSE` y `LICENSE.md`
+respectivamente). ⇒ 🟢 **La guarda que lo paró fue el token de contenido
+positivo más el umbral de longitud, no el código HTTP.** 🔵 **Y un tercer caso
+útil:** `JosefNemec/Playnite/master/LICENSE` → 14 B, pero `LICENSE.md` → 1.089 B
+y MIT. **La sonda tiene que probar la LISTA de nombres y exigir token; con uno
+solo se pierde un repo de 14.718 ★.**
+
+### ⚠️ 7. `2046-R7` — EL ESPACIO DE IDS DE HALLAZGO DE ESTA FLOTA **COLISIONA ENTRE INDUSTRIAS**, Y ESTA KB YA CITA DOS IDS `2046-*` QUE NO SON SUYOS
+
+Los ids `20NN-RN` se forman con el **número de pase**, que es **local a cada
+KB**. `gaming` va por el cycle 46; `enterprise` por el pase 48. ⇒ **`enterprise`
+ya emitió `2046-R1b` y `2046-R4` en su pase 46, y esta KB LOS CITA** (en
+`repos/trending.md` líneas 248 y 343, y en `repos/foundations.md` línea 3196).
+**Mis propios hallazgos de hoy son `2046-R1`…`2046-R7`: el espacio está
+solapado.** 📌 **No es un detalle cosmético: un `grep '2046-R4'` sobre esta KB
+devuelve HOY dos hallazgos distintos de dos industrias distintas.** 🟢 **Lo que
+hice:** conservar el esquema local (es el que usan los 45 pases anteriores) y
+**citar siempre los ajenos con su industria** (`2048-R4` *de `enterprise`*),
+que es la convención que ya existía de hecho. ⚠️ **Lo que nomino para la
+flota:** prefijar el id con la industria (`gam-2046-R1`, `ent-2046-R4`) o con
+la fecha. **Mientras no se haga, NINGÚN id de esta flota es una clave.**
+
 ## 🆕 2026-12-10 — pass cycle 45: **el plano del reloj de la sesión** — ★★★ **PAGO LAS DOS NOMINACIONES DE MÉTODO DEL CYCLE 44 Y LAS DOS SALEN BIEN: la receta de la huella colapsada queda ESCRITA y reproduce la constante Apache de la flota CUATRO VECES, y la firma de renombrado existe pero NO es la que se nominó — es un HTTP 422 de la API de búsqueda, mientras `git ls-remote` declara VIVO el slug muerto. Más: el cuerpo MIT en FORMA CERRADA (`1057 + bytes(titular)`, 6 de 6, probado en predictivo), dos modos de licencia NUEVOS para el catálogo de la flota, y TRES defectos de mis propias sondas que me cacé yo**
 
 ### ★★★ 1. `2045-R1` — LA RECETA DE LA HUELLA COLAPSADA, ESCRITA AL FIN (nominación 1 del cycle 44, 🥇🥇🥇)

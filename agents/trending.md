@@ -4,6 +4,128 @@ region: Global
 updated: 2026-12-10
 ---
 
+## 🆕 2026-12-10 — pass cycle 46: **el plano de LA LLAVE** — la capa agéntica de este plano existe, es MIT y está **entera del lado que FABRICA la llave**: 129 repos de MCP apuntan a Steam, el más capaz llega a *depots*, *builds*, DLC y claves de comunidad, y **del lado que CONTABILIZA y REVOCA la llave hay 26 repos cuyo techo es 1 ★ y cuyo censo de licencias es CERO**
+
+**Frontera con los cycles 20, 33, 39 y 45, declarada antes de enumerar.** El
+cycle 20 midió **el camino del dinero** hacia dentro (tienda, recibo, libro
+mayor). El cycle 33, **el pago al creador** —el dinero que sale—. El cycle 39,
+**la aduana del binario** —qué lleva el build que lo vuelve artículo
+controlado—. El cycle 45, **el reloj de la sesión**. Este pass mide otra cosa:
+**el objeto FINITO, DE PAGO y TRANSFERIBLE que da derecho a jugar — la clave de
+activación — y de quién es el deber cuando esa clave se mueve.**
+
+**Censo de virginidad ANTES de buscar**, con `grep -rwFio` sobre las 44.397
+líneas de esta KB: `CD key` **0**, `activation key` **0**, `grey market` **0**,
+`G2A` **0**, `key reseller` **0**, `clave de activación` **0**, `UsedSoft`
+**0**, `Vernor` **0**, `mercado secundario` **0**, `agotamiento` **1**.
+🔵 **Lo que NO era virgen se declara:** `reventa` 13 (cycle 30, en contexto de
+preservación), `skin` 4, `loot box` 29 y `gacha` 46 (cycle 43, la revelación de
+probabilidad). **El plano de la llave no se había abierto; el de la caja de
+botín sí, parcialmente, y NO es este.**
+
+### ★★★ La asimetría del pass, que es el dato que un estudio tiene que saber antes de cotizar
+
+**La capa agéntica de este plano no está ausente: está ENTERA EN UN LADO.**
+Medido con `search/repositories`, leyendo **las filas y no el contador**:
+
+| Consulta | `total_count` | Techo de ★ | Licencias del top | Veredicto |
+|---|---|---|---|---|
+| `mcp server steam` | **129** | 45 ★ | **5 de 5 MIT** | 🟢 capa agéntica real y permisiva |
+| `mcp server stripe payments` | 69 | 26 ★ | Apache-2.0 / MIT / CC0 | 🟢 el cobro tiene agente |
+| `license key management` | 195 | 330 ★ **(ruido)** | ver nota de ruido | 🟡 existe, pero no es de juegos |
+| `"game key" steam` | **34** | **7 ★** | GPL / AGPL / MIT / NONE | 🔴 tier de juguete |
+| `chargeback dispute management` | **26** | **1 ★** | **0 licencias de 4 leídas** | 🔴 **vacío con forma de oferta** |
+| `voucher code redemption single use` | **1** | **0 ★** | MIT | 🔴 un solo repo en el mundo |
+| `cd key activation server` | **1** | 0 ★ | NONE | 🔴 y es ruido |
+| `digital product license key delivery ecommerce` | **1** | 2 ★ | NONE | 🔴 — |
+
+📌 **El enunciado:** **hay 129 maneras abiertas de apuntar un agente a la
+superficie donde la llave se FABRICA, y UNA de contabilizar su canje.** Es la
+misma asimetría que `enterprise` midió en el `pase 48` con otros números (812
+MCP contra el ERP, 0 para contar la licencia que el agente consume), **y es la
+TERCERA industria en que aparece.** Ya no es una anécdota de un plano: es una
+regularidad de la oferta abierta — **el agente llega primero a la palanca y
+nunca al libro mayor.**
+
+### 🥇 La pieza que lo prueba, leída en su README y no supuesta
+
+[`wazzapsenk/steamworks-mcp`](https://github.com/wazzapsenk/steamworks-mcp)
+(**MIT**, 17 ★, push 2026-11-04) es el caso límite y conviene citarlo con
+precisión. Su README documenta herramientas para `steamworks-app-config`
+(*depots*, opciones de lanzamiento), `steamworks-build-upload` (SteamPipe,
+ramas, CI), `steamworks-dlc`, `steamworks-migration` (desde Epic, GOG, itch.io)
+y `steamworks-community` (anuncios, **claves**). También declara un escáner de
+secretos (`steamworks-secrets`: *Web API keys*, contraseñas de `steamcmd`,
+ficheros de login) y que **«una clave o contraseña que encuentra nunca se
+muestra»**.
+
+⚠️ **Y aquí la trampa de medición del plano, que me cacé a mí mismo:** la
+palabra `key` tiene **DOS sentidos** que conviven en los mismos repos — **la
+CREDENCIAL** (*Web API key*, *publisher key*) y **el DERECHO** (la clave de
+producto que el jugador canjea). **`steamworks-mcp` evidencia el primero con
+todo detalle y el segundo sólo en una celda de tabla.** ⇒ **Afirmación
+defendible: el MCP alcanza las superficies de Steamworks donde las claves se
+piden y se anuncian. Afirmación NO defendible: que lleve un libro mayor de
+claves. No lo leí y no lo digo.** 📌 **Esa colisión de sentidos es la causa
+mecánica del ruido de la fila `license key management`:** su repo más estrellado
+(330 ★) es
+[`chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020`](https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020),
+**un repo de robótica FTC sin fichero de licencia**, y el quinto es
+`Rastaman4e/-1`. **El contador decía 195; las filas decían otra cosa.**
+
+### La tabla del pass — seis piezas agénticas, verificadas una a una
+
+Licencia leída **en bytes** por `raw.githubusercontent.com` con guarda de token
+positivo, no por la insignia de la API. ★ y `pushed_at` medidos hoy.
+
+| Agente / MCP | Repo | Licencia (bytes leídos) | ★ | push | Qué hace en este plano |
+|---|---|---|---|---|---|
+| `steamworks-mcp` | [wazzapsenk/steamworks-mcp](https://github.com/wazzapsenk/steamworks-mcp) | **MIT** (1.073 B, modelo ✅) | 17 | 2026-11-04 | *depots*, *builds*, DLC, migración, anuncios y claves de comunidad |
+| `mcp-server-steam` | [dsp/mcp-server-steam](https://github.com/dsp/mcp-server-steam) | **MIT** (1.074 B, modelo ✅) | 29 | 2026-11-30 | lectura de la Web API de Steam (biblioteca, perfil) |
+| `steam-mcp` | [Praeses0/steam-mcp](https://github.com/Praeses0/steam-mcp) | **MIT** (1.065 B, modelo ✅) | 16 | 2026-03-23 | consulta de catálogo y precios |
+| `steam-showcase-studio` | [Laz1do/steam-showcase-studio](https://github.com/Laz1do/steam-showcase-studio) | **MIT** (1.063 B, modelo ✅) | 45 | 2026-12-10 | escaparate de tienda; el más estrellado del censo |
+| `cs2-map-mcp` | [Rmgs123/cs2-map-mcp](https://github.com/Rmgs123/cs2-map-mcp) | **MIT** (1.064 B, modelo ✅) | 35 | 2026-11-16 | contenido de CS2; adyacente, no del plano |
+| `billr` | [ethanplusai/billr](https://github.com/ethanplusai/billr) | **Apache-2.0** (insignia) | 26 | 2026-12-07 | MCP de facturación: el único del censo que toca el cobro |
+
+🔵 **Las cinco MIT se midieron con el modelo cerrado del `2046-R2` y las cinco
+dan `1057` exacto.** No es decoración: significa que **ninguna de las cinco ha
+tocado el texto de su licencia**, así que el riesgo de licencia de la capa
+agéntica de este plano es **nulo y medido, no supuesto.**
+
+### 🔴 Lo que NO hay, dicho como ausencia medida y no como silencio
+
+1. **Ni un agente que lleve el inventario de claves.** Cero en las ocho
+   consultas. El canje es el eslabón donde el dinero se pierde y **no tiene
+   capa agéntica en ninguna de las doce industrias de esta flota.**
+2. **Ni un agente que revoque.** `chargeback dispute management` = 26 repos,
+   **techo 1 ★, y de los cuatro primeros NINGUNO declara licencia**
+   (`DimitryIvaniuta/chargeback-dispute-workflow-secure` 1 ★,
+   `nepodeveloper/clearcase-dispute-platform` 1 ★,
+   `Suhanatamboli/drishti-ai-risk-manager` 1 ★,
+   `dippydee0110/DisputeResolution_ChargebackManagementTool` 0 ★). **Un tier sin
+   licencia no es un tier: es código que no se puede embarcar.**
+3. **Ni un agente de mercado gris.** Ningún repo del censo vigila precio,
+   procedencia ni duplicado de llave en los revendedores.
+
+### La asimetría regional de la capa agéntica, que es la que decide el catálogo
+
+**La capa agéntica es GLOBAL y el deber que debe cumplir NO LO ES.** El agente
+que pide un lote de claves en Steamworks hace lo mismo en los cuatro planos
+regionales; **lo que cambia es qué puede hacer el comprador con la llave
+después**, y eso parte el catálogo en dos:
+
+- **EMEA / North America:** la llave digital **no se puede revender**, por
+  caminos doctrinales OPUESTOS (ver `intel/market.md` de este pass). ⇒ el
+  agente útil es el que **prueba la asignación**, no el que la mueve.
+- **APAC (Japón):** revender una clave **sin autorización del titular** es acto
+  de competencia desleal tipificado. ⇒ el artefacto que vende es el
+  **registro de autorización por lote**, que no existe en abierto.
+- **LATAM (Brasil):** el videojuego está **definido por ley como programa de
+  ordenador**, y aun así no hay agotamiento que heredar. ⇒ el entregable es
+  **expediente contractual**, no software.
+
+⇒ Recetas **153**-**157** de este pass.
+
 ## 🆕 2026-12-10 — pass cycle 45: **el plano del RELOJ DE LA SESIÓN** — el deber de INTERRUMPIR la partida existe con cinco relojes distintos en APAC, como HERRAMIENTA OBLIGATORIA en Brasil y como NADA en Norteamérica, y toda la oferta abierta que lo implementa son **diez piezas, máximo 185 ★, la más estrellada MUERTA desde 2022 y la única completa AGPL**
 
 **Frontera con los cycles 13, 20, 33, 43 y 44, declarada antes de enumerar.** El

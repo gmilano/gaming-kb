@@ -8090,3 +8090,250 @@ leerlo es legal— en vez de empotrarlo.
    videojuego:** es un benchmark de **gambling** (83 empresas de apuestas y 113
    reguladores, parte de reguladores compilada por **Vixio**). Esta KB ya lo
    marcaba; este pass confirma la causa.
+
+## 🆕 Recetas del pass cycle 46 (2026-12-10) — el plano de la llave
+
+> **Numeración:** estas siete continúan la serie llana (`Receta 153`-`159`); el
+> máximo llano previo medido en este fichero era **152**. No tocan la serie
+> prefijada `Receta P87`-`P95`.
+
+### 🆕 Receta 153: **El emisor de claves propio del cliente, sobre `keygen-api`, con la salida a Apache-2.0 escrita en el contrato** (Global) — la única receta del plano que cubre el canje único y la revocación con software existente
+
+**El problema:** un estudio que vende claves necesita acuñar lotes, asignarlos
+por canal, canjear **una sola vez** y **revocar** el fraudulento. Los eslabones
+4 y 5 no tienen oferta abierta permisiva (ver `repos/foundations.md` de este
+pass): `voucher code redemption single use` = **1 repo, 0 ★**.
+
+**Cómo se arma, con la licencia leída en bytes:**
+
+1. **El núcleo:** [`keygen-sh/keygen-api`](https://github.com/keygen-sh/keygen-api)
+   (**FCL-1.0-ALv2**, 4.217 B leídos, 1.654 ★, push 2026-12-09). Cubre los
+   eslabones **1-5**: política de licencia, lotes, activaciones por máquina,
+   caducidad y **revocación**.
+2. **La habilitación jurídica, textual:** los fines permitidos **incluyen
+   expresamente** *«for your internal use and access»*. ⇒ **El cliente lo
+   despliega para SU propio licenciamiento. Eso es uso interno y está
+   permitido.**
+3. **La cláusula que hay que poner en el SOW, y es el valor que aporta
+   Globant:** *«We hereby irrevocably grant you an additional license … under
+   the Apache License, Version 2.0, that is effective on the **second
+   anniversary** of the date we make the Software available.»* ⇒ **Fija en el
+   contrato la versión desplegada y su fecha: a los 24 meses esa versión es
+   Apache-2.0 irrevocable y el cliente queda libre de términos.** Es una
+   cláusula de salida real, no una promesa.
+4. **El cobro, si hace falta:** [`polarsource/polar`](https://github.com/polarsource/polar)
+   (**Apache-2.0**, 10.764 B, 10.554 ★) delante, como *merchant of record*.
+5. **La procedencia del lote:** [`in-toto/in-toto`](https://github.com/in-toto/in-toto)
+   (**Apache-2.0 por referencia**, 560 B, 1.064 ★) para atestar quién generó el
+   lote y con qué política.
+
+🔴 **Cuándo NO usar esta receta:** si Globant va a **operar** la plataforma para
+varios clientes. Eso es *Competing Use* (*«funcionalidad igual o
+sustancialmente similar»*) ⇒ **`Receta 154`.**
+
+### 🆕 Receta 154: **La plataforma de claves multi-cliente que sí se puede operar: `polar` + los dos eslabones escritos a mano** (Global)
+
+**El problema:** la misma función que la 153, pero con Globant como operador.
+`keygen-api` queda excluido por términos y **ninguna zona permisiva trae el
+canje único ni la revocación.**
+
+**Cómo se arma:**
+
+1. **Base:** [`polarsource/polar`](https://github.com/polarsource/polar)
+   (**Apache-2.0**, 10.554 ★, push 2026-12-10) — ya emite claves de licencia,
+   lleva cliente, pedido y cobro.
+2. **Eslabón 4 — canje único.** Hay que escribirlo: una tabla
+   `key(id, batch_id, state, redeemed_at, redeemed_by)` con **`state` bajo
+   restricción única por `key_id` y transición `issued → redeemed` en una sola
+   transacción `SELECT … FOR UPDATE`**. 📌 **Es diez líneas de SQL y es el
+   eslabón que no existe en abierto: el repo único del mundo que lo hace tiene
+   0 ★.** No lo busques: escríbelo.
+3. **Eslabón 5 — revocación disparada por contracargo.**
+   [`juspay/hyperswitch`](https://github.com/juspay/hyperswitch)
+   (**Apache-2.0**, 11.358 B, 46.421 ★) orquesta la disputa y emite el evento;
+   el enlace `dispute.opened → key.revoke(batch, key_id)` **hay que
+   escribirlo**, porque `hyperswitch` no sabe qué es una clave de juego.
+   Alternativa de facturación: [`killbill/killbill`](https://github.com/killbill/killbill)
+   (**Apache-2.0**, 11.357 B, 5.886 ★).
+4. **Comercio, si el cliente ya tiene uno:**
+   [`saleor/saleor`](https://github.com/saleor/saleor) (**BSD-3-Clause**,
+   23.650 ★) es el único de los tres grandes **permisivo sin reservas**;
+   [`medusajs/medusa`](https://github.com/medusajs/medusa) es **MIT con reserva
+   *Enterprise*** y [`vendurehq/vendure`](https://github.com/vendurehq/vendure)
+   es **GPLv3 o licencia comercial**. ⚠️ **La insignia de GitHub dice
+   `NOASSERTION` en los dos últimos: leer bytes antes de elegir.**
+5. **Atestación:** [`sigstore/cosign`](https://github.com/sigstore/cosign)
+   (**Apache-2.0**, 11.357 B, 6.515 ★) firma el lote; `in-toto` encadena la
+   custodia.
+
+### 🆕 Receta 155: **El libro mayor de claves quemadas como BIEN COMÚN 🥇🥇🥇 — el hueco de producto más limpio del pass** (Global)
+
+**El hecho, y es un fallo de acción colectiva, no de tecnología.** El único
+instrumento sectorial que se propuso jamás para el eslabón 5 —la herramienta de
+bloqueo de claves que ofreció G2A, en la que un estudio subiría la lista de
+claves que no quiere ver revendidas— **exigía 100 estudios adheridos y
+consiguió menos de 20.** ⚠️ **Fuente: prensa especializada de 2016-2019; el
+estado 2026 no está medido** (`2046-G5`). **La cifra que uso no es la pérdida:
+es la adhesión, y ésa es verificable y es la que explica el hueco.**
+
+**Qué construir, pieza por pieza:**
+
+1. **El formato:** una lista firmada de **hashes** de clave (nunca la clave en
+   claro), con `batch_id`, motivo (`chargeback` / `fraud` / `leak`), fecha y
+   emisor. **Firmada con** [`sigstore/cosign`](https://github.com/sigstore/cosign)
+   (**Apache-2.0**) ⇒ cualquiera verifica el origen sin confiar en el
+   repositorio.
+2. **La cadena de custodia:** [`in-toto/in-toto`](https://github.com/in-toto/in-toto)
+   (**Apache-2.0 por referencia**) ata «quién acuñó el lote» → «quién lo
+   asignó» → «quién lo quemó». **Los dos eslabones de procedencia son el único
+   tier sobrado del plano: úsalos.**
+3. **El disparador:** `hyperswitch` (**Apache-2.0**) publica
+   `dispute.opened`; un consumidor añade el hash a la lista.
+4. **El consumo:** cada tienda o lanzador consulta la lista antes de activar.
+   [`LANCommander/LANCommander`](https://github.com/LANCommander/LANCommander)
+   (**MIT**, 507 ★) es el candidato natural de integración **si su esquema
+   maneja claves, que es justo lo que no verifiqué** (`2046-G4`).
+5. **El gobierno, que es la parte difícil y hay que decirlo:** el valor crece
+   con los adherentes y **el intento anterior murió en 20 de 100.** ⇒ **No lo
+   propongas como plataforma de Globant: propónlo como especificación abierta +
+   implementación de referencia MIT, donde el primer cliente no pierde nada por
+   ser el primero.** 📌 **Es la única forma en que un bien común con ese
+   historial arranca.**
+
+### 🆕 Receta 156: **El expediente de no-reventa y de prueba de asignación para EMEA, tras la `Cass. 23-10-2024 n.º 23-13.738`** (EMEA)
+
+**El deber, y por qué el entregable es un expediente y no software.** La Cour de
+cassation francesa cerró el **23 de octubre de 2024** (n.º **23-13.738**) que
+**sólo se aplica la Directiva 2001/29 al videojuego, el agotamiento no opera y
+los juegos digitales no se pueden ceder ni revender, ni dentro de la UE**,
+**sin plantear cuestión prejudicial.** La cadena doctrinal: `UsedSoft`
+(C-128/11, 2012) creó el agotamiento **para programas**; `Nintendo v. PC Box`
+(C-355/12, 2014) clasificó el juego como **obra compleja**; `Tom Kabinet`
+(C-263/18, 2019) se negó a extenderlo. ⚠️ **Toda esta cadena es de grado
+SECUNDARIO en este pass** (`2046-G1`).
+
+**El artefacto, en cuatro piezas:**
+
+1. **Mapa de cláusulas de la EULA** contra los tres actos del art. 3 y 4 de la
+   2001/29, con el texto de cada cláusula y la cita de respaldo.
+2. **Prueba de asignación por clave**: para cada clave emitida, a qué canal fue
+   y con qué autorización. **Se genera de los eslabones 1-2 de la `Receta 153`
+   o `154` — es un subproducto, no un desarrollo.**
+3. **Registro de `in-toto`** del lote, para que la asignación sea verificable
+   por un tercero.
+4. ⚠️ **Advertencia que debe ir EN el expediente:** el **26 de febrero de
+   2025** UFC-Que Choisir pidió a la **Comisión Europea** abrir procedimiento de
+   infracción contra Francia. **La posición es firme en el foro francés y
+   políticamente abierta en el europeo: el expediente tiene que poder
+   re-emitirse si la clase de obra se discute en Bruselas.**
+
+🔵 **Lo que SÍ se agota en la UE es la copia FÍSICA.** Si el cliente vende caja,
+la receta cambia por completo.
+
+### 🆕 Receta 157: **El registro de AUTORIZACIÓN de transferencia por lote, que es lo que Japón exige y nadie tiene** (APAC / Japón)
+
+**El deber, con la corrección de prensa incorporada.** La reforma de **2018**
+de la Ley de Prevención de la Competencia Desleal japonesa tipifica la reventa
+de claves **NO AUTORIZADA por el desarrollador o editor** (penas citadas en
+fuentes secundarias: hasta **5 M ¥** o **5 años**). ⚠️ **Los titulares de 2018
+dijeron «prohibida la reventa» y las fuentes consultadas lo atribuyen a un
+error de traducción.** 📌 **La diferencia decide el producto: el deber no es
+IMPEDIR la transferencia, es poder PROBAR la autorización.**
+
+**Cómo se arma — y es el artefacto que no existe en abierto en ninguna de las
+doce industrias:**
+
+1. **Un `authorization record` por lote**: `batch_id`, canal autorizado,
+   territorio, ventana temporal, y la firma del titular de derechos.
+2. **Firmado con** [`sigstore/cosign`](https://github.com/sigstore/cosign)
+   (**Apache-2.0**) **y encadenado con** [`in-toto/in-toto`](https://github.com/in-toto/in-toto)
+   (**Apache-2.0 por referencia**) ⇒ un revendedor puede demostrar
+   autorización **sin** que el editor tenga que responder en línea.
+3. **Emisión** desde `keygen-api` (uso interno, `Receta 153`) o desde `polar`
+   (`Receta 154`).
+4. 🔵 **Por qué vende:** convierte una exposición penal en un fichero firmado, y
+   **el mismo artefacto sirve de prueba de asignación para el expediente de
+   EMEA** (`Receta 156`). **Un entregable, dos regiones.**
+
+⚠️ **La misma reforma alcanza los editores de partidas guardadas**, lo que la
+conecta con el cycle 37.
+
+### 🆕 Receta 158: **El expediente contractual brasileño, donde el juego ES un programa de ordenador por ley y aun así no hay agotamiento** (LATAM / Brasil)
+
+**La situación jurídica, que es la inversa de la europea.** El **art. 9 de la
+Lei 9.609/98** establece que el uso de programa de ordenador en el país es
+**objeto de contrato de licencia**; y la **Lei 14.852/2024** (marco legal de los
+juegos) define el juego electrónico como **obra audiovisual interactiva
+desarrollada como programa de ordenador, conforme la Lei 9.609/98**. ⇒
+**Brasil le da al videojuego la clase que la UE le NEGÓ en `Tom Kabinet` — y no
+tiene doctrina de agotamiento que heredar:** las fuentes consultadas señalan
+que **el principio no está expresamente contemplado en la legislación
+brasileña**. 🔴 **Y hay una palanca viva: un proyecto de iniciativa popular
+propone introducir la exhaustión digital modificando la 9.609 y el CDC.**
+
+**El entregable, por eso, es contractual y no técnico:**
+
+1. **El contrato de licencia** como pieza central (art. 9), con la cláusula de
+   transferencia explícita, **redactada sabiendo que no hay agotamiento legal
+   que la supla ni que la derogue.**
+2. **Mapa de riesgo del CDC** sobre las cláusulas de intransferibilidad: las
+   fuentes recuerdan que **la cláusula que retira un derecho del CDC es nula
+   (art. 51)**, lo que acota hasta dónde puede llegar la EULA.
+3. **Prueba de asignación** reutilizada de la `Receta 157` — el mismo fichero
+   firmado.
+4. 🔵 **La recomendación de seguimiento, que es lo que un estudio paga:** **si
+   la 9.609 se modifica, LATAM se vuelca sin que EMEA se mueva**, porque las dos
+   regiones llegan al mismo resultado por mecanismos distintos
+   (`Tendencia 43`). ⇒ **Poner la vigilancia legislativa brasileña en el
+   expediente, no la europea.**
+
+⚠️ **`2046-G6`: no hay jurisprudencia brasileña leída. Doctrina y proyecto de
+ley, nada más.**
+
+### 🆕 Receta 159: **El dossier de diseño para North America, donde la reventa NO ES OFERTABLE y el deber se construye en la EULA** (North America)
+
+**La doctrina:** *Vernor v. Autodesk*, **621 F.3d 1102 (9.º Cir., 2010)** — el
+licenciatario **no es dueño de la copia**, así que **no hay primera venta** que
+agotar. **No hay estatuto federal sobre claves de juego.**
+
+⇒ 🔴 **Lo primero de esta receta es lo que NO se puede vender: cualquier
+servicio de reventa, recolocación o mercado secundario de llaves digitales. Si
+el cliente lo pide porque «en Europa se hace», la respuesta correcta es que en
+Europa TAMPOCO se hace para videojuegos** (`Tendencia 42`) **— y en EE. UU. ni
+siquiera para software.**
+
+**El dossier que SÍ se entrega:**
+
+1. **Los tres factores de *Vernor*** aplicados cláusula por cláusula a la EULA
+   del cliente (el acuerdo especifica una licencia; restringe la transferencia;
+   impone restricciones notables de uso), documentando que la EULA los cumple.
+2. **Prueba de asignación por clave** (subproducto de los eslabones 1-2).
+3. **Política de revocación escrita**, con el disparador de contracargo de la
+   `Receta 154` y el libro mayor de claves quemadas de la `Receta 155`.
+4. 🔵 **El argumento comercial:** en North America el riesgo no es regulatorio,
+   es de **afirmación** — lo que el estudio dice en su tienda sobre lo que el
+   jugador «compra». **Ése es el entregable: coherencia entre la EULA, la
+   página de tienda y el comportamiento del canje.**
+
+## 🧭 Qué **no** proponer en este plano (medido en el pass cycle 46)
+
+1. 🔴 **Un mercado secundario de llaves digitales, en NINGUNA de las cuatro
+   regiones.** EMEA lo cerró por jurisprudencia (`23-13.738`), North America por
+   doctrina de propiedad (*Vernor*), Japón lo tipificó cuando no está
+   autorizado, y Brasil lo deja al contrato sin agotamiento que lo respalde.
+   **Cuatro regiones, cuatro instrumentos, un solo resultado comercial.**
+2. 🔴 **`keygen-api` como servicio gestionado multi-cliente.** Es *Competing
+   Use* por el texto de su propia licencia. **Para uso interno del cliente, sí**
+   (`Receta 153`).
+3. 🔴 **`tabloy/keygate` (AGPL-3.0, 298 ★) o `MatthieuTinnes/SteamKeyVault`
+   (AGPL-3.0, 2 ★) empotrados en un producto de cliente.** Son el tier vivo y
+   son contagiosos.
+4. ⚠️ **`DevLeoko/license-gate` (145 ★) sin leer sus bytes:** insignia
+   `NOASSERTION`, licencia no medida en este pass.
+5. ⚠️ **No prometer que `LANCommander` gestiona claves.** Su README no lo
+   evidencia (`2046-G4`); es la verificación más barata que dejo pendiente.
+6. 🔴 **No usar las cifras de pérdida del mercado gris (2016-2019) como dato de
+   2026** (`2046-G5`). **Lo citable es la adhesión fallida: 20 de 100 estudios.**
+7. 🔴 **No citar el número de `版号` chinos de 2026:** dos fuentes dan el mismo
+   «séptimo lote» como **215 con 6 importados** y como **197 con 4**
+   (`2046-G3`).

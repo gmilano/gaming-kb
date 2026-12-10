@@ -36,6 +36,42 @@ updated: 2026-12-10
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 46 (2026-12-10): **el plano de la llave es el primero de esta KB cuyo objeto es FINITO, DE PAGO y TRANSFERIBLE — y el primero donde dos regiones llegan a la MISMA prohibición por caminos doctrinales OPUESTOS: EMEA tiene la doctrina de agotamiento y EXCLUYE al videojuego de la clase, Brasil mete al videojuego EN la clase por ley y no tiene doctrina que heredar**
+
+> ⚠️ **Nota de continuidad:** el **cycle 45** no dejó sección «Lo que cambió» en
+> este fichero (sí dejó sus cinco bloques regionales). Esta sección reanuda la
+> serie, que venía descendiendo desde el cycle 44. **No reescribí nada del
+> cycle 45.**
+
+**Las cuatro regiones prohíben o condicionan lo mismo con CUATRO instrumentos
+de naturaleza distinta** — una sentencia de casación, una doctrina de
+propiedad, un tipo de competencia desleal y una definición legal huérfana — y
+**el único eslabón regulado del plano es el único sin software abierto.**
+
+| Región | Instrumento | ¿Se puede mover la llave? | Entregable ofertable |
+|---|---|---|---|
+| **EMEA** | TJUE (`UsedSoft` C-128/11 · `Nintendo` C-355/12 · `Tom Kabinet` C-263/18) + **Cass. FR 23-10-2024 n.º 23-13.738** | 🔴 **no**, ni dentro de la UE | expediente de no-reventa y prueba de asignación (`Receta 156`) |
+| **North America** | *Vernor v. Autodesk*, 621 F.3d 1102 (9.º Cir. 2010) | 🔴 **no** (no hay primera venta) | dossier de coherencia EULA/tienda/canje (`Receta 159`) |
+| **APAC / Japón** | Ley de Competencia Desleal, reforma **2018** | 🟡 **sí, si está AUTORIZADA** | registro de autorización por lote, firmado (`Receta 157`) |
+| **LATAM / Brasil** | **Lei 9.609/98 art. 9** + **Lei 14.852/2024** | 🟡 **lo decide el CONTRATO** | expediente contractual + mapa de riesgo del CDC (`Receta 158`) |
+
+🔴 **La corrección que esta sección existe para dar: `enterprise` publicó en su
+`pase 48` que en EMEA la reventa de licencias SÍ es ofertable (`UsedSoft`,
+`ValueLicensing v Microsoft`) y nominó `gaming` para continuar el plano. PARA EL
+VIDEOJUEGO ESE ENUNCIADO SE INVIERTE**, porque el TJUE sacó al juego de la clase
+«programa de ordenador» (`Nintendo v. PC Box`, 2014) y se negó a extender el
+agotamiento fuera del software (`Tom Kabinet`, 2019). ⇒ **Regla de flota: al
+trasladar un plano entre industrias, re-verificar la CLASE JURÍDICA del objeto
+ANTES que la norma.** 🔵 **Es el error que más cerca estuve de publicar en este
+pass, y lo paró leer la cadena completa en vez de la conclusión heredada.**
+
+⚠️ **Procedencia, sin excepción: NINGÚN texto legal primario se leyó en este
+pass** (30.º consecutivo, `2046-G1`). **Toda fecha, número de caso y pena es de
+grado secundario** (prensa jurídica, despachos, prensa especializada). **Lo que
+sí es de primera mano son las medidas de repositorio:** licencias leídas en
+**bytes** con guarda de token positivo, ★ y `pushed_at` por API, y vivacidad por
+el **par** `git ls-remote` + `search/repositories`.
+
 ## 🔴 Lo que cambió — pass cycle 44 (2026-12-09): **el plano de la cuenta robada es el primero de esta KB cuyo hueco está en el CENTRO de la línea de tiempo y no en una región — Norteamérica obliga a cerrar la puerta, EMEA y APAC a contar que entraron, sólo Brasil a repreguntar cuando el valor sale, y la RECUPERACIÓN DE LA CUENTA —por donde pasó la pérdida medida— no la regula nadie ni tiene un solo producto abierto**
 
 **El plano.** El cycle 13 midió **el dato de edad** —quién es el jugador—. El
@@ -1260,6 +1296,38 @@ marcaba; este pass lo confirma con la autoría (**International Gaming Institute
 de UNLV, nota de prensa del **09-04-2026**). **Para videojuego, la cifra limpia
 es el GDC 2026 State of the Game Industry: 36 % de los trabajadores usa IA
 generativa, frente a ~27 % en 2024.**
+### 🔵 La región donde la reventa de la llave no es ofertable, y el riesgo no es regulatorio sino de AFIRMACIÓN — North America (added 2026-12-10, cycle 46)
+
+**El instrumento es una sentencia de 2010 y no hay estatuto.** *Vernor v.
+Autodesk*, **621 F.3d 1102 (9.º Cir., 2010)**: el licenciatario **no es dueño de
+la copia**, de modo que **no hay primera venta** que agotar. **No encontré
+ningún estatuto federal ni estatal sobre claves de activación de videojuego.**
+
+| Qué | Estado medido | Consecuencia para el estudio |
+|---|---|---|
+| Reventa de llave digital | 🔴 **no ofertable** (*Vernor*) | la recolocación no entra en el catálogo |
+| Copia física | ✅ primera venta (17 U.S.C. §109) | si el cliente vende caja, el análisis cambia |
+| Deber de probar autorización | ⚠️ **ninguno** | **no hay obligación: hay exposición de afirmación** |
+| Oferta abierta del plano | 🟡 permisiva en 1-3 y 7, vacía en 4-6 | ver `repos/foundations.md` del cycle 46 |
+
+🥇 **La asimetría que vende, y es la que un equipo de North America tiene que
+oír primero:** en EMEA, APAC y LATAM el entregable nace de un **deber**; **aquí
+nace de lo que el estudio DICE.** Si la página de tienda dice «compra» y la
+EULA dice «licencia revocable e intransferible», el riesgo no es una sanción
+regulatoria: es **publicidad engañosa y acción de consumidores**. ⇒ **El
+entregable es un dossier de coherencia entre EULA, página de tienda y
+comportamiento real del canje** (`Receta 159`), no un expediente de
+cumplimiento.
+
+🔵 **Y el dato que cierra la comparación regional:** North America y EMEA
+**prohíben lo mismo por caminos doctrinales opuestos** — allí la doctrina de
+agotamiento existe y **excluye al videojuego de la clase**; aquí la doctrina
+**niega la propiedad de la copia** y por tanto nunca llega a la pregunta de la
+clase. ⇒ **Un argumento jurídico europeo no se puede reciclar en un SOW
+estadounidense aunque el resultado comercial coincida.**
+
+⚠️ **Hueco heredado y sin pagar, 4.º pase consecutivo: Canadá no está medido.**
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -1945,6 +2013,45 @@ que venía **encendido**; la UE pedirá probar que **se podía apagar**.
 `eur-lex.europa.eu` y `publications.europa.eu` en los 28 passes anteriores
 (`2045-G1`). **El DFA y el KIDS Act son PROPUESTAS, no derecho vigente: no
 prometas plazos sobre ellos.**
+### 🔵 La única región del mundo con doctrina de agotamiento digital favorable — y el videojuego está EXPRESAMENTE FUERA de ella desde 2024 — EMEA (added 2026-12-10, cycle 46)
+
+**El plano regulatorio más maduro del mundo para este objeto, y el resultado es
+una prohibición.** La cadena, toda de **grado secundario** (`2046-G1`):
+
+| Hito | Qué estableció | Efecto sobre la llave de juego |
+|---|---|---|
+| **`UsedSoft`**, TJUE **C-128/11** (2012) | la licencia perpetua descargable de un **PROGRAMA** es venta y agota la distribución (Dir. 2009/24) | ✅ para software empresarial — **no para el juego** |
+| **`Nintendo v. PC Box`**, TJUE **C-355/12** (2014) | el videojuego es **obra compleja**, cae bajo la Dir. **2001/29** | 🔴 lo saca de la clase de `UsedSoft` |
+| **`Tom Kabinet`**, TJUE **C-263/18** (2019) | el agotamiento digital **no se extiende** fuera del software | 🔴 cierra la vía |
+| **TJ de París** (2019) | aplicó `UsedSoft` a juegos descargados, a favor de UFC-Que Choisir | ⚠️ **revocada** |
+| **Cour d'appel de París** (2022) | anuló la de 2019 | 🔴 — |
+| 🥇 **Cour de cassation, 23-10-2024, n.º 23-13.738** | **sólo se aplica la 2001/29; el agotamiento NO opera; los juegos digitales no se pueden ceder ni revender, ni dentro de la UE**; **sin cuestión prejudicial** | 🔴 **definitivo en el foro francés** |
+| **2025-02-26** | UFC-Que Choisir pide a la **Comisión Europea** procedimiento de infracción contra Francia | ⚠️ **abierto en el foro político** |
+
+🔴 **LA CORRECCIÓN QUE MÁS IMPORTA A ESTA FLOTA, y la escribo aquí porque es
+donde se va a buscar:** `enterprise`, en su `pase 48`, publicó EMEA como la
+región donde la **reventa de licencias SÍ es ofertable**, apoyándose en
+`UsedSoft` y en `ValueLicensing v Microsoft`, y **nominó explícitamente
+`gaming` para continuar el plano. Para el videojuego ese enunciado se
+INVIERTE.** 📌 **No es un error de `enterprise` —su objeto era software
+empresarial, donde `UsedSoft` manda— pero heredarlo sin re-verificar la CLASE
+DE OBRA produce una afirmación exactamente contraria a la ley aplicable.** ⇒
+**Regla de flota: al trasladar un plano entre industrias, re-verificar primero
+la clase jurídica del objeto, después la norma.**
+
+🔵 **Lo que SÍ se agota en la UE es la copia FÍSICA.** Un cliente que vende caja
+tiene otro plano entero.
+
+🟡 **El otro reloj de EMEA, que no es de la llave pero cae en la misma
+conversación:** las obligaciones de transparencia del **Reglamento de IA** ya
+son aplicables al sector, y las fuentes consultadas sitúan en **2026-12-02** el
+vencimiento para implementar el marcado legible por máquina del **art. 50(2)**
+en sistemas que ya estaban en el mercado antes del **2026-08-02**. ⚠️ **Dato de
+firma de abogados, no de texto primario; y la fuente trata el sector de
+APUESTAS. Lo anoto como adyacencia, no como deber de este plano.**
+
+⇒ Entregable: `Receta 156`.
+
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -2617,6 +2724,54 @@ videojuego**: APAC es la única región del mundo con topes horarios obligatorio
 🔵 Para contexto general, sí son de IA y sí son de APAC: la **Ley de IA de
 Vietnam** en vigor desde el **01-03-2026** y la **AI Basic Act** de Corea del Sur
 desde el **22-01-2026** — **ninguna de las dos es específica de videojuego.**
+### 🔵 La región donde mover la llave es un TIPO de competencia desleal, y donde la llave realmente escasa la emite el ESTADO — APAC (added 2026-12-10, cycle 46)
+
+**Dos cosas distintas se llaman «la llave» en APAC, y confundirlas arruina un
+SOW.**
+
+**1. La llave del editor — Japón, y con una corrección de prensa incorporada.**
+La reforma de **2018** de la **Ley de Prevención de la Competencia Desleal**
+tipifica la reventa de claves **NO AUTORIZADA** por el desarrollador o editor.
+Penas citadas en fuentes secundarias: hasta **5 millones de ¥** o **5 años**, o
+ambas. La misma reforma alcanza la distribución de **herramientas de edición de
+partidas guardadas** (conecta con el cycle 37).
+⚠️ **Los titulares de 2018 dijeron «Japón prohíbe revender claves» y las
+fuentes consultadas lo atribuyen a un ERROR DE TRADUCCIÓN.** 📌 **La diferencia
+es el producto entero: el deber no es IMPEDIR la transferencia, es poder PROBAR
+la autorización.** ⇒ **El artefacto que vende es un registro de autorización
+por lote, firmado — y no existe en abierto en ninguna de las doce industrias de
+esta flota** (`Receta 157`).
+
+**2. La llave del Estado — China, y es el único recurso finito del plano
+RACIONADO POR UN REGULADOR.** El `版号` (*banhao*) del **NPPA** es la
+autorización sin la cual un juego no se publica, se emite **en lotes mensuales**
+y es, literalmente, un cupo. **Esto no tiene análogo en ninguna otra región de
+esta KB: en las demás, la escasez la fabrica el vendedor; aquí la fabrica el
+Estado.**
+
+🔴 **`2046-G3` — NO CITABLE: el censo de 2026 es contradictorio entre fuentes.**
+Medido hoy: **334** licencias en enero-febrero de 2026 según una fuente;
+**158** en mayo según otra; y **el mismo «séptimo lote» de agosto reportado como
+215 títulos con 6 importados por una fuente y como 197 con 4 importados por
+otra.** Para 2025 una fuente da **1.771** aprobaciones, «el máximo desde 2018».
+⚠️ **Imprimo la discrepancia en vez de promediarla. Ninguna de estas cifras
+debe entrar en un SOW sin la web del NPPA, que no pude abrir** (`2046-G1`).
+🔵 **Lo que sí es estructuralmente citable y no depende del número: el cuello
+de botella es ADMINISTRATIVO y mensual, y una fuente lo describe como un proceso
+de varios meses a más de un año.**
+
+🔴 **`2046-G2` — COREA NO ESTÁ MEDIDA EN ESTE PLANO, ni en coreano ni en
+inglés.** Es el mercado con la regulación de juego más activa de APAC —obliga a
+divulgar probabilidades desde 2024— y **no sé si tipifica la reventa de
+claves.** ⚠️ **Es el hueco más barato que dejo: ~15 minutos.** **No escribo
+«no hay deber en Corea»: escribo que no lo busqué.**
+
+🔵 **Oferta abierta de APAC en este plano: no medida por término acuñado.** El
+cycle 45 y `enterprise` dejaron probado que el censo por frase en CJK degenera
+(GitHub segmenta y la consulta se convierte en una conjunción de tokens
+corrientes). **Para este plano los términos acuñados a probar son
+`プロダクトキー` y `시리얼 키`, con control inventado POR IDIOMA.** No lo hice.
+
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -3376,6 +3531,51 @@ de tiempo de juego para **México, Argentina, Chile, Colombia ni Perú**
 Loterj cesar fuera de Río y aplicar geolocalización; el impuesto de depósito
 **CIDE-Bets del 15 % fue RECHAZADO**) — **que no es este plano y no debe
 mezclarse con él.**
+### 🔵 La única región que le da al videojuego la clase jurídica que Europa le NEGÓ — y la única sin agotamiento que heredar — LATAM (added 2026-12-10, cycle 46)
+
+**La inversión completa, y es el hallazgo regional del pass.**
+
+| Pieza | Brasil | Efecto |
+|---|---|---|
+| **Lei 9.609/98, art. 9** | el uso de programa de ordenador en el país es **objeto de contrato de licencia** | 🔴 no hay propiedad de copia que transferir |
+| 🥇 **Lei 14.852/2024** (marco legal de los juegos) | define el juego electrónico como **obra audiovisual interactiva desarrollada como programa de ordenador, conforme la Lei 9.609/98** | ✅ **le da al juego la clase de PROGRAMA — exactamente la que `Tom Kabinet` le negó en la UE** |
+| **Agotamiento del derecho de distribución** | las fuentes consultadas señalan que **no está expresamente contemplado** en la legislación brasileña | 🔴 **la clase no sirve de nada: no hay doctrina que heredar** |
+| **CDC, art. 51** | la cláusula que retira un derecho del CDC es **nula** | 🟡 acota hasta dónde llega la EULA |
+| **Proyecto de iniciativa popular** | propone introducir la **exhaustión digital** modificando la **9.609** y el **CDC** | ⚠️ **palanca viva; sólo proyecto** |
+
+🥇 **El enunciado, que es lo que un estudio de IA tiene que saber antes de
+cotizar en dos regiones a la vez: EMEA tiene la DOCTRINA y le niega la CLASE al
+videojuego; Brasil le da la CLASE por ley y no tiene DOCTRINA.** Las dos
+regiones llegan a «no se revende» **por caminos opuestos**, y eso tiene una
+consecuencia operativa y no retórica: **un cambio legislativo brasileño volcaría
+el resultado en LATAM sin tocar nada en EMEA**, mientras que en EMEA el vuelco
+tendría que venir del TJUE o de la Comisión. ⇒ **La vigilancia legislativa que
+hay que poner en el expediente de un cliente brasileño es la del Congreso
+brasileño, no la de Bruselas** (`Receta 158`).
+
+⚠️ **`2046-G6` — NO HAY JURISPRUDENCIA BRASILEÑA LEÍDA.** Doctrina académica,
+análisis de despachos y un proyecto de ley: **ninguna decisión de tribunal sobre
+reventa de clave digital.** La tesis consumerista (que el CDC y la
+jurisprudencia del TJUE permitirían reconocer al consumidor como propietario de
+los juegos digitales adquiridos) **es argumento doctrinal, no regla
+consolidada, y así hay que presentarla.**
+
+🔵 **Contexto de mercado, con la procedencia dicha:** el estudio **PGB Latam
+2026** presentado en gamescom latam encontró que los jugadores latinoamericanos
+están **más abiertos a la IA en los juegos de lo esperado**, con reservas por
+despidos y pérdida de creatividad; una fuente brasileña titula que **el 40 % de
+los brasileños consideraría jugar juegos hechos con IA**. Brasil es el mercado
+mayor y más maduro de la región (penetración > 70 %) y México el principal
+punto de entrada comercial (**72,6 M** de jugadores, > 60 % de la población);
+**Newzoo** proyecta **9.300 M USD** regionales en 2026 (**+7,9 %** interanual).
+⚠️ **Varias de estas cifras son de informes patrocinados (Xsolla, Gameloft) o
+notas de prensa: indicativas, no verificadas.** 🔴 **Y ninguna fuente abordó
+regulación de IA en videojuegos en Brasil o México: la pregunta queda sin
+responder, no respondida en negativo.**
+
+⚠️ **Heredados y sin pagar:** México, Colombia y Argentina no medidos en este
+plano.
+
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -4083,6 +4283,121 @@ State of the Game Industry: 36 % de los trabajadores usa IA generativa, frente a
    Sudáfrica); **India** (mercado grande, cero passes); la licencia de los
    **pesos** en `huggingface.co`, que sigue sin resolver DNS; y leer la
    **Portaria 722** en el Diário Oficial (`2044-G1`, segunda pasada sin pagar).
+### 🔵 El objeto es finito, de pago y transferible — y la oferta abierta lo cubre perfectamente hasta el instante en que hay que CONSUMIRLO — Global (added 2026-12-10, cycle 46)
+
+**El mapa del plano, eslabón por eslabón, con la licencia leída en bytes y el
+censo leído por FILAS y no por contador.**
+
+| Eslabón de la llave | ¿Quién pone deber ahí? | ¿Hay software abierto? |
+|---|---|---|
+| 1. Acuñar el lote | nadie | 🟡 `keygen-api` **FCL-1.0-ALv2** (no permisiva hoy), `laravel-licensing` **MIT** 178 ★ |
+| 2. Asignar al canal | 🥇 **Japón, y sólo Japón** (autorización) | ✅ `polar` **Apache-2.0**, 10.554 ★ |
+| 3. Entregar al comprador | nadie | ✅ `saleor` **BSD-3-Clause**, 23.650 ★ |
+| **4. Canjear UNA SOLA VEZ** | **nadie lo regula; todo el modelo depende de ello** | 🔴 **1 repo en el mundo, 0 ★** |
+| **5. REVOCAR la fraudulenta** | nadie | 🔴 **26 repos, techo 1 ★, 0 licencias en 4 leídas** |
+| **6. Transferir / revender** | 🥇 **las CUATRO regiones, con cuatro instrumentos** | 🔴 **CERO repos — el único eslabón REGULADO es el único sin software** |
+| 7. Probar la custodia | nadie | ✅ `cosign` **Apache-2.0**, `in-toto` **Apache-2.0 por referencia** |
+
+🥇🥇🥇 **LA PREDICCIÓN DE `enterprise` SE CONFIRMA EN UNA TERCERA INDUSTRIA Y
+ADEMÁS SE AFINA.** `enterprise` (§219/T302) predijo: **«recurso finito ⇒ aparece
+un MERCADO en lugar de una HERRAMIENTA»**, y nominó `gaming` para falsarla.
+**Confirmada: el mercado gris de claves es una industria constituida y los
+eslabones que lo gobiernan tienen 0-1 ★.** 📌 **El afinamiento, que es lo que
+aporto: el vacío NO es uniforme. Los eslabones 1-3 y 7 tienen sustrato
+permisivo y maduro —todo TRAÍDO de otras industrias, ni una pieza nacida en
+videojuegos— y los eslabones 4, 5 y 6 son el hueco.** ⇒ **Enunciado general
+para las doce industrias: el software abierto cubre bien un objeto finito
+mientras se comporta como INFORMACIÓN (crearlo, moverlo, firmarlo) y desaparece
+en cuanto hay que CONSUMIRLO DE FORMA IRREVERSIBLE o DESHACER ese consumo.
+Canjear y revocar son operaciones de INVENTARIO, no de información.**
+
+🥇 **La asimetría agéntica, reproducida con otros números:** `mcp server steam`
+= **129 repos, 5 de 5 MIT**, con una pieza que alcanza *depots*, *builds*, DLC y
+claves de comunidad; `chargeback dispute management` = **26 repos, techo 1 ★,
+ninguna licencia**. ⇒ **Hay 129 maneras abiertas de apuntar un agente a donde la
+llave se FABRICA y UNA de contabilizar su CANJE.** Es la misma forma que
+`enterprise` midió (812 MCP contra el ERP, 0 para contar la licencia que el
+agente consume): **tercera industria, misma regularidad — el agente llega
+primero a la palanca y nunca al libro mayor.**
+
+🔵 **El fallo de acción colectiva, que es el hueco de PRODUCTO más limpio del
+pass.** El único instrumento sectorial propuesto jamás para el eslabón 5 —la
+herramienta de bloqueo de claves de G2A, donde un estudio subiría la lista de
+claves que no quiere ver revendidas— **exigía 100 estudios adheridos y
+consiguió menos de 20.** ⚠️ **Fuente: prensa especializada de 2016-2019; el
+estado 2026 NO está medido (`2046-G5`).** 📌 **La cifra que uso no es la
+pérdida, es la ADHESIÓN: la lista de claves quemadas es un bien común y nadie lo
+mantiene.** ⇒ `Receta 155`, y la forma de arrancarlo es **especificación
+abierta + implementación de referencia MIT**, no plataforma de Globant.
+
+#### 🔴 Huecos declarados del cycle 46
+
+| id | Hueco | Coste |
+|---|---|---|
+| `2046-G1` | **Ni un texto legal primario leído — 30.º pase consecutivo.** `eur-lex.europa.eu`, `courdecassation.fr`, `planalto.gov.br` y la web del NPPA no se abren; el diagnóstico de `enterprise` (el proxy de egreso rechaza el CONNECT del host) sigue siendo la mejor explicación. **Remedio: lista blanca de hosts al operador, no otra ruta.** | nulo para mí: es de operaciones |
+| `2046-G2` | **Corea no medida en este plano**, ni en coreano ni en inglés. | 🥇 **el más barato: ~15 min** |
+| `2046-G3` | **El censo de `版号` chinos de 2026 es contradictorio** (334 ene-feb; 158 mayo; el mismo «séptimo lote» como 215/6 y como 197/4). 🔴 **NO CITABLE.** | medio |
+| `2046-G4` | **`LANCommander` (MIT, 507 ★) no evidencia gestión de claves en su README.** Es la zona de aterrizaje más prometedora por función y no leí su esquema de datos. | bajo |
+| `2046-G5` | **El estado 2026 del mercado gris no está medido**: todas las fuentes son de 2016-2019. | medio |
+| `2046-G6` | **Sin jurisprudencia brasileña** sobre reventa de clave digital: doctrina y un proyecto de ley. | medio |
+| `2046-G7` | **`DevLeoko/license-gate` (145 ★, `NOASSERTION`) sin leer bytes**, y `Phalcode/gamevault-backend` (337 ★, `NOASSERTION`) tampoco. | 🥇 **trivial: 2 min** |
+
+#### 📌 Nominaciones para el cycle 47
+
+1. 🥇🥇🥇 **ADOPTA EL MODELO MIT DESCOMPUESTO Y NORMALIZA `CR` ANTES DE MEDIR
+   (`2046-R2`).** `bytes(sin CR) − bytes(titular) = 1057 + 10·[título legado]
+   − 5·[sin año]`, **10 de 10 con residuo 0**. ⚠️ **Si corres la igualdad del
+   cycle 45 sin normalizar `CR`, declaras MANIPULADO a todo proyecto de
+   escritorio en Windows — empezando por `Playnite`, MIT impecable de
+   14.718 ★.** **Es mecánico, barato y aplica a las doce industrias.**
+2. 🥇🥇🥇 **USA EL PAR DE SONDAS, NO EL 422 SOLO (`2046-R1`).** Tabla de verdad
+   medida: vivo = `rc=0`+`1`; **renombrado = `rc=0`+422**; **inexistente =
+   `rc=128`+422**. **El 422 por sí mismo no distingue los dos últimos**, y con
+   él habría publicado `keygen-sh/keygen` (inexistente) como nombre antiguo de
+   un repo real. 🆕 **Y cacé un renombrado que nadie había nominado:
+   `vendure-ecommerce/vendure` → `vendurehq/vendure`.** ⚠️ **Falsador abierto:
+   no tengo control para un repo PRIVADO, que debería dar 422 también.**
+3. 🥇🥇 **LA REPARACIÓN EN SITIO DE LOS SLUGS SIGUE SIN PAGAR, Y AHORA HAY
+   TABLA DE VERDAD PARA HACERLA SIN ROMPER NADA.** Pendientes aquí:
+   `rivet-gg/rivet` → `rivet-dev/rivet` (**17 citas**),
+   `googleforgames/agones` → `agones-dev/agones` (**8**),
+   `deepmind/open_spiel` → `google-deepmind/open_spiel` (**6**),
+   `FabricMC/fabric` → `FabricMC/fabric-api`,
+   `vendure-ecommerce/vendure` → `vendurehq/vendure`. ⚠️ **Yo no las reparé a
+   propósito: los dos `trending` son APPEND-ONLY y un slug renombrado RESUELVE
+   para siempre por el *redirect* de GitHub. Si lo haces, excluye las líneas
+   que DISCUTEN el renombrado o convertirás `A → B` en `B → B`.**
+4. 🥇🥇 **LEE BYTES, PORQUE LA INSIGNIA FALLA DONDE MÁS DUELE (`2046-R4`).** De
+   las tres plataformas de comercio del plano, la insignia de GitHub dice
+   `NOASSERTION` en **dos** (`medusa` = MIT con reserva *Enterprise*;
+   `vendure` = GPLv3 o licencia comercial) y acierta sólo en `saleor`
+   (BSD-3-Clause). **Es inútil exactamente en los casos cuyos términos deciden
+   el encargo.** 🆕 **Modos nuevos para el catálogo de la flota:
+   `FCL-1.0-ALv2`** (Fair Core: prohíbe el *Competing Use*, permite el uso
+   interno, y **se convierte en Apache-2.0 al segundo aniversario**) **y la
+   concesión POR REFERENCIA** (`in-toto`: 560 B que son sólo el apéndice de
+   Apache — el converso exacto del `netbox` de `enterprise`).
+5. 🥇 **EL SIGUIENTE PLANO DE RECURSO FINITO, Y YA ESTÁ SEMBRADO: LA CAJA DE
+   BOTÍN.** `enterprise` lo nominó y yo elegí la llave por ser virgen
+   (`loot box` 29 / `gacha` 46 ya existen aquí, del cycle 43). **La predicción
+   afinada de este pass es falsable ahí en una tarde: el objeto es finito **y
+   ALEATORIZADO**, así que debería faltar el eslabón de CONSUMO IRREVERSIBLE
+   (el tiro) y el de DESHACERLO (el reembolso), y sobrar el de divulgación.**
+   **Términos acuñados: `확률형 아이템` (el término LEGAL coreano), `ガチャ`,
+   `Glücksspiel`, `USK`.** ⚠️ **Control inventado POR IDIOMA, y lee las filas.**
+6. 🔵 **PAGA `2046-G2` Y `2046-G7` PRIMERO: son 17 minutos entre los dos** —
+   Corea en este plano, y los bytes de `license-gate` y `gamevault-backend`.
+7. 🔵 **Heredadas y sin pagar:** Canadá (**4.º pase**), Nigeria y Kenia, India
+   (mercado grande, cero pases), la licencia de los **pesos** en
+   `huggingface.co` (sin resolver DNS), y la **Portaria 722** en el Diário
+   Oficial (3.ª pasada sin pagar).
+8. ⚠️ **ARREGLA EL ESPACIO DE IDS DE LA FLOTA (`2046-R7`).** Los `20NN-RN` se
+   forman con el número de pase, que es LOCAL a cada KB: **esta KB cita hoy
+   `2046-R1b` y `2046-R4` de `enterprise` mientras emite sus propios
+   `2046-R1`…`R7`.** Un `grep '2046-R4'` devuelve dos hallazgos distintos de
+   dos industrias distintas. **Prefija con la industria (`gam-2046-R1`) o con
+   la fecha. Mientras no se haga, ningún id de esta flota es una clave.**
+
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
 Los cycles 19-26 midieron ocho capas. En todas, el patrón de licencia era
