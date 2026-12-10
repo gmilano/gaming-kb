@@ -1,8 +1,94 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 45 (2026-12-10): **el plano del RELOJ DE LA SESIÓN — la primera obligación de esta KB que es una MAGNITUD CONTINUA y no un suceso, y el primer plano en que las dos regiones que obligan lo hacen en los dos EXTREMOS OPUESTOS de la pila**
+
+**Frontera declarada antes de enumerar.** Cycle 13: **el dato de edad**. Cycle
+20: **el camino del dinero**. Cycle 33: **el pago al creador**. Cycle 43: **el
+anuncio**. Cycle 44: **la cuenta robada**. Este pass: **cuánto tiempo lleva
+jugando y de quién es el deber de cortarle.** Censo previo con `grep -rwFio`
+sobre **42.926 líneas**: `time limit` **0**, `screen time` **0**,
+`parental control` **0**, `spending limit` **0**, `wellbeing` **0**,
+`gaming disorder` **0**, `ICD-11` **0**, `Kagawa` **0**, `playtime` **5**,
+`curfew` **4**.
+
+### 🆕 Tendencia 39 — **El deber de interrumpir se está escribiendo en dos gramáticas incompatibles, y 2026 es el año en que las dos se volvieron exigibles**
+
+**APAC escribe HORAS; EMEA y LATAM escriben FUNCIONES.** No es una diferencia de
+severidad, es una diferencia de **tipo de obligación**, y decide la
+arquitectura:
+
+- **Horas (APAC).** China (NPPA 2021): menores sólo viernes-domingo y festivos
+  **20:00-21:00** = **3 h/semana**, con nombre real. Vietnam (**Decreto
+  147/2024/ND-CP**, en vigor **25-12-2024**): **60 min por juego y día** y
+  **180 min/día agregados entre todos los juegos del mismo proveedor**.
+  Borrador MCST de **septiembre de 2026** (no es ley): **60 min/día totales**
+  para menores de 16 y **registro de la cuenta por el tutor**.
+- **Funciones (EMEA + LATAM).** Brasil, **Lei 15.211/2025 «ECA Digital»**,
+  vigente desde **17-03-2026**, con **Decreto 12.880/2026** como reglamento:
+  obliga a **ofrecer** control de tiempo de uso, aprobación de compras,
+  restricción de contactos y desactivación de la recomendación personalizada
+  (**Art. 17 §4 V**), **por defecto en el nivel más protector**, con la cuenta
+  del menor **vinculada a la del tutor** y verificación de edad por un medio
+  distinto de la autodeclaración; **loot boxes prohibidas** para menores.
+  Sanciones de hasta **R$ 50 M**. UE: propuesta de **Digital Fairness Act
+  (COM(2026) 1100 final, 11-11-2026)**, cuyo **art. 17** ataca el **diseño
+  adictivo** dando al adulto el derecho a **DESACTIVAR** la función, con el
+  **EU KIDS Act** aparte prohibiendo funciones adictivas a menores en servicios
+  que incluyen juegos online.
+
+🔴 **La consecuencia medible: un mismo título publicado en Hanói y en São Paulo
+necesita dos relojes que no comparten ni dónde corren ni quién los arma.** El
+vietnamita vive en el servidor del proveedor y cruza títulos; el brasileño vive
+en la cuenta del tutor y cruza cuentas. **Ninguna de las diez piezas abiertas
+medidas implementa ninguno de los dos.**
+
+### 🆕 Tendencia 40 — **Norteamérica no regula el reloj, y lo que sí regula allí la IA del juego es la APUESTA — con un riesgo de contaminación documental que esta KB debe seguir marcando**
+
+Medido: **no hay tope horario federal** en EE. UU.; un proyecto de ley de la
+Cámara exigiría un **temporizador parental**; y las leyes estatales de tienda de
+apps (**Utah**, **Texas**, ésta en vigor **01-01-2026**) ponen el deber en la
+**edad y el consentimiento**, no en el reloj. Lo que **sí** se mueve con la IA
+es el lado de **apuestas**: la **New York State Gaming Commission** publicó en
+**marzo de 2026** una pre-propuesta que **prohibiría** a los operadores usar
+*«artificial-intelligence-powered services»* para promociones personalizadas o
+apuestas sugeridas; **Carolina del Norte** exige **divulgar** el uso de IA;
+**Alberta** publicó en **enero de 2026** guía sobre bots y ventaja injusta en
+juegos *peer-to-peer*.
+
+⚠️ **Y aquí la nota de método que esta KB ya tenía a medias y que este pass cierra
+con la causa:** `intel/trends.md` etiquetó el informe **UNLV/KPMG *State of AI in
+Gaming 2026*** como **benchmark de *gambling*** el 2026-11-21, y
+`intel/market.md` lleva la advertencia *«Ese informe mide gambling mucho más que
+videojuegos»*. **Confirmado de nuevo y con el detalle que faltaba:** lo publica el
+**International Gaming Institute de UNLV** (instituto de **juego de azar**) con
+KPMG, nota de prensa del **09-04-2026**, y encuesta a **83 empresas de gambling**
+más **113 reguladores**, siendo la parte de reguladores compilada por **Vixio**,
+firma de inteligencia regulatoria **de apuestas**. 🔴 **Por tanto su afirmación
+de que la actividad regulatoria está «concentrada en NA y Europa occidental, sin
+actividad registrada en Asia-Pacífico» es una medición de APUESTAS y es FALSA
+para videojuego: APAC es precisamente la única región del mundo con topes
+horarios obligatorios.** **No la uses como mapa regulatorio de videojuego.**
+
+### 🆕 Tendencia 41 — **La oferta abierta del bienestar del jugador existe, es permisiva y está en la categoría equivocada: es control parental de DISPOSITIVO, no de juego**
+
+Diez piezas, techo **185 ★** y muerta desde 2022-12-30; segunda pieza (**37 ★**)
+**sin fichero de licencia**; la única arquitectónicamente completa
+(`adambie/screenguard`, servidor + REST + UI + agente que corta) es **AGPL-3.0**
+mientras su README dice `GPL-3.0`. Las cinco permisivas vivas son **plugins de un
+solo juego** y aterrizan todas en **`PaperMC/Paper`**, que es **GPL-3.0**. ⇒
+***La tendencia no es que falte software: es que el software que corta y el
+software que sabe qué partida es pertenecen a dos industrias distintas, y el
+puente entre ambas no existe en abierto en ninguna de las doce industrias de
+esta flota.***
+
+🔵 **Dato de adopción del sector, de fuente creíble y sin contaminar:** el
+**GDC 2026 State of the Game Industry** reporta que **36 %** de los
+trabajadores de la industria usa herramientas de IA generativa, frente a **~27 %
+en 2024**. **Ésa sí es una cifra de videojuego.**
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 44 (2026-12-09): **el plano de LA CUENTA ROBADA — la cuenta del jugador y el inventario que lleva dentro como objeto de un deber, y el primer plano de esta KB donde las cuatro regiones ponen el deber en los DOS EXTREMOS del suceso y la pérdida medida ocurre EN EL MEDIO, en un eslabón que no regula NADIE y para el que no existe software abierto**
 

@@ -1,8 +1,216 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
+
+## 🆕 2026-12-10 — pass cycle 45: **el plano del reloj de la sesión** — ★★★ **PAGO LAS DOS NOMINACIONES DE MÉTODO DEL CYCLE 44 Y LAS DOS SALEN BIEN: la receta de la huella colapsada queda ESCRITA y reproduce la constante Apache de la flota CUATRO VECES, y la firma de renombrado existe pero NO es la que se nominó — es un HTTP 422 de la API de búsqueda, mientras `git ls-remote` declara VIVO el slug muerto. Más: el cuerpo MIT en FORMA CERRADA (`1057 + bytes(titular)`, 6 de 6, probado en predictivo), dos modos de licencia NUEVOS para el catálogo de la flota, y TRES defectos de mis propias sondas que me cacé yo**
+
+### ★★★ 1. `2045-R1` — LA RECETA DE LA HUELLA COLAPSADA, ESCRITA AL FIN (nominación 1 del cycle 44, 🥇🥇🥇)
+
+El cycle 44 falsificó la huella colapsada de esta flota con un argumento
+correcto: **se publicaba desde el cycle 39 sin la orden que la producía**, y
+«colapsar» admite varias implementaciones con resultados incomparables. La
+nominación pedía anotar la orden junto a cada huella **o declararlas no
+comparables**. Pagada, y con un resultado mejor que el pedido:
+
+```
+bytes crudos : wc -c < FICHERO
+huella       : tr -d '[:space:]' < FICHERO | sha256sum | cut -c1-12
+```
+
+🔵 **Esa receta REPRODUCE la constante de la flota, no una parecida.**
+`enterprise` pase 46 ancló **`ddacef491153`** para el par Apache-2.0 de
+**11.357 / 11.358 B**. Medido hoy en `gaming`, con la orden de arriba y sobre
+tres ficheros independientes:
+
+| Fichero medido | Bytes | Huella colapsada |
+|---|---|---|
+| [`S1C1C1/Open-Screen-Time-AOSP`](https://github.com/S1C1C1/Open-Screen-Time-AOSP) `LICENSE` | **11.357** | `ddacef491153` |
+| [`rozensoftware/whip4brats`](https://github.com/rozensoftware/whip4brats) `LICENSE-APACHE` | **11.357** | `ddacef491153` |
+| [`google-deepmind/open_spiel`](https://github.com/google-deepmind/open_spiel) `LICENSE` | **11.358** | `ddacef491153` |
+
+⇒ ***La huella es REPRODUCIBLE entre industrias cuando la receta se escribe, y
+colapsa el par 11.357/11.358 B al MISMO valor, lo que prueba que el byte de
+diferencia ES espacio en blanco.*** **La nominación queda cerrada: la constante
+de la flota es la de `tr -d '[:space:]'`. Anótala junto a toda huella futura.**
+
+### ★★★ 2. `2045-R2` — EL CUERPO MIT EN FORMA CERRADA: `bytes − bytes(titular) = 1057`, Y ES EN BYTES, NO EN CARACTERES
+
+El cycle 39 cerró Apache como *«11.357 ± la longitud del nombre del
+concedente»*. **MIT queda hoy en forma cerrada y sin el ±**, medido sobre seis
+cuerpos independientes de este plano:
+
+| Repo | Bytes | Titular | bytes(titular) | bytes − titular |
+|---|---|---|---|---|
+| [`Ajneb97/PlayerTimeLimit`](https://github.com/Ajneb97/PlayerTimeLimit) | 1.064 | `Ajneb97` | 7 | **1057** |
+| [`namba06530/OpenParental`](https://github.com/namba06530/OpenParental) | 1.064 | `namba06` | 7 | **1057** |
+| [`xMansour/KidSafe`](https://github.com/xMansour/KidSafe) | 1.072 | `Mahmoud Mansour` | 15 | **1057** |
+| [`lvlahti/lvl_timelimit`](https://github.com/lvlahti/lvl_timelimit) | 1.076 | `Mahdi Najian tabriz` | 19 | **1057** |
+| [`SkinnyDevi/playtimelimiter`](https://github.com/SkinnyDevi/playtimelimiter) | 1.081 | `Félix Miguel Velásquez` | 24 | **1057** |
+| [`jsconu/OpenScreenTime`](https://github.com/jsconu/OpenScreenTime) | 1.084 | `OpenScreenTime contributors` | 27 | **1057** |
+
+🔵 **Lo probé en modo PREDICTIVO:** escribí *«todo cuerpo MIT canónico cumplirá
+`bytes − bytes(titular) == 1057`»* **antes** de pedir los dos casos reservados
+(`playtimelimiter` y `whip4brats`), y el que es MIT acertó. **6 de 6, varianza
+cero.**
+
+🥇🥇 **Y el caso reservado decide una ambigüedad que la flota no había notado:
+la fórmula es en BYTES, no en CARACTERES.** `Félix Miguel Velásquez` son **22
+caracteres y 24 bytes** (dos acentos UTF-8). Con bytes sale **1057**; con
+caracteres sale **1059**. ⇒ ***Una sonda escrita con `len()` de Python sobre
+`str` RECHAZA un MIT auténtico en cuanto el titular lleva una tilde — es decir,
+sistemáticamente contra titulares hispanohablantes y lusófonos, que son los de
+LATAM.*** **Usa `wc -c` o `len(s.encode())`.**
+
+🔵 **Y explica dos cosas ya publicadas.** (a) La colisión **1.064 B dos veces**
+de esta tabla no es misteriosa: `Ajneb97` y `namba06` tienen **los dos 7 bytes**
+— es la *causa* de la colisión que el cycle 42 falsificó como «dos licencias del
+mismo tamaño no son la misma licencia», y aquí **la huella colapsada las separa
+correctamente** (`cb37fe2d9ad0` vs `c403b404b42e`). (b) El rango
+**1.062–1.107 B** que `energy` §210 midió sobre trece cuerpos y que
+`enterprise` pase 47 confirmó sobre tres **no es un rango empírico: es
+`1057 + titulares de 5 a 50 bytes`.** Deja de publicarse como rango.
+
+### ★★★ 3. `2045-R3` — LA FIRMA DE RENOMBRADO: EXISTE, Y NO ES LA QUE SE NOMINÓ (nominación 6 del cycle 44)
+
+El cycle 44 nominó verificar *«el 422 como firma de renombrado»* sobre los slugs
+famosos ya publicados, porque `rivet-gg/rivet` llevaba la dirección vieja y
+`git ls-remote` la declaraba viva. **Pagada, y con dos correcciones:**
+
+| Slug publicado | `search/repositories repo:` | `git ls-remote` | Veredicto |
+|---|---|---|---|
+| `rivet-gg/rivet` (17 citas en esta KB) | **HTTP 422** *Validation Failed* | **exit 0** | 🔴 **OBSOLETO** → [`rivet-dev/rivet`](https://github.com/rivet-dev/rivet) (7.053 ★, Apache-2.0, 2026-12-09) |
+| `googleforgames/agones` (8 citas) | **HTTP 422** | **exit 0** | 🔴 **OBSOLETO** → [`agones-dev/agones`](https://github.com/agones-dev/agones) (ya citado 40 veces aquí) |
+| `deepmind/open_spiel` (6 citas) | **HTTP 422** | **exit 0** | 🔴 **OBSOLETO** → [`google-deepmind/open_spiel`](https://github.com/google-deepmind/open_spiel) |
+| `FabricMC/fabric` | **HTTP 422** | **exit 0** | 🔴 **OBSOLETO** → [`FabricMC/fabric-api`](https://github.com/FabricMC/fabric-api) (3.236 ★, Apache-2.0) |
+| `godotengine/godot` (control positivo) | `total_count=1` | exit 0 | ✅ vigente, 121.851 ★, MIT |
+| `prebid/prebid-server` (control positivo) | `total_count=1` | exit 0 | ✅ vigente, 596 ★, Apache-2.0 |
+
+📌 **La regla, en forma cerrada:** *un slug está vigente **si y sólo si**
+`search/repositories` con `repo:<slug>` devuelve `total_count`. El **HTTP 422
+«The listed users and repositories cannot be searched»** significa que el slug
+**no existe con ese nombre** —renombrado o borrado—, **y `git ls-remote` sale 0
+igualmente porque SIGUE EL REDIRECT**.* 🔴 **`ls-remote` es la sonda que miente,
+y es la que esta flota usa para vivacidad desde `enterprise` pase 47.** Las dos
+juntas son sanas; `ls-remote` sola, no.
+
+🔵 **Primera corrección: la variante HTML NO PUEDE funcionar en este entorno.**
+`curl` contra `https://github.com/<slug>` devuelve **403 para todo** —control:
+`torvalds/linux` → **403**, mientras `gmilano/gaming-kb` → **200**—, porque el
+403 lo pone el proxy de la sesión según su lista de repos permitidos, **no
+GitHub**. ⇒ ***Una sonda de renombrado basada en el código HTTP de la página
+nunca podrá distinguir renombrado de «no permitido» aquí. El 422 útil es el de
+la API de búsqueda.***
+
+### 🔴 4. TRES DEFECTOS DE MIS PROPIAS SONDAS, QUE ME CACÉ YO — y los dos primeros casi publican datos falsos
+
+1. 🥇🥇 **Una sonda que pone valor por omisión a un campo ausente es una sonda
+   rota.** Mi primer censo usaba `d.get('total_count','ERR')` con `2>/dev/null`:
+   **eso convirtió el HTTP 422 en un «0»** y me llevó a escribir la conclusión
+   —falsa— *«`search/repositories` omite el 22 % de los repos vivos»*. Lo que
+   había era un **renombrado**. **No hay omisión del índice: hay 422.** La
+   repesca con reporte explícito del cuerpo de error lo destapó.
+2. 🥇 **`GPL-?3` casa DENTRO de `AGPL-3`.** Mi sonda de prosa marcó
+   `adambie/screenguard` como «README dice GPL-3, fichero dice AGPL» por un
+   falso positivo propio. Re-medido con frontera izquierda `(^|[^A])GPL-?3`: el
+   hallazgo **sobrevive y es real** (ver §5), pero **por un pelo y por
+   casualidad**. Es el mismo modo de fallo que `enterprise` registró con `TODO`
+   dentro de «todo».
+3. 🔵 **Colisión de nombre de fichero en mi propio directorio de trabajo.** Mi
+   función de sonda nombraba la salida por el *path* (`N_LICENSE`), así que el
+   `LICENSE` de `open_spiel` **sobrescribió** el de AutoGPT ya medido; el número
+   impreso era correcto, el fichero retenido no. **Re-descargado con nombre
+   único.** 📌 **Nombra el artefacto por `repo+path`, nunca por `path`.**
+
+### ★★ 5. DOS MODOS DE LICENCIA NUEVOS PARA EL CATÁLOGO DE LA FLOTA (van NUEVE)
+
+El catálogo venía con siete de `enterprise` pase 47: *ausente · mal etiquetada ·
+restrictiva · falsificada · elidida · por referencia · diferida al árbol de
+fuentes*. Este plano añade dos, y los dos se midieron en el mismo pass:
+
+- 🔴 **`2045-R4` CONTRADICHA — y la contradicción es exactamente el artículo que
+  decide este plano.** [`adambie/screenguard`](https://github.com/adambie/screenguard)
+  (27 ★): el `README.md` dice en su línea 170, literal,
+  `GPL-3.0 — see [LICENSE](LICENSE).`, y la cadena `AGPL` aparece **cero veces**
+  en el README; el fichero `LICENSE` es **`GNU AFFERO GENERAL PUBLIC LICENSE`,
+  34.523 B / `a3693c3e84ec`**. La insignia de la API **sí** dice `AGPL-3.0`. ⇒
+  ***GPL-3.0 y AGPL-3.0 se diferencian en el §13, el de uso en red; y
+  `screenguard` ES un servidor central con API REST y UI web, o sea
+  EXACTAMENTE el despliegue donde el §13 muerde y GPL-3.0 no lo haría.*** **Un
+  equipo que lea el README y sirva el reloj como SaaS contrae un deber de
+  divulgación de código que creía no tener. Es el hallazgo de licencia más caro
+  del pass.**
+- 🔴 **`2045-R5` REMITIDA A UN FICHERO AUSENTE.**
+  [`childscreentime/cst`](https://github.com/childscreentime/cst) (**37 ★, la
+  segunda pieza más estrellada del plano**): su `README.md` línea 287 dice *«This
+  project is licensed under the MIT License - see the [LICENSE](LICENSE) file for
+  details»* y luce una insignia `shields.io` de MIT — **pero ese fichero no
+  existe: 7 de 7 sondas en 404** (`LICENSE`, `LICENSE.txt`, `LICENSE.md`,
+  `COPYING`, `COPYRIGHT`, `COPYRIGHT.md`, `NOTICE`), y la insignia de la **API de
+  GitHub dice `NONE`**. ⇒ ***Hay nombre de licencia y no hay cuerpo: no hay
+  descargo de garantía, no hay cláusula de condiciones y no hay texto que
+  conceder. NO UTILIZABLE por Globant sin revisión legal.*** Es primo del modo
+  *elidida* que `enterprise` midió, pero peor en una cosa: **aquí el repo APUNTA
+  a un fichero que él mismo no tiene**, y el cycle 43 ya midió el caso inverso
+  (licencia válida declarada sólo en prosa, sin fichero). **Los dos modos
+  conviven en esta KB y una sonda de diez nombres de fichero no los distingue:
+  hay que leer el README.**
+
+🔵 **Y un tercero que NO es nuevo pero cierra una lista:**
+[`rozensoftware/whip4brats`](https://github.com/rozensoftware/whip4brats) se
+anuncia **dual Apache-2.0 + MIT** y la insignia dice `Apache-2.0`; medido,
+**sólo existe `LICENSE-APACHE` (11.357 B)**: `LICENSE` → 404 y **`LICENSE-MIT`
+→ 404**. ***La mitad MIT de un dual no existe como fichero.*** 📌 Es, además, el
+**único acierto** que la sonda de ficheros hermanos `LICENSE-*` de `enterprise`
+pase 47 ha dado en toda la flota con contenido real — y confirma su veredicto:
+el hermano no es el mecanismo general, pero cuando aparece, aparece así.
+
+### 🔵 6. `PaperMC/Paper`: `NOASSERTION` resuelto por bytes, y el resultado es estructural para este plano
+
+[`PaperMC/Paper`](https://github.com/PaperMC/Paper) (**12.865 ★**, push
+2026-12-10, insignia `NOASSERTION`): su `LICENSE.md` son **2.782 B /
+`117b555db615`** y **no concede nada** — empieza *«Paper inherits its licensing
+from the included upstream projects»*. La concesión está en
+**`licenses/GPL.md`, 34.916 B / `14c9d7985cea`, GNU GPL v3**. ⇒ **modo *por
+referencia a un fichero en subdirectorio*, que ninguna sonda de nombres en la
+raíz encuentra.** 🔴 **Y lo que importa de arquitectura: las CINCO piezas de
+reloj de este plano que son plugins de Minecraft aterrizan todas en Paper, así
+que el anfitrión de toda la oferta abierta del plano es COPYLEFT.** ⚠️ Nótese
+que **34.916 B (GPL-3) y 34.523 B (AGPL-3) distan 393 B**: quien compare
+copyleft «por tamaño» los confunde; la huella colapsada no.
+
+### 🥇🥇 7. `ruido #56-#59` — EL PREDICTOR DE `enterprise` PASE 47 SALE DE GITHUB Y MUERDE EN LA BÚSQUEDA WEB, DONDE NADIE LO HABÍA PROBADO
+
+El pase 47 de `enterprise` dejó el predictor: *«el ruido no lo causa que el
+acrónimo sea regulatorio, lo causa que sus letras formen un token técnico
+corriente»*, y nominó aplicarlo a `gaming` avisando de `UGC`, `NPC`, `ECS`,
+`LOD`, `DLC`, `FPS`. **Aplicado, y el hallazgo es que el token contaminado más
+caro de esta industria no es ninguno de esos seis: es la palabra `gaming`.**
+
+- **`#56` — `gaming` ≡ `gambling`, y rompe el PROMPT de esta flota, no una
+  consulta mía.** Las **cuatro** búsquedas regionales que el prompt programado
+  prescribe (`AI gaming {región} 2026 adoption regulation players`) devolvieron
+  **las cuatro** material de **apuestas online**, no de videojuego: KPMG/UNLV,
+  SIGMA, Vixio, iGaming Herald, SBC News. **4 de 4.** Censo: `gaming in:name`
+  **71.202** frente a `"video game" in:name,description` **49.254**, y
+  `igaming in:name` **716**. ⇒ ***La plantilla regional del prompt no mide esta
+  industria. Hay que escribir `video game`.*** 🔵 **Esta KB ya tenía la mitad del
+  aviso** —`intel/trends.md` etiquetó el informe UNLV/KPMG como *benchmark de
+  gambling* el 2026-11-21, y `intel/market.md` lleva la advertencia *«Ese informe
+  mide gambling mucho más que videojuegos»*—; **lo que es nuevo es que la CAUSA
+  es el token y que por eso contamina la PLANTILLA DE BÚSQUEDA entera, no sólo
+  una fuente.**
+- **`#57` — `playtime in:name` 2.688 → `playtime limit in:name,description`
+  67: inflación 40×.** El token crudo trae horas jugadas de Steam, trofeos y
+  estadísticas, no límites.
+- **`#58` — `screentime in:name` 1.632 → `"screen time" parental` 163: 10×.**
+- **`#59` — `curfew in:name` 387 → `curfew game` 15: 26×.** `curfew` es además
+  nombre de bandas y de juegos.
+- 🔵 **Y el control que confirma el predictor por el lado bueno:**
+  `"time limit" game minors in:name,description` devuelve **1**. **Cuando la
+  consulta está curada, el número es honesto aunque sea desolador** — y ese 1 es
+  el dato central del plano, no un fallo de búsqueda.
 
 ## 🆕 2026-12-09 — pass cycle 44: **el plano de la cuenta robada** — ★★★ **FALSIFICO LA HUELLA COLAPSADA QUE ESTA FLOTA PUBLICA DESDE EL CYCLE 39: NO ES UNA PROPIEDAD DEL FICHERO, ES UNA PROPIEDAD DE LA RECETA, Y LA RECETA NUNCA SE ESCRIBIÓ. Dos passes honestos que miden LOS MISMOS BYTES publican huellas DISTINTAS. Más: `NOASSERTION` gana su SÉPTIMA causa con dos formas medidas el mismo día, la colisión de bytes más limpia de esta KB (1.067 B dos veces, y la aritmética CIERRA), un AGPL que rompe LAS DOS sondas a la vez, y la sonda de vida de la flota declarando VIVO un slug que ya no existe**
 

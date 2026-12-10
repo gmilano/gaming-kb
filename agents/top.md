@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -7010,3 +7010,94 @@ recalcular la tabla sobre *todos* los ficheros del directorio me salieron
 **decenas de licencias de 14 B con la huella `10715a69ef79`**. 📌 **Regla
 `2044-R2`: una licencia de 14 B con huella `10715a69ef79` NO ES UNA LICENCIA, es
 un 404 guardado en disco. Filtra por código HTTP ANTES de medir, no después.**
+
+## 🏆 Pass 2026-12-10 (cycle 45) — el plano del **RELOJ DE LA SESIÓN**: dieciocho piezas verificadas, catorce permisivas, y la **26ª lección: la primera de esta KB que no es de licencia sino de ARQUITECTURA — el deber se cumple con un reloj, un reloj conforme es ESTADO COMPARTIDO, y por eso las diez piezas abiertas que existen implementan todas el reloj en el sitio equivocado**
+
+**El plano.** Seis planos de esta KB miran al jugador: el cycle 13 **quién es**
+(edad), el 20 **cuánto paga**, el 33 **a quién se le paga**, el 43 **qué
+anuncio ve**, el 44 **qué pasa si le roban la cuenta**. Este mide la sexta cosa
+y la única **continua**: **cuánto tiempo lleva jugando y de quién es el deber de
+cortarle.** Censo de virginidad ANTES de buscar, sobre **42.926 líneas**:
+`time limit` **0**, `screen time` **0**, `parental control` **0**,
+`spending limit` **0**, `wellbeing` **0**, `gaming disorder` **0**, `ICD-11`
+**0**, `Kagawa` **0**; `playtime` **5**, `curfew` **4**, `shutdown` **1**.
+🔵 **Lo no virgen se declara:** `menor` 46, `NPPA` 45, `ECA Digital` 28,
+`15.211` 23, `real-name` 7 — **la EDAD y el CONSENTIMIENTO ya estaban; el RELOJ
+no.** Y `accessibility` 19 / `CVAA` 17 / `EAA` 18 son de los planos `cuerpo`,
+`oído` y `glifo`: **no son éste.**
+
+### 🔴 La oferta abierta COMPLETA del plano, pieza a pieza, con la licencia leída en BYTES
+
+**Son diez. Las diez.** No hay una undécima: el censo curado
+`"time limit" game minors in:name,description` devuelve **1** repositorio en
+todo GitHub, y `playtime limit in:name,description` **67** de los que esto es lo
+que sobrevive a leer qué hacen.
+
+| Pieza | Repo | ★ | Licencia (leída en bytes) | Último push | Veredicto de integración |
+|---|---|---|---|---|---|
+| KidSafe | [`xMansour/KidSafe`](https://github.com/xMansour/KidSafe) | 185 | **MIT** (1.072 B / `13aa650e8a85`) | 2022-12-30 | 🔴 **la más estrellada del plano y está MUERTA: 4 años sin push.** Citarla en una propuesta es citar un repo muerto |
+| Child Screen Time | [`childscreentime/cst`](https://github.com/childscreentime/cst) | 37 | 🔴 **NINGUNA** — 7/7 sondas en 404; README dice MIT | 2025-09-30 | 🔴 **NO UTILIZABLE** sin revisión legal (`2045-R5`) |
+| screenguard | [`adambie/screenguard`](https://github.com/adambie/screenguard) | 27 | 🔴 **AGPL-3.0** (34.523 B / `a3693c3e84ec`) — **README dice GPL-3.0** | 2026-12-02 | 🔴 **la ÚNICA arquitectónicamente completa (servidor + REST + UI + agente systemd) y la única que NO se puede empotrar** (`2045-R4`) |
+| PlayerTimeLimit | [`Ajneb97/PlayerTimeLimit`](https://github.com/Ajneb97/PlayerTimeLimit) | 10 | **MIT** (1.064 B / `cb37fe2d9ad0`) | 2026-12-09 | ✅ **la mejor del plano: viva ayer, MIT, límites diario/semanal/por mundo** — pero es un plugin de Minecraft |
+| whip4brats | [`rozensoftware/whip4brats`](https://github.com/rozensoftware/whip4brats) | 10 | **Apache-2.0** (`LICENSE-APACHE` 11.357 B / `ddacef491153`); **la mitad MIT del dual NO EXISTE** | 2023-08-14 | 🟡 servicio Rust para Windows; muerto desde 2023 |
+| OpenParental | [`namba06530/OpenParental`](https://github.com/namba06530/OpenParental) | 2 | **MIT** (1.064 B / `c403b404b42e`) | 2025-04-22 | 🟡 Ubuntu; delega el reloj a Timekpr-nExT, que **no está en GitHub** |
+| Open Screen Time AOSP | [`S1C1C1/Open-Screen-Time-AOSP`](https://github.com/S1C1C1/Open-Screen-Time-AOSP) | 1 | **Apache-2.0** (11.357 B / `ddacef491153`) | 2026-11-13 | 🟡 app de sistema para ROMs; **desarrollo temprano, no usable aún** |
+| OpenScreenTime | [`jsconu/OpenScreenTime`](https://github.com/jsconu/OpenScreenTime) | 0 | **MIT** (1.084 B / `96776784026c`) | 2026-12-03 | 🟡 Android padre+hijo con `AccessibilityService` |
+| lvl_timelimit | [`lvlahti/lvl_timelimit`](https://github.com/lvlahti/lvl_timelimit) | 0 | **MIT** (1.076 B / `86ed02b79c0b`) | 2026-12-06 | 🟡 plugin Paper; vivo pero sin tracción |
+| playtimelimiter | [`SkinnyDevi/playtimelimiter`](https://github.com/SkinnyDevi/playtimelimiter) | 0 | **MIT** (1.081 B / `21f2f5f0e4ba`) | 2023-08-26 | 🔴 port Forge, muerto |
+
+🔴 **Lee esa tabla en vertical y el plano queda descrito sin una palabra más:
+el techo del plano son 185 ★ y está muerto; la segunda pieza no tiene licencia;
+la única completa es AGPL; y las cinco permisivas vivas son plugins de un solo
+juego.** Para comparar: el plano del píxel tenía Godot con **121.851 ★**.
+
+### 🔴 La capa agéntica dedicada es CERO — y esto es el sustrato con el que habría que construirla
+
+**No existe un agente de IA de reloj de sesión.** Lo que sigue está verificado
+hoy pieza a pieza y se publica como *sustrato de composición*, no como oferta
+del plano:
+
+| Agente / marco | Repo | ★ | Licencia | Último push | Papel en el plano |
+|---|---|---|---|---|---|
+| Claude Code Game Studios | [`Donchitos/Claude-Code-Game-Studios`](https://github.com/Donchitos/Claude-Code-Game-Studios) | 42.765 | **MIT** | 2026-11-09 | 49 agentes / 72 skills de estudio: el andamio que GENERA el reloj |
+| CrewAI | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | 61.663 | **MIT** | 2026-12-09 | orquestación multi-agente del vigilante por jurisdicción |
+| LangGraph | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | 46.053 | **MIT** | 2026-12-10 | **el grafo de estados ES el reloj**: un nodo por umbral legal |
+| elizaOS | [`elizaOS/eliza`](https://github.com/elizaOS/eliza) | 19.967 | **MIT** | 2026-12-10 | el aviso al jugador y al tutor con persona estable |
+| Unity ML-Agents | [`Unity-Technologies/ml-agents`](https://github.com/Unity-Technologies/ml-agents) | 19.950 | Apache-2.0 **por referencia en 572 B / `38253ac22ce5`** | 2026-12-09 | el único con integración de motor de primera parte |
+| Gymnasium | [`Farama-Foundation/Gymnasium`](https://github.com/Farama-Foundation/Gymnasium) | 12.904 | **MIT** | 2026-12-08 | simular la sesión para probar el corte sin jugadores |
+| OpenSpiel | [`google-deepmind/open_spiel`](https://github.com/google-deepmind/open_spiel) | 5.656 | **Apache-2.0** (11.358 B / `ddacef491153`) | 2026-12-08 | ⚠️ **slug reparado en este pass** (`2045-R3`) |
+| OpenGame | [`leigest519/OpenGame`](https://github.com/leigest519/OpenGame) | 3.642 | **Apache-2.0** | 2026-09-03 | codificación agéntica de juegos web: banco de pruebas |
+
+🔴 **Y la pieza más estrellada del mundo agéntico no es utilizable entera:**
+[`Significant-Gravitas/AutoGPT`](https://github.com/Significant-Gravitas/AutoGPT)
+(**188.399 ★**, insignia `NOASSERTION`), `LICENSE` de **8.542 B /
+`15955702a48d`**, primera línea *«All portions of this repository are under one
+of two licenses»*: **`autogpt_platform/` es PolyForm Shield 1.0.0 —no open
+source— y el resto MIT.** ⇒ ***La mitad restringida es la plataforma de
+construir, desplegar y gestionar agentes: lo único que un estudio desplegaría.***
+Segunda reproducción en la flota, y en otra industria, de la forma de OpenCTI
+(`enterprise` pase 47): **la orquestación es la mitad propietaria.**
+
+### 🥇 La 26ª lección: **un reloj conforme es ESTADO COMPARTIDO, y la oferta abierta lo pone donde el jugador está**
+
+Las 25 lecciones anteriores son de **licencia y procedencia**. Ésta es de
+**arquitectura** y sale de una medición negativa, no de una opinión. Las diez
+piezas implementan el reloj **donde el jugador está**: un plugin en el servidor
+del mundo, un demonio de escritorio, un `AccessibilityService` en el teléfono.
+Los dos deberes reales del mundo lo exigen **donde el jugador no está**:
+
+- **Vietnam (Decreto 147/2024/ND-CP):** **60 min por juego y día** y **180
+  min/día agregados entre TODOS los juegos del mismo proveedor** ⇒ el estado
+  **cruza títulos**; ningún cliente puede llevarlo.
+- **Brasil (Lei 15.211/2025 + Decreto 12.880/2026):** la herramienta de control
+  de tiempo vive **en la cuenta del TUTOR**, vinculada a la del menor, **activada
+  por defecto en el ajuste más protector** ⇒ el estado **cruza cuentas**.
+
+⇒ ***Un reloj de sesión conforme no es una función: es un servicio con estado
+compartido entre títulos, identidad del tutor y zona horaria legal. Y en el
+momento en que lo sirves por red, la licencia de la única pieza completa que
+existe —`screenguard`, AGPL-3.0— te alcanza por el §13.*** 📌 **Corolario de
+venta: aquí no se vende integración, se vende CONSTRUCCIÓN, porque no hay nada
+permisivo que haga lo que la norma pide. Es el caso contrario al plano del píxel
+(«integra contra la interfaz, no vendorices el motor») y el mismo que el cycle 26
+encontró en el expediente: norma vigente y detallada, y nada que elegir.**

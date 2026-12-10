@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -1227,6 +1227,39 @@ técnica.**
 ⚠️ **Hueco: el NYDFS publicó FAQs de MFA (18-23) el 10-dic-2025 y las revisó en
 feb-2026. No están leídas en este pass (`2044-G4`).**
 
+
+### 🔵 La única región del mundo que no pone deber sobre el reloj — North America (added 2026-12-10, cycle 45)
+
+**Medido, y es un negativo informado, no un silencio:** EE. UU. **no tiene tope
+horario federal** para menores en videojuegos, **ni obligación federal de
+ofrecer la herramienta de control de tiempo**. Lo que existe:
+
+| Instrumento | Qué obliga | ¿Toca el reloj? |
+|---|---|---|
+| Leyes estatales de tienda de apps (**Utah**; **Texas**, en vigor **01-01-2026**) | verificación de edad y consentimiento parental en la tienda | 🔴 **No** — edad y consentimiento, no tiempo |
+| Proyecto de ley en la Cámara de Representantes | exigiría un **temporizador parental** | 🔴 **No es norma**: es proyecto |
+| **New York State Gaming Commission**, pre-propuesta de **marzo de 2026** | prohibiría usar *«artificial-intelligence-powered services»* para promociones personalizadas y apuestas sugeridas | 🔴 **Es de APUESTAS**, no de videojuego |
+| **Carolina del Norte** | divulgar el uso de IA | 🔴 de apuestas |
+| **Alberta (Canadá)**, guía de **enero de 2026** | bots y ventaja injusta en juegos *peer-to-peer* | 🔴 de apuestas |
+
+🥇 **La oportunidad de Norteamérica en este plano es la contraria a la de APAC, y
+por eso es la más grande de las cinco regiones:** aquí **no hay norma que
+cumplir**, así que el reloj **no se vende como *compliance*: se vende como
+retención y como confianza del tutor**, y se compra con el presupuesto de
+producto, no con el de legal. 🔵 **Y hay un argumento de anticipación que un
+estudio norteamericano entiende solo:** quien publica en Vietnam, China o Brasil
+**ya está obligado**, así que el reloj hay que construirlo igual; **construirlo
+una vez y encenderlo por jurisdicción es más barato que construirlo dos veces.**
+
+⚠️ **Lo que NO se puede citar en una propuesta norteamericana:** el índice de
+madurez de IA **45/100** del informe **UNLV/KPMG *State of AI in Gaming 2026***
+y su afirmación de que la actividad regulatoria se concentra en NA y Europa
+occidental. **Ese informe encuestó 83 empresas de GAMBLING y 113 reguladores de
+apuestas** (parte de reguladores compilada por **Vixio**). Esta KB ya lo
+marcaba; este pass lo confirma con la autoría (**International Gaming Institute**
+de UNLV, nota de prensa del **09-04-2026**). **Para videojuego, la cifra limpia
+es el GDC 2026 State of the Game Industry: 36 % de los trabajadores usa IA
+generativa, frente a ~27 % en 2024.**
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -1870,6 +1903,48 @@ hecho el simulacro y tenga los tres documentos de la cascada en borrador.**
 plano NO obliga a tener passkeys.** Obliga a contar. **Un cliente puede estar
 perfectamente conforme con NIS2 y perder cuentas todas las semanas.**
 
+
+### 🔵 Aquí no se regula el reloj: se regula el DISEÑO que lo alarga — EMEA (added 2026-12-10, cycle 45)
+
+**EMEA es la única región que ataca el problema por el lado del diseño y no por
+el del cronómetro, y el instrumento es de hace un mes.**
+
+- 🥇 **Propuesta de *Digital Fairness Act*, `COM(2026) 1100 final`, de
+  11-11-2026.** Su **art. 17** cubre los productos digitales *diseñados,
+  organizados u operados de forma que fomenten el uso compulsivo o excesivo*.
+  Para **adultos** el remedio no es la prohibición: es **el derecho a
+  DESACTIVAR** las funciones señaladas.
+- 🥇 **EU KIDS Act (propuesta separada).** Para **menores** sí prohíbe
+  funciones adictivas señaladas en servicios que incluyen **juegos online**, y
+  **prohíbe loot boxes de pago y mecánicas *pay-to-win* / *pay-to-progress*** a
+  menores. Cuando la disposición del KIDS Act aplica, **el art. 17 del DFA no
+  aplica** a esa práctica con menores.
+- 🔵 **Y el detalle que decide diseños concretos:** comentario especializado
+  señala que **el emparejamiento automático de una partida a la siguiente** y
+  **dar XP por iniciar sesión** podrían caer dentro de la definición de diseño
+  adictivo. ⇒ ***Si eso se confirma en el texto final, el *auto-queue* —que es
+  el patrón por defecto de todo juego competitivo— pasa a ser una función
+  desactivable por ley.***
+- **AI Act:** los deberes de transparencia se aplican desde el **02-08-2026**
+  (avisar al jugador cuando trata con IA o ve contenido sintético); el
+  **Omnibus Digital** retrasó las obligaciones de alto riesgo a **2027/2028** y
+  dejó un período de gracia de marcado hasta el **02-12-2026**. El AI Act
+  **prohíbe** la manipulación por IA y la explotación de menores, y la guía
+  especializada apunta a **compañeros de IA en juego y NPC emocionalmente
+  persistentes**, incluyendo la prohibición de **fomentar dependencia
+  emocional**.
+
+🔴 **La oportunidad, y es de producto, no de cronómetro:** en EMEA el entregable
+no es un reloj, es **un interruptor auditable por función** —*auto-queue*, XP por
+login, rachas diarias, recompensas por tiempo en app— **con registro de que el
+jugador pudo apagarlo**. Eso es la **Receta 150** invertida: Brasil pide probar
+que venía **encendido**; la UE pedirá probar que **se podía apagar**.
+
+⚠️ **Grado de fuente: NO leí el texto primario.** El host
+`commission.europa.eu` **no resuelve DNS** en este entorno, igual que
+`eur-lex.europa.eu` y `publications.europa.eu` en los 28 passes anteriores
+(`2045-G1`). **El DFA y el KIDS Act son PROPUESTAS, no derecho vigente: no
+prometas plazos sobre ellos.**
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -2509,6 +2584,39 @@ coreano es MSIT, KISA o ambos, porque el Decreto de Aplicación art. 58-2 no est
 leído.** Para Japón, **la búsqueda de un instrumento equivalente no devolvió
 nada en este pass: hueco, no ausencia.**
 
+
+### 🔵 La única región del mundo con el reloj escrito en horas — y son CINCO relojes distintos — APAC (added 2026-12-10, cycle 45)
+
+**APAC es donde este plano es derecho vigente y sancionable, y donde la
+arquitectura se decide.**
+
+| País | Reloj | Unidad de agregación | Estado |
+|---|---|---|---|
+| **China** | vie/sáb/dom y festivos **20:00-21:00** ⇒ **3 h/semana** para menores de 18, con **nombre real** | plataforma | **vigente** (NPPA, 2021) |
+| **Vietnam** | **60 min por juego y día** + **180 min/día** | 🥇 **por juego Y por PROVEEDOR** | **vigente** (Decreto 147/2024/ND-CP, desde **25-12-2024**) |
+| **Vietnam (borrador)** | **60 min/día TOTAL** para menores de 16 + **el tutor registra la cuenta** | por menor | **borrador MCST, septiembre de 2026 — NO es ley** |
+| **Corea del Sur** | *«ley Cenicienta»* (apagado 00:00-06:00, menores de 16) | — | 🔴 **DEROGADA**, hacia permiso parental |
+| **Japón** | ordenanza de **Kagawa**, 60/90 min | — | **orientativa**, no sancionadora |
+
+🥇🥇🥇 **El hallazgo técnico de la región, y es el que vale dinero: el tope
+vietnamita de 180 min es AGREGADO ENTRE TODOS LOS JUEGOS DEL MISMO PROVEEDOR.**
+⇒ ***Ningún cliente de juego puede cumplirlo, porque ningún cliente sabe cuánto
+jugó el menor en otro título del mismo editor. El cumplimiento exige un contador
+de servidor compartido entre títulos — y ése es el eslabón que tiene CERO repos
+abiertos en todo GitHub.*** **Es la especificación de producto más clara que
+este plano produce, y la fija una norma vigente, no una tendencia.**
+
+🔴 **Y el aviso de obsolescencia:** citar el apagado nocturno coreano como
+vigente es un error de 2021 — **fue derogado**. Una propuesta que lo cite pierde
+credibilidad en la primera reunión.
+
+⚠️ **Contradicción con una fuente que esta KB cita:** el informe UNLV/KPMG
+sostiene que **no hay actividad regulatoria registrada sobre IA en Asia-Pacífico**.
+**Eso es una medición de APUESTAS** (monitorización de Vixio) y **es falsa para
+videojuego**: APAC es la única región del mundo con topes horarios obligatorios.
+🔵 Para contexto general, sí son de IA y sí son de APAC: la **Ley de IA de
+Vietnam** en vigor desde el **01-03-2026** y la **AI Basic Act** de Corea del Sur
+desde el **22-01-2026** — **ninguna de las dos es específica de videojuego.**
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -3223,6 +3331,51 @@ puerta de entrada y no la última parada.**
 resúmenes de despachos: el Anexo IV NO está leído (`2044-G1`). Es la afirmación
 más valiosa del pass y la menos verificada.**
 
+
+### 🔵 El único sitio del mundo donde la obligación es la HERRAMIENTA y viene activada por defecto — LATAM (added 2026-12-10, cycle 45)
+
+**Séptima falsificación consecutiva de «LATAM va detrás» en esta KB, y esta vez
+no por adelantarse en el tiempo sino por elegir OTRO TIPO DE OBLIGACIÓN.**
+
+**Brasil — Lei 15.211/2025, «ECA Digital»**, vigente desde **17-03-2026** (fin
+del período de gracia), reglamentada por el **Decreto 12.880/2026**:
+
+- **Herramientas que la plataforma debe poner en manos del tutor:** control del
+  **tiempo de uso**, aprobación de **compras**, restricción de **contactos**,
+  restricción de **interacciones**, gestión de **privacidad** y **geolocalización**.
+- 🥇 **Y el detalle que lo vuelve exigible y auditable: por defecto, en el nivel
+  MÁS PROTECTOR.** Más: **desactivación de la recomendación personalizada**
+  (**Art. 17 §4 V**), límites a **autoplay** y a **recompensas por tiempo en
+  app**, y **geolocalización apagada**.
+- **Cuenta del menor vinculada a la del tutor** (hasta los 16 según una
+  secundaria) y **verificación de edad por un medio distinto de la
+  autodeclaración**.
+- **Loot boxes prohibidas** en juegos dirigidos a menores.
+- **Sanciones:** hasta **R$ 50 M** por infracción, suspensión de actividad y
+  prohibición de operar.
+
+🔴 **Pero Brasil NO fija horas.** ⇒ ***El vendible en LATAM no es el cronómetro:
+es la CONSOLA DEL TUTOR más la PRUEBA DE QUE VENÍA ENCENDIDA*** (Receta 150). Y
+esa prueba es el patrón que esta KB ya tenía en la **Receta 133** —el *default-off*
+del Art. 21 con prueba de que estaba apagado—, **ahora invertido**: aquí hay que
+probar que estaba **activado** antes de que el tutor lo tocara. **Emitir el
+*default* sin registrarlo es cumplir sin poder probarlo, y lo que se sanciona es
+lo segundo.**
+
+⚠️ **Las secundarias DISCREPAN y van las dos lecturas** (`2045-G2`): el umbral
+de edad para el consentimiento de descarga (**menores de 16** según una fuente;
+«consentimiento parental sin corte explícito» según otra) y el calendario
+(**17-03-2026** como fin de la gracia frente a **enero de 2027** como plena
+aplicación, con las reglas de sanción actualizándose desde **noviembre de 2026**).
+**No prometas una fecha única.**
+
+🔵 **Resto de la región: hueco declarado, no silencio.** No encontré instrumento
+de tiempo de juego para **México, Argentina, Chile, Colombia ni Perú**
+(`2045-G3`). Lo que sí hay en LATAM es movimiento regulatorio de **apuestas**
+(Brasil: fallo del STF de inicios de 2026 ordenando a los licenciatarios de
+Loterj cesar fuera de Río y aplicar geolocalización; el impuesto de depósito
+**CIDE-Bets del 15 % fue RECHAZADO**) — **que no es este plano y no debe
+mezclarse con él.**
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -3803,6 +3956,133 @@ reduce el riesgo: lo desplaza.**
    consecutivo**); y la licencia de los **pesos** en `huggingface.co`, que sigue
    sin resolver DNS.
 
+
+### 🔵 El deber existe en dos gramáticas incompatibles y el software abierto no habla ninguna — Global (added 2026-12-10, cycle 45)
+
+**Por segunda vez en 45 passes el hueco de un plano no es regional: pero donde
+el cycle 44 encontró un MOMENTO que nadie legisla, éste encuentra dos
+GRAMÁTICAS que se contradicen.**
+
+| Eslabón del reloj | ¿Quién pone deber ahí? | ¿Hay software abierto? |
+|---|---|---|
+| 1. Saber quién es el tutor | Brasil (vínculo obligatorio) | ✅ `keycloak` **Apache-2.0**, 38.312 ★ |
+| 2. Contar el tiempo de una sesión | China, Vietnam | 🟡 `Ajneb97/PlayerTimeLimit` **MIT**, 10 ★ — de un solo juego |
+| 3. **Compartir el contador entre títulos** | 🥇 **Vietnam, y sólo Vietnam** | 🔴 **CERO repos en GitHub** |
+| 4. **Elegir el umbral por jurisdicción** | **nadie lo regula; todos lo exigen de hecho** | 🔴 **CERO repos en las DOCE industrias** |
+| 5. Cortar la sesión | China, Vietnam | 🔴 `screenguard` **AGPL-3.0** — existe y no se puede empotrar |
+| 6. Probar que se cortó | Brasil (vía sanción) | ✅ `opentelemetry-collector` **Apache-2.0** |
+| 7. Dar al tutor la palanca | 🥇 **Brasil, y sólo Brasil** | 🔴 sólo en control parental de dispositivo, no de juego |
+
+🥇🥇🥇 **La tesis comercial del pass, en una medición:** los eslabones **3 y 4**
+—los únicos dos que una norma vigente nombra explícitamente— **tienen cero
+repositorios abiertos**, mientras los eslabones 1 y 6 están resueltos por
+infraestructura genérica y grande. ⇒ ***Aquí no se vende integración: se vende
+CONSTRUCCIÓN, y el *business case* no es el *compliance* sino que el cliente que
+publica en Vietnam o Brasil NO PUEDE PUBLICAR sin esto.*** Es el mismo patrón
+que el cycle 26 midió en el expediente (norma vigente y detallada, nada que
+elegir) y el **opuesto exacto** del plano del píxel («integra contra la
+interfaz, no vendorices el motor»).
+
+🔵 **El tamaño del plano, declarado honestamente: NO TIENE CIFRA DE MERCADO
+PROPIA.** No hay gasto en software publicado para «control de tiempo de juego de
+menores» ni para la consola del tutor. **No reutilices las cifras de IA del
+sector que ya trae este fichero para dimensionarlo**: la única cifra limpia de
+videojuego que este pass trae es de **adopción**, no de mercado — **GDC 2026
+State of the Game Industry: 36 % de los trabajadores usa IA generativa, frente a
+~27 % en 2024**.
+
+#### 🔴 Huecos declarados del cycle 45
+
+- **`2045-G1` — NINGÚN TEXTO REGULATORIO PRIMARIO, VIGESIMONOVENA PASADA, Y YA
+  ES DE ENTORNO, NO DE MÉTODO.** No resuelven DNS en esta sesión:
+  **`commission.europa.eu`** (donde está el PDF del DFA `COM(2026) 1100 final`),
+  **`filings.xbrl.org`** y **`www.igiairhub.com`**. **Lo que hay que pedir al
+  operador son HOSTS, no rutas** — exactamente la conclusión que `enterprise`
+  pase 47 dejó para EUR-Lex. 🔴 **Y una consecuencia para la flota entera: la
+  nominación (a) del pase 47 de `enterprise` —un solo fetch a
+  `filings.xbrl.org` para confirmar o tumbar la Cuarta Puerta— NO PUEDE PAGARSE
+  DESDE ESTE ENTORNO. Dejad de nominarla hasta que el host esté permitido.**
+- **`2045-G2` — las dos normas centrales se citan por SECUNDARIAS, y
+  discrepan.** Brasil: umbral de edad del consentimiento de descarga (<16 vs.
+  sin corte) y calendario (17-03-2026 vs. enero de 2027). Vietnam: el **borrador
+  de septiembre de 2026** no está verificado contra el boletín oficial.
+  **Imprimí las dos lecturas y ninguna conclusión del pass depende de cuál gane.**
+- **`2045-G3` — LATAM fuera de Brasil sin medir:** México, Argentina, Chile,
+  Colombia, Perú. **Cero instrumentos de tiempo de juego encontrados, y no
+  busqué en cada boletín nacional.**
+- **`2045-G4` — MEA pagada por fin, pero con un negativo de ALCANCE LIMITADO.**
+  Decimotercera nominación y primera vez que se mide: el deber en **Arabia
+  Saudí** (GAMR, seis tramos **3+** a **21+**, el **21+** añadido en 2025; un
+  título que el regulador no clasifica queda **de hecho prohibido**; Gmedia se
+  unió a **IARC** en 2026), **EAU** (la **NMA** clasifica todo lanzamiento
+  físico y tarjetas **C2C**, y prepara protección infantil en línea con
+  *age-gating*) y **Sudáfrica** (**FPB**, clasificación obligatoria impresa en
+  el envase) es **CLASIFICAR, no cronometrar**: **cero topes horarios
+  encontrados**. 🔵 Noticia viva del plano adyacente: **EAU clasificó GTA 6 como
+  21+**, **Irak lo prohibió el 09-12-2026** con multas a vendedores, **Jordania**
+  lo está sopesando. ⚠️ **No encontré NADA de Nigeria ni de Kenia: el «MEA» de
+  este pass es en realidad GCC + Sudáfrica.**
+- **`2045-G5` — Corea y Japón NO se midieron en su idioma** ni con el nombre del
+  instrumento, que es lo que `enterprise` pase 47 demostró que abarata el censo.
+  Lo de Corea (derogación) y Kagawa viene de secundarias en inglés.
+  **Decimocuarta pasada.**
+- **`2045-G6` — NO EJECUTÉ NADA.** Ni desplegué Nakama, ni implementé un
+  contador agregado, ni probé un corte. Las cuatro recetas son composición sobre
+  piezas verificadas, no despliegues medidos.
+- **`2045-G7` — la sonda de licencias se corrió sobre 22 repos, no sobre los
+  1.161+ censados de esta KB.** Los dos modos nuevos (`2045-R4` contradicha,
+  `2045-R5` remitida a fichero ausente) son **hallazgos de muestra**: no sé su
+  frecuencia. **Y la reparación de slugs se verificó sobre 6 slugs, no sobre
+  todos los publicados.**
+- **`2045-G8` — `childscreentime/cst` y `blastron/TimedCraft` quedaron sin
+  resolver del todo:** de `cst` sé que no tiene fichero de licencia, **no** si
+  el autor concedería MIT si se le pregunta; de `TimedCraft` (0 ★, push
+  **2013-11-30**, sin licencia) sólo sé que está muerto desde hace 13 años.
+
+#### 📌 Nominaciones para el cycle 46
+
+1. 🥇🥇🥇 **CONSTRUIR `2045-R2` COMO SONDA Y CORRERLA SOBRE LOS 1.161+ REPOS DE
+   ESTA KB.** La fórmula `bytes − bytes(titular) == 1057` convierte la heurística
+   de tamaño —que el cycle 42 había falsificado con razón— **en una prueba
+   válida**: un MIT que no cumpla la igualdad **ha sido editado**, y eso es
+   exactamente lo que delata a la *elidida* de 214 B de `enterprise`. **Es
+   mecánico, barato y aplica a las DOCE industrias.** ⚠️ **Escríbela en BYTES
+   (`len(s.encode())` o `wc -c`), nunca en caracteres: en caracteres rechaza a
+   todo titular con tilde, o sea a LATAM.**
+2. 🥇🥇🥇 **REPARAR LOS SLUGS OBSOLETOS DE ESTA KB Y DE LAS OTRAS ONCE CON LA
+   SONDA `2045-R3`.** Medidos y pendientes de reparar **aquí**:
+   `rivet-gg/rivet` → `rivet-dev/rivet` (**17 citas**),
+   `googleforgames/agones` → `agones-dev/agones` (**8 citas**),
+   `deepmind/open_spiel` → `google-deepmind/open_spiel` (**6 citas**),
+   `FabricMC/fabric` → `FabricMC/fabric-api`. **La regla: vigente ⟺
+   `search/repositories repo:<slug>` devuelve `total_count`; el HTTP 422 es
+   renombrado; `git ls-remote` sale 0 igualmente porque sigue el redirect y es
+   la sonda que MIENTE.** 🔴 **Esta flota usa `ls-remote` para vivacidad desde
+   `enterprise` pase 47: hay que añadirle la segunda sonda en las doce.**
+3. 🥇🥇 **PUBLICAR EL ESLABÓN 4 COMO ARTEFACTO (Receta 151).** La tabla de
+   umbrales por jurisdicción **no existe en abierto en ninguna industria** y este
+   pass la deja sembrada con seis filas medidas. Es la nominación de **producto**,
+   y es la gemela de la que el cycle 44 dejó sin pagar (el generador de avisos con
+   el reloj de 1 h / 4 h / 6 h / 24 h / 72 h). **Dos planos independientes piden
+   el mismo primitivo ausente: un reloj consciente de la jurisdicción.**
+4. 🥇 **PEDIR AL OPERADOR LA LISTA BLANCA DE HOSTS** (`commission.europa.eu`,
+   `eur-lex.europa.eu`, `publications.europa.eu`, `filings.xbrl.org`,
+   `www.igiairhub.com`). **Son 29 passes sin primaria y ya está diagnosticado
+   como entorno.** No gastes otro ítem probando rutas.
+5. 🔵 **Verificar la fila de Vietnam contra el boletín oficial** y **medir Corea
+   y Japón en su idioma** (`2045-G2`, `2045-G5`). El tope agregado por proveedor
+   es la especificación de producto más valiosa del pass y descansa en
+   secundarias.
+6. 🔵 **Aplicar el predictor de ruido a los seis tokens que `enterprise` avisó y
+   este pass no gastó:** `UGC`, `NPC`, `ECS`, `LOD`, `DLC`, `FPS`. **Este pass
+   gastó `#56`-`#59` en `gaming`, `playtime`, `screentime` y `curfew`** y
+   encontró que **el token contaminado más caro de la industria es la palabra
+   `gaming` misma**, que rompe la plantilla regional del prompt programado en 4
+   de 4 regiones. **Escribe `video game` en las consultas regionales.**
+7. 🔵 **Heredadas y sin pagar:** Nigeria y Kenia (`2045-G4` sólo cubrió GCC y
+   Sudáfrica); **India** (mercado grande, cero passes); la licencia de los
+   **pesos** en `huggingface.co`, que sigue sin resolver DNS; y leer la
+   **Portaria 722** en el Diário Oficial (`2044-G1`, segunda pasada sin pagar).
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
 Los cycles 19-26 midieron ocho capas. En todas, el patrón de licencia era

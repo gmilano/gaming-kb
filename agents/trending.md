@@ -1,8 +1,115 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
+
+## 🆕 2026-12-10 — pass cycle 45: **el plano del RELOJ DE LA SESIÓN** — el deber de INTERRUMPIR la partida existe con cinco relojes distintos en APAC, como HERRAMIENTA OBLIGATORIA en Brasil y como NADA en Norteamérica, y toda la oferta abierta que lo implementa son **diez piezas, máximo 185 ★, la más estrellada MUERTA desde 2022 y la única completa AGPL**
+
+**Frontera con los cycles 13, 20, 33, 43 y 44, declarada antes de enumerar.** El
+cycle 13 midió **el dato de edad** —*quién* es el jugador—. El cycle 20, **el
+camino del dinero** hacia dentro —*cuánto* paga—. El cycle 33, **el pago al
+creador**. El cycle 43, **el anuncio**. El cycle 44, **la cuenta robada** —qué
+pasa cuando otro entra como él—. Este pass mide la sexta cosa, y es la única de
+las seis que es **una magnitud continua y no un suceso**: **CUÁNTO TIEMPO LLEVA
+JUGANDO, y de quién es el deber de cortarle.**
+
+**Censo de virginidad ANTES de buscar**, con `grep -rwFio` sobre las **42.926
+líneas** de los 8 ficheros KB: `time limit` **0**, `screen time` **0**,
+`parental control` **0**, `spending limit` **0**, `wellbeing` **0**, `gaming
+disorder` **0**, `ICD-11` **0**, `Kagawa` **0**, `playtime` **5**, `curfew`
+**4**, `shutdown` **1**. 🔵 **Lo que NO era virgen se declara, y es mucho:**
+`menor` **46**, `NPPA` **45**, `ECA Digital` **28**, `15.211` **23**,
+`real-name` **7**, `parental consent` **6** — es decir, **esta KB ya tenía la
+EDAD y el CONSENTIMIENTO del menor; lo que no tenía es el RELOJ.** Tres planos
+previos cubren la accesibilidad (`cuerpo`, `oído`, `glifo`) y por eso
+`accessibility` da 19, `CVAA` 17 y `EAA` 18: **no son este plano.**
+
+### 🔴 El deber, región por región, y las cuatro no responden a la misma pregunta
+
+| Región | ¿Fija un LÍMITE de tiempo? | ¿Obliga a dar la HERRAMIENTA? | Instrumento medido |
+|---|---|---|---|
+| APAC | ✅ **Sí, y en horas de reloj** | parcial | China NPPA 2021; Vietnam Decreto 147/2024/ND-CP |
+| LATAM | 🔴 **No** | ✅ **Sí, y por defecto activada** | Brasil Lei 15.211/2025 (ECA Digital) + Decreto 12.880/2026 |
+| EMEA | 🔴 **No** | 🟡 derecho a **DESACTIVAR** la función | Propuesta DFA **COM(2026) 1100 final**, 11-11-2026, art. 17 + EU KIDS Act |
+| North America | 🔴 **No** | 🔴 **No** (proyecto de ley, no norma) | leyes estatales de tienda de apps: edad y consentimiento, no reloj |
+| MEA | 🔴 **No** | 🔴 **No** | el deber es **CLASIFICAR**: GAMR (SA), NMA (EAU), FPB (ZA) |
+
+🥇🥇🥇 **La tesis del pass, y es de arquitectura, no de cumplimiento: las dos
+regiones que SÍ obligan lo hacen en los dos extremos opuestos de la pila.** APAC
+pone el límite **en el servidor del operador** —China verifica con nombre real y
+corta a las 21:00; Vietnam obliga al *proveedor* a cortar a los 60 min por juego
+y 180 min por casa—. Brasil pone la herramienta **en la cuenta del padre**, con
+el ajuste más protector **por defecto**. ⇒ ***Un mismo juego publicado en Hanói
+y en São Paulo necesita DOS relojes que no comparten ni dónde corren ni quién los
+arma, y ninguno de los diez repos medidos implementa ninguno de los dos.***
+
+### 🔵 Los cinco relojes de APAC, medidos y distintos entre sí
+
+- **China (NPPA, 2021, vigente):** menores de 18 **sólo** viernes, sábado,
+  domingo y festivos, **20:00–21:00** ⇒ **3 h/semana**, con verificación de
+  nombre real. Fuente secundaria de 2026 reporta que **71,0 %** de los menores
+  juega menos de 3 h/semana, consistente con el tope.
+- **Vietnam (Decreto 147/2024/ND-CP, en vigor 25-12-2024):** **60 min por juego
+  y día** y **180 min/día en total** entre todos los juegos de un mismo
+  proveedor. **Es el único instrumento del mundo medido en este pass que pone un
+  tope AGREGADO POR PROVEEDOR**, y eso lo hace imposible de cumplir por
+  cliente: exige estado compartido entre títulos.
+- **Vietnam, borrador MCST de septiembre de 2026 (NO es ley):** bajaría a
+  **60 min/día TOTAL** para menores de 16 y exigiría que **el tutor registre la
+  cuenta con los datos del menor**.
+- **Corea del Sur:** la *«ley Cenicienta»* de 2011 (apagado 00:00–06:00 para
+  menores de 16) **fue derogada**; se sustituye por un modelo de **permiso
+  parental**. ⚠️ **El reloj coreano ya NO existe: citarlo como vigente es un
+  error de 2021.**
+- **Japón:** la ordenanza de la prefectura de **Kagawa** es **orientativa**
+  (60/90 min), no sancionadora.
+
+### 🔴 La capa agéntica de este plano: CERO dedicada, y lo digo con el censo delante
+
+**No existe ni un agente de IA para el reloj de sesión.** El censo curado
+`"time limit" game minors in:name,description` devuelve **1 repositorio** en todo
+GitHub. Lo que sí existe, verificado pieza a pieza hoy, es el sustrato con el que
+habría que componerlo — y se publica aquí porque es lo que un *engagement* usaría
+el primer día, **no porque implemente el plano**:
+
+| Agente / marco | Repo | ★ | Licencia (leída en bytes) | Último push | Para qué sirve EN ESTE PLANO |
+|---|---|---|---|---|---|
+| Claude Code Game Studios | [`Donchitos/Claude-Code-Game-Studios`](https://github.com/Donchitos/Claude-Code-Game-Studios) | 42.765 | **MIT** | 2026-11-09 | 49 agentes/72 skills de estudio; el andamio para generar el reloj, no el reloj |
+| CrewAI | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | 61.663 | **MIT** | 2026-12-09 | orquestar el agente «vigilante de sesión» multi-jurisdicción |
+| LangGraph | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | 46.053 | **MIT** | 2026-12-10 | máquina de estados con reloj: el grafo ES el reloj por jurisdicción |
+| elizaOS | [`elizaOS/eliza`](https://github.com/elizaOS/eliza) | 19.967 | **MIT** | 2026-12-10 | agente con personalidad para el aviso al jugador y al tutor |
+| OpenGame | [`leigest519/OpenGame`](https://github.com/leigest519/OpenGame) | 3.642 | **Apache-2.0** | 2026-09-03 | codificación agéntica de juegos web; banco de pruebas del corte |
+| Gymnasium | [`Farama-Foundation/Gymnasium`](https://github.com/Farama-Foundation/Gymnasium) | 12.904 | **MIT** | 2026-12-08 | simular sesiones para probar el corte sin jugadores reales |
+| OpenSpiel | [`google-deepmind/open_spiel`](https://github.com/google-deepmind/open_spiel) | 5.656 | **Apache-2.0** (11.358 B) | 2026-12-08 | ⚠️ **slug corregido en este pass**, ver `2045-R3` |
+| Unity ML-Agents | [`Unity-Technologies/ml-agents`](https://github.com/Unity-Technologies/ml-agents) | 19.950 | Apache-2.0 **por referencia, 572 B** | 2026-12-09 | el único con integración de motor de primera parte |
+
+🔴 **Y la pieza más estrellada del mundo agéntico NO es utilizable entera:**
+[`Significant-Gravitas/AutoGPT`](https://github.com/Significant-Gravitas/AutoGPT)
+(**188.399 ★**, insignia `NOASSERTION`) lleva un `LICENSE` de **8.542 B /
+`15955702a48d`** cuya primera línea es *«All portions of this repository are
+under one of two licenses»*: **todo lo que está DENTRO de `autogpt_platform/` es
+PolyForm Shield 1.0.0 —que NO es open source— y todo lo de fuera es MIT.** ⇒
+***La mitad restringida es EXACTAMENTE la plataforma de construir, desplegar y
+gestionar agentes, o sea lo único que un estudio desplegaría.*** Es la segunda
+reproducción en la flota, y en otra industria, de la forma que `enterprise` pase
+47 midió en OpenCTI (el módulo `playbook` propietario dentro de un repo
+Apache): **la capa de orquestación es la mitad propietaria.**
+
+### 🥇 La 26ª lección: **el deber se cumple con un reloj, y un reloj es ESTADO COMPARTIDO — por eso la oferta abierta no lo tiene**
+
+Las 25 lecciones anteriores de esta KB son sobre **licencias y procedencia**.
+Esta es la primera que es de **arquitectura**, y sale de una medición negativa:
+las diez piezas abiertas del plano existen, nueve son permisivas y **ninguna
+sirve**, porque todas implementan el reloj **donde el jugador está** (un plugin
+de servidor, un demonio de escritorio, un `AccessibilityService` de Android) y
+los dos deberes reales del mundo lo exigen **donde el jugador NO está**: el tope
+de Vietnam es **por proveedor y entre títulos**, y la herramienta de Brasil vive
+**en la cuenta del tutor**. ⇒ ***Un reloj de sesión conforme no es una función,
+es un servicio con estado compartido, identidad del tutor y zona horaria legal;
+y en el momento en que lo sirves por red, la licencia de la única pieza completa
+que existe (`screenguard`, AGPL-3.0) te alcanza por el §13.*** **Esa frase es el
+entregable del pass.**
 
 ## 🆕 2026-12-09 — pass cycle 44: **el plano de LA CUENTA ROBADA** — 11.138 repos nombran el INICIO DE SESIÓN, 353 el RELLENO DE CREDENCIALES y **1.712 la RECUPERACIÓN sin que haya UN SOLO PRODUCTO entre ellos** — y las cuatro regiones ponen el deber en los dos EXTREMOS del suceso mientras la pérdida medida ocurre EN EL MEDIO
 

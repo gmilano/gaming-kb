@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -7950,3 +7950,143 @@ brechas sin confirmar**). **Son dos perfiles, no un bloque.**
    cifras de volumen de relleno de credenciales contra gaming: la mejor
    secundaria mezcla **9 incidentes del ITRC en el 1S-2026** con un **«casi
    10.000 millones de intentos» de Akamai que cubre jul-2018–jun-2020**.
+
+## 🆕 Recetas del pass cycle 45 (2026-12-10) — el plano del reloj de la sesión
+
+> **Numeración:** estas cuatro continúan la serie llana (`Receta 149`-`152`); el
+> máximo llano previo medido en este fichero era **148**. No tocan la serie
+> prefijada `Receta P87`-`P95`.
+
+### 🆕 Receta 149: **El contador agregado por proveedor que exige Vietnam, montado sobre Nakama** (APAC / Vietnam — Decreto 147/2024/ND-CP)
+
+**El deber, literal:** **60 min por juego y día** y **180 min/día agregados
+entre TODOS los juegos del mismo proveedor**. **Ese «agregado entre títulos» es
+lo que ningún cliente puede llevar** y lo que convierte el reloj en servicio.
+
+**Cómo se arma, pieza por pieza y verificada:**
+
+1. **Estado y cuenta:** [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama)
+   (**Apache-2.0**, 13.847 ★, push 2026-12-04). El contador va en el
+   *storage engine* por usuario, **no en el cliente del juego**: una colección
+   `playclock` con un documento por `(usuario, día legal)` y un campo por
+   `title_id`. Nakama ya trae cuenta, sesión y *authoritative multiplayer*, así
+   que el mismo `user_id` vale para los N títulos del proveedor — **que es
+   exactamente la unidad que el Decreto obliga.**
+2. **El tope por título y el tope agregado:** dos umbrales en el mismo RPC de
+   Nakama (TypeScript/Go/Lua): `min(60, 180 − Σ otros títulos)`. **El segundo
+   argumento es el que no existe en ningún repo abierto.**
+3. **El corte:** [`colyseus/colyseus`](https://github.com/colyseus/colyseus)
+   (**MIT**, 7.638 ★) si la sala es Node, o la propia *match handler*
+   autoritativa de Nakama: el servidor **expulsa**, no «avisa». El plugin
+   [`Ajneb97/PlayerTimeLimit`](https://github.com/Ajneb97/PlayerTimeLimit)
+   (**MIT**, 1.064 B de licencia) sirve de **referencia de implementación del
+   corte** —tiene diario/semanal/por mundo y MySQL para sincronizar entre
+   servidores de una red— pero es de Minecraft: **cópiale el diseño, no el
+   código.**
+4. **La prueba de que se cortó:**
+   [`open-telemetry/opentelemetry-collector`](https://github.com/open-telemetry/opentelemetry-collector)
+   (**Apache-2.0**, 7.855 ★) con un *span* por corte y por umbral alcanzado.
+5. 🔴 **El día legal:** el tope es diario, así que hay que fijar **qué es
+   medianoche** y en qué zona. **No lo resuelve ninguna pieza: es código
+   propio.**
+
+⚠️ **No ejecuté esto.** Es una receta de composición sobre piezas verificadas
+hoy, no un despliegue medido (`2045-G6`).
+
+### 🆕 Receta 150: **La herramienta del tutor que exige el ECA Digital, con prueba de que venía activada** (LATAM / Brasil — Lei 15.211/2025 + Decreto 12.880/2026)
+
+**El deber es distinto en especie al de Vietnam:** Brasil **no fija horas**;
+obliga a **poner la herramienta en manos del tutor**, **vinculada** a la cuenta
+del menor y **por defecto en el nivel más protector**, con verificación de edad
+por un medio **distinto de la autodeclaración**. Vigente desde **17-03-2026**;
+sanciones de hasta **R$ 50 M**.
+
+1. **Vínculo tutor↔menor:** [`keycloak/keycloak`](https://github.com/keycloak/keycloak)
+   (**Apache-2.0**, 38.312 ★). Modela al tutor como *usuario* y al menor como
+   cuenta con atributo `guardian_id`; el consentimiento del tutor es un *claim*
+   firmado, no una casilla.
+2. **La consola del tutor:** una UI propia sobre los *storage objects* de
+   Nakama (Receta 149). 🔴 **No hay zona de aterrizaje abierta de videojuego que
+   la traiga**; las que la traen —`adambie/screenguard` (**AGPL-3.0**),
+   `childscreentime/cst` (**sin licencia**)— **no son integrables** (`2045-R4`,
+   `2045-R5`).
+3. 🥇 **La prueba del *default*, que es lo que se sanciona:** el patrón ya
+   existe en esta KB —**Receta 133**, el *default-off* del Art. 21 con prueba de
+   que estaba apagado— y aquí se reutiliza **invertido**: hay que poder
+   demostrar que el ajuste estaba **ACTIVADO** antes de que el tutor lo tocara.
+   Registro inmutable del **estado inicial** + `opentelemetry-collector`.
+   **Emitir el *default* sin registrarlo es cumplir sin poder probarlo.**
+4. **Recomendación personalizada desactivable** (Art. 17 §4 V): bandera por
+   cuenta leída **en el servidor**, nunca en cliente.
+
+### 🆕 Receta 151: **El eslabón 4, que no existe: la tabla de umbrales por jurisdicción como artefacto versionado**
+
+🔴 **Censo:** `"time limit" game minors in:name,description` → **1 repo** en
+GitHub. **No hay ni una tabla abierta de umbrales de tiempo de juego por país.**
+Es la nominación de producto del pass, y es la gemela exacta de la que el cycle
+44 dejó sin pagar (el generador de avisos con el reloj por jurisdicción de
+1 h / 4 h / 6 h / 24 h / 72 h / 3 días hábiles).
+
+**Qué es, concretamente:** un paquete versionado —YAML o JSON— con una entrada
+por jurisdicción y, por entrada: tope diario, tope agregado y su **unidad de
+agregación** (por título / por proveedor / por dispositivo), ventana horaria,
+franja de edad, zona horaria legal, sujeto obligado, instrumento y fecha de
+vigencia. Las filas que este pass deja medidas y listas para sembrarlo:
+
+| Jurisdicción | Tope | Unidad de agregación | Ventana | Sujeto obligado | Instrumento |
+|---|---|---|---|---|---|
+| China | 3 h/semana | por plataforma, nombre real | vie/sáb/dom y festivos **20:00-21:00** | operador | NPPA 2021 |
+| Vietnam | **60 min/día** y **180 min/día** | **por juego** y **por proveedor** | sin ventana | proveedor del juego | Decreto 147/2024/ND-CP |
+| Brasil | **sin tope** — herramienta obligatoria | cuenta del tutor | sin ventana | plataforma | Lei 15.211/2025 + Decreto 12.880/2026 |
+| UE | **sin tope** — derecho a desactivar la función | por servicio | sin ventana | comerciante | **propuesta** DFA COM(2026) 1100 final + EU KIDS Act |
+| EE. UU. (federal) | **ninguno** | — | — | **nadie** | — (proyecto de ley de temporizador parental) |
+| Corea del Sur | **derogado** | — | — | — | *«ley Cenicienta»* 2011, **abolida** |
+
+⚠️ **Dos filas son volátiles y se marcan como tales:** la de la **UE** es una
+**propuesta de noviembre de 2026**, no derecho vigente; y Vietnam tiene un
+**borrador de septiembre de 2026** que bajaría a 60 min/día totales para menores
+de 16. 📌 **Por eso el artefacto necesita campo de vigencia y versión: la mitad
+de sus filas cambiará en 2027.**
+
+### 🆕 Receta 152: **El puente plataforma-de-juego ↔ control-parental-de-dispositivo, y por qué hay que construirlo en vez de integrarlo**
+
+**El hallazgo de `verticals/solutions.md` de este pass dicho como receta:** el
+software que **corta de verdad** (control parental de dispositivo) y el que
+**sabe qué partida es** (plataforma de juego) son dos industrias distintas.
+
+- **Lado juego:** `heroiclabs/nakama` (Apache-2.0) o `colyseus/colyseus` (MIT)
+  → sabe `user_id`, `title_id`, sesión viva. **Puede expulsar.**
+- **Lado dispositivo:** `jsconu/OpenScreenTime` (**MIT**, 1.084 B) en Android y
+  `namba06530/OpenParental` (**MIT**, 1.064 B) en Ubuntu → saben **tiempo de
+  pantalla total del menor**, que es lo que al tutor le importa.
+- 🔴 **El que los uniría ya existe y no se puede usar:**
+  `adambie/screenguard` (27 ★) es el único con servidor central + API REST + UI
+  + agente que bloquea la sesión — **y es AGPL-3.0, con un README que dice
+  `GPL-3.0`**. ⇒ ***Servirlo por red activa el §13 y obliga a publicar el
+  código del servicio.*** **Leer el README y creerlo es el error de 34.523
+  bytes de este pass.**
+
+📌 **Decisión de arquitectura, en una línea:** **pon el contador en Nakama
+(permisivo, agnóstico de motor, ya tiene la cuenta) y deja el dispositivo
+fuera del perímetro de licencia**; si hace falta corte a nivel de sistema
+operativo, **re-implementa** el agente —el diseño de `screenguard` es público y
+leerlo es legal— en vez de empotrarlo.
+
+### ⚠️ Lo que NO se puede citar de estas cuatro recetas
+
+1. **No hay texto regulatorio primario leído en este pass.** Los hosts
+   `commission.europa.eu`, `filings.xbrl.org` y `www.igiairhub.com` **no
+   resuelven DNS** en este entorno (`2045-G1`). **Vigesimonovena pasada sin
+   primaria.**
+2. **El Decreto 147/2024 y la Lei 15.211/2025 se citan por secundarias**
+   (despachos y prensa especializada), y las secundarias **discrepan** en el
+   umbral de edad del consentimiento de descarga en Brasil (**<16** según una,
+   «sin corte explícito» según otra) y en las fechas de plena exigibilidad
+   (**17-03-2026** fin del período de gracia vs. **enero de 2027** plena
+   aplicación). **Van las dos lecturas** (`2045-G2`).
+3. **No ejecuté nada:** ni desplegué Nakama, ni corrí un corte, ni probé un
+   contador agregado (`2045-G6`).
+4. ⚠️ **No usar el índice de madurez 45/100 del informe UNLV/KPMG como cifra de
+   videojuego:** es un benchmark de **gambling** (83 empresas de apuestas y 113
+   reguladores, parte de reguladores compilada por **Vixio**). Esta KB ya lo
+   marcaba; este pass confirma la causa.

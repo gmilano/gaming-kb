@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2568,3 +2568,43 @@ personal que autentica Xbox (reportes de mayo de 2026).
 ⇒ **Cuando el estado del arte de un eslabón es amputarlo, la pregunta de
 arquitectura ya no es «qué plataforma elijo» sino «qué le pasa al jugador que
 pierde el factor» — y eso se decide en producto, no en infraestructura.**
+
+## 🏆 Pass 2026-12-10 (cycle 45) — el tier de **plataforma que lleva el reloj del jugador**: **una sola zona de aterrizaje permisiva y viable en todo el mundo abierto**, y el SÉPTIMO veredicto que esta página no había tenido — las zonas que hacen el trabajo son de **CONTROL PARENTAL DE DISPOSITIVO**, no de videojuego, y la frontera entre las dos no es técnica sino **de quién es el sujeto obligado**
+
+**Séptima vez que esta página mira «plataforma que se aloja y se personaliza», y
+la primera en que el tier se parte en DOS MUNDOS que no se hablan.** El eslabón
+lo puede llevar una plataforma **de juego** (sabe qué partida es, no sabe qué
+hace el niño fuera) o una plataforma **de dispositivo** (sabe cuánto lleva el
+niño en pantalla, no sabe nada de la partida). **La norma pide cosas distintas a
+cada una**, y por eso ninguna de las dos basta sola.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | ✅ | **Apache-2.0** | 13.847 | 🥇 **LA ÚNICA viable: backend de juego con cuenta, sesión y almacenamiento, agnóstico de motor. Es donde cabe el contador agregado por proveedor de Vietnam.** No lo trae hecho |
+| [`PaperMC/Paper`](https://github.com/PaperMC/Paper) | ✅ | 🔴 **GPL-3.0** por referencia a `licenses/GPL.md` (34.916 B) | 12.865 | 🟡 anfitrión real de 5 de las 10 piezas del plano — **y copyleft**: condiciona todo plugin derivado |
+| [`colyseus/colyseus`](https://github.com/colyseus/colyseus) | ✅ | **MIT** | 7.638 | 🟡 servidor autoritativo de sala: el sitio natural del CORTE, sin nada de tutela |
+| [`rivet-dev/rivet`](https://github.com/rivet-dev/rivet) | ✅ | **Apache-2.0** | 7.053 | 🟡 orquestación de servidores; no toca cuentas de menores |
+| [`agones-dev/agones`](https://github.com/agones-dev/agones) | ✅ | **Apache-2.0** | 7.110 | 🟡 ciclo de vida del servidor en Kubernetes; el corte es desalojo, no tutela |
+| [`adambie/screenguard`](https://github.com/adambie/screenguard) | ✅ | 🔴 **AGPL-3.0** (34.523 B) | 27 | 🔴 **la única que trae servidor central + REST + UI + agente que CORTA de verdad — y es la única que Globant no puede empotrar.** README dice GPL-3.0; es AGPL (`2045-R4`) |
+| [`namba06530/OpenParental`](https://github.com/namba06530/OpenParental) | ✅ | **MIT** (1.064 B) | 2 | 🟡 Ubuntu para familias/escuelas; **delega el reloj a Timekpr-nExT, que NO está en GitHub** (`git ls-remote` sobre `timekpr-next/timekpr-next` → exit 128) |
+
+### 🔴 El séptimo veredicto, que esta página no había emitido en 45 passes
+
+Los seis anteriores fueron *«no hay zonas»*, *«hay y son copyleft»*, *«hay y son
+abundantes pero no cubren el eslabón»*, etc. **Éste es nuevo: hay UNA zona
+permisiva y viable, y el trabajo que la norma pide lo hace una categoría de
+software que NO ES DE VIDEOJUEGO.** El control parental de dispositivo
+(`screenguard`, `OpenParental`, `cst`, `OpenScreenTime`) **sí corta de verdad**,
+y las plataformas de juego **sí saben qué sesión es**. ⇒ ***El proyecto no es
+«elegir plataforma»: es un PUENTE entre la plataforma de juego y el control
+parental del dispositivo, y ese puente no existe en abierto en ninguna de las
+doce industrias de esta flota.***
+
+🔵 **Y la razón por la que no existe es jurídica, no técnica:** el sujeto
+obligado es distinto a cada lado. En **Vietnam** el obligado es el **proveedor
+del juego** (tope de 60/180 min, agregado entre sus títulos). En **Brasil** el
+obligado es la **plataforma**, que debe **poner la herramienta en manos del
+tutor** con el ajuste más protector por defecto. **En Norteamérica no hay
+obligado.** 📌 **Quien construya el puente tiene que decidir en qué lado vive el
+contador, y esa decisión la fija la jurisdicción del jugador, no la arquitectura
+— que es exactamente el eslabón 4, el que tiene cero repos.**

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3238,3 +3238,49 @@ prueba de que es una plantilla que circula entre proveedores.**
 | [`casdoor/casdoor`](https://github.com/casdoor/casdoor) | **Apache-2.0** | 15.058 | 2026-12-07 |
 | [`logto-io/logto`](https://github.com/logto-io/logto) | **MPL-2.0** | 15.040 | 2026-12-09 |
 | [`ory/kratos`](https://github.com/ory/kratos) | **Apache-2.0** | 14.035 | 2026-07-29 — **4 meses sin push** al 2026-12-09 |
+
+## 🏆 Pass 2026-12-10 (cycle 45) — fundaciones del **plano del reloj de la sesión**: saber quién es el tutor → contar el tiempo jugado → **COMPARTIR EL CONTADOR ENTRE TÍTULOS** → decidir el umbral por jurisdicción → **CORTAR** → probar que se cortó
+
+**Virgen medido ANTES de abrir el plano**, sobre 42.926 líneas: `time limit`
+**0**, `screen time` **0**, `parental control` **0**, `spending limit` **0**,
+`wellbeing` **0**, `gaming disorder` **0**, `Kagawa` **0**. 🔵 **Lo que NO era
+virgen:** `menor` **46**, `NPPA` **45**, `ECA Digital` **28**, `real-name`
+**7** — la edad y el consentimiento del menor ya estaban tabulados desde el
+cycle 13; **el contador no.**
+
+### 🔴 Los seis eslabones, y el hueco NO está en los extremos
+
+| Eslabón | Oferta permisiva verificada | ¿Cubierto? |
+|---|---|---|
+| 1. Identidad del tutor y vínculo con la cuenta del menor | [`keycloak/keycloak`](https://github.com/keycloak/keycloak) **Apache-2.0**, 38.312 ★ | ✅ resuelto y grande |
+| 2. Contar el tiempo de sesión | [`Ajneb97/PlayerTimeLimit`](https://github.com/Ajneb97/PlayerTimeLimit) **MIT**, 10 ★ | 🟡 existe, pero atado a un juego |
+| 3. **Compartir el contador ENTRE TÍTULOS de un proveedor** | 🔴 **CERO repos** | 🔴 **VACÍO — y es el eslabón que Vietnam obliga** |
+| 4. **Decidir el umbral por jurisdicción** | 🔴 **CERO repos** | 🔴 **VACÍO — no existe en ninguna de las doce industrias** |
+| 5. Cortar la sesión | [`adambie/screenguard`](https://github.com/adambie/screenguard) **AGPL-3.0**, 27 ★ | 🟡 existe y **no se puede empotrar** |
+| 6. Probar que se cortó (auditoría) | [`open-telemetry/opentelemetry-collector`](https://github.com/open-telemetry/opentelemetry-collector) **Apache-2.0**, 7.855 ★ | ✅ genérico, adaptable |
+
+🔴 **El patrón del cycle 26 se repite con otro plano y sin relación con él: los
+extremos resueltos, el CENTRO vacío.** Aquí los eslabones 3 y 4 —los dos que la
+norma nombra— **no tienen un solo repositorio**.
+
+### Las fundaciones que sí existen, verificadas hoy
+
+| Repo | Licencia (leída/insignia) | ★ | Último push | Papel |
+|---|---|---|---|---|
+| [`keycloak/keycloak`](https://github.com/keycloak/keycloak) | **Apache-2.0** | 38.312 | 2026-12-09 | identidad del tutor, vínculo tutor↔menor, federación |
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | **Apache-2.0** | 13.847 | 2026-12-04 | 🥇 **backend de juego con cuentas, sesiones y almacenamiento: la ÚNICA zona permisiva donde el contador compartido del eslabón 3 puede vivir** |
+| [`PaperMC/Paper`](https://github.com/PaperMC/Paper) | 🔴 **GPL-3.0**, por referencia a `licenses/GPL.md` (34.916 B / `14c9d7985cea`); el `LICENSE.md` de 2.782 B **no concede nada** | 12.865 | 2026-12-10 | anfitrión de las 5 piezas de reloj Minecraft del plano — **y es copyleft** |
+| [`open-telemetry/opentelemetry-collector`](https://github.com/open-telemetry/opentelemetry-collector) | **Apache-2.0** | 7.855 | 2026-12-09 | el rastro auditable del eslabón 6 |
+| [`colyseus/colyseus`](https://github.com/colyseus/colyseus) | **MIT** | 7.638 | 2026-11-28 | servidor autoritativo con estado de sala: donde se arma el corte |
+| [`rivet-dev/rivet`](https://github.com/rivet-dev/rivet) | **Apache-2.0** | 7.053 | 2026-12-09 | ⚠️ **slug reparado: era `rivet-gg/rivet`** (`2045-R3`) |
+| [`agones-dev/agones`](https://github.com/agones-dev/agones) | **Apache-2.0** | 7.110 | 2026-12-09 | ⚠️ **slug reparado: era `googleforgames/agones`** (`2045-R3`) |
+| [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | **Apache-2.0** | 3.428 | 2026-07-12 | ⚠️ **5 meses sin push** al 2026-12-10 |
+| [`FabricMC/fabric-api`](https://github.com/FabricMC/fabric-api) | **Apache-2.0** | 3.236 | 2026-12-09 | ⚠️ **slug reparado: era `FabricMC/fabric`** (`2045-R3`) |
+
+🥇 **El hallazgo de fundación del pass, en una frase:**
+***`heroiclabs/nakama` (Apache-2.0, 13.847 ★) es la única pieza permisiva, viva y
+grande del mundo abierto donde el contador agregado por proveedor que exige el
+Decreto 147/2024 de Vietnam puede residir** — porque ya tiene cuenta, sesión y
+almacenamiento por usuario y es agnóstica del motor. **No lo implementa; es el
+sitio donde se implementa.*** Esa frase es la recomendación de arquitectura del
+plano, y es la única del pass que no lleva un «pero».
