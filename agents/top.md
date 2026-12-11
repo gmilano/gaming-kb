@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -7171,3 +7171,132 @@ salva la técnica: con `CR` normalizado y el titular en BYTES, el modelo explica
   *secretos*. **Un libro mayor no lo leí, así que no lo digo.**
 - **Que `LANCommander` (MIT, 507 ★) gestione claves.** Su README sólo menciona
   `key` en la insignia de licencia (`2046-G4`).
+
+## 🏆 Pass 2026-12-11 (cycle 47) — el plano de **LO QUE EL JUGADOR NO PUEDE VERIFICAR**: veinte piezas verificadas por bytes, catorce permisivas, y la **28ª lección: lo que predice la cobertura del software abierto no es la naturaleza del objeto sino si alguien con las manos en un teclado quiere que la operación ocurra — y en este plano la pieza más popular del mundo abierto, con 30.188 ★, existe para DESTRUIR la declaración**
+
+**Frontera con los cycles 13, 43, 45 y 46, declarada antes de enumerar.** El
+cycle 13 tomó **el dato de edad**; el 43, **el anuncio**; el 45, **el reloj de la
+sesión**; el 46, **la llave de activación**. Este pass toma **el deber de
+DECLARAR un hecho que sólo el estudio posee y que el jugador no puede
+comprobar**, y tiene dos mitades que la ley trata por separado y que el
+sustrato abierto trata igual de mal: **la PROBABILIDAD del sorteo** (la mitad
+del dinero) y **el ORIGEN ARTIFICIAL del contenido** (la mitad de la IA).
+
+> ⚠️ **Este plano NO era virgen y lo digo antes de la primera tabla.** La sonda
+> de vocabulario acotado sobre los 8 ficheros (45.257 líneas) **ANTES de la
+> primera búsqueda web** dio `loot box` **75**, `gacha` **55**, `odds` **37**,
+> `PEGI` **35**, `probability disclosure` **7**, `pity` **9**. Lo que estaba
+> virgen no es el objeto sino **el instrumento jurídico que lo regula**:
+> `JuSchG` **0**, `KGRB` **0**, `Spielverordnung` **0**, `drop rate` **0**,
+> `lootbox` **0**, `randomized` **0**, y `확률형` **1**, `ガチャ` **1**,
+> `Glücksspiel` **1**, `USK` **3**. 📌 **Esta KB llevaba 46 cycles mirando la
+> caja de botín como OBJETO DE MERCADO y ni uno mirando la ÚNICA operación que
+> algún legislador ha hecho obligatoria sobre ella.** Es la misma forma que
+> `enterprise` describió en su `pase 49` (155 menciones del reglamento que
+> HABLA de IA, 0 de la ley nacional que decide si puedes ENCENDERLA), sobre un
+> objeto distinto ⇒ **confirmación independiente, no repetición.**
+
+### 🥇🥇🥇 La asimetría del plano: de los CUATRO instrumentos jurídicos que eligieron las cuatro regiones, el sustrato abierto cubre EXACTAMENTE UNO
+
+Censo de GitHub por `search/repositories`, **cada bloque con control inventado
+escrito al lado y a 0** (`gachazorfulate` 0, `lootbox qwzxvy disclosure` 0,
+`확률형 젤리봇` 0, `age verification qwzxvy` 0, `loot table plimvexium` 0,
+`c2pa zorfulate` 0, `mcp lootbox zorfulate` 0, `mcp gacha plimvex` 0 — **ocho
+controles en ocho escrituras**).
+
+| Operación del plano | Término censado | Repos | Lectura |
+| --- | --- | --- | --- |
+| **GENERAR** el sorteo | `loot table` | **765** | el mecanismo sobra |
+| **SIMULAR** el sorteo | `gacha simulator` | **653** | el jugador reconstruye lo que no le dicen |
+| Modelar la tasa | `gacha probability` | **111** | abundante |
+| El contador de consuelo | `pity system` | **65** | abundante |
+| **PUBLICAR el número** | `loot box probability` | **8** | casi nada |
+| **PUBLICAR el número** | `확률형 아이템` (término legal) | **4** | casi nada |
+| **PUBLICAR el número** | `gacha rate api` | **3** | casi nada |
+| **PUBLICAR el número** | `probability disclosure game` | **2** | casi nada |
+| **PUBLICAR el número** | `drop rate disclosure` | **1** | **un repo en todo GitHub** |
+| **PONER LA ETIQUETA** | `PEGI rating` | **12** | casi nada |
+| **PONER LA ETIQUETA** | `ESRB rating api` | **6** | casi nada |
+| **PONER LA ETIQUETA** | `IARC rating` | **2** | casi nada |
+| **CERRAR LA PUERTA** | `age verification` | **12.775** | **el único eslabón con sustrato grande** |
+| **CERRAR LA PUERTA** | `age verification game` | **86** | y el específico de videojuego es fino |
+
+📌 **EL ENUNCIADO, Y ES EL HALLAZGO COMERCIAL DEL PASS: hay 765 maneras abiertas
+de FABRICAR el sorteo, 653 de ADIVINARLO desde fuera y UNA de DECLARARLO.** El
+mundo abierto cubre con holgura el eslabón que le interesa al desarrollador
+(generar) y el que le interesa al jugador (simular), y deja vacío el único que
+le interesa al regulador (declarar), **porque el regulador no escribe código.**
+
+### 🥇🥇🥇 `2047-R4` — EN LA MITAD DE LA IA EL SUSTRATO ABIERTO NO ES NEUTRAL: ESTÁ DEL LADO DE BORRAR LA DECLARACIÓN, Y POR DOS ÓRDENES DE MAGNITUD
+
+El censo de `c2pa` da **1.485** repos y **su cabeza es el ANTÓNIMO de la cosa**:
+
+| Repo | ★ | Licencia (leída en bytes) | Qué hace |
+| --- | --- | --- | --- |
+| [`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover) | **30.188** | **MIT** (1.089 B, norma 1.020/`fe2a9817987f`) | **quita** las marcas de agua de IA |
+| [`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks) | **6.711** | **Apache-2.0** (11.946 B) | **quita** marcas visibles e invisibles de imagen, vídeo y audio |
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | **467** | **MIT 1.083 B + Apache-2.0 11.335 B (DUAL)** | SDK de referencia del estándar C2PA: **crea** la procedencia |
+| [`hikaku-io/hikaku-extension`](https://github.com/hikaku-io/hikaku-extension) | **405** | **Apache-2.0** (11.358 B) | marca en el navegador imagen y vídeo generados por IA, **en local** |
+
+🔴 **64 a 1 en estrellas entre el removedor más popular y la implementación de
+referencia del estándar que crea la declaración.** En los cycles 45 y 46 el
+sustrato abierto estaba **ausente** del lado del deber; aquí está **presente y
+en contra**. 📌 **Es una clase nueva para el catálogo de la flota y hay que
+decirla sin adornos: no es un hueco de oferta, es oferta de la operación
+inversa.** ⚠️ **Y no lo digo como juicio moral:** los dos removedores se
+presentan como herramientas sobre *contenido propio* (`guillaumemeyer` dice
+«content you own»), que es un uso legítimo; **lo que mido es que la capacidad
+disponible y mantenida apunta a eliminar el atributo, no a emitirlo.**
+
+🔵 **La insignia vuelve a fallar donde decide el encargo:** la API dice
+`NOASSERTION` para `contentauth/c2pa-rs`, y el repo es **doble MIT + Apache-2.0
+con los dos ficheros presentes y completos**. Es la **séptima** observación de
+la flota de insignia equivocada, y otra vez sobre la pieza cuyos términos
+deciden si Globant puede construir encima.
+
+### 🥇🥇🥇 La capa agéntica de este plano existe, es MIT, y está entera del lado de LEER LA LEY — no del lado de CUMPLIRLA
+
+`mcp law` **1.075** · `mcp game` **2.837** · `mcp steam` **267** ·
+`mcp legal compliance` **102** · `mcp c2pa` **64** · `mcp gacha` **11** ·
+`compliance agent game` **10** · **`mcp loot box` 0**.
+
+| Agente / MCP | ★ | Licencia (bytes) | Alcance verificado | Veredicto |
+| --- | --- | --- | --- | --- |
+| [`chrisryugj/korean-law-mcp`](https://github.com/chrisryugj/korean-law-mcp) | **2.987** | **MIT** 1.062 B → norma **1.020 / `fe2a9817987f`** | 42 APIs del 법제처 en 10 herramientas; **verifica la cita contra el texto original**; 23 dominios de jurisprudencia | 🥇 **la pieza del pass para APAC** |
+| [`lexifina/global-law`](https://github.com/lexifina/global-law) | **2.498** | **CC0-1.0** 935 B *(la insignia decía `NOASSERTION`)* | la ley del mundo en git, 1.117 corpus; servidor MCP local; `blame` a la ley que escribió cada línea | 🥇 **de aquí salió el texto coreano** |
+| [`Ansvar-Systems/German-law-mcp`](https://github.com/Ansvar-Systems/German-law-mcp) | 23 | **Apache-2.0** 9.156 B (cuerpo normativo **9.129 B / `59d8f0ba87ad`**, sin apéndice) | MCP sobre `gesetze-im-internet.de` | ✅ el equivalente EMEA |
+| [`finalchild/law-mcp`](https://github.com/finalchild/law-mcp) | 30 | **SIN FICHERO** en 4 rutas | MCP sobre `open.law.go.kr`; el propio repo se declara experimental | ⚠️ dato, no cimiento |
+| [`hjsh200219/korea-public-data-mcp`](https://github.com/hjsh200219/korea-public-data-mcp) | 13 | **SIN FICHERO** en 4 rutas | 법제처 + DART | ⚠️ dato |
+| [`Steffen-W/gesetzessuche`](https://github.com/Steffen-W/gesetzessuche) | 10 | `NOASSERTION` | MCP + biblioteca Python de leyes federales alemanas | ⚠️ sin leer bytes (`2047-G6`) |
+| [`iamupd/law-search`](https://github.com/iamupd/law-search) | 1 | **MIT** | plugin de Claude Code: consulta, compara, **detecta reformas y mapea ITEMS DE OBLIGACIÓN** | 🔵 la función más cercana al deber |
+| [`dikehomme/kr-law-mcp`](https://github.com/dikehomme/kr-law-mcp) | 1 | **SIN FICHERO** | 법령·판례·해석례 | ⚠️ dato |
+
+📌 **LA FORMA, TERCERA INDUSTRIA CONSECUTIVA CON EL MISMO DIBUJO:** hay **1.075**
+maneras abiertas de apuntar un agente a **la ley que te obliga** y **cero** de
+apuntarlo a **la obligación cumplida** (`mcp loot box` = 0). El cycle 46 lo
+midió como 129 contra 26 sobre la llave; `enterprise` como 812 contra 0 sobre el
+ERP. **El agente llega siempre a la palanca y nunca al libro mayor** — y en este
+pass el patrón aparece sobre un objeto (un número publicado) que no se parece a
+ninguno de los dos anteriores.
+
+⚠️ **Lo que NO afirmo:** no he ejecutado ninguno de estos ocho. Leí licencia en
+bytes, ★ y `pushed_at` por API, y vivacidad por el par de sondas; **del alcance
+hablo sólo donde el README lo documenta**, y `korean-law-mcp` documenta la
+verificación de cita explícitamente mientras los cuatro sin licencia no
+documentan nada que yo pueda citar.
+
+### 🔵 Las cuatro regiones, y lo que cambia NO es la intensidad del deber sino QUÉ OPERACIÓN se exige
+
+| Región | Instrumento | ¿Se publica el NÚMERO? | Quién lo emite |
+| --- | --- | --- | --- |
+| **APAC / Corea** | **DECLARAR LA PROBABILIDAD** (ley, art. 33②) | **SÍ, en el juego, la web y CADA anuncio** | **el propio estudio** |
+| **EMEA / UE+Alemania** | **CLASIFICAR** (PEGI 16 + descriptor; JuSchG §§ 10b(3), 14(2a)) | **NO, jamás** | **un tercero** (USK/PEGI) |
+| **LATAM / Brasil** | **PROHIBIR A MENORES** (Lei 15.211/2025 art. 20) | **NO** | el estudio, verificando edad |
+| **North America** | **NADA general**; un pedido de consentimiento | **sólo UNA empresa, por orden de la FTC** | la autoridad, caso a caso |
+
+📌 **Por eso un producto único de «cumplimiento de caja de botín» NO EXISTE: lo
+único que las cuatro regiones comparten es la PUERTA DE EDAD, y es justo el
+eslabón con 12.775 repos abiertos — construidos para alcohol, porno y redes, no
+para videojuego.** Lo portable es el `age gate`; lo específico de videojuego hay
+que construirlo. El mapa por región, con el texto primario citado, está en
+`intel/market.md`; las recetas, en `compose/patterns.md` (Recetas 160-166).

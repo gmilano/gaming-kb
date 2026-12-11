@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3368,3 +3368,125 @@ funcionalmente más cercanas —
 [Phalcode/gamevault-backend](https://github.com/Phalcode/gamevault-backend)
 (`NOASSERTION`, 337 ★) — **distribuyen juegos, y en el README de LANCommander la
 palabra `key` sólo aparece en la insignia de licencia** (`2046-G4`).
+
+## 🏆 Pass 2026-12-11 (cycle 47) — fundaciones del **plano de lo que el jugador no puede verificar**: medir la probabilidad → **ARCHIVAR DE FORMA VERIFICABLE LA LEY QUE OBLIGA A PUBLICARLA** → publicarla donde la ley dice → poner la etiqueta del tercero → cerrar la puerta de edad → declarar el origen del contenido → **probar que se declaró**
+
+🥇🥇🥇 **ESTE ES EL PASS EN QUE ESTA KB LEE TEXTO LEGAL PRIMARIO POR PRIMERA VEZ
+EN 47 CYCLES, Y LO LEE EN DOS REGIONES.** El hueco `2046-G1` llevaba **30 cycles
+consecutivos** declarado como total. **Queda cerrado para el TEXTO y sigue
+abierto para las FECHAS**, y la distinción es la parte honesta del hallazgo.
+
+### El sustrato que lo hizo posible: espejos de git que archivan el fichero oficial
+
+| Repo | ★ | Licencia (leída en bytes) | Qué archiva | Verificado por mí |
+| --- | --- | --- | --- | --- |
+| [`QuantLaw/gesetze-im-internet`](https://github.com/QuantLaw/gesetze-im-internet) | 52 | **BSD-3-Clause** (1.513 B) | **la XML oficial** de `gesetze-im-internet.de`, **a diario desde 2019-06-10**, rama `data`, con `log.md` | 🟢 **log al día de HOY `2026-12-11T04:01:36`; `data/not_found.txt` = 0 B, o sea que el barrido de hoy no se dejó ni un fichero** |
+| [`lexifina/global-law`](https://github.com/lexifina/global-law) | 2.498 | **CC0-1.0** (935 B; insignia `NOASSERTION`) | **1.117 corpus**, un repo por jurisdicción como submódulo; fecha `In-force` por commit | 🟢 **de aquí salió el art. 33 coreano** |
+| [`lexifina/south-korea-law`](https://github.com/lexifina/south-korea-law) | — | **CC0** (del corpus padre) | textos del **법제처 국가법령정보센터**; `corpus.json` declara **514 actos**, `record_to` **2026-11-27** | 🟢 **309.783 ficheros en el clon; contiene `art-0033.md`, `art-0033-02.md` y el reglamento `art-0019-02.md`** |
+| [`kmein/gesetze`](https://github.com/kmein/gesetze) | 50 | **SIN FICHERO DE LICENCIA** (4 rutas probadas) | leyes federales alemanas en Markdown, a diario, con historia `git` desde abril de 2021 | ⚠️ **útil como dato, NO como cimiento** |
+| [`daniel-j-h/bundesrecht-scraper`](https://github.com/daniel-j-h/bundesrecht-scraper) | 4 | **MIT** | GitHub Action que captura cambios del Bundesrecht | 🔵 la receta, no el corpus |
+
+🟢 **LO QUE RECUPERÉ, Y CÓMO LO PROBÉ (plantilla portable, Receta 160):**
+
+**EMEA — `JuSchG` (Jugendschutzgesetz), texto consolidado:**
+`data/items/juschg/BJNR273000002.xml`, commit `ce788fb` del **2026-12-11
+04:01:36**, **94.951 B**, `sha256 = ef60ad8d94663e934cb44c874f5f81ade7ae33e56aaea15604014c165f5a9d45`.
+**Bajado por DOS transportes independientes —`git` smart-HTTP y el CDN
+`raw.githubusercontent.com`— y los bytes son IDÉNTICOS (`cmp` limpio).** Metadatos
+internos del publicador: `<jurabk>JuSchG</jurabk>`, `ausfertigung-datum
+2002-07-23`, `builddate="20261009215511"` (consolidado a **2026-10-09**).
+
+**APAC — `게임산업진흥에 관한 법률` (Ley de Promoción de la Industria del Juego):**
+`법률/2006/게임산업진흥에 관한 법률/art-0033.md` (**1.150 B**, sha256 `6156aa1c5fbfc267888c…`),
+`art-0033-02.md` (**2.211 B**, sha256 `86fee3975f7a727cde9a…`) y el reglamento
+`대통령령/2006/…/art-0019-02.md` (**1.880 B**).
+
+⚠️ **EL LÍMITE, DICHO ENTERO Y EN TRES PARTES —ES LO QUE SEPARA ESTO DE UNA CITA
+DE BLOG:**
+1. **El checksum prueba integridad DESDE el espejo, no que el espejo bajara lo
+   que dice.** Es la misma reserva que `enterprise` declaró en su `2049-R5`, y la
+   mantengo. **Lo que yo añado es el segundo transporte**, que descarta
+   corrupción en el camino pero **no** la del origen.
+2. 🔴 **LAS FECHAS NO SON PRIMARIAS Y NO LAS PRESENTO COMO TALES.** El corpus
+   coreano declara que sólo **19 de 514** actos tienen historia completa y «los
+   demás, un texto actual cada uno»; la Ley del Juego es de los segundos. **Y
+   hay un defecto de instrumento encima** (`2047-R6`): en un clon `--depth 1`,
+   `git log -- <fichero>` atribuye **todos** los ficheros al único commit
+   disponible, así que me devolvió `1988-02-25` para el art. 33 —que es la fecha
+   del commit de notas de la Constitución que resultó ser HEAD—. **Una guarda
+   que lea esa fecha como la vigencia del artículo publica una fecha falsa.**
+   Las fechas de vigencia de este pass vienen de **prensa sectorial coreana** y
+   se citan como tales.
+3. **No leí el `별표 3의2`** (Anexo 3-2), que es donde el reglamento remite el
+   **contenido y método exactos** de la visualización ⇒ `2047-G1`, el hueco de
+   más valor que dejo.
+
+### Lo que el texto primario dice, y por qué cambia el producto
+
+**🇰🇷 `art. 33②`** obliga a quien produce, distribuye **o provee** el juego a
+mostrar, **«해당 게임물과 그 인터넷 홈페이지 및 광고ㆍ선전물마다»** —en el juego
+**Y** su web **Y** cada anuncio o material promocional—, **el tipo de ítem
+probabilístico y la información de probabilidad de suministro por tipo**, más lo
+que fije el reglamento. 📌 **«마다» (en CADA uno) es la palabra que decide la
+arquitectura: el número no es un campo de la ficha de tienda, es un dato que
+tiene que salir por TRES canales a la vez y mantenerse coherente entre ellos.**
+
+**🇰🇷 `art. 33의2`**, que es la parte que convierte el deber en riesgo contable:
+①の responsabilidad por daños si **no se muestra o se muestra EN FALSO
+(«거짓으로 표시»)**, *salvo que el operador pruebe ausencia de dolo o culpa*
+⇒ **CARGA DE LA PRUEBA INVERTIDA, leída del texto, no de la prensa**; ② el
+tribunal puede fijar un importe razonable cuando probar la cuantía sea «muy
+difícil por su naturaleza»; ③ si la infracción se aprecia **dolosa**, el
+tribunal puede fijar **hasta 3 veces** ese importe; ④ **seis factores
+obligatorios**, y el sexto es **«게임물사업자의 피해구제 노력의 정도»** (el grado
+de esfuerzo del operador en reparar el daño); ⑤ el MCST puede operar un **centro
+de denuncia y reparación**. 🥇 **El factor ④.6 es un gancho de producto directo
+y es la Receta 163: un expediente de reparación auditable no es cosmética, es el
+único de los seis factores que el proveedor puede mover DESPUÉS del incidente.**
+⚠️ **La prensa escribe «2 a 3 veces»; el texto dice «3배를 넘지 아니하는 범위»,
+o sea HASTA 3. Cito el texto.**
+
+**🇰🇷 Reglamento `art. 19의2`** añade al deber **el total o el período** cuando
+el ítem es limitado, y **exime** sólo a quien sea **PYME del sector** *y* tenga
+**ingreso medio anual de los últimos 3 años ≤ 100 millones de KRW** ⇒ **el umbral
+es tan bajo que la exención es de aficionado, no de estudio indie**; y remite
+contenido y método al **별표 3의2**. El ámbito son juegos **provistos por red de
+información y comunicaciones** (quedan fuera las salas de arcade).
+
+**🇩🇪 `JuSchG § 10b(3)`** manda ponderar, en la evaluación de perjuicio al
+desarrollo, los riesgos **«durch Kauffunktionen, durch glücksspielähnliche
+Mechanismen, … sowie durch nicht altersgerechte Kaufappelle»**. **🇩🇪 `§ 14(2a)`**
+manda etiquetar, **por encima de los tramos de edad**, con **símbolos y otros
+medios** que indiquen **los motivos esenciales** de la clasificación. **🇩🇪
+`§ 12(2)`** obliga a los servicios digitales que distribuyen juegos a **señalar
+de forma clara la etiqueta existente**. 🔴 **Y el dato que lo cierra: la palabra
+`Lootbox` aparece CERO veces en la ley, y `Glücksspiel` UNA.** 📌 **La ley
+alemana no nombra la caja de botín: la describe por su mecánica y delega la
+calificación en un tercero. La coreana la nombra («확률형 아이템») y exige un
+número. El mismo objeto, dos técnicas legislativas opuestas, y sólo una produce
+un dato que una máquina pueda comprobar.**
+
+**🇩🇪 `§ 24a`** importa el **art. 28(1) del DSA (Reglamento (UE) 2022/2065)** y
+designa a la **Bundeszentrale für Kinder- und Jugendmedienschutz** como autoridad
+competente para su ejecución ⇒ **el puente verificable entre la ley nacional y el
+derecho de la Unión está DENTRO del texto nacional, con su referencia al DOUE.**
+
+### El resto de la cadena, y su sustrato real
+
+| Eslabón | Pieza | ★ | Licencia (bytes) | Estado |
+| --- | --- | --- | --- | --- |
+| Medir / modelar la tasa | [`sr229/gacha-prng`](https://github.com/sr229/gacha-prng) | 10 | **MIT** 1.069 B → **1.020 / `fe2a9817987f`** | ✅ mapea la distribución real del RNG de un juego publicado (Arknights) |
+| Modelar rate-ups | [`allemandi/gacha-engine`](https://github.com/allemandi/gacha-engine) | 3 | **MIT** 1.066 B → **1.020 / `fe2a9817987f`** | ✅ *type-safe*, pensado para entender tasas |
+| **Publicar el número** | [`zsjy947/PTCG-gacha-simulator`](https://github.com/zsjy947/PTCG-gacha-simulator) | 4 | **MIT** (código) + **CC0** (tabla de cartas) | 🥇 **el ÚNICO artefacto del censo cuyo README reclama `概率公示` (divulgación oficial de probabilidad): licencia partida código/dato, que es exactamente la forma correcta** |
+| Declarar origen IA | [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | 467 | **MIT 1.083 B + Apache 11.335 B (dual)** | ✅ **el cimiento de la mitad de la IA** |
+| Detectar origen IA | [`hikaku-io/hikaku-extension`](https://github.com/hikaku-io/hikaku-extension) | 405 | **Apache-2.0** 11.358 B | ✅ corre **en local**, sin enviar la imagen |
+| Leer la ley | [`chrisryugj/korean-law-mcp`](https://github.com/chrisryugj/korean-law-mcp) | 2.987 | **MIT** 1.062 B → **1.020 / `fe2a9817987f`** | ✅ verifica la cita contra el original |
+| Mapear obligaciones | [`iamupd/law-search`](https://github.com/iamupd/law-search) | 1 | **MIT** | 🔵 único que nombra «mapeo de ítems de obligación» |
+
+🔴 **EL HUECO ESTRUCTURAL, DICHO COMO VEREDICTO:** de los siete eslabones de la
+cadena, **seis tienen pieza permisiva y usable y el séptimo —probar que se
+declaró— no tiene ninguna.** No hay un solo repo que emita un **registro
+inmutable y fechado de qué probabilidad se publicó, en qué canal y cuándo**, que
+es precisamente lo que el art. 33의2① obliga a poder rebatir y lo que el art.
+33의2④.6 premia. **Y es construible en una semana sobre `c2pa-rs` + un `append-only
+log`: es la Receta 162 y el hueco de producto más limpio del pass.**

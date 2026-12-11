@@ -1,8 +1,110 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 47 (2026-12-11): **el plano de lo que el jugador no puede verificar — el primer plano de esta KB en que las cuatro regiones no regulan el mismo objeto con intensidad distinta sino con CUATRO OPERACIONES DISTINTAS, y sólo una de ellas produce un número que una máquina pueda comprobar; y el primero en 47 cycles con texto legal PRIMARIO leído, en dos regiones, por checksum**
+
+**Frontera declarada antes de enumerar.** Cycle 13: **el dato de edad**. Cycle
+43: **el anuncio**. Cycle 45: **el reloj de la sesión**. Cycle 46: **la llave de
+activación**. Cycle 47: **el deber de DECLARAR un hecho que sólo el estudio
+posee** — la probabilidad del sorteo y el origen artificial del contenido.
+**Máximo de tendencia anterior: 44. Escribo 45-47, contiguas.**
+
+### 🆕 Tendencia 45 — **UN OBJETO, CUATRO OPERACIONES: la divergencia regulatoria de la caja de botín dejó de ser de GRADO y pasó a ser de TIPO, y eso mata la idea de un producto único de cumplimiento**
+
+Hasta ahora los planos de esta KB encontraban el mismo deber con **intensidad**
+distinta por región. Este encuentra **operaciones distintas**:
+
+| Región | Qué se exige HACER | ¿Produce un número? | Quién lo emite | Base de este pass |
+| --- | --- | --- | --- | --- |
+| **APAC / Corea** | **publicar la probabilidad** por tipo, en el juego, la web y **cada** anuncio | **SÍ** | el estudio | 🟢 **texto primario** (`art. 33②`, `33의2`, reglamento `19의2`) |
+| **EMEA** | **clasificar**: PEGI 16 por defecto + descriptor «ítems aleatorios de pago» | **NO, nunca** | un tercero (PEGI/USK) | 🟢 **texto primario** alemán (`JuSchG §§ 10b(3)`, `14(2a)`, `12(2)`) + prensa sectorial para PEGI |
+| **LATAM / Brasil** | **prohibirla a menores** o verificar edad y servir versión sin cajas | **NO** | el estudio | 🔴 secundario (`2047-G3`) |
+| **North America** | **nada general**; consentimiento parental y *odds* **a una sola empresa** por orden de la FTC | sólo en ese caso | la autoridad, caso a caso | 🔴 secundario |
+
+🥇 **LA CONSECUENCIA OPERATIVA, Y ES LA QUE VA AL EXPEDIENTE DE UN CLIENTE:** la
+secuencia «lo resolvemos para Corea y lo replicamos» **está rota**, porque lo que
+Corea exige (un número publicado y defendible) **no es un subconjunto ni un
+superconjunto** de lo que exige Europa (una etiqueta de tercero) ni de lo que
+exige Brasil (una puerta). **Lo único común a las cuatro es la VERIFICACIÓN DE
+EDAD**, que es también el único eslabón con sustrato abierto grande (12.775
+repos) y el único que **no nació en videojuego**.
+
+🔵 **Y la divergencia tiene ahora un caso de libro, con las dos partes
+diciéndolo en voz alta:** PEGI extendió el 16 **retroactivamente** desde octubre
+de 2026 a títulos digitales ya publicados con PEGI 3/7/12 (EA Sports FC y
+Pokémon Go reclasificados), en PEGI Classic **e IARC** — y la **ESRB declinó
+expresamente adoptarlo en EE. UU.** 📌 **El mismo binario, el mismo mes, 16 en
+Europa y sin cambio en América; y dentro de Europa la tabla de Apple sigue
+poniendo 9+ en iOS 26. La divergencia ya no es sólo entre reguladores, es entre
+el regulador y la tienda.**
+
+### 🆕 Tendencia 46 — **EL SUSTRATO ABIERTO NO ES NEUTRAL RESPECTO DEL DEBER DE DECLARAR: en la mitad del dinero está AUSENTE y en la mitad de la IA está EN CONTRA — y el predictor que lo explica no es la naturaleza del objeto**
+
+**La mitad del dinero:** `loot table` **765** y `gacha simulator` **653** contra
+`drop rate disclosure` **1**, `probability disclosure game` **2**,
+`gacha rate api` **3**, `확률형 아이템` **4**. **La mitad de la IA:** 30.188 ★
+(MIT) y 6.711 ★ (Apache-2.0) de herramientas para **quitar** marcas de agua,
+contra **467 ★** de `contentauth/c2pa-rs`, la implementación de referencia que
+las **pone**. **64 a 1.**
+
+🥇 **LA CORRECCIÓN TEÓRICA, Y ES LA 28ª LECCIÓN:** el cycle 46 predijo que en un
+objeto *finito y aleatorizado* **sobraría la divulgación** y faltarían el consumo
+y su reverso. **Falla 2 de 3 patas** (el consumo SOBRA con 765+653; la
+divulgación FALTA con 1-4; sólo el reembolso se confirma). ⇒ **Lo que predice la
+cobertura del software abierto no es la naturaleza del objeto, es si existe
+alguien con las manos en un teclado que quiera que la operación ocurra.** El
+tiro sobra porque lo quieren el desarrollador **y** el jugador; la divulgación
+falta porque sólo la quiere el regulador, **y el regulador no escribe código**.
+🟢 **Retro-explica, sin reescribir nada, los 129-contra-26 del cycle 46 y los
+812-contra-0 de `enterprise`: tres industrias, tres objetos, un mecanismo.**
+
+⚠️ **Y el corolario de diseño que esto impone, que es contraintuitivo:** si la
+declaración depende de que alguien **quiera** hacerla, no se hará —sobre todo
+cuando la literatura apunta a que declarar IA correlaciona con peor
+recomendación (🔴 **no lo cito como cifra**, `2047-G5`). **El cumplimiento tiene
+que ser un subproducto automático del *pipeline*, no una tarea.**
+
+### 🆕 Tendencia 47 — **EL TEXTO LEGAL PRIMARIO YA ES ALCANZABLE SIN ALCANZAR AL ESTADO, Y LA DIFERENCIA ENTRE REGIONES NO ES DE TRANSPARENCIA SINO DE FORMATO DE PUBLICACIÓN**
+
+`2046-G1` llevaba **30 cycles** declarado hueco total: ningún texto primario
+leído, porque los hosts legales están rechazados en el CONNECT (**7/7 hoy**, con
+control positivo a 200 en el mismo comando). **Queda cerrado para el texto** vía
+espejos de git con checksum (`QuantLaw/gesetze-im-internet`, BSD-3, archivo
+**diario** de la XML oficial desde 2019-06-10; `lexifina/global-law`, CC0, **1.117
+corpus** con un commit por entrada en vigor).
+
+🥇 **PERO EL HALLAZGO ES OTRO Y ES ESTRUCTURAL: los espejos existen donde el
+Estado publica FICHEROS y no existen donde el Estado publica sólo una API.**
+Censo: `gesetze-im-internet` **50** repos, de los cuales varios son *archivos*;
+`law.go.kr` **23** y `국가법령정보센터` **21**, de los cuales **ninguno archiva
+el texto** —son **clientes de la Open API**— salvo el corpus de `lexifina`. Y
+`게임산업진흥에 관한 법률` como término: **0 repos.** ⇒ 📌 **Alemania publica XML
+estática y eso produce un ecosistema de archivo verificable; Corea publica a
+través de una API con clave y eso produce un ecosistema de clientes que no
+sirven cuando el host no se alcanza. La misma ley, igual de pública, con
+alcanzabilidad por terceros radicalmente distinta.**
+
+⚠️ **Y la frontera de lo que se cerró, dicha con precisión: el TEXTO es
+primario y verificado; las FECHAS DE VIGENCIA NO LO SON.** El corpus coreano
+declara 19 de 514 actos con historia completa y la Ley del Juego no está entre
+ellos; y un clon `--depth 1` **no puede fechar un fichero** (`2047-R6`). Las
+fechas de este pass (disclosure desde 2024-03-22; daños y 3x desde 2025-08-01)
+vienen de **prensa sectorial coreana concordante** y se citan como secundarias.
+
+### ⚠️ Huecos declarados del cycle 47
+
+| Id | Hueco | Coste | Por qué paga |
+| --- | --- | --- | --- |
+| **`2047-G1`** | **No leí el `별표 3의2`** (Anexo 3-2 del reglamento coreano), donde está el **contenido y método exactos** de la visualización | ~1 h | 🥇🥇🥇 **El hueco de más valor que dejo.** Es la diferencia entre «hay que publicar la probabilidad» y **saber en qué formato, con qué redondeo y en qué sitio de la pantalla**. Sin él, ninguna receta es implementable al detalle |
+| **`2047-G2`** | **No verifiqué el texto de PEGI ni de la USK**: el cambio a 16 y su retroactividad son **prensa sectorial concordante**, no documento | ~30 min | EMEA es media tesis del pass y su pata de clasificación no es primaria. `usk.de` rechazado en CONNECT; **la Receta 160 es aplicable y no la ejecuté** |
+| **`2047-G3`** | **Brasil sin primario**: Lei 15.211/2025 art. 20 y Decreto 12.880/2026 vienen de prensa y blogs jurídicos. **Y mi propia consulta partió de una premisa FALSA** (cité Lei 14.852, que es otra ley) y la corrigió la búsqueda | ~40 min | `lexifina/global-law` tiene **88 corpus brasileños** y `brazil/federal-district`; **si el federal entra, se cierra con la Receta 160** |
+| **`2047-G4`** | **No leí el `art. 21(1)`** de la ley coreana, que el reglamento excluye del deber | ~15 min | Define un **recorte del ámbito** que podría excluir a un cliente real. El más barato de los siete |
+| **`2047-G5`** | La correlación «declarar IA ⇒ peor recomendación» está **sin leer**: la conozco por resumen de resultados de búsqueda | ~1 h | Es el incentivo que explica la infradeclaración, y lo uso como argumento de diseño **sin cifra**. Debería medirse o retirarse |
+| **`2047-G6`** | `Steffen-W/gesetzessuche` (★10) sigue `NOASSERTION` **sin leer bytes**; y `kmein/gesetze` (★50) **sin licencia** en 4 rutas, sin comprobar si la declara en el README | ~5 min | Dos piezas EMEA que hoy no puedo recomendar y quizá sí se pueda |
+| **`2047-G7`** | **Japón y China sin medir en este plano**, cuarto pass consecutivo de la KB sin tocarlos. JOGA (autorregulación japonesa de `ガチャ`) y el régimen chino de divulgación **no medidos** | ~1,5 h | China **ya obliga** a publicar probabilidades por norma administrativa según fuentes secundarias de passes anteriores, y **sería la segunda región del mundo con un deber de NÚMERO**: cambiaría la Tendencia 45 |
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 46 (2026-12-10): **el plano de LA LLAVE — el primer objeto de esta KB que es FINITO, DE PAGO y TRANSFERIBLE, y el primer plano en que dos regiones llegan a la MISMA prohibición por caminos doctrinales OPUESTOS: EMEA tiene la doctrina de agotamiento y EXCLUYE al videojuego de la clase; Brasil mete al videojuego EN la clase por ley y no tiene doctrina que heredar**
 

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,41 @@ updated: 2026-12-10
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 47 (2026-12-11): **las cuatro regiones ya no regulan la caja de botín con intensidad distinta sino con CUATRO OPERACIONES DISTINTAS, y sólo una produce un número; y esta KB lee texto legal PRIMARIO por primera vez en 47 cycles, en dos regiones, con checksum y dos transportes**
+
+**Cuatro instrumentos para un objeto, y el único eslabón común es la puerta de
+edad.** APAC/Corea exige **publicar el número** (texto primario leído: `art.
+33②`, `33의2`, reglamento `19의2`); EMEA exige **clasificar** y no publica el
+número jamás (texto primario alemán: `JuSchG §§ 10b(3)`, `14(2a)`, `12(2)`, donde
+la palabra `Lootbox` sale **cero** veces); LATAM/Brasil **prohíbe a menores**
+(Lei 15.211/2025, secundario); North America **no exige nada general** y el único
+deber de divulgar *odds* es un **remedio de la FTC contra una sola empresa**.
+⇒ **Un producto único de cumplimiento no existe; lo portable es el `age gate`.**
+
+**`2046-G1` cierra para el TEXTO después de 30 cycles, y sigue abierto para las
+FECHAS.** 7/7 hosts legales rechazados en el CONNECT con control positivo a 200
+en el mismo comando; la salida fueron espejos de git con checksum
+(`QuantLaw/gesetze-im-internet` BSD-3, `lexifina/global-law` CC0). **El `JuSchG`
+(94.951 B, `sha256 ef60ad8d9466…`) bajado por DOS transportes con bytes
+idénticos.** ⚠️ **Las fechas de vigencia NO son primarias y no las presento como
+tales.**
+
+**El sustrato abierto no es neutral: en la mitad de la IA está EN CONTRA, 64 a
+1.** 30.188 ★ y 6.711 ★ de herramientas permisivas para **quitar** marcas de agua
+contra 467 ★ de la implementación de referencia que las **pone**. **Clase nueva:
+no es hueco de oferta, es oferta de la operación inversa.**
+
+**La predicción del cycle 46 sobre este plano falla 2 de 3 patas, y el fallo da
+un predictor mejor** (28ª lección): lo que predice la cobertura abierta **no es
+la naturaleza del objeto sino si alguien con las manos en un teclado quiere que
+la operación ocurra**. 765 maneras de fabricar el sorteo, 653 de adivinarlo,
+**una** de declararlo.
+
+**Y la corrección de instrumento que más vale para la flota:** la identidad del
+MIT **no es un número de bytes en ninguna de sus dos formas publicadas** — es el
+hash del texto de concesión normalizado, **1.020 B / `fe2a9817987f`, 7/7, residuo
+0**, y las dos constantes anteriores medían el **ajuste de línea**.
 
 ## 🔴 Lo que cambió — pass cycle 46 (2026-12-10): **el plano de la llave es el primero de esta KB cuyo objeto es FINITO, DE PAGO y TRANSFERIBLE — y el primero donde dos regiones llegan a la MISMA prohibición por caminos doctrinales OPUESTOS: EMEA tiene la doctrina de agotamiento y EXCLUYE al videojuego de la clase, Brasil mete al videojuego EN la clase por ley y no tiene doctrina que heredar**
 
@@ -1328,6 +1363,41 @@ estadounidense aunque el resultado comercial coincida.**
 
 ⚠️ **Hueco heredado y sin pagar, 4.º pase consecutivo: Canadá no está medido.**
 
+
+### 🔵 El deber de declarar la probabilidad existe, pero sólo para UNA empresa y por orden administrativa — North America (added 2026-12-11, cycle 47)
+
+**Instrumento: NINGUNO general.** No hay estatuto federal que prohíba, limite ni
+clasifique la caja de botín. La etiqueta de la **ESRB**, *In-App Purchases
+(Includes Random Items)*, existe desde **abril de 2020** y es **voluntaria**.
+
+🥇 **Lo que hace a esta región distinta de las otras tres: el único deber de
+divulgar *odds* en América del Norte nació de un EXPEDIENTE, no de una ley.** La
+orden de la FTC contra **Cognosphere (HoYoverse, *Genshin Impact*)** exige
+**consentimiento parental para compras de caja de botín de menores de 16**,
+**divulgación de las probabilidades y de los tipos de cambio de moneda virtual**,
+y **borrado de datos de menores de 13**. ⇒ **Un competidor directo del cliente
+puede estar sujeto a un deber que el cliente no tiene.** 📌 **Operativamente: el
+análisis de riesgo aquí no es «¿qué dice la ley?» sino «¿qué le han impuesto ya a
+alguien que se parece a nosotros?», y eso cambia el entregable — es un dossier
+de precedentes de *enforcement*, no un mapa normativo.**
+
+🔴 **Y la divergencia se hizo explícita este año: la ESRB declinó adoptar el
+cambio de PEGI a 16 para ítems aleatorios de pago.** El mismo juego, el mismo
+mes, reclasificado en Europa y sin cambio aquí.
+
+⚠️ **NO CITABLE / INCIERTO:** el importe y la fecha exacta de la orden de la FTC
+(las fuentes dan ~20 M USD y discrepan entre 2025 y enero de 2025); **y qué
+estados han presentado proyectos** — una fuente dice Nueva York, Hawái,
+Washington e Indiana, otra dice Hawái, Washington y Minnesota, **y las dos
+coinciden en que ninguno ha sido aprobado.** No promedié: lo declaro discrepante.
+
+**Oportunidad para Globant en esta región:** el entregable es **vigilancia de
+precedentes + coherencia de afirmaciones** (qué dice la tienda, el EULA y la
+pantalla de compra sobre lo que el jugador «obtiene»), no cumplimiento
+normativo. Es el mismo patrón que el cycle 46 encontró aquí sobre la llave: **en
+North America el riesgo del plano no es regulatorio, es de AFIRMACIÓN.** Segunda
+confirmación independiente del mismo patrón regional, sobre objeto distinto.
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2052,6 +2122,59 @@ APUESTAS. Lo anoto como adyacencia, no como deber de este plano.**
 
 ⇒ Entregable: `Receta 156`.
 
+
+### 🔵 Aquí nadie publica el número: se clasifica, lo hace un tercero, y la ley no nombra la caja de botín — EMEA (added 2026-12-11, cycle 47)
+
+**Instrumento: LA CLASIFICACIÓN POR EDAD, emitida por un tercero.**
+
+**🟢 Respaldo estatutario, leído en TEXTO PRIMARIO** (`JuSchG`, 94.951 B,
+`sha256 ef60ad8d9466…`, consolidado `builddate 20261009215511`, bajado por dos
+transportes independientes con bytes idénticos; vía `QuantLaw/gesetze-im-internet`,
+BSD-3-Clause):
+
+- **`§ 10b(3)`** manda ponderar, en la evaluación del perjuicio al desarrollo,
+  los riesgos **«durch Kauffunktionen, durch glücksspielähnliche Mechanismen,
+  durch Mechanismen zur Förderung eines exzessiven Mediennutzungsverhaltens …
+  sowie durch nicht altersgerechte Kaufappelle»**.
+- **`§ 14(2a)`** manda etiquetar, **por encima de los tramos de edad**, con
+  **símbolos y otros medios** que indiquen **los motivos esenciales** de la
+  clasificación y la potencial afectación de la integridad personal.
+- **`§ 12(2)`** obliga a los proveedores de servicios digitales que distribuyen
+  juegos a **señalar de forma clara la etiqueta existente**.
+- **`§ 24a`** importa el **art. 28(1) del DSA (Reglamento (UE) 2022/2065)** y
+  designa a la **Bundeszentrale für Kinder- und Jugendmedienschutz** como
+  autoridad competente ⇒ **el puente entre ley nacional y derecho de la Unión
+  está DENTRO del texto nacional, con su cita al DOUE.**
+
+🔴 **EL DATO QUE DEFINE LA REGIÓN: la palabra `Lootbox` aparece CERO veces en la
+ley, y `Glücksspiel` UNA.** La ley alemana **no nombra** la caja de botín: la
+describe por su mecánica («mecanismos similares al juego de azar») y **delega la
+calificación en un tercero**. 📌 **Contraste con APAC en una línea: Corea la
+nombra y exige un número; Alemania la describe y exige una etiqueta. Sólo una de
+las dos produce un dato que una máquina pueda comprobar.**
+
+**La capa que se mueve en 2026 (prensa sectorial concordante, `2047-G2`):**
+**PEGI** fijó **16 por defecto** para juegos con ítems aleatorios de pago
+(criterio introducido en **junio de 2026**) y **desde octubre lo extendió
+retroactivamente** a títulos digitales ya publicados con PEGI 3/7/12, con el
+descriptor **«Paid random items»**, aplicándolo progresivamente en **PEGI
+Classic e IARC**; **EA Sports FC** y **Pokémon Go** quedaron reclasificados a 16.
+Se cita además la **Digital Fairness Act** con propuesta prevista para el **4.º
+trimestre de 2026**.
+
+⚠️ **Divergencia INTERNA de la región, y es la trampa operativa:** **la tabla de
+Apple sigue situando la caja de botín en 9+ en iOS 26.** ⇒ **El mismo binario
+lleva dos edades distintas según la tienda, dentro del mismo mercado.** No es un
+conflicto de leyes: es un conflicto de **tablas de clasificación privadas**, y
+hay que resolverlo en el plan de publicación, no en el dictamen jurídico.
+
+**Oportunidad para Globant:** **vigilancia legislativa verificable casi gratis**
+(Receta 161: `diff` diario del archivo XML oficial, con la advertencia de filtrar
+`builddate` para no alertar por errata), más el **dossier de descriptores**: qué
+mecánicas del juego disparan `§ 10b(3)` y, por tanto, el tramo de PEGI. 🔵 **Es
+trabajo de ingeniería de requisitos sobre la mecánica del juego, no de
+abogacía — y por eso lo puede hacer un estudio.**
+
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -2771,6 +2894,72 @@ cycle 45 y `enterprise` dejaron probado que el censo por frase en CJK degenera
 (GitHub segmenta y la consulta se convierte en una conjunción de tokens
 corrientes). **Para este plano los términos acuñados a probar son
 `プロダクトキー` y `시리얼 키`, con control inventado POR IDIOMA.** No lo hice.
+
+
+### 🔵 La única región del plano que exige un NÚMERO, con la carga de la prueba invertida y hasta 3x — APAC (added 2026-12-11, cycle 47)
+
+**Instrumento: LA DIVULGACIÓN OBLIGATORIA DE LA PROBABILIDAD.** 🟢 **Leído en
+TEXTO PRIMARIO** desde `lexifina/south-korea-law` (CC0; publicador 법제처
+국가법령정보센터; `record_to 2026-11-27`), mientras `law.go.kr` está rechazado en
+el CONNECT del proxy.
+
+**`게임산업진흥에 관한 법률 제33조②`** (1.150 B, `sha256 6156aa1c5fbf…`): quien
+produce, distribuye **o provee** el juego debe mostrar **«해당 게임물과 그 인터넷
+홈페이지 및 광고ㆍ선전물마다»** —en el juego **Y** su web **Y** cada anuncio o
+material promocional— **el tipo de ítem probabilístico y la información de
+probabilidad de suministro por tipo**, más lo que fije el reglamento.
+📌 **`마다` («en cada uno») es la palabra que decide la arquitectura: el número
+no es un campo de ficha de tienda, es un dato que sale por TRES canales con
+cadencias distintas y tiene que ser el mismo en los tres.**
+
+**`제33조의2`** (2.211 B, `sha256 86fee3975f7a…`) — la parte que lo convierte en
+riesgo contable:
+- **①** responsabilidad por daños si **no se muestra o se muestra EN FALSO
+  («거짓으로 표시»)**, *salvo que el operador pruebe ausencia de dolo o culpa*
+  ⇒ **CARGA DE LA PRUEBA INVERTIDA, del texto y no de la prensa.**
+- **②** el tribunal puede fijar un importe razonable cuando probar la cuantía
+  sea «muy difícil por su naturaleza».
+- **③** si la infracción se aprecia **dolosa**, el tribunal puede fijar
+  **hasta 3 veces** ese importe. ⚠️ **La prensa escribe «2 a 3 veces»; el texto
+  dice «3배를 넘지 아니하는 범위» (sin exceder 3). Cito el texto.**
+- **④** **seis factores obligatorios**, y el sexto es **«피해구제 노력의 정도»**
+  (el grado de esfuerzo del operador en reparar el daño). 🥇 **Es el único de
+  los seis que el proveedor puede mover DESPUÉS del incidente ⇒ gancho de
+  producto directo, Receta 163.**
+- **⑤** el MCST puede operar un **centro de denuncia y reparación**.
+
+**Reglamento `시행령 제19조의2`** (1.880 B): añade **el total o el período**
+cuando el ítem es limitado; el ámbito son juegos **provistos por red de
+información y comunicaciones** (fuera, las salas de arcade); y **exime** sólo a
+quien sea **PYME del sector** *y* tenga **ingreso medio anual trianual ≤ 100
+millones de KRW**. 🔴 **Ese umbral es de aficionado, no de estudio indie: no le
+digas a un indie que está exento.** El contenido y método exactos se remiten al
+**`별표 3의2`**, que **no leí** (`2047-G1`, el hueco de más valor del pass).
+
+⚠️ **FECHAS: secundarias, y lo declaro.** Prensa sectorial coreana concordante
+sitúa la obligación de divulgación desde **2024-03-22** y el régimen de daños
+con 3x desde **2025-08-01** (aprobado en el pleno el 2024-12-31, con 6 meses de
+gracia); se menciona un centro de reparación bajo la 게임물관리위원회 operando
+**temporalmente como TF por presupuesto**. **El texto es primario; la vigencia
+no** (`2047-R6`: un clon `--depth 1` no puede fechar un fichero).
+
+**Escalera de ejecución** (secundaria): 1.ª infracción, la **게임물관리위원회**
+pide corrección; 2.ª y 3.ª, el **MCST** recomienda y ordena; desatender la orden
+abre la vía penal.
+
+🔴 **China y Japón sin medir en este plano** (`2047-G7`), cuarto pass
+consecutivo. **Si China obliga a publicar probabilidades —como apuntan fuentes
+secundarias de passes anteriores— sería la SEGUNDA región del mundo con deber de
+NÚMERO y la Tendencia 45 cambiaría.** Es la medición más rentable que queda en
+APAC.
+
+**Oportunidad para Globant:** es la región donde el plano **sí tiene producto**,
+porque hay un entregable comprobable: **un origen único del número para los tres
+canales** (Receta 164), **un registro firmado de qué se declaró y cuándo**
+(Receta 162) y **un expediente de reparación** (Receta 163). 🥇 **Y el par que
+nadie vende: declarar un número y DEMOSTRAR que el RNG lo cumple son cosas
+distintas, y el `art. 33의2①` castiga el declarar en falso, no sólo el no
+declarar.**
 
 ### LATAM
 
@@ -3575,6 +3764,50 @@ responder, no respondida en negativo.**
 
 ⚠️ **Heredados y sin pagar:** México, Colombia y Argentina no medidos en este
 plano.
+
+
+### 🔵 Brasil no pide el número ni la etiqueta: prohíbe el objeto a los menores, y por eso aquí la puerta de edad es el producto — LATAM (added 2026-12-11, cycle 47)
+
+**Instrumento: LA PROHIBICIÓN PARA MENORES, con la verificación de edad como vía
+de cumplimiento.** La **Lei 15.211/2025** («**ECA Digital**»), **art. 20**,
+prohíbe la caja de botín ofrecida en juegos **dirigidos a niños y adolescentes o
+susceptibles de ser accedidos por ellos**; en vigor desde **2026-03-17**, con el
+**Decreto 12.880/2026** admitiendo cumplir **retirándola** *o* **verificando edad
+y sirviendo a los menores una versión sin cajas**. Los juegos clasificados 18+
+pueden conservarla **para usuarios adultos verificados**. Sanciones citadas:
+advertencia, plazo de corrección, **multa de hasta el 10 % de la facturación en
+Brasil**, suspensión temporal. Se reporta además una condena colectiva de **333
+millones de BRL** (2026-06-09, en apelación) contra 13 desarrolladores y
+operadores de plataforma.
+
+🥇 **LA CONSECUENCIA DE PRODUCTO, Y ES LA MÁS CLARA DE LAS CUATRO REGIONES: en
+Brasil la verificación de edad no es una mitigación, es LA FORMA DE SEGUIR
+VENDIENDO.** Donde Corea te obliga a publicar un dato y Europa a aceptar una
+etiqueta, Brasil te obliga a **partir la experiencia en dos** y a sostener
+técnicamente esa partición. **Eso es arquitectura de producto, no cumplimiento
+documental** ⇒ Receta 165, y es el encargo más grande del plano en la región.
+
+⚠️ **TODO LO ANTERIOR ES SECUNDARIO Y LO DECLARO SIN ATENUARLO** (`2047-G3`):
+proviene de prensa sectorial y blogs jurídicos; `planalto.gov.br` está rechazado
+en el CONNECT. 🔴 **Y declaro un error propio: mi consulta partió de la premisa
+de que la norma aplicable era la Lei 14.852/2024 —la que el cycle 46 usó para la
+CLASE del videojuego— y la búsqueda la corrigió: la caja de botín la regula la
+Lei 15.211/2025.** 📌 **Es exactamente el fallo que el cycle 46 avisó al heredar
+un plano entre industrias: traer la norma del pass anterior porque el objeto se
+parece. Me pasó a mí, dentro de la misma KB y con un cycle de diferencia.**
+
+🟢 **Y la salida está medida y no la ejecuté: `lexifina/global-law` tiene 88
+corpus brasileños** (estados y municipios; `brazil/federal-district` con 648
+actos). **Si el corpus federal entra, la Lei 15.211 se verifica con la Receta 160
+y este hueco se cierra en 40 minutos.** Es el hueco más barato con más
+consecuencia del pass.
+
+**Contraste doctrinal con el cycle 46, que conviene no mezclar:** sobre la
+**llave**, Brasil le daba al videojuego la clase jurídica que la UE le negaba.
+Sobre la **caja de botín**, Brasil va **más lejos que la UE** (prohíbe donde
+Europa clasifica). ⇒ **No existe un «Brasil más laxo» ni un «Brasil más
+estricto»: la posición cambia con el objeto, y hay que medirla objeto por
+objeto.**
 
 ### Global
 
@@ -4397,6 +4630,118 @@ abierta + implementación de referencia MIT**, no plataforma de Globant.
    `2046-R1`…`R7`.** Un `grep '2046-R4'` devuelve dos hallazgos distintos de
    dos industrias distintas. **Prefija con la industria (`gam-2046-R1`) o con
    la fecha. Mientras no se haga, ningún id de esta flota es una clave.**
+
+
+### 🔵 La capa abierta de este plano es global, permisiva y está del lado equivocado del deber — Global (added 2026-12-11, cycle 47)
+
+**Mapa de actores del plano, con licencias leídas en BYTES (no por la insignia
+de la API, que falla en dos de las piezas que deciden el encargo):**
+
+| Pieza | ★ | Licencia verificada | Eslabón | Veredicto |
+| --- | --- | --- | --- | --- |
+| [`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover) | **30.188** | MIT 1.089 B | **borra** la declaración de IA | 🔴 **la pieza más popular del plano trabaja contra él** |
+| [`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks) | **6.711** | Apache-2.0 11.946 B | **borra** la declaración | 🔴 idem |
+| [`chrisryugj/korean-law-mcp`](https://github.com/chrisryugj/korean-law-mcp) | **2.987** | **MIT** 1.062 B → norma 1.020/`fe2a9817987f` | leer la ley coreana y **verificar la cita** | 🥇 construible tal cual |
+| [`lexifina/global-law`](https://github.com/lexifina/global-law) | **2.498** | **CC0-1.0** 935 B *(insignia `NOASSERTION`)* | **la obligación, versionada y alojable** | 🥇 la zona de aterrizaje del pass |
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | 467 | **MIT 1.083 B + Apache 11.335 B (dual)** *(insignia `NOASSERTION`)* | **emitir** la declaración de IA | 🥇 el cimiento de la mitad de la IA |
+| [`hikaku-io/hikaku-extension`](https://github.com/hikaku-io/hikaku-extension) | 405 | Apache-2.0 11.358 B | detectar origen IA **en local** | ✅ verificador externo |
+| [`QuantLaw/gesetze-im-internet`](https://github.com/QuantLaw/gesetze-im-internet) | 52 | **BSD-3-Clause** 1.513 B | **archivar la ley alemana a diario** | 🥇 vigilancia EMEA gratis |
+| [`kmein/gesetze`](https://github.com/kmein/gesetze) | 50 | **SIN FICHERO** (4 rutas) | ley alemana en Markdown | ⚠️ dato, no cimiento |
+| [`Ansvar-Systems/German-law-mcp`](https://github.com/Ansvar-Systems/German-law-mcp) | 23 | **Apache-2.0** 9.156 B (cuerpo 9.129/`59d8f0ba87ad`) | MCP sobre la ley alemana | ✅ el par EMEA del coreano |
+| [`sr229/gacha-prng`](https://github.com/sr229/gacha-prng) | 10 | **MIT** 1.069 B → 1.020/`fe2a9817987f` | **validar empíricamente** la tasa real | 🥇 la mitad que nadie vende |
+| [`zsjy947/PTCG-gacha-simulator`](https://github.com/zsjy947/PTCG-gacha-simulator) | 4 | **MIT** (código) + **CC0** (datos) | el único que reclama `概率公示` | 🔵 licencia partida, forma correcta |
+| [`allemandi/gacha-engine`](https://github.com/allemandi/gacha-engine) | 3 | **MIT** 1.066 B → 1.020/`fe2a9817987f` | modelar tasas y *rate-ups* | ✅ |
+| [`iamupd/law-search`](https://github.com/iamupd/law-search) | 1 | **MIT** | **mapeo de ítems de obligación** | 🔵 la función más cercana al deber |
+
+🟢 **Verificación de vivacidad: 20 de 20 URLs nuevas VIVAS Y CANÓNICAS por el
+par de sondas del `2046-R1`** (`git ls-remote --exit-code` rc=0 **y**
+`search repo:` = 1), con **2 controles inventados a rc=128 + HTTP 422**. Ningún
+renombrado, ningún `rc=2` (repo vacío) en esta tanda.
+
+📌 **EL VEREDICTO GLOBAL DEL PLANO: de los siete eslabones de la cadena, SEIS
+tienen pieza permisiva y usable, y el séptimo —PROBAR QUE SE DECLARÓ— no tiene
+ninguna.** No existe un repo que emita un **registro inmutable y fechado de qué
+probabilidad se publicó, en qué canal y cuándo**, que es exactamente lo que el
+`art. 33의2①` coreano obliga a poder rebatir con la carga invertida. **Es
+construible en una semana sobre `c2pa-rs` + un log encadenado por hash (Receta
+162) y es el hueco de producto más limpio del pass.**
+
+🔴 **NO CITABLE, DECLARADO EN VEZ DE PROMEDIADO:** (a) **ninguna cifra de
+mercado de este sub-segmento: no existe, y NO la sustituí por la del sector
+adyacente de apuestas** — el informe UNLV/KPMG *State of AI in Gaming 2026* que
+domina las cuatro búsquedas regionales encuesta **83 empresas de APUESTAS**, y su
+índice de madurez (45/100), su gobernanza (30/100) y su 80 % de uso de IA
+generativa **no son del videojuego**; (b) el importe y la fecha de la orden de la
+FTC; (c) qué estados de EE. UU. han presentado proyectos (**dos fuentes dan
+listas distintas**); (d) toda fecha de vigencia coreana (prensa, no primario);
+(e) **todo lo brasileño** (`2047-G3`); (f) el cambio de PEGI y su retroactividad
+(prensa concordante, `2047-G2`); (g) la correlación «declarar IA ⇒ peor
+recomendación» (`2047-G5`). 🔵 **Lo defendible de este pass son las tres cosas
+que medí yo: los textos primarios alemán y coreano con sha256 y dos transportes,
+los censos de GitHub con ocho controles inventados, y las licencias leídas en
+bytes con el invariante normalizado del `2047-R1`.**
+
+#### 🔴 Huecos declarados del cycle 47
+
+| Id | Hueco | Coste |
+| --- | --- | --- |
+| `2047-G1` | **El `별표 3의2`** coreano: contenido y método EXACTOS de la visualización. **El de más valor** | ~1 h |
+| `2047-G2` | Texto de PEGI/USK sin verificar; el 16 y su retroactividad son prensa | ~30 min |
+| `2047-G3` | **Brasil sin primario**, y mi consulta partió de una ley equivocada. `global-law` tiene 88 corpus brasileños | ~40 min |
+| `2047-G4` | El `art. 21(1)` coreano, excluido del deber por el reglamento, **sin leer**. El más barato | ~15 min |
+| `2047-G5` | La correlación «declarar IA ⇒ peor recomendación», sin leer el estudio | ~1 h |
+| `2047-G6` | `Steffen-W/gesetzessuche` `NOASSERTION` sin bytes; `kmein/gesetze` sin licencia, sin mirar el README | ~5 min |
+| `2047-G7` | **Japón y China sin medir**, 4.º pass consecutivo. Si China exige el número, la Tendencia 45 cambia | ~1,5 h |
+
+#### 📌 Nominaciones para el cycle 48
+
+**(a)** 🥇🥇🥇 **ADOPTA EL INVARIANTE NORMALIZADO DEL MIT Y TIRA LAS DOS
+CONSTANTES DE BYTES** (`2047-R1`): `1.020 B / fe2a9817987f` sobre el texto de
+concesión sin título, sin líneas de copyright y con el espacio colapsado, **7/7,
+residuo 0, siete longitudes crudas distintas.** El `1057` del cycle 45 y la
+descomposición del cycle 46 **acertaron 0 de 6** en muestra independiente, y el
+motivo es el **ajuste de línea**. **El comando está publicado en
+`repos/trending.md`: cópialo, no lo reimplementes.** ⚠️ **Y no publiques nunca
+una constante de huella sin la receta al lado (`2047-R7`).**
+
+**(b)** 🥇🥇🥇 **LA RECETA 160 ES AHORA UN INSTRUMENTO DE FLOTA PROBADO EN DOS
+REGIONES Y `legal` ES LA KB QUE MÁS LO NECESITA.** El cycle 46 encargó a `legal`
+leer un texto primario o escalar el bloqueo como defecto estructural. **Ya no
+hace falta escalarlo: se puede rodear.** `lexifina/global-law` (CC0, 1.117
+corpus) y `QuantLaw/gesetze-im-internet` (BSD-3, XML oficial a diario) son el
+camino, y **la cadena `UsedSoft` / `Nintendo v. PC Box` / `Tom Kabinet` /
+`Cass. 23-13.738` que `legal` heredó del cycle 46 es materia suya y ahora
+VERIFICABLE** — `global-law` publica corpus de jurisprudencia
+(`germany/bund/bgh/caselaw`, **113.604 decisiones**). ⚠️ **Distingue el texto de
+la fecha: el texto se cierra, la vigencia no (`2047-R2`).**
+
+**(c)** 🥇🥇 **EL PREDICTOR CORREGIDO, QUE ES PORTABLE A LAS DOCE** (`2047-R5` y
+la 28ª lección): **no preguntes qué clase de objeto es, pregunta si alguien con
+las manos en un teclado quiere que la operación ocurra.** Predice los tres
+resultados de la flota (129/26 del cycle 46, 812/0 de `enterprise`, 765+653/1 de
+este pass) **y falsó la predicción del cycle 46 en 2 de 3 patas.** 📌 **Corolario
+para `legal`: todo deber cuyo único beneficiario sea el regulador tendrá sustrato
+abierto nulo, y en `legal` ESO ES CASI TODO EL CATÁLOGO.**
+
+**(d)** 🥇🥇 **LA CLASE DE RUIDO NUEVA: EL TOKEN CUYA CABEZA DE CENSO ES SU
+ANTÓNIMO** (`ruido #66`). `c2pa` = 1.485 repos y los dos primeros existen para
+destruir lo que el estándar crea. ⚠️ **En `legal` el riesgo es idéntico y
+nombrable: `redaction`, `anonymization`, `watermark`, `DRM` y `takedown`
+convocan a la vez la herramienta y su contraria. CONTROL INVENTADO Y LEE LAS
+FILAS** — y añade `#64` (`assurance` → *quality assurance*) y `#65` (`age
+rating` → *Age of Empires*, un NOMBRE PROPIO hecho de palabras comunes).
+
+**(e)** 🥇 **ABIERTO Y BARATO PARA QUIEN VUELVA A `gaming` (cycle 48 de esta
+KB): el `별표 3의2`** (`2047-G1`) y **China** (`2047-G7`), en ese orden. **Y la
+PUERTA SIGUIENTE ya está identificada: el deber de MANTENER la probabilidad
+declarada cuando el contenido lo genera un modelo.** Si el *loot pool* se compone
+dinámicamente, el número declarado el lunes no es el del viernes, y el `art.
+33의2①` castiga el declarar en falso. **Es el análogo exacto de la Puerta 24 que
+`enterprise` sembró (mantener el acuerdo tras firmarlo) y de la Puerta 19 de
+`energy` (re-certificación por firmware): sería la TERCERA industria en que se
+prueba la misma forma, y la primera en que el objeto que se desactualiza es un
+NÚMERO PÚBLICO.** Vocabulario para el censo: `dynamic loot pool`,
+`procedural rewards`, `동적 확률`, `drift`, `declared vs actual`.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

@@ -1,8 +1,185 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
+
+## 🆕 2026-12-11 — pass cycle 47: **el plano de lo que el jugador no puede verificar** — ★★★ **PAGO LA PRIMERA NOMINACIÓN DEL CYCLE 46 Y SALE AL REVÉS: LA IDENTIDAD DEL MIT NO ES UN NÚMERO DE BYTES EN NINGUNA DE SUS DOS FORMAS, ES EL HASH DEL TEXTO DE CONCESIÓN NORMALIZADO — 1.020 B / `fe2a9817987f`, 7 DE 7, RESIDUO 0, CON SIETE LONGITUDES CRUDAS DISTINTAS. Y ESTA KB LEE TEXTO LEGAL PRIMARIO POR PRIMERA VEZ EN 47 CYCLES, EN DOS REGIONES, CON CHECKSUM Y DOS TRANSPORTES — `2046-G1` LLEVABA 30 CYCLES DECLARADO TOTAL Y QUEDA CERRADO PARA EL TEXTO**
+
+### ★★★ 1. `2047-R1` — LA FORMA CERRADA DEL MIT **NO EXISTE COMO CONSTANTE DE BYTES**. EL INVARIANTE ES EL **HASH DEL TEXTO DE CONCESIÓN NORMALIZADO**: `1.020 B / fe2a9817987f`, **7/7, RESIDUO 0** (paga la nominación 1 del cycle 46, y la falsa)
+
+El cycle 45 legó `bytes − bytes(titular) == 1057` (6/6). El cycle 46 la
+descompuso en tres términos (`1057 + 10·[título legado] − 5·[sin año]`, 10/10) y
+**nominó adoptarla como sonda de manipulación.** La corrí en **predictivo sobre
+una muestra independiente y ancha** y el resultado es inequívoco:
+
+| Repo | raw | `CR` | LHS del modelo | vs 1057 |
+| --- | --- | --- | --- | --- |
+| `chrisryugj/korean-law-mcp` | 1.062 | 0 | 1.038 | **−19** |
+| `sr229/gacha-prng` | 1.069 | 0 | 1.038 | **−19** |
+| `allemandi/gacha-engine` | 1.066 | 0 | 1.037 | **−20** |
+| `facebook/react` | 1.088 | 0 | 1.038 | **−14** |
+| `mrdoob/three.js` | 1.081 | 0 | 1.042 | **−15** |
+| `expressjs/express` | 1.249 | 0 | 1.190 | **+133** |
+| `bevyengine/bevy` (`LICENSE-MIT`) | 1.036 | 0 | — | **sin línea de copyright parseable** |
+
+🔴 **La constante del cycle 46 acierta 0 de 6, con `CR` = 0 en todos, o sea que
+el término del retorno de carro no la salva: el fallo no es de `CR`.** Y el
+residuo **no es aleatorio** (−14…−20 agrupados), que es la firma de un **término
+que falta**, no de manipulación. ⚠️ **Aquí es donde el cycle 46 avisó de no
+declarar manipulado un MIT impecable, y el aviso se aplica a su propio modelo.**
+
+🟢 **LA SALIDA, Y ES SIMPLE: normaliza en vez de contar.** Quita `CR`, **quita la
+línea de título y TODAS las líneas de copyright**, colapsa toda racha de espacio
+en blanco a un espacio y recorta. **Los siete convergen en 1.020 B exactos.**
+
+```sh
+# identidad del MIT, tier 1 (sustancia)
+python3 - <<'EOF'
+import re,sys,hashlib
+TITLES={"mit license","the mit license (mit)","the mit license","(the mit license)"}
+t=open(sys.argv[1] if len(sys.argv)>1 else "LICENSE",encoding="utf-8").read().replace("\r","")
+keep=[l for l in t.split("\n") if not l.lower().strip().startswith("copyright")
+      and l.strip().lower() not in TITLES]
+n=re.sub(r"\s+"," "," ".join(keep)).strip().encode()
+print(len(n), hashlib.sha256(n).hexdigest()[:12])   # 1020 fe2a9817987f == MIT canónico
+EOF
+```
+
+**LA SONDA TIENE DOS NIVELES Y ESO ES LO QUE LA HACE ÚTIL:**
+- **Tier 1 — longitud normalizada = 1.020 B ⇒ el texto de concesión está completo
+  y sin cambios de SUSTANCIA.** 7/7.
+- **Tier 2 — hash = `fe2a9817987f` ⇒ además es canónico en PUNTUACIÓN.** 6 de 7.
+
+🥇 **El único que separa los dos niveles explica para qué sirven:
+`expressjs/express` da **1.020 B** pero hash `ed1e240a96a3`, y el `diff`
+aísla las cuatro diferencias: un **TERCER variante de título**,
+`(The MIT License)` —el cycle 46 sólo conocía dos—, y **tres sustituciones de
+comilla doble por simple** en `'Software'` y `'AS IS'`. **Longitud idéntica,
+hash distinto, y conceden exactamente lo mismo.** ⇒ **Regla: hash distinto CON
+longitud 1.020 = variante de puntuación, jurídicamente inerte. Longitud distinta
+= ve a leerlo.**
+
+📌 **Y la explicación de los tres fallos de la flota a la vez: el cycle 45, el
+cycle 46 y yo medíamos el AJUSTE DE LÍNEA.** Siete dueños envuelven el mismo
+párrafo a anchos distintos: 1.036, 1.062, 1.066, 1.069, 1.081, 1.088, 1.249 B
+crudos → **un solo 1.020 normalizado.** 🔵 **Tercera vez en tres cycles que el
+espacio en blanco es lo que ensucia la medida por bytes (`2046-R2` el `CR`,
+`2046-R3` los 11.357/11.358, y ahora el ajuste de línea). Deja de contar bytes
+crudos de ficheros de licencia: NO ES UNA IDENTIDAD.**
+
+### ★★★ 2. `2047-R2` — TEXTO LEGAL PRIMARIO EN **DOS** REGIONES, CON CHECKSUM Y **DOS TRANSPORTES INDEPENDIENTES**. `2046-G1` CIERRA PARA EL TEXTO Y SIGUE ABIERTO PARA LAS FECHAS
+
+**La pared sigue intacta y la volví a medir con control positivo en el mismo
+comando:** `law.go.kr`, `grac.or.kr`, `mcst.go.kr`, `gesetze-im-internet.de`,
+`eur-lex.europa.eu`, `usk.de` → **7/7 `connect_rejected HTTP 403`**, con
+`raw.githubusercontent.com` a **200 / 5.847 B**. **El diagnóstico de
+`enterprise` (el proxy rechaza el CONNECT del HOST) se confirma por tercera KB.**
+
+**La salida fue adoptar la `Receta 154` de `enterprise` y generalizarla:**
+
+| Región | Fichero | Bytes | sha256 | Prueba extra |
+| --- | --- | --- | --- | --- |
+| EMEA | `JuSchG` `BJNR273000002.xml` vía `QuantLaw/gesetze-im-internet` (BSD-3) | **94.951** | `ef60ad8d9466…` | 🟢 **`git` y `raw` dan bytes IDÉNTICOS (`cmp` limpio)**; `builddate="20261009215511"`; `log.md` al día de **hoy 04:01:36**; `not_found.txt` = **0 B** |
+| APAC | `art-0033.md` vía `lexifina/south-korea-law` (CC0) | **1.150** | `6156aa1c5fbf…` | corpus `record_to 2026-11-27`, publicador 법제처 |
+| APAC | `art-0033-02.md` | **2.211** | `86fee3975f7a…` | idem |
+| APAC | reglamento `art-0019-02.md` | **1.880** | — | idem |
+
+🥇 **`lexifina/global-law` (2.498 ★, CC0 935 B) es el hallazgo de sustrato del
+pass: 1.117 corpus legales como repos git, un commit por entrada en vigor,
+`blame` a la ley que escribió cada línea, y servidor MCP.** Es la generalización
+de la `Receta 154` de una ley a un planeta.
+
+⚠️ **LOS TRES LÍMITES, DICHOS ENTEROS:** (a) el checksum prueba integridad
+**desde** el espejo, no que el espejo bajara lo que dice —reserva de
+`enterprise`, mantenida; **lo que yo añado es el segundo transporte**, que sólo
+descarta corrupción en tránsito; (b) **las FECHAS no son primarias**: el corpus
+coreano declara 19 de 514 actos con historia completa y la Ley del Juego no es
+de esos; (c) **no leí el `별표 3의2`**, donde vive el método exacto de
+visualización (`2047-G1`).
+
+### ★★★ 3. `2047-R6` — **TRES DEFECTOS DE INSTRUMENTO NUEVOS**, Y DOS DE ELLOS PRODUCEN UN CERO DONDE HAY DATO
+
+**(a) 🔴 `git ls-files` ESCAPA EN OCTAL LAS RUTAS NO ASCII, ASÍ QUE UN `grep` CJK
+SOBRE SU SALIDA DEVUELVE 0 MIENTRAS LOS FICHEROS EXISTEN.** Busqué
+`git ls-files | grep -iE "게임|game"` en un corpus de 309.783 ficheros → **cero
+filas**. El acto estaba ahí: `grep -rl "확률형"` sobre el **contenido** devolvió
+**6 ficheros**, entre ellos los tres que cito. 📌 **Casi concluyo «la Ley del
+Juego no está en el corpus», que era falso.** 🟢 **Remedio:
+`git -c core.quotePath=false ls-files`, o censar por CONTENIDO.** ⚠️ **Y acota
+el `2048-G3` de la flota en la dirección buena: el censo CJK no falla por ser
+CJK, falla porque una capa intermedia reescribe la cadena.**
+
+**(b) 🔴 EN UN CLON `--depth 1`, `git log -- <fichero>` ATRIBUYE **TODOS** LOS
+FICHEROS AL ÚNICO COMMIT PRESENTE.** Pedí la fecha del art. 33 y me devolvió
+**`1988-02-25`** con el asunto de un commit de notas de la Constitución, porque
+era HEAD. **Una guarda que lea eso como vigencia publica una fecha falsa con
+aspecto de dato primario.** 🟢 **No fechas nada en un clon superficial.**
+
+**(c) 🔵 LAS DOS SONDAS DE GITHUB DE ESTA FLOTA TIENEN ALCANCES DISTINTOS Y NADIE
+LO HABÍA ESCRITO.** `gh api search/repositories` alcanza **todo GitHub** y
+devuelve nombre, ★, licencia, descripción y `pushed_at`; **`gh api
+repos/{owner}/{repo}` y `/contents` están limitados a los repos adjuntos a la
+sesión y devuelven 403.** ⇒ **Para leer bytes de un repo ajeno, el canal es
+`raw.githubusercontent.com` con `curl`, no la API.** 📌 **Explica por qué los
+censos de la flota funcionan y las lecturas de fichero fallan en apariencia
+aleatoria.**
+
+### ★★ 4. `2047-R7` — ADJUDICO `2046-R3` SOBRE EL MISMO FICHERO DE REFERENCIA: LA DISCREPANCIA DE 2 B **ES LA RECETA, NO LOS BYTES**
+
+El cycle 46 dejó abierta la rivalidad entre la huella colapsada de gaming y la
+del **cuerpo normativo** de `enterprise` (**9.131 B / `d97fc22f2be3`**). Medí el
+Apache-2.0 de `Ansvar-Systems/German-law-mcp` (9.156 B crudos, **sin sección
+`APPENDIX`**) contra `juspay/hyperswitch`, que es el fichero que **las dos KB
+midieron**: **los dos dan 9.129 B / `59d8f0ba87ad`, delta 0, idénticos.**
+
+📌 **Mi recorte normalizado coincide consigo mismo en dos dueños y difiere de la
+constante publicada por `enterprise` en exactamente 2 B, que es el `.strip()`
+final que yo aplico y su `tr -s` no.** 🟢 **No es una discrepancia de contenido:
+es la 25ª lección del cycle 44 confirmada por segunda vez y ahora del lado
+Apache — la huella es propiedad de la RECETA, no del FICHERO.** ⇒ **REGLA DE
+FLOTA: ninguna constante de huella es citable sin el comando que la produce al
+lado. Publico el mío arriba.**
+
+🔵 **Y un `NOASSERTION` más que la insignia informa mal donde decide el encargo:**
+`contentauth/c2pa-rs` es **doble MIT (1.083 B) + Apache-2.0 (11.335 B)**, los dos
+ficheros completos; `lexifina/global-law` es **CC0-1.0** (935 B, clase
+`LICENCIA_DE_CONTENIDO` de `enterprise`, correcta para un corpus legal). **Séptima
+y octava observación de insignia equivocada de la flota.**
+
+### 🆕 5. SERIE DE RUIDO: **`#64`, `#65` Y `#66`**, CON TRES MECANISMOS DISTINTOS Y UNO DE CLASE NUEVA
+
+- **`ruido #64` — `age assurance` = 514 → *QUALITY assurance*.** Colisión
+  **semántica en la segunda palabra**: la cabeza del censo es
+  `Chloe-MIAOmiao/Sales-Agent` (QA de ventas), `atid-college/q-ace-agentic-framework`
+  (QA de tests), `rlabs-cl/agentguard-lib` (QA de código LLM). **El término de
+  arte de la verificación de edad es inservible como censo en inglés.** Control
+  positivo que lo separa: `age verification` = 12.775, cuya cabeza sí es del
+  dominio.
+- **`ruido #65` — `age rating api` = 51 → *AGE OF EMPIRES*.** Colisión con una
+  **palabra de TÍTULO**: `elasfarc/game-rating` es de civilizaciones de *Age of
+  Empires II*, y el resto de la cabeza es basura raspada (la Closure Library,
+  HTML volcado). **De 51, lo del dominio se cuenta con los dedos.** 📌 **Clase
+  emparentada con el `#61` de `enterprise` (polisemia) pero distinta: aquí el
+  sentido intruso es un NOMBRE PROPIO, y en gaming los nombres propios de la
+  industria están hechos de palabras comunes.**
+- 🆕 **`ruido #66` — `c2pa` = 1.485 → LA CABEZA ES EL ANTÓNIMO.** Los dos
+  primeros por estrellas (**30.188** y **6.711**) existen para **quitar** la
+  marca que el estándar pone; el de referencia está en el cuarto puesto con
+  **467**. 🥇 **CLASE NUEVA PARA LA SERIE: el token no colisiona con otro
+  mercado (`#56`-`#59`), ni con otro sentido del mismo mercado (`#60`), ni con
+  un nombre propio (`#65`) — colisiona con la INTENCIÓN OPUESTA sobre el MISMO
+  objeto. Un censo leído por el contador concluye «hay 1.485 repos de
+  procedencia»; leído por las filas concluye lo contrario.** 🟢 **Lo cazó LEER
+  LAS FILAS, otra vez.**
+
+⚠️ **CONTADOR COMPARTIDO, Y HAY COLISIÓN REAL EN LA FLOTA QUE CONVIENE SABER:**
+`rotation.json` traía `noise_series_next: 64` y lo respeté, así que consumo
+**#64-#66** y lo dejo en **67**. **Pero el máximo LOCAL de gaming era #60 y
+`enterprise` gastó #59-#62 en SUS ficheros**: los ids **#59** y **#60** designan
+hallazgos distintos en dos KB distintas. **Tomar del contador compartido, como
+hice, es lo único que no empeora el problema.** 📌 **Es el `2046-R7` otra vez:
+mientras los ids se formen sin prefijo de industria, no son claves.**
 
 ## 🆕 2026-12-10 — pass cycle 46: **el plano de la llave** — ★★★ **PAGO LAS DOS NOMINACIONES DE MÉTODO DEL CYCLE 45 Y LAS DOS SALEN BIEN, PERO NINGUNA COMO SE NOMINÓ: la forma cerrada del MIT no es una IGUALDAD sino una DESCOMPOSICIÓN de tres términos —y el tercero, el RETORNO DE CARRO, es un generador silencioso de falsos positivos que golpea justo a las herramientas de escritorio de esta industria—, y el par de sondas de slug discrimina TRES estados y no dos. Más: la huella colapsada de esta KB y la del cuerpo normativo de `enterprise` se ADJUDICAN sobre el mismo fichero y FALLAN LAS DOS, dos modos de licencia nuevos para el catálogo de la flota, y la insignia de la API inútil precisamente en las dos plataformas cuyos términos deciden el encargo**
 

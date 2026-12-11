@@ -1,8 +1,126 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
+
+## 🆕 2026-12-11 — pass cycle 47: **el plano de LO QUE EL JUGADOR NO PUEDE VERIFICAR** — de los cuatro instrumentos jurídicos que las cuatro regiones eligieron para el mismo objeto, el sustrato abierto cubre **exactamente uno** (la puerta de edad, 12.775 repos) y deja el deber central en **un repo en todo GitHub** (`drop rate disclosure` = 1); y en la mitad de la IA el mundo abierto no está ausente sino **en contra, 64 a 1 en estrellas**
+
+**Frontera con los cycles 13, 43, 45 y 46, declarada antes de enumerar.** El 13
+tomó el **dato de edad**; el 43, el **anuncio**; el 45, el **reloj de la
+sesión**; el 46, la **llave de activación**. Este pass toma **el deber de
+declarar un hecho que sólo el estudio posee**: la **probabilidad** del sorteo y
+el **origen artificial** del contenido.
+
+⚠️ **El plano NO era virgen y lo digo antes de la primera cifra.** Sonda de
+vocabulario acotado sobre los 8 ficheros (45.257 líneas) **antes de la primera
+búsqueda web**: `loot box` **75**, `gambling` **76**, `gacha` **55**, `odds`
+**37**, `PEGI` **35**. Lo virgen era **el instrumento**, no el objeto: `JuSchG`
+**0**, `KGRB` **0**, `Spielverordnung` **0**, `drop rate` **0**, `lootbox` **0**,
+`randomized` **0**; `확률형` **1**, `ガチャ` **1**, `Glücksspiel` **1**, `USK`
+**3**. 📌 **46 cycles mirando la caja de botín como objeto de mercado, ninguno
+mirando la única operación que un legislador ha hecho obligatoria sobre ella.**
+
+### ★★★ 1. `2047-R3` — LA ASIMETRÍA DEL PLANO: HAY 765 MANERAS ABIERTAS DE FABRICAR EL SORTEO, 653 DE ADIVINARLO DESDE FUERA Y **UNA** DE DECLARARLO
+
+Censo con **ocho controles inventados en ocho escrituras, los ocho a 0**.
+
+| Operación | Término | Repos |
+| --- | --- | --- |
+| Generar el sorteo | `loot table` | **765** |
+| Simular el sorteo | `gacha simulator` | **653** |
+| Modelar la tasa | `gacha probability` | **111** |
+| Contador de consuelo | `pity system` | **65** |
+| Publicar el número | `loot box probability` | **8** |
+| Publicar el número | `확률형 아이템` | **4** |
+| Publicar el número | `gacha rate api` | **3** |
+| Publicar el número | `probability disclosure game` | **2** |
+| **Publicar el número** | **`drop rate disclosure`** | **1** |
+| Poner la etiqueta | `PEGI rating` / `ESRB rating api` / `IARC rating` | **12 / 6 / 2** |
+| **Cerrar la puerta** | **`age verification`** | **12.775** |
+
+📌 **El mundo abierto cubre con holgura lo que quiere el desarrollador
+(generar) y lo que quiere el jugador (simular), y deja vacío lo único que quiere
+el regulador (declarar), porque el regulador no escribe código.**
+
+### ★★★ 2. `2047-R5` — LA PREDICCIÓN DEL CYCLE 46 SOBRE ESTE PLANO **FALLA 2 DE 3 PATAS**, Y LA CAUSA DEL FALLO ES UN PREDICTOR MEJOR
+
+El cycle 46 nominó la caja de botín y predijo: *«el objeto es finito Y
+ALEATORIZADO, así que debería faltar el eslabón de CONSUMO IRREVERSIBLE (el
+tiro) y el de DESHACERLO (el reembolso), y **sobrar el de DIVULGACIÓN**»*.
+Medido hoy:
+
+| Pata | Predicho | Medido | Veredicto |
+| --- | --- | --- | --- |
+| El tiro (consumo irreversible) | **falta** | `loot table` 765 + `gacha simulator` 653 | 🔴 **FALSADA** |
+| El reembolso (deshacerlo) | **falta** | sigue el hueco del cycle 46 (`chargeback`: 26 repos, techo 1 ★) | ✅ **CONFIRMADA** |
+| La divulgación | **sobra** | **1-4 repos** | 🔴 **FALSADA, y además INVERTIDA** |
+
+🥇 **EL PREDICTOR CORRECTO, Y ES LA 28ª LECCIÓN DE ESTA KB:** lo que predice la
+cobertura del software abierto **no es la naturaleza del objeto** (finito,
+aleatorizado, transferible) **sino si existe alguien con las manos en un teclado
+que quiera que la operación ocurra.** El tiro sobra porque lo quieren dos partes
+(desarrollador y jugador); la divulgación falta porque sólo la quiere el
+regulador. 🟢 **Y retro-explica los dos resultados anteriores de la flota sin
+tocarlos: los 129 MCP de Steam contra 26 contadores de canje (cycle 46) y los
+812 contra 0 del ERP (`enterprise`). Tres industrias, un solo mecanismo.**
+
+### ★★★ 3. `2047-R4` — EN LA MITAD DE LA IA EL SUSTRATO ABIERTO ESTÁ **DEL LADO DE BORRAR LA DECLARACIÓN**
+
+`guillaumemeyer/watermarks-remover` **30.188 ★ MIT** y
+`wiltodelta/remove-ai-watermarks` **6.711 ★ Apache-2.0** contra
+`contentauth/c2pa-rs` **467 ★** (dual MIT+Apache), la implementación de
+referencia que **crea** la procedencia. **64 a 1.** 📌 **Clase nueva para el
+catálogo: no es hueco de oferta, es oferta de la operación inversa** — en los
+cycles 45 y 46 el sustrato estaba *ausente* del lado del deber; aquí está
+*presente y en contra*. ⚠️ **Sin juicio moral:** los removedores se presentan
+para *contenido propio*, uso legítimo; **lo que mido es a dónde apunta la
+capacidad mantenida.**
+
+### ★★ 4. LA CAPA AGÉNTICA EXISTE, ES MIT Y ESTÁ ENTERA DEL LADO DE **LEER LA LEY**, NO DE CUMPLIRLA
+
+`mcp law` **1.075** · `mcp legal compliance` **102** · `mcp gacha` **11** ·
+**`mcp loot box` 0**. La pieza del pass es
+[`chrisryugj/korean-law-mcp`](https://github.com/chrisryugj/korean-law-mcp)
+(**2.987 ★, MIT**, 42 APIs del 법제처 en 10 herramientas, **verifica la cita
+contra el texto original**), y el corpus
+[`lexifina/global-law`](https://github.com/lexifina/global-law) (**2.498 ★,
+CC0**, insignia equivocada), de donde saqué el texto coreano. Tabla completa de
+las ocho piezas, con licencias leídas en bytes, en `agents/top.md`.
+
+### ★★★ 5. LAS CUATRO REGIONES: NO CAMBIA LA INTENSIDAD DEL DEBER, CAMBIA **QUÉ OPERACIÓN SE EXIGE** — Y SÓLO UNA PRODUCE UN NÚMERO
+
+- **APAC / Corea — DECLARAR EL NÚMERO.** `art. 33②` (texto primario leído):
+  tipo de ítem probabilístico y **probabilidad de suministro por tipo**, **`마다`
+  = en el juego Y la web Y cada anuncio**. `art. 33의2`: daños con **carga de la
+  prueba INVERTIDA**, **hasta 3x** si se aprecia dolo, **seis factores**
+  obligatorios y el sexto es el **esfuerzo de reparación**.
+- **EMEA — CLASIFICAR, Y NO PUBLICAR NUNCA EL NÚMERO.** PEGI **16 por defecto**
+  para ítems aleatorios de pago (criterio de junio de 2026) y **retroactivo
+  desde octubre** a títulos digitales ya publicados con PEGI 3/7/12, en PEGI
+  Classic **e IARC** (EA Sports FC y Pokémon Go reclasificados). Respaldo
+  estatutario alemán leído en primario: `JuSchG § 10b(3)` manda ponderar los
+  **«glücksspielähnliche Mechanismen»** y los **«Kaufappelle»**; `§ 14(2a)`
+  manda etiquetar **los motivos**; `§ 12(2)` obliga a la tienda a mostrar la
+  etiqueta. 🔴 **La palabra `Lootbox` sale CERO veces en la ley.**
+- **LATAM / Brasil — PROHIBIRLA A MENORES.** Lei **15.211/2025** («ECA Digital»)
+  art. 20, en vigor **2026-03-17**, con Decreto **12.880/2026**: cumples
+  quitándola **o** verificando edad y sirviendo a menores una versión sin cajas;
+  los juegos 18+ la conservan para adultos verificados; multas hasta **10 % de
+  la facturación en Brasil**. ⚠️ **Secundario, no primario** (`2047-G3`).
+- **NORTH AMERICA — NADA GENERAL, Y EL ÚNICO DEBER DE DECLARAR ODDS ES DE UNA
+  SOLA EMPRESA.** Sin estatuto federal; etiqueta ESRB *In-App Purchases
+  (Includes Random Items)* **voluntaria** desde abril de 2020; **la ESRB
+  declinó expresamente seguir el cambio de PEGI**; la obligación de divulgar
+  *odds* existe como **remedio en la orden de la FTC contra Cognosphere
+  (HoYoverse)**, junto con consentimiento parental para menores de 16.
+
+🥇 **EL ENUNCIADO: el mismo objeto genera cuatro deberes distintos y sólo uno es
+un número. Un producto único de «cumplimiento de caja de botín» no existe: lo
+único que comparten las cuatro regiones es la PUERTA DE EDAD** — y es justo el
+eslabón con 12.775 repos abiertos, **construidos para alcohol, porno y redes, no
+para videojuego.** 📌 **Y dentro de EMEA hay divergencia de plataforma, no sólo
+de regulador: PEGI pone 16 y la tabla de Apple sigue poniendo 9+ en iOS 26.**
 
 ## 🆕 2026-12-10 — pass cycle 46: **el plano de LA LLAVE** — la capa agéntica de este plano existe, es MIT y está **entera del lado que FABRICA la llave**: 129 repos de MCP apuntan a Steam, el más capaz llega a *depots*, *builds*, DLC y claves de comunidad, y **del lado que CONTABILIZA y REVOCA la llave hay 26 repos cuyo techo es 1 ★ y cuyo censo de licencias es CERO**
 

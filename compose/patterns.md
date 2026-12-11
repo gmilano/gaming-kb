@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -8337,3 +8337,193 @@ siquiera para software.**
 7. 🔴 **No citar el número de `版号` chinos de 2026:** dos fuentes dan el mismo
    «séptimo lote» como **215 con 6 importados** y como **197 con 4**
    (`2046-G3`).
+
+## 🆕 Recetas del pass cycle 47 (2026-12-11) — el plano de lo que el jugador no puede verificar
+
+> **Numeración:** el máximo LLANO de ids de receta en este fichero antes de este
+> pass era **159** (cycle 46). Escribo **160-166**, contiguas. **La siguiente
+> libre es la 167.** ⚠️ Recuerda que hay ids de receta a nivel `##` **y** a nivel
+> `###`: contando sólo `^### Receta` sale 59 y **colisionas**. No toco la serie
+> prefijada `Receta P87`-`P95`.
+
+### 🆕 Receta 160: **Recuperar un texto legal primario que el entorno no puede alcanzar, de forma VERIFICABLE y con DOS transportes** (Global)
+
+**El problema.** 7 de 7 hosts legales que probé están rechazados en el CONNECT
+del proxy (`law.go.kr`, `grac.or.kr`, `mcst.go.kr`, `gesetze-im-internet.de`,
+`eur-lex.europa.eu`, `usk.de`, más el control), con `raw.githubusercontent.com` a
+**200 / 5.847 B en el MISMO comando**. Llevamos 30 cycles declarándolo hueco.
+
+**El montaje, tal cual lo corrí:**
+1. **Censa espejos, no rutas.** `gh api search/repositories -f q='gesetze-im-internet'`
+   → 50; `q='law.go.kr'` → 23. **Lo que buscas es la palabra «archive»/«Archiv»
+   en la descripción, no un cliente de API.**
+2. **Distingue ARCHIVO de CLIENTE, que es donde se decide todo.**
+   `QuantLaw/gesetze-im-internet` *archiva la XML*; `finalchild/law-mcp`
+   *llama al host*. **Un cliente de API no sirve de nada cuando el host es
+   justamente el que no se alcanza** — y los 23 repos coreanos de `law.go.kr`
+   son clientes, salvo el corpus de `lexifina`.
+3. **Localiza el fichero sin la API de contenidos** (que está limitada a los
+   repos de la sesión y devuelve 403): `git clone --depth 1 --branch data
+   --filter=blob:none --sparse`, y luego `git ls-tree -r --name-only HEAD | grep`.
+4. **Bájalo por los DOS transportes y compara bytes:** `git sparse-checkout set`
+   y `curl` sobre `raw.githubusercontent.com`, después `cmp`. **Coincidencia =
+   descarta corrupción en el camino.**
+5. **Fija el resultado:** `sha256sum`, tamaño, commit, y los metadatos internos
+   del publicador (`builddate`, `jurabk`, `ausfertigung-datum`).
+
+**Resultado real:** `JuSchG`, 94.951 B, `sha256 ef60ad8d9466…`, commit `ce788fb`
+del 2026-12-11, `builddate 20261009215511`, idéntico por los dos transportes.
+
+⚠️ **Lo que esta receta NO prueba, y hay que decirlo al cliente:** que el espejo
+bajara lo que dice. Prueba integridad **desde** el espejo. 🔴 **Y NO uses el
+`git log` del clon superficial para fechar nada** (`2047-R6`).
+**APLICABLE HOY a `financial` (DORA), `healthcare`, `energy` y `legal`.**
+
+### 🆕 Receta 161: **Vigilancia legislativa EMEA por `diff` diario, con prueba de integridad y coste cero** (EMEA)
+
+**Montaje:** `QuantLaw/gesetze-im-internet` (BSD-3) publica un *release* por día
+y mantiene `data/log.md`. Clona la rama `data` con `--filter=blob:none --sparse`,
+limita el *sparse* a los `data/items/<abbr>/` que importen al cliente (`juschg`,
+`juschgdv`, y los que su vertical requiera), y corre a diario:
+`git fetch --depth=2 && git diff HEAD@{1} HEAD -- data/items/juschg/`.
+**Una línea cambiada es una alerta de reforma con el fichero oficial al lado.**
+
+🔵 **El refinamiento que da el README y que evita el falso positivo que te
+haría perder la confianza del cliente:** el propio proyecto advierte que una
+versión nueva suele venir de una **corrección de errata** o de un cambio del
+atributo **`builddate`**, no de un cambio de la ley. ⇒ **Filtra `builddate`
+antes de alertar, y no concluyas cambio normativo sin leer el `diff`.**
+Si hace falta montarlo propio: `daniel-j-h/bundesrecht-scraper` (MIT) es la
+receta en una GitHub Action.
+
+### 🆕 Receta 162: **El registro de declaración: el único eslabón de los siete que no tiene NADA abierto, y se construye en una semana** (Global)
+
+**Por qué ahora.** El art. 33의2① coreano hace responsable al operador salvo
+que **pruebe** ausencia de dolo o culpa, con la carga **invertida**. Probar eso
+exige saber **qué número se publicó, en qué canal y cuándo** — y el censo da
+`drop rate disclosure` = **1** repo en todo GitHub.
+
+**El montaje concreto:**
+- **El dato:** una tabla de probabilidades por *banner*/lote con `valid_from` y
+  `valid_to`, versionada en git (el patrón de `lexifina`: un commit = un cambio
+  con fecha de vigencia).
+- **La firma:** `contentauth/c2pa-rs` (MIT+Apache) para sellar el artefacto
+  publicado —la captura de la ficha, el JSON del *endpoint*, la creatividad del
+  anuncio— con procedencia verificable.
+- **El libro:** un *append-only log* con encadenado por hash. **No inventes
+  formato:** el patrón de `sources/verification.json` que `enterprise` documentó
+  en su `2049-R5` (URL + fecha + HTTP + sha256 **por fichero**) es suficiente y
+  ya está probado en la flota.
+- **La cobertura de los tres canales** del art. 33② (`마다`): el mismo origen
+  alimenta juego, web y anuncio, y el log guarda **un asiento por canal**.
+- **El lector:** `chrisryugj/korean-law-mcp` (MIT) al lado, para que el agente
+  cite el artículo vigente contra el que se está comprobando.
+
+🎯 **Entregable:** «para cualquier día del año pasado, qué probabilidad estaba
+publicada y en qué canal, con firma». 🔴 **Nadie lo vende y la ley lo exige.**
+
+### 🆕 Receta 163: **El expediente de reparación, que es el único de los seis factores legales que el proveedor puede mover DESPUÉS del incidente** (APAC)
+
+El art. 33의2④ lista seis factores que el tribunal **debe** considerar al fijar
+el multiplicador de hasta 3x. Cinco son historia (dolo, escala del daño,
+beneficio obtenido, duración, multas ya impuestas). **El sexto es
+«피해구제 노력의 정도», el grado de esfuerzo en reparar.**
+
+**Montaje:** sobre el log de la Receta 162, un flujo que ante una divulgación
+incorrecta detectada (a) congele la versión afectada, (b) calcule la población
+de usuarios expuesta por intersección de ventana de vigencia y telemetría de
+tiradas, (c) emita la compensación y (d) **deje el asiento firmado**. El
+expediente resultante es la prueba del factor ④.6.
+
+⚠️ **Dicho con honestidad jurídica:** es **mitigación del multiplicador**, no
+defensa de fondo; la exoneración del ① exige probar ausencia de dolo **o
+culpa**, que es otra cosa. **No lo vendas como escudo.** Y el MCST puede operar
+un centro de denuncia y reparación (art. 33의2⑤): el expediente debe poder
+exportarse hacia ese centro, no sólo hacia el cliente.
+
+### 🆕 Receta 164: **Un solo origen del número para los TRES canales que exige `마다`** (APAC)
+
+**El error que esta receta evita** es de arquitectura, no de derecho: tratar la
+probabilidad como un campo de la ficha de tienda. El art. 33② la exige **en el
+juego Y en la web Y en cada anuncio o material promocional**, y el reglamento
+`art. 19의2①.1` añade **el total o el período** cuando el ítem es limitado.
+⇒ **Tres superficies que se despliegan con cadencias distintas y por equipos
+distintos, con un dato que tiene que ser el mismo.**
+
+**Montaje:** la tabla de la Receta 162 como **única fuente**; generadores por
+canal (cliente de juego, web, *creative* de marketing) que la consuman en
+compilación; y una **prueba de coherencia en CI** que falle el *build* si
+cualquiera de los tres difiere. `allemandi/gacha-engine` (MIT) sirve de modelo
+tipado de tasas y *rate-ups* para alimentar la generación;
+`sr229/gacha-prng` (MIT) sirve de **validador empírico**: mapea la distribución
+real del RNG y la compara con la tabla declarada.
+
+🥇 **Y ese último par es el producto de verdad: declarar un número y DEMOSTRAR
+que el RNG lo cumple son dos cosas distintas, y el art. 33의2① castiga el
+«거짓으로 표시» (declarar en falso), no sólo el no declarar.**
+⚠️ **Exención medida:** PYME del sector **y** ≤ 100 M KRW de ingreso medio
+trianual. **Es umbral de aficionado: no le digas a un indie que está exento.**
+
+### 🆕 Receta 165: **La puerta de edad como el ÚNICO artefacto portable a las cuatro regiones** (LATAM, y reutilizable en las otras tres)
+
+**La medida que la justifica:** `age verification` = **12.775** repos, contra 1-8
+en todo lo demás del plano. Es el único eslabón que se resuelve comprando en
+abierto — **y no nació en videojuego**, así que hay que adaptarlo.
+
+**Por qué LATAM la necesita primero:** la Lei 15.211/2025 («ECA Digital») art.
+20 prohíbe la caja de botín en juegos dirigidos a niños y adolescentes **o
+susceptibles de ser accedidos por ellos**, y el Decreto 12.880/2026 admite
+cumplir **verificando edad y sirviendo a menores una versión sin cajas**. ⇒ **En
+Brasil la puerta de edad no es una mitigación: es la forma de seguir vendiendo
+el producto a adultos.**
+
+**Y por qué vale en las otras tres:** en EMEA decide el tramo PEGI que te
+aplican; en APAC decide la exención y el consentimiento; en North America es
+literalmente el remedio que impuso la FTC (consentimiento parental para menores
+de 16). **Mismo componente, cuatro justificaciones legales distintas.**
+
+⚠️ **Límite declarado:** la base brasileña de este pass es **secundaria** (ver
+`2047-G3`); no leí Lei 15.211 ni el Decreto 12.880 en texto primario, y
+`planalto.gov.br` está rechazado en el CONNECT. **La Receta 160 es aplicable y
+no la ejecuté para Brasil: es el hueco más barato que dejo.**
+
+### 🆕 Receta 166: **Declarar el origen de IA sabiendo que el mundo abierto financia su borrado** (Global)
+
+**El dato que cambia el diseño:** `guillaumemeyer/watermarks-remover` tiene
+**30.188 ★** (MIT) y `wiltodelta/remove-ai-watermarks` **6.711** (Apache-2.0),
+contra **467** de `contentauth/c2pa-rs`. **64 a 1.**
+
+**La conclusión de diseño, que es la receta entera:** **una marca de agua
+perceptual no es un control de cumplimiento** — hay dos herramientas muy
+mantenidas y permisivas para quitarla. **Lo que sí resiste es la procedencia
+firmada criptográficamente y guardada FUERA del artefacto**: el manifiesto C2PA
+en el almacén del estudio, con el *hash* del binario publicado. Si alguien
+despoja el asset, **la ausencia del manifiesto es detectable y el registro
+propio sigue entero**.
+
+**Montaje:** `c2pa-rs` para firmar en el *pipeline* de assets, el log de la
+Receta 162 como custodia, y la declaración de la tienda (el formulario de IA
+generativa de Steam, reescrito en enero de 2026) alimentada **desde** ese
+registro y no a mano. `hikaku-io/hikaku-extension` (Apache-2.0, local) sirve
+como verificador externo del resultado.
+
+⚠️ **Y la parte que un estudio tiene que oír:** la literatura que encontré
+sostiene que **declarar IA se correlaciona con peor recomendación y sentimiento
+más negativo**. 🔴 **No lo cito como cifra** (no leí el estudio: `2047-G5`),
+pero el incentivo económico apunta a infradeclarar, y la sanción de plataforma
+apunta a lo contrario. **El diseño tiene que hacer la declaración BARATA y
+AUTOMÁTICA, porque si depende de que alguien quiera hacerla, no se hará.**
+
+## 🧭 Qué **no** proponer en este plano (medido en el pass cycle 47)
+
+| No propongas | Por qué, medido |
+| --- | --- |
+| Un «producto de cumplimiento de caja de botín» para las cuatro regiones | Las cuatro exigen **operaciones distintas** (declarar número / clasificar / prohibir a menores / nada). **Lo único común es la puerta de edad.** Un producto único o miente o es un `age gate` con marketing |
+| Publicar la probabilidad sólo en la ficha de la tienda | El art. 33② dice **`마다`**: juego **Y** web **Y** cada anuncio. Un único canal es incumplimiento con apariencia de cumplimiento |
+| Tratar el número declarado como dato estático | El art. 33의2① castiga el **`거짓으로 표시`**. Si el RNG no cumple la tabla, declarar correctamente **empeora** tu posición: hay prueba de la discrepancia |
+| Prometer exención a un estudio indie en Corea | El umbral del reglamento es **≤ 100 M KRW** de media trianual: aficionado, no indie |
+| Vender una marca de agua perceptual como control de declaración de IA | **36.899 ★ combinados** de herramientas permisivas para quitarla, contra 467 de la que la pone |
+| Reutilizar la conclusión EMEA del cycle 46 sobre reventa | Objeto distinto. **La clase jurídica del objeto se re-verifica antes que la norma** (regla de flota del cycle 46) |
+| Citar una fecha de vigencia desde el `git log` de un clon `--depth 1` | Atribuye **todos** los ficheros al único commit presente: me devolvió **1988** para el art. 33 (`2047-R6`) |
+| Dar por bueno `age assurance` o `age rating api` como censo | **Ruido medido:** `assurance` → *quality assurance*; `age rating` → *Age of Empires* (`ruido #64` y `#65`) |
+| Prometer cifra de mercado de este sub-segmento | **No existe**, y el coste real se reparte entre honorarios legales, ingeniería y multas evitadas. **No lo sustituí por el adyacente de apuestas** |

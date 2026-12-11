@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2671,3 +2671,59 @@ que una EULA europea tiene que poder demostrar tras la
 **Cass. 23-10-2024 n.º 23-13.738**, y lo que en Brasil decide un contrato y no
 una ley. **Cero zonas de aterrizaje, cero repos, en las doce industrias de esta
 flota.** ⇒ `Receta 157`.
+
+## 🏆 Pass 2026-12-11 (cycle 47) — el tier de **plataforma que declara lo que el jugador no puede verificar**: **tres zonas de aterrizaje alojables y reales, las tres permisivas, y ninguna nacida en videojuego**, y el **NOVENO veredicto que esta página no había tenido — por primera vez la zona de aterrizaje de un plano de esta KB no es una plataforma de producto sino un CORPUS: lo que se customiza no es un sistema que opera el negocio, es el texto que define la obligación**
+
+**La pregunta de esta página, planteada como siempre:** si un cliente llega
+mañana con «tenemos que cumplir la divulgación de probabilidad en Corea y la
+etiqueta en Europa», ¿de qué partimos en vez de escribir desde cero?
+
+### Tier 1 — alojable, permisivo y verificado en este pass
+
+| Plataforma | Licencia (bytes) | Qué es | Por qué es zona de aterrizaje | Límite |
+| --- | --- | --- | --- | --- |
+| [`lexifina/global-law`](https://github.com/lexifina/global-law) + [`lexifina/south-korea-law`](https://github.com/lexifina/south-korea-law) | **CC0-1.0** (935 B) | **1.117 corpus** legales como repos git con fecha `In-force`, más `tools/law.py` (`log`, `blame`, `show`, `diff`, `world`) y **servidor MCP local** | 🥇 **`git clone` + Python y ya tienes la obligación versionada en casa, con `blame` a la ley que escribió cada línea.** Es **el Odoo de este plano**: no customizas el cumplimiento, customizas **la fuente de la obligación** | **514 actos coreanos de 5.634 en vigor; sólo 19 con historia completa.** El art. 33 está; el `별표 3의2`, sin leer |
+| [`QuantLaw/gesetze-im-internet`](https://github.com/QuantLaw/gesetze-im-internet) | **BSD-3-Clause** (1.513 B) | archivo **diario** de la XML oficial alemana desde 2019-06-10, con `releases` por día | ✅ **da la vigilancia legislativa EMEA gratis y con prueba de integridad**: un `diff` entre dos días es la alerta de reforma | archiva, **no interpreta**; y es sólo derecho federal alemán |
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | **MIT + Apache-2.0 (dual, 1.083 B / 11.335 B)** | SDK de referencia del estándar de procedencia de contenido | ✅ **la única base sobre la que la declaración de IA es un ATRIBUTO FIRMADO y no una casilla** | es SDK, no plataforma: no trae almacén, ni panel, ni política |
+
+### Tier 2 — existe, hace el trabajo, pero no se puede tomar como cimiento
+
+| Candidato | Problema medido | Veredicto |
+| --- | --- | --- |
+| [`kmein/gesetze`](https://github.com/kmein/gesetze) (★50) | **SIN fichero de licencia** en `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING` | ⚠️ **dato de consulta, nunca dependencia.** El texto de la ley alemana no es apropiable, **pero el corpus y sus scripts sí**, y nadie ha dicho bajo qué términos |
+| [`finalchild/law-mcp`](https://github.com/finalchild/law-mcp) (★30), [`hjsh200219/korea-public-data-mcp`](https://github.com/hjsh200219/korea-public-data-mcp) (★13), [`dikehomme/kr-law-mcp`](https://github.com/dikehomme/kr-law-mcp) (★1) | sin licencia **y** dependen de **`open.law.go.kr` en tiempo de ejecución** | 🔴 **doble fallo: ni se puede licenciar ni funciona donde el host no se alcanza** |
+| [`Steffen-W/gesetzessuche`](https://github.com/Steffen-W/gesetzessuche) (★10) | `NOASSERTION`, **sin leer bytes** | ⚠️ `2047-G6`, 2 minutos |
+
+### 🥇🥇🥇 EL NOVENO VEREDICTO, Y ES UN CAMBIO DE CATEGORÍA PARA ESTA PÁGINA
+
+Los ocho veredictos anteriores compararon **plataformas que operan el negocio**:
+un ERP, un backend de juego, un gestor de biblioteca, un control parental de
+dispositivo, un custodio de llaves. **El noveno no se parece a ninguno, y la
+diferencia no es de madurez sino de naturaleza.**
+
+📌 **En este plano no hay nada que operar.** El deber no se cumple ejecutando un
+proceso: se cumple **publicando un número correcto en tres canales** y
+**pudiendo demostrarlo después**. Por eso la zona de aterrizaje útil no es una
+plataforma sino **un corpus legal versionado** (`global-law`) más **un archivo
+con integridad** (`QuantLaw`) más **un firmante** (`c2pa-rs`): tres piezas que
+juntas no «gestionan el cumplimiento», sino que fijan **qué dice la obligación,
+cuándo cambió y qué se declaró**.
+
+🔴 **Y la consecuencia comercial, que es incómoda y la digo igual:** **no hay
+nada que revender como licencia de plataforma en este plano.** Las tres piezas
+son CC0, BSD-3 y MIT/Apache, es decir gratis y sin fricción, y el valor entero
+está **en el trabajo de integración y en la interpretación jurídica**, que es
+servicio, no producto. ⇒ **Para Globant esto es favorable y conviene decirlo sin
+disfraz: el plano de la llave (cycle 46) tenía su mejor pieza bajo una licencia
+que impedía revenderla como servicio; este plano no tiene ninguna barrera de
+licencia y tampoco ningún producto que vender. Es un encargo de estudio, con
+márgenes de estudio.**
+
+⚠️ **Lo que esta página NO encontró, y lo busqué:** **cero** plataformas
+alojables que hagan de **repositorio de divulgaciones de probabilidad**
+(`drop rate disclosure` = **1** repo en todo GitHub), **cero** que emitan o
+consuman la etiqueta de PEGI/ESRB/IARC de forma programática
+(`IARC rating` **2**, `ESRB rating api` **6**, `PEGI rating` **12**, y la mitad
+de ese censo es ruido: ver `ruido #65`), y **cero** que lleven el registro del
+art. 33의2④.6. **El eslabón de la puerta de edad, en cambio, tiene 12.775 repos
+y es el único que se puede resolver comprando en abierto** — y no nació aquí.
