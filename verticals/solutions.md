@@ -2727,3 +2727,44 @@ consuman la etiqueta de PEGI/ESRB/IARC de forma programática
 de ese censo es ruido: ver `ruido #65`), y **cero** que lleven el registro del
 art. 33의2④.6. **El eslabón de la puerta de edad, en cambio, tiene 12.775 repos
 y es el único que se puede resolver comprando en abierto** — y no nació aquí.
+
+## 🏆 Pass 2026-12-11 (cycle 48) — el tier de **plataforma que vigila que un número declarado siga siendo verdad**: **cuatro zonas de aterrizaje alojables, reales y las cuatro Apache-2.0**, y el **DÉCIMO veredicto que esta página no había tenido — por primera vez en esta KB la zona de aterrizaje del plano es MADURA, PERMISIVA Y ABUNDANTE, y el problema no es encontrarla sino que ninguna sabe qué es una tabla de probabilidad: lo que hay que construir no es la plataforma, es el ADAPTADOR**
+
+**Lo que cambia respecto al cycle 47.** Ese pass encontró que la zona de
+aterrizaje era un **corpus** y no un producto, y lo declaró inédito. Este pass
+encuentra lo contrario y es más vendible: hay **plataformas de observabilidad de
+modelos** alojables, con 8.131 ★ la mayor, **todas Apache-2.0**, que ya hacen
+exactamente la operación del plano —comparar una distribución declarada contra
+la observada y avisar— sobre *features* de *machine learning*.
+
+### Las cuatro zonas de aterrizaje, medidas
+
+| Plataforma | Repo | ★ | Licencia (cuerpo medido) | Qué aporta al plano | Lo que NO trae |
+| --- | --- | --- | --- | --- | --- |
+| **Evidently** | [`evidentlyai/evidently`](https://github.com/evidentlyai/evidently) | 8.131 | **Apache-2.0** raw 11.353 B → **9.984 / `2fe6060f4405`** | *suites* de tests de deriva, informes y panel; es el más grande del tier | ⚠️ push **2026-09-29**: 2,5 meses sin mover |
+| **Polyaxon** | [`polyaxon/polyaxon`](https://github.com/polyaxon/polyaxon) | 3.756 | **Apache-2.0** raw 11.344 B → **9.984 / `2fe6060f4405`** | plano de control completo y auto-alojable; `traceml` es su motor de deriva | pesado: 128.201 KB, es infraestructura de MLOps |
+| **NannyML** | [`NannyML/nannyml`](https://github.com/NannyML/nannyml) | 2.165 | **Apache-2.0** raw 11.348 B → **9.984 / `2fe6060f4405`** | **estimación de rendimiento SIN etiquetas** — el caso del plano, donde la «verdad» tarda en llegar | ⚠️ push **2025-07-12**: 17 meses parado |
+| **whylogs** | [`whylabs/whylogs`](https://github.com/whylabs/whylogs) | 2.839 | **Apache-2.0** | perfilado estadístico ligero: emite un *profile* por lote, que es casi el registro fechado que falta | ⚠️ push **2025-01-10**: 23 meses parado; rama por defecto `mainline` |
+
+🔴 **EL DÉCIMO VEREDICTO, Y ES COMERCIAL:** las cuatro son **Apache-2.0
+verificadas en el cuerpo** y ninguna impone barrera de reventa —a diferencia del
+cycle 46, donde la mejor zona era la única no revendible—. **Pero la mejor
+pieza de la categoría, [`SeldonIO/alibi-detect`](https://github.com/SeldonIO/alibi-detect) (2.557 ★), está FUERA: es
+BSL 1.1 y su propio texto dice que «is not an Open Source license», con uso en
+producción concedido sólo a instituciones educativas sin ánimo de lucro.** La
+insignia de GitHub dice `NOASSERTION` y **no deja ver nada de eso**: es el
+rastrillo más caro del tier y la octava causa del hilo `NOASSERTION` de esta KB
+(`2048-R2`).
+
+⚠️ **Y la advertencia que hace honesto el tier: tres de las cuatro están
+quietas.** Sólo `polyaxon` se movió este mes (push 2026-12-06). Un encargo que
+apueste a `whylogs` apuesta a un repo con **23 meses sin commit**. Medido, no
+inferido.
+
+⚠️ **Lo que esta página NO encontró, y lo busqué:** **cero** plataformas
+alojables que entiendan nativamente una **tabla de probabilidad de ítems** como
+objeto vigilado (`dynamic loot pool` = **0** repos, `동적 확률` = **0**); **cero**
+que emitan el **registro fechado e inmutable** de qué probabilidad estuvo
+publicada en qué canal; y **cero** nacidas en videojuego. **Lo que se compra en
+abierto es el detector; lo que hay que construir es el adaptador que le enseñe
+qué es un *loot pool*** — y es media Receta 170.

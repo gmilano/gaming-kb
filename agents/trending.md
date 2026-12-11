@@ -4,6 +4,172 @@ region: Global
 updated: 2026-12-11
 ---
 
+## 🆕 2026-12-11 — pass cycle 48: **el plano de MANTENER EL NÚMERO DECLARADO** — el deber de re-declarar **no existe en el articulado de ninguna de las cuatro regiones**, y en Corea llega por una puerta que nadie había mirado: **no por la obligación de mostrar, sino por el PRECIO DEL TIEMPO** que el art. 33의2④.4 pone al embuste; y el único repo del mundo que cierra el eslabón de «probar que se declaró» **se contradice consigo mismo**
+
+**Frontera con los cycles 13, 43, 45, 46 y 47, declarada antes de enumerar.** El
+13 tomó el **dato de edad**; el 43, el **anuncio**; el 45, el **reloj**; el 46,
+la **llave**; el 47, el **deber de DECLARAR la probabilidad**. Este pass toma
+**el deber de que ese número SIGA SIENDO VERDAD cuando el pool cambia** — la
+puerta que el cycle 47 nominó, y la tercera industria de la flota en que se
+prueba la misma forma (`enterprise` Puerta 24: mantener el acuerdo tras
+firmarlo; `energy` Puerta 19: re-certificar por firmware). **Primera vez que el
+objeto que se desactualiza es un NÚMERO PÚBLICO.**
+
+### ★★★ 1. `2048-R3` — LA LEY COREANA DICE «CAMBIO» **59 VECES** Y «PROBABILIDAD» **16**, Y LAS DOS NUNCA SE ENCUENTRAN
+
+Leído **verbatim** sobre el corpus en Git (Receta 167), con `sha256`, sin tocar
+`law.go.kr`. Escalera de términos con control positivo y control inventado:
+
+| Término | `법률.md` | `시행령.md` | Lectura |
+| --- | --- | --- | --- |
+| `확률` (probabilidad) | **16** | **10** | control positivo: instrumento sano |
+| `변경` (cambio) | **59** | **1** | la ley sabe decir «cambio» 59 veces |
+| `지속적` (de forma continuada) | **0** | **0** | 🔴 |
+| `갱신` (actualización) | **0** | **0** | 🔴 |
+| `인공지능` / `생성형` / `동적` / `알고리즘` / `모델` | **0** / 0 / 0 / 0 / 0 | **0** / 0 / 0 / 0 / 0 | 🔴 el texto **no puede ver el modelo** |
+| `소프트웨어` | **0** | **7** | el reglamento sí ve el software |
+| `ZZQX없는말` | **0** | **0** | control inventado |
+
+🔴 **El único `변경` del reglamento es una transitoria de 2019 sobre
+clasificación de juegos, y los dos `미리` («por adelantado») son de designación
+de centros de formación y de consulta previa de exención. Ninguno roza la
+probabilidad.** ⇒ **No hay deber de re-declarar.** 🥇 **Y es el `2050-R1` de
+`enterprise` invertido y confirmado en un tercer cuerpo normativo: allí la ley
+tenía toda la maquinaria de enmienda y no la palabra «software»; aquí tiene la
+palabra «software» (7) y no tiene la palabra «modelo» (0).**
+
+### ★★★ 2. `2048-R4` — EL DEBER DE MANTENER **SÍ EXISTE EN COREA**, PERO NO ES UNA OBLIGACIÓN: ES UN **MULTIPLICADOR DE DAÑOS**, Y PONE PRECIO AL **TIEMPO**
+
+Art. 33의2, verbatim del primario:
+
+- **①** responsabilidad por daños si el estudio **no muestra** o **muestra en
+  falso** (`거짓으로 표시`) los tipos y la probabilidad por tipo — **`다만, 게임물사업자가
+  고의 또는 과실이 없음을 입증한 경우에는 그러하지 아니하다`**: salvo que **el estudio
+  pruebe** que no hubo dolo ni culpa. 🥇 **La carga invertida que el cycle 47
+  afirmó queda CONFIRMADA en primario.**
+- **②** si el daño consta pero su cuantía es muy difícil de probar, **el juez
+  puede fijarla** por el conjunto de circunstancias.
+- **③** si el incumplimiento es **doloso**, hasta **3 veces** (`3배`) lo
+  reconocido en ②.
+- **④** seis factores, y aquí está el plano: **④.4 = `기간ㆍ횟수`, la DURACIÓN y
+  el NÚMERO DE VECES** del incumplimiento; **④.6 = el grado de esfuerzo de
+  reparación** del estudio.
+
+🥇🥇🥇 **CONCLUSIÓN DEL PLANO: Corea no te obliga a refrescar el número, te
+cobra por cada día que el número viejo siguió publicado.** El deber de mantener
+entra por la puerta de la **indemnización**, no por la de la visualización — y
+eso cambia el entregable: **no es un formulario de cumplimiento, es un
+cronómetro con actas** (Receta 170). Y **④.6 confirma en primario la Receta 163
+del cycle 47**: el expediente de reparación sigue siendo el único factor que el
+proveedor puede mover **después** del incidente.
+
+### ★★★ 3. `2048-R6` — EL ÚNICO REPO DEL MUNDO QUE CIERRA EL SÉPTIMO ESLABÓN **SE CONTRADICE CONSIGO MISMO**, Y LA DERIVA DEL PLANO LE PASÓ AL INSTRUMENTO HECHO PARA DETECTARLA
+
+El cycle 47 cerró con «seis eslabones tienen pieza y el séptimo —probar que se
+declaró— no tiene ninguna». **Sí la tiene: [`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob), push
+2026-12-09, dos días antes de este pass.** Publica las tablas completas (coreano,
+inglés y chino tradicional), los CSV crudos, la **cadena canónica**
+(`prob-table.txt`), la **huella** (`FINGERPRINT`), el generador (`probfp.cjs`) y
+un verificador `commit-reveal` de una tirada suelta — y su ventana **`[확률 공시]`
+dentro del juego muestra las dos líneas de 64 caracteres** para que el jugador
+compare. **Incluso resuelve el mantenimiento por escrito:** *«표가 바뀌면 … 지문이
+바뀌고, 이 저장소도 같은 날 함께 바뀝니다»* (si la tabla cambia, la huella cambia y este
+repo cambia el mismo día).
+
+🔴 **Y no se reproduce.** Reconstruí su regla documentada y **la estructura
+cuadra exactamente**: `mc-prob-v6` **1.794 líneas declaradas / 1.794 medidas**,
+subconjunto `mc-prob-scroll-v5` **284 / 284** reconstruido sólo desde la regla
+de prefijos publicada, y **orden por bytes UTF-8 confirmado**. Pero el `sha256`
+**no coincide en ninguna de 8 variantes** de normalización (fichero tal cual /
+sin `\n` final / sin cabecera / con y sin `\n` / `CRLF` / sólo datos…):
+
+| Variante | Bytes | `sha256` |
+| --- | --- | --- |
+| fichero tal cual (con `\n` final) | 60.439 | `51c82e8c2c77` |
+| sin `\n` final (la regla publicada) | 60.438 | `bcea1747fec2` |
+| sin la línea de cabecera | 60.426 | `ebdc7def484f` |
+| `CRLF` | 62.232 | `63dfb4253607` |
+| **declarado en `FINGERPRINT`** | — | **`790decaadc7d`** |
+
+⇒ **Las dos verdades publicadas por el mismo repo no concuerdan hoy.** La
+lectura más probable es que `prob-table.txt` quedó rezagado respecto a
+`FINGERPRINT` (o al revés): **exactamente la deriva declarado-vs-real que el
+plano persigue, dentro del único artefacto construido para detectarla.** 🔴 **Y
+no tiene licencia** (sin fichero; verificado en `main` y `master` para `LICENSE`,
+`LICENSE.md`, `LICENSE.txt` y `COPYING`), así que **no se puede usar, sólo
+copiar la forma** (Receta 171).
+
+### ★★ 4. `2048-R9` — EL DEBER COREANO **SÍ PRODUJO SUSTRATO ABIERTO**, Y ES INVISIBLE AL CENSO EN INGLÉS: **8 REPOS, 0 ★ TODOS, 0 LICENCIAS**
+
+`drop rate disclosure` = **1** repo en todo GitHub (y son siete *prompts*). Pero
+en coreano, `확률 공개` = **8**, y son reales y del objeto exacto: páginas de
+divulgación de probabilidad de juegos publicados, tablas con verificador,
+calculadoras basadas en los datos publicados por Nexon.
+
+| Repo | ★ | Licencia | Qué es |
+| --- | --- | --- | --- |
+| [`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) | 0 | **ninguna** | tablas + huella + verificador (ver `2048-R6`) |
+| [`seongmin1117/games`](https://github.com/seongmin1117/games) | 0 | **ninguna** | página de divulgación de un juego publicado |
+| [`pabang0620/dotrpg-policy`](https://github.com/pabang0620/dotrpg-policy) | 0 | **ninguna** | términos + privacidad + divulgación de probabilidad |
+| [`kkangho0101/chorokgolmok`](https://github.com/kkangho0101/chorokgolmok) | 0 | **ninguna** | ídem, juego móvil |
+| [`Tinaa-is-surrender/azur-kibo-calculator`](https://github.com/Tinaa-is-surrender/azur-kibo-calculator) | 0 | **ninguna** | calculadora sobre datos publicados por el operador |
+| [`hyunshu12/EBChangeSeat`](https://github.com/hyunshu12/EBChangeSeat) | 0 | **ninguna** | sorteo con probabilidad, semilla y log públicos |
+
+🥇 **La ley fabricó un sustrato que es jurídicamente inusable: 8 de 8 sin
+fichero de licencia.** Para Globant eso significa que **el precedente existe y
+el código no se puede tomar** — hay que reescribirlo. Es la primera vez en esta
+KB que un deber produce oferta abierta y la oferta nace **sin licencia** en masa.
+
+### ★★★ 5. LAS CUATRO REGIONES: **CUATRO INSTRUMENTOS, Y SÓLO UNO ES CONTINUO POR NATURALEZA**
+
+| Región | Instrumento | ¿Alcanza el CAMBIO del pool? | ¿Quién lo puede inspeccionar? |
+| --- | --- | --- | --- |
+| **APAC / Corea** | Ley + reglamento (art. 33②, 19의2③) **+ daños hasta 3×** | 🔵 **no por obligación; sí por el PRECIO DEL TIEMPO** (④.4) | nadie: **no hay registro público de versiones de la tabla** |
+| **EMEA / UE** | **Propuesta** de DFA, art. 15 — y su definición nombra **«variable odds»** | 🔵 lo nombra en la **clase**, no en un deber de refresco | nadie todavía: **es propuesta** |
+| **LATAM / Brasil** | **Condena judicial** (DF, 2026-06-09, Garena, **R$ 15 M**) de exhibición ostensiva | 🥇 **SÍ, por naturaleza: una orden de exhibir corre hasta que se revoque** | el **juzgado**, en ejecución de sentencia |
+| **North America** | **nada**; NY A9044B es prohibición, no divulgación | 🔴 no | — |
+
+🥇🥇🥇 **Y ESTO INVIERTE EL PATRÓN DE LA FLOTA POR TERCERA INDUSTRIA, CON FORMA
+NUEVA: `enterprise` (p50) y `energy` (p46) encontraron que LATAM aporta la
+CAPACIDAD INSTITUCIONAL que a EMEA le falta. Aquí es más fuerte: EMEA tiene el
+MEJOR TEXTO —el único que nombra la variabilidad de la probabilidad— y NO TIENE
+FUERZA (es propuesta); Brasil NO TIENE TEXTO y tiene la ÚNICA obligación
+EXIGIBLE, FECHADA Y CON PRECIO del plano.** La línea de venta no es «aquí hay
+menos regulación», es **«en Brasil ya hay alguien pagando R$ 15 M por esto, y en
+Europa todavía se está escribiendo»**. 📌 **Tercera industria, patrón
+confirmado: queda establecido, no pendiente.**
+
+### 📊 Predicciones selladas: **6 aciertos, 2 parciales, 0 fallos — y lo digo con la advertencia de que ESO ES UN SOBRE DÉBIL**
+
+Sellado en `compose/predictions_cycle48.md` (**2.759 B / `b1fb52da3ab1`**,
+`2026-12-11T17:34:11Z`, **antes de la primera búsqueda**; no se toca, para que el
+sello siga verificable).
+
+| Id | Resultado | Medida |
+| --- | --- | --- |
+| `P1` | ✅ **acierto** | `dynamic loot pool` **0** (< 60), `declared vs actual` **6** (< 25), `gacha` **11.059** (> 2.000) |
+| `P2` | ✅ **acierto** | ninguna región obliga a re-declarar; Corea llega por vía indirecta (④.4) |
+| `P3` | 🟡 **parcial** | el reglamento delega **contenido y método** y **nada de cadencia** (art. 19의2③), pero **el anexo no se pudo leer**: es adjunto binario |
+| `P4` | 🟡 **parcial** | China **sí** obliga a publicar la probabilidad (aviso de 2016, vigente 2017-05-01) ⇒ **la Tendencia 45 cambia**; pero **sin primario** y **sin cambio en 2026** |
+| `P5` | ✅ **acierto** | hay deriva permisiva (`traceml`, `evidently`, `PkBoost`, `nannyml`, Apache-2.0) y **ninguna nacida en videojuego** |
+| `P6` | ✅ **acierto** | el predictor del `2047-R5` da sustrato ≈ 0 para «re-declarar»: **0** y **1** |
+| `P7` | ✅ **acierto, y otra vez el mejor del sobre** | **no hay registro público de versiones de la tabla en ninguna de las cuatro regiones**; el único que existe es el **repo voluntario de un operador**, sin licencia y contradictorio |
+| `P8` | ✅ **acierto** | invariante MIT **2/2** en tier 1 **y** tier 2, desde dos tamaños crudos distintos |
+
+⚠️ **Autocrítica, y es la lección de método del sobre: 6/8 sin un solo fallo no
+es una buena puntuación, es señal de que PREDIJE DEMASIADO BARATO.** El cycle 47
+falló 2 de 3 patas y de ahí salió un predictor mejor; este sobre no produjo
+ninguna sorpresa porque `P1`, `P2` y `P6` estaban casi implicadas por el trabajo
+del 47. 📌 **Regla para el cycle 49: al menos DOS predicciones deben poder fallar
+contra algo que el pass anterior ya dejó medido**, o el sobre es decorativo.
+
+🥇 **Lo que sí volvió a pagar es la CLÁUSULA DE INMENSURABILIDAD (`P7`), por
+tercera industria consecutiva** (`energy` la pidió, `enterprise` la hizo
+obligatoria, `gaming` la confirma). Predijo que el deber viviría fuera del
+registro público, y **acertó en las cuatro regiones a la vez** — con el matiz
+que no previó y es mejor: el único «registro» del mundo es **un repo de GitHub
+de un operador**, voluntario y sin licencia.
+
 ## 🆕 2026-12-11 — pass cycle 47: **el plano de LO QUE EL JUGADOR NO PUEDE VERIFICAR** — de los cuatro instrumentos jurídicos que las cuatro regiones eligieron para el mismo objeto, el sustrato abierto cubre **exactamente uno** (la puerta de edad, 12.775 repos) y deja el deber central en **un repo en todo GitHub** (`drop rate disclosure` = 1); y en la mitad de la IA el mundo abierto no está ausente sino **en contra, 64 a 1 en estrellas**
 
 **Frontera con los cycles 13, 43, 45 y 46, declarada antes de enumerar.** El 13

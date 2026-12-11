@@ -3490,3 +3490,55 @@ inmutable y fechado de qué probabilidad se publicó, en qué canal y cuándo**,
 es precisamente lo que el art. 33의2① obliga a poder rebatir y lo que el art.
 33의2④.6 premia. **Y es construible en una semana sobre `c2pa-rs` + un `append-only
 log`: es la Receta 162 y el hueco de producto más limpio del pass.**
+
+## 🏆 Pass 2026-12-11 (cycle 48) — fundaciones del **plano de mantener el número declarado**: fijar la tabla → **PONERLE HUELLA** → publicarla → **DETECTAR QUE DEJÓ DE SER VERDAD** → re-declarar antes de vender → **GUARDAR QUÉ NÚMERO ESTUVO PUBLICADO Y CUÁNDO** → probar la antigüedad del embuste
+
+**Cambio de forma respecto al cycle 47, y es el hallazgo de la página:** el 47
+buscó los cimientos del **declarar**. Los cimientos del **mantener** no están en
+esta industria: están en **infraestructura**, llevan quince años de madurez,
+son permisivos, y el objeto que vigilan son ficheros de configuración.
+
+### Capa A — fijar e identificar la tabla (lo que hay, y es coreano)
+
+| Función | Repo | ★ | Licencia | Nota medida |
+| --- | --- | --- | --- | --- |
+| Normalizar la tabla a una cadena canónica y hashearla | [`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) | 0 | 🔴 **ninguna** | `prob-table.txt` 60.439 B, `FINGERPRINT` 196 B, regla v6 documentada |
+| Simular la tabla para auditarla | [`allemandi/gacha-engine`](https://github.com/allemandi/gacha-engine) | 3 | **MIT** `1.020/fe2a9817987f` | heredado del 47, invariante re-confirmado |
+| Validar empíricamente la tasa real | [`sr229/gacha-prng`](https://github.com/sr229/gacha-prng) | 10 | **MIT** | heredado del 47 |
+
+### Capa B — detectar que el número dejó de ser verdad (todo prestado)
+
+| Función | Repo | ★ | Licencia | Por qué sirve aquí |
+| --- | --- | --- | --- | --- |
+| Deriva de distribución (el más capaz) | [`SeldonIO/alibi-detect`](https://github.com/SeldonIO/alibi-detect) | 2.557 | 🔴 **BSL 1.1** | **descartado: no es open source y prohíbe uso comercial en producción** |
+| Deriva de distribución, permisiva | [`polyaxon/traceml`](https://github.com/polyaxon/traceml) | 533 | **Apache-2.0** `9.984/2fe6060f4405` | ✅ **el reemplazo legalmente limpio** |
+| Deriva de concepto en línea | [`Pushp-Kharat1/PkBoost`](https://github.com/Pushp-Kharat1/PkBoost) | 73 | **Apache-2.0** `9.984/2fe6060f4405` | ✅ Rust, pensado para distribuciones que cambian |
+| Detectores clásicos (ADWIN, DDM) | [`Waikato/moa`](https://github.com/Waikato/moa) | 671 | **GPL-3.0** | 🔵 referencia académica, **no embarcable** |
+| Declarado vs real como disciplina | [`terramate-io/terramate`](https://github.com/terramate-io/terramate) | 3.651 | **MPL-2.0** | 🔵 el patrón, con 3.651 ★, sobre Terraform |
+| Declarado vs real + evidencia | [`unStone/dsh-xray`](https://github.com/unStone/dsh-xray) | 10 | **Apache-2.0** `9.984/2fe6060f4405` | ✅ *registry* + escáner + insignias: la forma del entregable |
+| Reconciliación spec↔inspección | [`jigonyoo/plan-vs-actual-recon`](https://github.com/jigonyoo/plan-vs-actual-recon) | 0 | **MIT** `1.020/fe2a9817987f` | ✅ 25 KB: el esqueleto más pequeño que hace el trabajo |
+
+### Capa C — el texto que obliga, archivado de forma verificable
+
+| Función | Repo | ★ | Licencia | Medida |
+| --- | --- | --- | --- | --- |
+| **Ley y reglamento coreanos, 1 commit = 1 promulgación** | [`legalize-kr/legalize-kr`](https://github.com/legalize-kr/legalize-kr) | 1.560 | 🔵 sin fichero; README: **MIT** (estructura/metadatos) | `시행령.md` **65.524 B / `e1cb87e50c7a4487`**, `법률.md` **139.251 B / `2d1ac1a85f351f1a`**, `시행규칙.md` **73.955 B / `35c17600d9dd5960`** |
+| Reglas administrativas (donde vive el 고시) | [`legalize-kr/admrule-kr`](https://github.com/legalize-kr/admrule-kr) | 28 | 🔵 sin fichero | 935.827 KB |
+| Jurisprudencia (para el art. 33의2) | [`legalize-kr/precedent-kr`](https://github.com/legalize-kr/precedent-kr) | 140 | 🔵 sin fichero | 1.127.646 KB |
+
+🟢 **Esto paga la nominación (b) del cycle 47 en la región que faltaba.** La
+Receta 160 se probó en alemán y coreano **vía MCP**; este pass la corre **sobre
+el corpus entero y en Git**, y con eso el **texto primario coreano del plano
+queda leído, con `sha256`, sin tocar `law.go.kr`**.
+
+🔴 **EL HUECO ESTRUCTURAL, DICHO COMO VEREDICTO, Y HA CAMBIADO DE SITIO:** no
+falta el detector —hay **6.978** repos de `drift detection` y **5.210** de
+`data drift`, con al menos **tres Apache-2.0 usables**—. Lo que no existe, **ni
+una vez en todo GitHub**, es la pieza que ate el detector a la **tabla
+declarada** y emita el **registro fechado** de qué número estuvo publicado en
+qué canal: `dynamic loot pool` = **0**, `동적 확률` = **0**,
+`drop rate disclosure` = **1** (y es un juego de *prompts*). **Y esa pieza es la
+única que el art. 33의2④.4 coreano convierte en dinero**, porque lo que pondera
+es el **기간ㆍ횟수** —la duración y el número de veces— del embuste. Se construye
+en una semana sobre `traceml` + `dsh-xray` + un log encadenado por hash: es la
+**Receta 170**.

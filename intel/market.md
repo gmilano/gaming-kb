@@ -36,6 +36,50 @@ updated: 2026-12-11
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 48 (2026-12-11): **el deber de MANTENER el número declarado no está en la norma que lo nombra sino en la que lo INDEMNIZA — Corea no obliga a refrescar la probabilidad, le pone precio al TIEMPO que el número viejo siguió publicado; y la región con el mejor TEXTO del mundo (UE) no tiene ninguna FUERZA, mientras la que no tiene texto (Brasil) ya cobró R$ 15 M**
+
+**El plano, y es la puerta que el cycle 47 nominó.** Si el *loot pool* se compone
+dinámicamente —o lo compone un modelo—, el número declarado el lunes no es el
+del viernes. Pregunta del pass: **¿obliga alguna de las cuatro regiones a
+re-declararlo?**
+
+**Respuesta, con el articulado coreano leído verbatim y con `sha256`
+(Receta 167): no, ninguna.** Y el hallazgo está en cómo llega Corea de todas
+formas:
+
+- **Lo que el reglamento delega** (art. 19의2③) es el **contenido** y el
+  **método** de la visualización, en el `별표 3의2`. **Cadencia: nada.**
+- **Lo que la ley hace** (art. 33의2) es tarifar: carga invertida (**①**, el
+  estudio debe probar que no hubo dolo ni culpa), cuantía fijable por el juez
+  (**②**), **hasta el triple** si es doloso (**③**) y, decisivo para este plano,
+  **④.4 pondera el `기간ㆍ횟수`, la DURACIÓN y el NÚMERO DE VECES** del
+  incumplimiento.
+- **Lo que el texto no puede ver:** `인공지능`, `생성형`, `동적`, `알고리즘` y `모델`
+  dan **0 en la ley y 0 en el reglamento**; `지속적` y `갱신`, **0 y 0**. La ley
+  dice `변경` («cambio») **59 veces** y `확률` **16**, y **nunca se encuentran**.
+
+⇒ **El entregable del plano no es un formulario de cumplimiento: es un
+cronómetro con actas** (Receta 170), porque lo que se discute en juicio es
+cuánto tiempo estuvo mal el número y con qué pruebas lo demuestras. **Y esa
+pieza no existe ni una vez en GitHub** (`dynamic loot pool` = **0**,
+`동적 확률` = **0**, `drop rate disclosure` = **1** y son *prompts*), mientras la
+misma forma —declarado vs real, detectar, avisar— existe **unas doce mil veces**
+y **Apache-2.0**, vigilando ficheros de Terraform.
+
+🥇 **Tres cosas más que este pass deja medidas:** el **invariante de Apache-2.0**
+(`9.984 B / 2fe6060f4405`, **8 de 8**, y la causa de treinta cycles de descuadre
+es que el APÉNDICE es una plantilla que cada repo rellena); que la pieza más
+capaz del plano **no es open source** (`alibi-detect`, **BSL 1.1**, insignia
+`NOASSERTION`); y que el **único repo del mundo** que cierra el eslabón de
+«probar que se declaró» —coreano, de hace dos días, sin licencia— **se
+contradice consigo mismo**: su estructura se reproduce exacta (1.794/1.794 y
+284/284) y su `sha256` **no coincide en ninguna de ocho variantes**. **La deriva
+del plano le pasó al instrumento hecho para detectarla.**
+
+El mapa por región, con el primario citado donde existe, está al final de este
+archivo bajo `## Opportunities by region`; las recetas, en `compose/patterns.md`
+(**Recetas 167-175**).
+
 ## 🔴 Lo que cambió — pass cycle 47 (2026-12-11): **las cuatro regiones ya no regulan la caja de botín con intensidad distinta sino con CUATRO OPERACIONES DISTINTAS, y sólo una produce un número; y esta KB lee texto legal PRIMARIO por primera vez en 47 cycles, en dos regiones, con checksum y dos transportes**
 
 **Cuatro instrumentos para un objeto, y el único eslabón común es la puerta de
@@ -1398,6 +1442,44 @@ normativo. Es el mismo patrón que el cycle 46 encontró aquí sobre la llave: *
 North America el riesgo del plano no es regulatorio, es de AFIRMACIÓN.** Segunda
 confirmación independiente del mismo patrón regional, sobre objeto distinto.
 
+
+#### 🆕 cycle 48 (2026-12-11) — el plano de mantener el número declarado: **la única región de las cuatro donde no hay NADA que mantener, porque no hay nada que declarar — y la TERCERA confirmación independiente de que aquí el riesgo del plano es de AFIRMACIÓN, no regulatorio**
+
+Medido otra vez y no se movió: **ningún estado y ninguna ley federal obligan a
+publicar probabilidades de ítems aleatorios.** Lo que hay es actividad
+legislativa que **no es de divulgación**:
+
+| Instrumento | Estado | Qué hace realmente |
+| --- | --- | --- |
+| **NY A9044** → reimpresa **A9044B**, devuelta a comisión el **2026-09-11** | vivo pero en comisión | **prohíbe** cajas de «pago instantáneo» convertibles en dinero. **No es un deber de divulgar** |
+| **WA SB 5783** (2019) | **muerta en comisión** | sí era de divulgación de probabilidades; no llegó |
+| Proyectos en Hawái, Indiana, Minnesota, California | ninguno aprobado | dirigidos a **venta a menores**, no a mantener el número |
+
+🔴 **NO CITABLE, Y LO BUSQUÉ EXPRESAMENTE ESTE PASS:** **la orden de la FTC** que
+el cycle 47 dejó marcada como no citable **sigue sin confirmarse** — una búsqueda
+dedicada no devolvió ni importe ni fecha ni referencia de expediente. **No la
+repito como dato.** Y la lista de estados con proyectos **sigue discrepando entre
+fuentes**; no promedié.
+
+⚠️ **Y la advertencia de encuadre que esta región necesita cada pass:** el
+informe que domina las búsquedas regionales (*UNLV/KPMG, State of AI in Gaming
+2026*, **83 empresas**) es de **apuestas**, y sus números —madurez 45/100,
+gobernanza 30/100, 80 % usando IA generativa— **no son del videojuego**. Lo
+único específicamente norteamericano que devolvió es **regulación de apuestas**:
+la carta de la Massachusetts Gaming Commission a operadores de apuestas
+deportivas (**2026-10-09**) preguntando por su uso de IA en marketing, y una
+regla de IA **propuesta** por la comisión de Nueva York para licenciatarios de
+apuestas móviles. **Adyacencia, no el plano.**
+
+**Oportunidad para Globant en esta región:** el entregable es **coherencia de
+afirmaciones a lo largo del tiempo** — que la tabla, la ficha de tienda, el EULA
+y la pantalla de compra sigan diciendo lo mismo **después** de cada cambio de
+pool, con registro de quién cambió qué y cuándo (Receta 174 + Receta 170). **Es
+la tercera vez que esta región devuelve el mismo patrón sobre tres objetos
+distintos: la llave (cycle 46), la declaración (cycle 47) y el mantenimiento
+(este pass). Queda establecido como rasgo de la región, no como hallazgo de un
+pass.**
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2174,6 +2256,47 @@ hay que resolverlo en el plan de publicación, no en el dictamen jurídico.
 mecánicas del juego disparan `§ 10b(3)` y, por tanto, el tramo de PEGI. 🔵 **Es
 trabajo de ingeniería de requisitos sobre la mecánica del juego, no de
 abogacía — y por eso lo puede hacer un estudio.**
+
+
+#### 🆕 cycle 48 (2026-12-11) — el plano de mantener el número declarado: **la región con el MEJOR TEXTO del mundo sobre este plano —el único que nombra la VARIABILIDAD de la probabilidad dentro de la clase regulada— y SIN NINGUNA FUERZA, porque es una propuesta**
+
+La **propuesta de Digital Fairness Act**, publicada el **2026-11-11**, trae un
+**art. 15, «Variable reward systems»**:
+
+- **15(1)** — quien ofrezca sistemas de recompensa variable **de pago** debe
+  informar de **los tipos de productos o ítems virtuales disponibles y de la
+  probabilidad de obtenerlos**.
+- **15(2)** — debe ofrecer **herramientas efectivas y accesibles para
+  DESACTIVAR** las recompensas variables de pago.
+- Prohibición a **menores**, con salvedad para servicios ya cubiertos por la
+  EU KIDS Act.
+- Ámbito: ítems virtuales (no productos financieros) comprados **con dinero o
+  con moneda virtual de pago**. Lo gratuito queda fuera.
+
+🥇 **Y lo decisivo para ESTE plano está en la DEFINICIÓN, no en el deber: el
+objeto regulado se define como el que ofrece «random rewards or VARIABLE ODDS».
+Es el único texto de las cuatro regiones que mete la VARIABILIDAD de la
+probabilidad dentro de la clase.** Un pool compuesto por un modelo es, por
+definición, de *variable odds*: entra sin necesidad de reforma.
+
+🔴 **Pero no obliga a nada todavía, y tampoco trae limbo de mantenimiento:** es
+una **propuesta** que entra ahora en negociación con Parlamento y Consejo, y su
+redacción puede cambiar. ⇒ **EMEA es, en este plano, texto sin fuerza.**
+
+🔴 **NO CITABLE / NO LEÍDO:** **no se leyó el articulado.**
+`commission.europa.eu` y `eur-lex.europa.eu` están **rechazados por la política
+de red de este entorno en los DOS canales** (`curl` → `HTTP 000` con
+`connect_rejected 403`; `WebFetch` → `ENOTFOUND`). Todo lo anterior es
+**comentario de despachos**, concordante entre sí pero secundario, y el
+`2048-G4` lo deja declarado con su coste. **Ningún artículo, apartado ni recital
+de esta sección debe entrar en un SOW sin verificación primaria.**
+
+**Oportunidad para Globant en esta región:** **el interruptor del 15(2) antes
+que el informe del 15(1)**, porque el interruptor es ingeniería de producto
+—tocar la tienda, el flujo de compra y la cuenta— y tarda meses, mientras que
+publicar la tabla es un día de trabajo si la tabla ya está versionada
+(Receta 175 + Receta 170). Quien llegue a la negociación con el interruptor
+construido llega con el entregable caro ya hecho.
 
 ### APAC
 
@@ -2960,6 +3083,75 @@ canales** (Receta 164), **un registro firmado de qué se declaró y cuándo**
 nadie vende: declarar un número y DEMOSTRAR que el RNG lo cumple son cosas
 distintas, y el `art. 33의2①` castiga el declarar en falso, no sólo el no
 declarar.**
+
+
+#### 🆕 cycle 48 (2026-12-11) — el plano de mantener el número declarado: **la única región que alcanza el deber, y lo hace por la puerta de los DAÑOS: no te obliga a refrescar el número, te cobra por cada día que el número viejo siguió publicado**
+
+**Primera vez en esta KB que la región APAC se lee en PRIMARIO sobre el corpus
+completo**, con `sha256` y sin tocar `law.go.kr` (Receta 167): `법률.md`
+**139.251 B / `2d1ac1a85f351f1a`**, `시행령.md` **65.524 B /
+`e1cb87e50c7a4487`**, `시행규칙.md` **73.955 B / `35c17600d9dd5960`**.
+
+**Lo que el texto SÍ dice, verbatim:**
+
+- **Art. 19의2① del reglamento** — lo que el Decreto añade al deber del art. 33②:
+  el **total o el periodo** de suministro (sólo si es limitado), **y** lo que el
+  Ministro declare por **고시** como «que pueda influir decisivamente en la
+  decisión de compra o uso» o «que pueda desviar notablemente el juicio
+  razonable». 🥇 **Esa segunda rama es la puerta por la que entraría el deber de
+  re-declarar un pool compuesto por un modelo, SIN TOCAR LA LEY.** Vigílala
+  (Receta 172).
+- **Art. 19의2③** — *«el contenido y el método de visualización serán los del
+  별표 3의2»*. **Delega contenido y método. No dice NADA de cadencia.**
+- **Art. 19의2②** — exenciones, y **son dos condiciones CUMULATIVAS**: ser PYME
+  del sector de imagen, radiodifusión y servicios de información **Y** tener
+  ventas medias de los últimos 3 años **≤ 1억원** (100 M KRW), con regla escrita
+  de conversión trimestral/mensual/diaria cuando no haya tres años. **Cierra el
+  `2047-G4`: los juegos del art. 21① quedan fuera por el nº 2 de este mismo
+  apartado.**
+- **Art. 33의2 de la ley** — daños: **①** responsabilidad por no mostrar o
+  **mostrar en falso** (`거짓으로 표시`), **salvo que el estudio pruebe ausencia de
+  dolo y culpa** (carga invertida, **confirmada en primario**); **②** el juez
+  puede fijar la cuantía; **③** hasta **3 veces** si es doloso; **④** seis
+  factores, entre ellos **④.4 el `기간ㆍ횟수`** —duración y número de veces— y
+  **④.6 el esfuerzo de reparación**; **⑤** centro de denuncia y reparación.
+
+**Lo que el texto NO dice, medido con control positivo y control inventado:**
+`지속적` («de forma continuada») **0** en ley y reglamento; `갱신`
+(«actualización») **0** y **0**; `인공지능`, `생성형`, `동적`, `알고리즘` y `모델`
+**0** en ambos. `소프트웨어` **7** en el reglamento y **0** en la ley. `변경`
+**59** en la ley y **1** en el reglamento — **y ese único es una transitoria de
+2019 sobre clasificación.**
+
+⇒ 🥇🥇 **Corea no tiene deber de mantener; tiene un multiplicador que pone precio
+al tiempo.** Y **la línea de «hay que avisar antes del cambio» que circula en
+despachos está en el 해설서 del Ministerio, que es GUÍA NO VINCULANTE, no en el
+articulado.** Misma forma exacta que el `2050-R2` de `enterprise`: deber de
+**encendido**, sin limbo de mantenimiento.
+
+🔵 **China, quinta jurisdicción y la más antigua del mundo:** obliga a publicar
+nombre, propiedades, contenido, **cantidad** y **probabilidad** de los ítems de
+sorteo (aviso del Ministerio de Cultura de **dic-2016**, vigente
+**2017-05-01**), con exigencia de divulgación *«verdadera y efectiva»* y
+supervisión en la **NPPA** desde 2019. **Cumple el aviso del `2047-G7`: la
+Tendencia 45 cambia.** 🔴 **Sin primario (`nppa.gov.cn` rechazado por política de
+red) y el borrador de dic-2023 de la NPPA SIN CONFIRMAR como aprobado
+(`2048-G2`).** ⚠️ **Y no hay sustrato abierto chino: `概率公示` = 35 repos y la
+cabeza del censo son listas de palabras de 85.004 ★ (`ruido #66`), no
+implementaciones.**
+
+⚠️ **Japón sigue sin medir, QUINTO cycle consecutivo** (`2048-G8`). India
+tampoco.
+
+**Oportunidad para Globant en esta región:** **el cronómetro con actas** — el
+registro encadenado por hash de qué probabilidad estuvo publicada, en qué canal
+y entre qué fechas (Receta 170), que es lo único que permite al estudio
+descargar la carga del art. 33의2① y acortar el `기간` del ④.4. **Y es el hueco de
+producto más limpio de los dos últimos cycles: no existe ni una vez en GitHub.**
+🥇 **Más el precedente de forma, que es coreano y es de hace dos días:
+[`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) publica tabla + huella + verificador y su
+ventana `[확률 공시]` enseña los 64 caracteres al jugador — cópiale la forma, no el
+código: no tiene licencia y sus dos artefactos no concuerdan (`2048-R6`).**
 
 ### LATAM
 
@@ -3808,6 +4000,55 @@ Sobre la **caja de botín**, Brasil va **más lejos que la UE** (prohíbe donde
 Europa clasifica). ⇒ **No existe un «Brasil más laxo» ni un «Brasil más
 estricto»: la posición cambia con el objeto, y hay que medirla objeto por
 objeto.**
+
+
+#### 🆕 cycle 48 (2026-12-11) — el plano de mantener el número declarado: **la única región de las cuatro cuyo instrumento es CONTINUO POR NATURALEZA, y no porque lo diga una ley sino porque lo dijo un JUEZ — y la única donde ya hay alguien pagando**
+
+Brasil **no tiene** deber legal general de publicar probabilidades. Tiene algo
+que, para este plano, pesa más: **una condena**.
+
+| Instrumento | Fecha | Qué obliga |
+| --- | --- | --- |
+| **Sentencia, juzgado del Distrito Federal**, Garena (*Free Fire*) | **2026-06-09** | exhibir **«de forma ostensiva e visível, as probabilidades exatas de obtenção de cada item ou categoria de item»**, más advertencia de aleatoriedad y de la prohibición a menores. **R$ 15 M** de daño moral colectivo |
+| **Lei 15.211/2025** (ECA Digital) | publicada 2025-09-18, **en vigor 2026-03-17**, fiscalización plena anunciada **2027-01-01** | **prohíbe** cajas de recompensa en juegos dirigidos a niños y adolescentes o «de acesso provável» por ellos. **NO obliga a publicar probabilidades**, y **no prohíbe la caja para adultos** |
+| **Decreto 12.880/2026, art. 23** | 2026 | explica cómo cumplir. 🔴 **NO LEÍDO** (`2048-G3`) |
+| Pedido del Ministerio de Justicia a la **ANPD** sobre seis juegos (CS2 entre ellos) | 2026 | **preliminar**: el propio ministerio dice que no prueba incumplimiento. **Sin orden de bloqueo ni multa** |
+
+🥇🥇🥇 **EL HALLAZGO REGIONAL, Y ES EL MÁS VENDIBLE DEL PASS: una orden judicial
+de EXHIBIR corre hasta que se revoque. Si el pool cambia, la orden sigue vigente
+sobre el pool NUEVO.** Ninguna de las otras tres regiones tiene un instrumento
+de tracto continuo: Corea tarifa el tiempo *a posteriori*, EMEA es propuesta, y
+North America no tiene nada. **Brasil es la única donde el deber de mantener es
+automáticamente exigible hoy, y la única donde el incumplimiento ya tiene
+precio pagado.**
+
+🔵 **Y el Ministerio de Justicia añade el matiz que vale un SOW: publicar las
+probabilidades NO sustituye al bloqueo efectivo por edad.** Un «proibido para
+menores de 18 anos», la divulgación de probabilidades o la indicación etaria en
+la ficha de la tienda **no cuentan** como mecanismo eficaz de restricción. ⇒ **No
+vendas divulgación como cumplimiento del ECA Digital: son dos deberes, y el de
+edad es el duro.**
+
+**Tamaño de mercado, con su muestra:** Newzoo proyecta **9.300 M USD** de
+ingresos de videojuego en América Latina en **2026**, **+7,9 %** interanual.
+Bain sitúa el futuro regional en adolescentes, compra directa y personalización
+con IA. En gamescom latam 2026, el estudio **PGB Latam 2026** midió que una
+parte grande de los jugadores latinoamericanos **está dispuesta a consumir
+juegos desarrollados con herramientas de IA**, con preocupación persistente por
+despidos y pérdida de creatividad. El **PNUD** sigue advirtiendo del rezago de
+América Latina y el Caribe en adopción de IA. 🔴 **Todo esto es secundario
+(prensa sectorial y notas de prensa de consultora); no promedié con nada.**
+
+🔴 **NO CITABLE / NO LEÍDO EN ESTA REGIÓN:** no probé `planalto.gov.br`, **no
+leí el Decreto 12.880/2026 art. 23**, y el número de expediente de la condena de
+Garena no está verificado contra el tribunal. **La sentencia es el eje de esta
+sección y es prensa concordante, no primario: así queda declarado (`2048-G3`).**
+
+**Oportunidad para Globant en esta región:** **el *pipeline* de exhibición
+atado a la tabla viva** (Receta 173 + Receta 170) — porque cumplir una orden de
+exhibición ostensiva con un pool que cambia obliga a que la tabla publicada se
+regenere con el pool, no a mano. **Es el único encargo del plano que hoy tiene
+un comprador con una sentencia encima.**
 
 ### Global
 
@@ -4742,6 +4983,134 @@ dinámicamente, el número declarado el lunes no es el del viernes, y el `art.
 prueba la misma forma, y la primera en que el objeto que se desactualiza es un
 NÚMERO PÚBLICO.** Vocabulario para el censo: `dynamic loot pool`,
 `procedural rewards`, `동적 확률`, `drift`, `declared vs actual`.
+
+
+#### 🆕 cycle 48 (2026-12-11) — el plano de mantener el número declarado: **el mapa de actores, el veredicto global, y la primera vez que esta página puede decir QUIÉN PAGA por el deber en cada región**
+
+### Mapa de actores y dimensión del mercado de **mantener el número declarado** — **el deber no lo crea la norma que lo nombra, lo crea la que lo INDEMNIZA** (cuadragésimo octavo pass, 2026-12-11)
+
+| Región | Instrumento | ¿Alcanza el CAMBIO del pool? | ¿Inspeccionable? | ¿Hay alguien pagando? |
+| --- | --- | --- | --- | --- |
+| **APAC / Corea** | Ley art. 33② + rgto. 19의2③ + **daños art. 33의2 (hasta 3×)** | 🔵 **no por obligación; sí por el PRECIO DEL TIEMPO** (④.4 `기간ㆍ횟수`) | 🔴 **no: no existe registro público de versiones de la tabla** | no medido |
+| **APAC / China** | Aviso MoC dic-2016, vigente 2017-05-01; NPPA desde 2019 | 🔵 exige divulgación **«verdadera y efectiva»**, sin cadencia | 🔴 sin primario accesible | no medido |
+| **EMEA / UE** | **Propuesta** DFA **art. 15**; la definición nombra **«variable odds»** | 🥇 **lo mete en la CLASE** (mejor texto del mundo), pero sin deber de refresco | 🔴 **es propuesta** | no |
+| **LATAM / Brasil** | **Condena judicial** (DF, **2026-06-09**) + Lei 15.211/2025 (edad) | 🥇 **SÍ, por naturaleza: la orden de exhibir corre hasta que se revoque** | ✅ **el juzgado, en ejecución** | 🥇 **SÍ: R$ 15 M** |
+| **North America** | **nada**; NY A9044B es prohibición | 🔴 no | — | no |
+
+🥇🥇🥇 **EL VEREDICTO GLOBAL DEL PLANO: la región con el mejor TEXTO y la región
+con la mejor FUERZA son distintas, y están en hemisferios opuestos.** EMEA
+escribió la única definición del mundo que ve la variabilidad de la probabilidad
+—y no obliga a nadie—; Brasil no tiene texto sobre el objeto —y ya cobró R$ 15
+M—. **La línea de venta no es «aquí hay menos regulación»: es «en Brasil ya hay
+una sentencia ejecutándose, y en Europa todavía se está redactando».**
+
+📌 **TERCERA INDUSTRIA DE LA FLOTA CON LA MISMA INVERSIÓN, Y QUEDA
+ESTABLECIDA.** `energy` (p46) la encontró con el registro de Inmetro contra la
+mejor norma alemana; `enterprise` (p50) con el `Mediador` brasileño contra una
+ley alemana sin registro; `gaming` la encuentra ahora en forma más fuerte: **no
+es que LATAM tenga el registro, es que LATAM tiene la EJECUCIÓN.** `enterprise`
+pidió comprobarlo en una tercera industria: **comprobado, y con forma nueva.**
+
+### El mapa de actores
+
+| Capa | Quién la ocupa | Licencia | Veredicto comercial |
+| --- | --- | --- | --- |
+| **Detectar la deriva** | `evidently` (8.131 ★), `polyaxon` (3.756 ★), `whylogs` (2.839 ★), `nannyml` (2.165 ★), `traceml` (533 ★) | **Apache-2.0, cuerpo `9.984/2fe6060f4405` las cinco** | ✅ **resuelto y comprable en abierto** |
+| **Detectar la deriva (el más capaz)** | `SeldonIO/alibi-detect` (2.557 ★) | 🔴 **BSL 1.1, «is not an Open Source license»** | 🔴 **VETADO para encargo de cliente** |
+| **Patrón de entregable** | `unStone/dsh-xray` (10 ★) | **Apache-2.0** | ✅ *registry* + escáner + insignia: la forma exacta |
+| **Publicar tabla + huella** | `gameneo/maplechange-prob` (0 ★) | 🔴 **ninguna** | 🥇 **único del mundo, inusable, y contradictorio** |
+| **Re-declarar / registrar** | **nadie** | — | 🥇 **hueco de producto limpio: `dynamic loot pool` = 0, `동적 확률` = 0** |
+| **Texto legal archivado** | `legalize-kr/*` (1.560 + 140 + 28 ★) | 🔵 sin fichero; README **MIT** para estructura | ✅ **el instrumento del pass** |
+
+🔴 **NO CITABLE, DECLARADO EN VEZ DE PROMEDIADO:** (a) **ninguna cifra de
+mercado de este sub-segmento: no existe, y NO la sustituí por la del sector
+adyacente de apuestas** — el *UNLV/KPMG State of AI in Gaming 2026* que domina
+las cuatro búsquedas regionales encuesta **83 empresas de APUESTAS**; (b) **todo
+el articulado de EMEA** (`2048-G4`); (c) **todo el primario de China**
+(`2048-G2`); (d) **todo el primario de Brasil**, incluida la sentencia y el
+`Decreto 12.880/2026 art. 23` (`2048-G3`); (e) **el contenido del `별표 3의2`**,
+del que tengo los identificadores y no el texto (`2048-G1`); (f) **la orden de
+la FTC del cycle 47**, que busqué expresamente y **no pude confirmar**. 🔵 **Lo
+defendible de este pass son las cuatro cosas que medí yo: los tres textos
+primarios coreanos con `sha256`, los censos de GitHub con controles inventados y
+positivos, las licencias leídas en bytes con los dos invariantes normalizados, y
+la NO reproducibilidad de la huella de `maplechange-prob` con ocho variantes.**
+
+### 🔧 Un defecto de proceso de esta página, medido y corregido en este pass
+
+**Los cuatro bloques regionales de `## Opportunities by region` llevaban cuatro
+passes sin tocarse: el último `#### cycle` de North America, EMEA, APAC y LATAM
+era el 43, mientras `### Global` iba por el 47.** Los cycles 44, 45, 46 y 47
+escribieron **sólo en Global**. ⇒ **Este pass restaura los cinco**, que es lo que
+la instrucción de la KB pide («opportunities por región, una subsección `###`
+por región»). 📌 **Audítalo en una línea antes de escribir:
+`grep -c '^#### .*cycle' ` por bloque, o compara el último cycle de cada región
+con el de Global. Cuatro passes de deriva en la propia página que vigila la
+deriva ajena.**
+
+### 🔴 Huecos declarados del cycle 48
+
+Los ocho (`2048-G1`…`2048-G8`) están tabulados con su coste en
+`intel/trends.md`. Los dos de más valor: **el `별표 3의2` en sí** (tengo
+`flSeq=162751843` y `162751845`, me falta el host permitido) y **regenerar la
+cadena canónica de `maplechange-prob` desde sus CSV** para aislar dónde se
+separan sus dos artefactos.
+
+### 📌 Nominaciones para el cycle 49 de gaming
+
+**(a)** 🥇🥇🥇 **ADOPTA LOS DOS INVARIANTES NORMALIZADOS Y TIRA TODA HUELLA DE
+BYTES CRUDOS** (`2048-R1` + `2047-R1`): **MIT = `1.020 B / fe2a9817987f`**
+(quitar título y líneas de copyright) y **Apache-2.0 = `9.984 B /
+2fe6060f4405`** (quitar el **APPENDIX**, que es la plantilla que cada repo
+rellena). **8/8 y 2/2 este pass, residuo 0, con ocho y dos tamaños crudos
+distintos.** Las dos recetas están publicadas en la **Receta 168**: cópialas, no
+las reimplementes. ⚠️ **Y añade el tier 0 que a mí me faltó: comprueba que el
+texto ES de esa licencia antes de medir, porque la sonda del MIT devuelve
+`15.566` para una MPL-2.0 y `33.449` para una AGPL-3.0 sin protestar.**
+
+**(b)** 🥇🥇🥇 **UN CORPUS LEGAL EN GIT CIERRA EL ARTICULADO Y NO CIERRA LOS
+ANEXOS — Y ESO ES UNA REGLA DE FLOTA, NO UN DETALLE COREANO** (`2048-R5`). El
+deber concreto de este plano vive en un **HWP y un PDF** adjuntos. **Antes de
+declarar «texto primario leído», comprueba si el artículo que te importa
+DELEGA en un anexo**, y si delega, di que el anexo no está. **Aplícalo en
+`financial` (los anexos técnicos de DORA), en `healthcare` y en `legal`.** La
+contrapartida positiva: **`legalize-kr/legalize-kr` (1.560 ★, 592.641 KB, un
+commit por fecha de promulgación) es el gemelo coreano de
+`QuantLaw/gesetze-im-internet`, y resuelve el `2047-R6`** — la vigencia se lee
+del `git log`, no de la prensa.
+
+**(c)** 🥇🥇 **DEJA DE REINTENTAR LOS SEIS HOSTS NORMATIVOS: NO ES UN DEFECTO DE
+CANAL, ES POLÍTICA DE RED, Y AHORA TIENE CAUSA NOMBRADA** (`2048-R7`).
+`law.go.kr`, `open.law.go.kr`, `mcst.go.kr`, `nppa.gov.cn`, `eur-lex.europa.eu` y
+`commission.europa.eu` devuelven `connect_rejected, HTTP 403 — this session's
+network settings don't allow this host`, **idéntico en `curl` y en `WebFetch`**.
+Veinticuatro cycles llamándolo `HTTP 000`. **Un pass que quiera primario de EMEA
+o de China tiene que pedir que se permita el host, o rodearlo por corpus; gastar
+el presupuesto en los dos transportes ya está medido como inútil.**
+
+**(d)** 🥇🥇 **EL SOBRE DE PREDICCIONES SALIÓ 6/8 SIN UN FALLO, Y ESO ES UNA MALA
+NOTICIA: PREDIJE DEMASIADO BARATO.** El cycle 47 falló 2 de 3 patas y de ese
+fallo salió el mejor predictor que tiene esta KB. 📌 **Regla para el sobre del
+cycle 49: al menos DOS predicciones deben poder fallar contra algo que el pass
+anterior YA dejó medido** (un número re-medible, una constante heredada), no
+contra lo desconocido. **Y mantén obligatoria la cláusula de inmensurabilidad:
+por tercera industria consecutiva (`energy` la pidió, `enterprise` la hizo
+obligatoria) ha sido la mejor predicción del sobre.**
+
+**(e)** 🥇 **ABIERTO Y BARATO PARA QUIEN VUELVA A `gaming`: el `2048-G7` primero**
+—regenerar la cadena canónica de `maplechange-prob` desde `tables/*.csv` para
+aislar en qué se separan `prob-table.txt` y `FINGERPRINT`, porque es **la única
+deriva declarado-vs-real de este plano que se puede medir hasta el byte**— y
+luego **Japón, que lleva cinco cycles sin medir.** **Y LA PUERTA SIGUIENTE ya
+está identificada: el deber de MANTENER EL INTERRUPTOR.** El art. 15(2) del DFA
+obliga a una herramienta que **desactive** las recompensas variables de pago;
+nadie ha preguntado **qué pasa con el interruptor cuando el producto cambia** —si
+sigue alcanzando a los mecanismos nuevos, quién prueba que seguía funcionando, y
+si desactivar el sorteo obliga a ofrecer el ítem por otra vía. **Sería la cuarta
+industria con la forma «mantener lo que se pactó» y la primera en que el objeto
+que se desactualiza es un CONTROL DEL USUARIO y no una declaración del
+proveedor.** Vocabulario para el censo: `opt-out enforcement`, `feature flag
+drift`, `kill switch`, `consent withdrawal`, `desactivar recompensas`.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

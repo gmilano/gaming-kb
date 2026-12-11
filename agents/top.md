@@ -7300,3 +7300,53 @@ eslabón con 12.775 repos abiertos — construidos para alcohol, porno y redes, 
 para videojuego.** Lo portable es el `age gate`; lo específico de videojuego hay
 que construirlo. El mapa por región, con el texto primario citado, está en
 `intel/market.md`; las recetas, en `compose/patterns.md` (Recetas 160-166).
+
+## 🏆 Pass 2026-12-11 (cycle 48) — el plano de **MANTENER EL NÚMERO DECLARADO**: dieciocho piezas verificadas por bytes, nueve permisivas, y la **29ª lección: la identidad de una licencia es el hash de su CONCESIÓN menos los campos que cada repo rellena —en MIT el título y el copyright (1.020 B), en Apache-2.0 el APÉNDICE (9.984 B)—; donde el texto legal trae una PLANTILLA, la plantilla es la variable, y medir el fichero en bytes es medir la plantilla, no la licencia**
+
+**Frontera con los cycles 13, 43, 45, 46 y 47, declarada antes de enumerar.** El
+47 tomó el **deber de DECLARAR** la probabilidad. Este pass toma el deber de
+**MANTENERLA VERDADERA CUANDO EL POOL CAMBIA** — el objeto que se desactualiza
+no es un certificado ni un acuerdo, es **un número público**, y es la puerta que
+el cycle 47 nominó explícitamente.
+
+### La cadena del plano, eslabón por eslabón
+
+| Eslabón | Repo | ★ | Licencia (medida en bytes) | Veredicto |
+| --- | --- | --- | --- | --- |
+| **Publicar la tabla Y su huella** | [`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) | 0 | 🔴 **SIN LICENCIA** (sin fichero; el `mit` del README es `commit-reveal`) | 🥇 **el único del mundo que cierra el eslabón, y es inusable** |
+| Verificar una tirada suelta | [`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) (`verify.cjs`) | 0 | 🔴 **SIN LICENCIA** | 🥇 `commit-reveal` del lado del JUGADOR |
+| **Detectar deriva estadística (el más capaz)** | [`SeldonIO/alibi-detect`](https://github.com/SeldonIO/alibi-detect) | 2.557 | 🔴 **BSL 1.1**, 4.434 B / `7669366b3f68` — *«is not an Open Source license»*, literal | 🔴 **PROHIBIDO para encargo de cliente** (ver `2048-R2`) |
+| Deriva declarado-vs-real (infra) | [`terramate-io/terramate`](https://github.com/terramate-io/terramate) | 3.651 | **MPL-2.0** 16.726 B | ✅ la forma correcta, el objeto equivocado |
+| Deriva declarado-vs-real (gateway) | [`Kong/deck`](https://github.com/Kong/deck) | 507 | **Apache-2.0** 11.380 B → **cuerpo 9.984 / `2fe6060f4405`** | ✅ permisiva y viva (push 2026-12-11) |
+| Deriva de modelo en producción | [`polyaxon/traceml`](https://github.com/polyaxon/traceml) | 533 | **Apache-2.0** 11.351 B → **9.984 / `2fe6060f4405`** | ✅ el sustituto permisivo de `alibi-detect` |
+| Deriva de concepto (GBDT adaptativo) | [`Pushp-Kharat1/PkBoost`](https://github.com/Pushp-Kharat1/PkBoost) | 73 | **Apache-2.0** 11.547 B (**CRLF**) → **9.984 / `2fe6060f4405`** | ✅ Rust, y la prueba de que el `CR` no mueve el invariante |
+| Minería de flujos con detectores | [`Waikato/moa`](https://github.com/Waikato/moa) | 671 | **GPL-3.0** | 🔵 copyleft: no embarcable en el cliente |
+| **Declarado vs real + barrido de evidencia** | [`unStone/dsh-xray`](https://github.com/unStone/dsh-xray) | 10 | **Apache-2.0** 11.358 B → **9.984 / `2fe6060f4405`** | 🥇 la forma exacta del deber, sobre *plugins* |
+| Reconciliar spec contra inspección real | [`jigonyoo/plan-vs-actual-recon`](https://github.com/jigonyoo/plan-vs-actual-recon) | 0 | **MIT** 1.066 B → **1.020 / `fe2a9817987f`** | ✅ 40 KB, legible en una tarde |
+| Reconciliar flota declarada vs observada | [`luofang34/rollcall`](https://github.com/luofang34/rollcall) | 0 | **AGPL-3.0** 34.523 B | 🔵 AGPL: inservible como servicio |
+| Coste de la piedad y **dilución del pool** | [`stonedhawk/gacha-odds-pity-auditor`](https://github.com/stonedhawk/gacha-odds-pity-auditor) | 0 | **MIT** 1.069 B → **1.020 / `fe2a9817987f`** | 🔵 **son siete *prompts*, no software** (heredado del 47, re-medido) |
+| Simular tasas y *rate-ups* | [`allemandi/gacha-engine`](https://github.com/allemandi/gacha-engine) | 3 | **MIT** → **1.020 / `fe2a9817987f`** | ✅ ya en esta KB, invariante re-confirmado |
+| **Corpus legal coreano, 1 commit = 1 promulgación** | [`legalize-kr/legalize-kr`](https://github.com/legalize-kr/legalize-kr) | 1.560 | 🔵 **sin fichero**; el README declara **MIT** para estructura y metadatos, y el texto legal bajo términos del Estado | 🥇🥇 **el instrumento del pass: 592.641 KB, push 2026-12-11** |
+| Reglas administrativas coreanas | [`legalize-kr/admrule-kr`](https://github.com/legalize-kr/admrule-kr) | 28 | 🔵 **sin fichero** | ✅ donde caería el 고시 del art. 19의2①2 |
+| Jurisprudencia coreana | [`legalize-kr/precedent-kr`](https://github.com/legalize-kr/precedent-kr) | 140 | 🔵 **sin fichero** | ✅ 1.127.646 KB, para litigio del art. 33의2 |
+| Consulta sobre el corpus coreano | [`Isaac-Kwon/lawlean`](https://github.com/Isaac-Kwon/lawlean) | 13 | 🔵 **sin fichero** | 🔵 capa de consulta, no de texto |
+| Agentes que JUEGAN (no que cumplen) | [`lmgame-org/GamingAgent`](https://github.com/lmgame-org/GamingAgent) | 1.017 | **MIT** | ⚠️ **push 2025-11-16: trece meses parado** |
+
+🟢 **18 de 18 URLs vivas y canónicas** por el par de sondas del `2046-R1`
+(`git ls-remote --exit-code --symref` rc=0 **y** `search repo:` = 1), con **2
+controles inventados a rc=128**. **4 de 18 no son `main`**: `alibi-detect`,
+`dsh-xray`, `traceml` y `moa` son `master`.
+
+🔴 **EL VEREDICTO DEL PLANO, Y ES PEOR QUE EL DEL CYCLE 47:** el 47 cerró con
+«seis eslabones tienen pieza permisiva y el séptimo no tiene ninguna». Este pass
+mide que **el séptimo SÍ tiene pieza —una, coreana, de hace dos días— y que no
+se puede usar: no tiene licencia, tiene 0 ★, y sus dos artefactos publicados no
+concuerdan entre sí** (`2048-R6`). Y la capa que **detecta** la deriva existe
+**unas 12.000 veces**, permisiva y madura, **vigilando ficheros de Terraform**.
+No falta la máquina: falta el cable.
+
+⚠️ **Lo que NO entra en esta tabla y lo busqué:** ni una pieza que **re-declare**
+la probabilidad cuando el pool cambia (`dynamic loot pool` = **0 repos en todo
+GitHub**, `동적 확률` = **0**), y ni una que emita el **registro fechado** de qué
+número estuvo publicado y cuándo — que es exactamente lo que el art. 33의2④.4
+coreano pone precio (ver `2048-R4`).

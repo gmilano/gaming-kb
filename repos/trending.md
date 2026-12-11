@@ -4,6 +4,179 @@ region: Global
 updated: 2026-12-11
 ---
 
+## 🆕 2026-12-11 — pass cycle 48: **el plano de mantener el número declarado** — ★★★ **CIERRO EL INVARIANTE DE APACHE-2.0 COMO EL CYCLE 47 CERRÓ EL DEL MIT, Y SALE CON LA MISMA FORMA: `9.984 B / 2fe6060f4405`, 8 DE 8, RESIDUO 0, CON OCHO TAMAÑOS CRUDOS DISTINTOS. LA CAUSA DE TREINTA CYCLES DE DESCUADRE ES QUE EL APÉNDICE DE APACHE ES UNA PLANTILLA QUE CADA REPO RELLENA. Y ADEMÁS: LA PIEZA MÁS CAPAZ DEL PLANO NO ES OPEN SOURCE Y LA INSIGNIA DICE `NOASSERTION`**
+
+### ★★★ 1. `2048-R1` — LA IDENTIDAD DE APACHE-2.0 ES **`9.984 B / 2fe6060f4405`**, Y LA REGLA GENERAL ES: **EL HASH DE LA CONCESIÓN MENOS LOS CAMPOS QUE CADA REPO RELLENA**
+
+El cycle 43 midió Apache-2.0 en «cuatro tamaños distintos» y nombró una causa
+por delta. El cycle 47 resolvió el MIT **normalizando en vez de contando**. Este
+pass aplica la misma idea a Apache y **el residuo cae a cero**. Mi primer corte
+(`TERMS AND CONDITIONS` → EOF) daba **cuatro huellas distintas**; el corte
+correcto para `END OF TERMS AND CONDITIONS` las colapsa:
+
+| Repo | raw | cuerpo A (hasta EOF) | **cuerpo B (sin APPENDIX)** | APPENDIX solo |
+| --- | --- | --- | --- | --- |
+| `Kong/deck` | 11.380 | 11.218 / `c5d2dc37f8e3` | **9.984 / `2fe6060f4405`** | 1.234 / `c4a0312aafbb` |
+| `unStone/dsh-xray` | 11.358 | 11.196 / `4a11ada7c428` | **9.984 / `2fe6060f4405`** | 1.212 / `1faa6766999a` |
+| `polyaxon/traceml` | 11.351 | 11.190 / `276a5b5cd132` | **9.984 / `2fe6060f4405`** | 1.206 / `1b5d4f2d7666` |
+| `Pushp-Kharat1/PkBoost` | **11.547** (`CRLF`) | 11.185 / `27071822354c` | **9.984 / `2fe6060f4405`** | 1.201 / `e40f9a7a9c8d` |
+| `evidentlyai/evidently` | 11.353 | — | **9.984 / `2fe6060f4405`** | — |
+| `polyaxon/polyaxon` | 11.344 | — | **9.984 / `2fe6060f4405`** | — |
+| `NannyML/nannyml` | 11.348 | — | **9.984 / `2fe6060f4405`** | — |
+| `great-expectations/great_expectations` | 11.357 | — | **9.984 / `2fe6060f4405`** | — |
+
+🥇 **El APPENDIX es el `Copyright [yyyy] [name of copyright owner]` que cada
+proyecto rellena: por eso varía (1.201–1.234 B) y por eso contaminaba todas las
+huellas de bytes que esta flota publicaba.** La concesión es **byte-idéntica en
+8 de 8**. 📌 **REGLA DE FLOTA, Y GENERALIZA EL `2047-R1`: la identidad de una
+licencia es el hash de su CONCESIÓN con los campos de plantilla fuera. En MIT
+son el título y las líneas de copyright (**1.020 / `fe2a9817987f`**); en
+Apache-2.0 es el APÉNDICE (**9.984 / `2fe6060f4405`**). Donde el texto trae
+plantilla, la plantilla es la variable.** La receta está en la **Receta 168** —
+y va **con** la constante, como exige el `2047-R7`.
+
+⚠️ **Defecto propio, cazado y publicado: la sonda del MIT no tiene guarda de
+tipo.** Le pasé `terramate-io/terramate` (**MPL-2.0**) y devolvió `15.566`, y
+`luofang34/rollcall` (**AGPL-3.0**) y devolvió `33.449` — **números con pinta de
+válidos para licencias que no son MIT.** Hay que verificar primero **qué**
+licencia es el texto. Añádase como tier 0.
+
+### ★★★ 2. `2048-R2` — LA PIEZA MÁS CAPAZ DEL PLANO **NO ES OPEN SOURCE**, Y LA INSIGNIA DE GITHUB DICE `NOASSERTION`: OCTAVA CAUSA DEL HILO, Y LA MÁS CARA
+
+[`SeldonIO/alibi-detect`](https://github.com/SeldonIO/alibi-detect) (**2.557 ★**, el único del censo cuyo propósito
+declarado es la deriva en sentido distribucional) lleva badge `NOASSERTION`.
+Resuelto en bytes: `master/LICENSE`, **4.434 B / `7669366b3f68`**, y es
+**Business Source License 1.1**. Verbatim del fichero:
+
+- *«The Business Source License (this document…) **is not an Open Source
+  license**»*
+- `Additional Use Grant`: producción **sólo** para *«non-profit educational
+  institutions»*, y **excluye expresamente** incorporarlo a *«models, products or
+  services sold, licensed, marketed, or offered for sale to third-parties»*
+- `Change License`: **Apache-2.0**; `Change Date`: **cuatro años** desde la
+  publicación de cada versión
+- `Licensor`: Seldon Technologies Limited
+
+🔴 **Para Globant es un veto, no una cautela: el encargo de cliente ES
+precisamente «un servicio ofrecido a terceros».** Y el último push es
+**2025-12-11**, un año exacto antes de este pass. ⇒ **La `NOASSERTION` no
+significó «desconocida» sino «prohibida», y hay sustituto permisivo y vivo:
+[`polyaxon/traceml`](https://github.com/polyaxon/traceml), Apache-2.0 verificada en el cuerpo.** 📌 **Octava causa
+distinta del hilo `NOASSERTION` de esta KB, y la primera que es una licencia
+fuente-disponible con fecha de conversión.**
+
+### ★★★ 3. `2048-R5` — EL `별표 3의2` NO ESTÁ EN NINGÚN CORPUS DE TEXTO, Y AHORA SÉ POR QUÉ: **COREA PUBLICA LOS ANEXOS COMO ADJUNTO BINARIO**
+
+El `2047-G1` llevaba un cycle declarado como «el hueco de más valor». Queda
+cerrado **estructuralmente**, que es mejor que cerrarlo por casualidad. El
+índice de anexos del propio reglamento, leído verbatim, dice:
+
+```
+- 별표번호: '0003'
+  별표가지번호: '02'
+  별표구분: 별표
+  제목: 확률형 아이템 공급 확률정보 등의 표시내용 및 표시방법(제19조의2제3항 관련)
+  파일링크: https://www.law.go.kr/LSW/flDownload.do?flSeq=162751843
+  PDF링크:  https://www.law.go.kr/LSW/flDownload.do?flSeq=162751845
+```
+
+🔴 **El articulado delega y el contenido operativo vive en un HWP y un PDF
+descargables de `law.go.kr` — host rechazado por la política de red de este
+entorno en los DOS canales.** ⇒ **Ningún corpus de texto plano, por bueno que
+sea, puede traer este anexo: no es texto del reglamento, es un fichero
+adjunto.** 📌 **Lección de flota, y vale para las doce KB: un corpus legal en Git
+cierra el ARTICULADO y no cierra los ANEXOS. Cuando el deber concreto vive en un
+«별표», «Anlage», «Annex» o «Anexo», la vía del corpus no alcanza, y hay que
+decirlo en vez de dar el articulado por completo.** Dejo los `flSeq` exactos
+(**162751843** y **162751845**) para que el siguiente pass lo cobre en un clic.
+
+### ★★ 4. `2048-R7` — EL BLOQUEO DE RED DE ESTA KB TIENE, POR PRIMERA VEZ EN 24 CYCLES, **CAUSA NOMBRADA** — Y NO ES `HTTP 000`
+
+Desde el cycle 24 esta KB registra `HTTP 000` contra los hosts normativos y lo
+llama «defecto de canal». Medido este pass, host por host, el proxy **nombra la
+causa**:
+
+| Host | `curl` | `WebFetch` | Causa declarada por el proxy |
+| --- | --- | --- | --- |
+| `www.law.go.kr` | 000 | `ENOTFOUND` | `connect_rejected, HTTP 403 — this session's network settings don't allow this host` |
+| `open.law.go.kr` | 000 | — | ídem |
+| `www.mcst.go.kr` | 000 | — | ídem |
+| `www.nppa.gov.cn` | 000 | — | ídem |
+| `eur-lex.europa.eu` | 000 | — | ídem |
+| `commission.europa.eu` | 000 | `ENOTFOUND` | ídem |
+| `raw.githubusercontent.com` | 301 | 200 | ✅ |
+
+🥇 **No es un fallo de red ni una web caída: es política de red del entorno, y
+los DOS canales dan el mismo veredicto.** ⇒ **Deja de llamarlo «defecto de
+canal» y llámalo «host no permitido»**, y **no vuelvas a gastar un pass
+reintentando los dos transportes contra estos seis hosts.** La asimetría de
+canal del cycle 33 era real para `github.com`; **para hosts bloqueados por
+política no existe.** 📌 **La salida ya está probada y es la Receta 167: el
+corpus en Git.**
+
+### ★★ 5. EL PAR DE SONDAS DEL `2046-R1` DISCRIMINA **UN CUARTO ESTADO**, Y ES UN **PROPIETARIO** ENTERO INVISIBLE AL ÍNDICE
+
+`great-expectations/great_expectations`: `git ls-remote --exit-code --symref`
+devuelve **rc=0** con `refs/heads/develop` y `raw.githubusercontent.com` sirve su
+`LICENSE` (**11.357 B**, Apache-2.0 verificada). Pero
+`search repo:great-expectations/great_expectations` **no devuelve `total_count`
+en absoluto** —no un 0: la respuesta no trae el campo— y **lo mismo pasa con
+`user:great-expectations` y `org:great-expectations`.**
+
+🔵 **Hipótesis del guion bajo: REFUTADA en una sola llamada.**
+`repo:jupyter-server/jupyter_server` → `total_count = 1`. No es el `_`. ⇒ Lo
+medido es que **el propietario completo está ausente del canal de búsqueda
+mientras git y raw lo sirven**. 📌 **Regla: con el par de sondas, un desacuerdo
+NO prueba que el slug esté muerto. Prueba que un canal no puede responder — y
+antes de nombrar la causa, REFUTA tu primera hipótesis con un control, porque la
+mía era elegante y era falsa.**
+
+### 🔴 Serie de ruido — cuatro clases nuevas, y las cuatro las cacé **antes** de publicar el número
+
+- **`ruido #66` — EL TOKEN CJK QUE VIVE EN LOS CORPUS Y NO EN LAS
+  IMPLEMENTACIONES.** `概率公示` = **35 repos**, y la cabeza del censo es
+  `fighting41love/funNLP` (**85.004 ★**, listas de palabras), `Dujltqzv/Some-Many-Books`
+  (**27.181 ★**, lista de libros) y dos espejos de `cirosantilli/china-dictatorship`.
+  **Iba a publicar «el sustrato del deber existe en chino, 35 a 1 contra el
+  inglés» y es FALSO**: el término aparece dentro de diccionarios y volcados
+  documentales. ⚠️ **En CJK, un término normativo de 4 caracteres tiene altísima
+  probabilidad de estar indexado dentro de un corpus de palabras. LEE LA CABEZA
+  DEL CENSO SIEMPRE, y en CJK dos veces.**
+- **`ruido #67` — `pool dilution` = 24 REPOS Y NINGUNO ES DE VIDEOJUEGO**, aunque
+  sea **literalmente el mecanismo del plano** (meter ítems en el pool diluye la
+  probabilidad de los que ya estaban). Son **isótopos**
+  (`COMPASS-DOE/PoolDilutionR`, tasas brutas de dilución de pool isotópico) y
+  **dilución de cap table** (`Essa-Shakeel/cap-table-dilution`).
+- **`ruido #68` — `rng audit` = 35 Y LA CABEZA ES GENÓMICA.** Seis de los siete
+  primeros son del mismo autor haciendo «Zero-RNG» sobre toros de codones. El
+  único que audita un sorteo de verdad (`lancelot-c/rng-audit`, 1 ★) audita una
+  **lotería**, no un juego.
+- **🔴 `ruido #69` — `grep -i mit` ENCUENTRA `commit`, Y EN ESTE PLANO ESO ES
+  SISTEMÁTICO.** Buscando licencia en prosa de README, `gameneo/maplechange-prob`
+  dio «mit»… y era **`commit-reveal`**, la primitiva de equidad del plano. Con
+  `\bMIT\b`: **0**. **La subcadena de la licencia más permisiva está dentro de la
+  palabra más común del plano.** Hermano exacto del `#63` de `enterprise`
+  (`startswith('SI')` casa `SIN`) y del `SMA` dentro de `misma`. 📌 **FRONTERA DE
+  PALABRA SIEMPRE, y en un censo de licencias por prosa, obligatoria.**
+
+### 🟢 Higiene auditable de este pass
+
+- **21 de 21 URLs vivas y canónicas** por el par del `2046-R1`, con **2 controles
+  inventados a `rc=128`**. **4 de 21 no son `main`** (`master`:
+  `alibi-detect`, `dsh-xray`, `traceml`, `moa`; y `whylogs` es `mainline`,
+  `great_expectations` es `develop`).
+- **Todas las URL escritas en este pass salen del censo de este pass**: ningún
+  handle de memoria.
+- **Censos: una consulta por término, sin `OR`, con 3 controles inventados a 0**
+  y controles positivos tomados de algo ya medido presente (`loot table` 766,
+  `gacha` 11.059), no de la intuición — lección `2050-R5` de `enterprise`.
+- **Tres textos primarios con `sha256`**: `법률.md` **139.251 B /
+  `2d1ac1a85f351f1a`**, `시행령.md` **65.524 B / `e1cb87e50c7a4487`**,
+  `시행규칙.md` **73.955 B / `35c17600d9dd5960`**.
+- **Sobre de predicciones sellado antes de la primera búsqueda**:
+  `compose/predictions_cycle48.md`, **2.759 B / `b1fb52da3ab1`**, sin tocar
+  después.
+
 ## 🆕 2026-12-11 — pass cycle 47: **el plano de lo que el jugador no puede verificar** — ★★★ **PAGO LA PRIMERA NOMINACIÓN DEL CYCLE 46 Y SALE AL REVÉS: LA IDENTIDAD DEL MIT NO ES UN NÚMERO DE BYTES EN NINGUNA DE SUS DOS FORMAS, ES EL HASH DEL TEXTO DE CONCESIÓN NORMALIZADO — 1.020 B / `fe2a9817987f`, 7 DE 7, RESIDUO 0, CON SIETE LONGITUDES CRUDAS DISTINTAS. Y ESTA KB LEE TEXTO LEGAL PRIMARIO POR PRIMERA VEZ EN 47 CYCLES, EN DOS REGIONES, CON CHECKSUM Y DOS TRANSPORTES — `2046-G1` LLEVABA 30 CYCLES DECLARADO TOTAL Y QUEDA CERRADO PARA EL TEXTO**
 
 ### ★★★ 1. `2047-R1` — LA FORMA CERRADA DEL MIT **NO EXISTE COMO CONSTANTE DE BYTES**. EL INVARIANTE ES EL **HASH DEL TEXTO DE CONCESIÓN NORMALIZADO**: `1.020 B / fe2a9817987f`, **7/7, RESIDUO 0** (paga la nominación 1 del cycle 46, y la falsa)

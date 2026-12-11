@@ -4,6 +4,109 @@ region: Global
 updated: 2026-12-11
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 48 (2026-12-11): **el plano de mantener el número declarado — el primero de esta KB en que el deber NO está en la norma que lo nombra sino en la que lo INDEMNIZA, y el primero en que el único artefacto abierto del mundo que lo cumple se contradice consigo mismo**
+
+### 🆕 Tendencia 48 — **EL DEBER DE MANTENER NO SE LEGISLA, SE TARIFA: ninguna de las cuatro regiones obliga a re-declarar, y la única que lo alcanza lo hace poniendo PRECIO AL TIEMPO que el número viejo siguió publicado**
+
+Medido en primario (`법률.md` y `시행령.md`, con `sha256`, Receta 167): la ley
+coreana dice `변경` («cambio») **59 veces** y `확률` («probabilidad») **16**, y las
+dos **nunca se encuentran**; `지속적` («de forma continuada») y `갱신`
+(«actualización») dan **0 en la ley y 0 en el reglamento**. El reglamento delega
+en el `별표 3의2` el **contenido** y el **método** de la visualización (art.
+19의2③) y **nada de cadencia**.
+
+🥇 **Pero el art. 33의2④.4 pondera, para fijar la indemnización, el `기간ㆍ횟수` —la
+DURACIÓN y el NÚMERO DE VECES— del incumplimiento, con carga invertida (① el
+estudio debe probar que no hubo dolo ni culpa) y hasta el TRIPLE si es doloso
+(③).** ⇒ **El deber de mantener existe, pero vive en el capítulo de daños, no en
+el de obligaciones.** Consecuencia para el encargo: lo que hay que entregar **no
+es un formulario de cumplimiento, es un cronómetro con actas**, porque lo que se
+va a discutir en un juicio es **cuánto tiempo** estuvo mal el número y **con qué
+pruebas** lo demuestras.
+
+📌 **Es la tercera industria de la flota en que se prueba esta forma
+—`enterprise` (mantener el acuerdo tras firmarlo) y `energy` (re-certificar por
+firmware)— y la primera en que el objeto que se desactualiza es un NÚMERO
+PÚBLICO. En las tres, la norma sabe crear el deber y no sabe sostenerlo.**
+
+### 🆕 Tendencia 49 — **LA CAPACIDAD TÉCNICA DEL PLANO ESTÁ RESUELTA Y ES PERMISIVA, PERO VIGILA FICHEROS DE TERRAFORM: no falta la máquina, falta el cable**
+
+Censo, una consulta por término, con controles inventados a 0 y positivos
+tomados de algo ya medido presente:
+
+| Lado de la asimetría | Término | Repos |
+| --- | --- | --- |
+| **Detectar la divergencia** (genérico, maduro) | `drift detection` | **6.978** |
+| | `data drift` | **5.210** |
+| | `distribution drift` | **556** |
+| **Fabricar el pool variable** | `gacha` | **11.059** |
+| | `loot table` | **766** |
+| | `procedural rewards` | **27** |
+| **MANTENER / RE-DECLARAR** | `declared vs actual` | **6** |
+| | `drop rate disclosure` | **1** (y son *prompts*) |
+| | `dynamic loot pool` | **0** |
+| | `동적 확률` | **0** |
+
+⇒ La forma «estado declarado vs estado real, detectar divergencia, avisar»
+existe **unas doce mil veces**, con al menos **cuatro plataformas alojables
+Apache-2.0** (`evidently` 8.131 ★, `polyaxon` 3.756 ★, `whylogs` 2.839 ★,
+`nannyml` 2.165 ★) y un patrón de entregable ya escrito (`unStone/dsh-xray`:
+*registry* + escáner + insignia). **Y cero veces sobre una tabla de
+probabilidad.** 🔵 **Confirma el predictor del `2047-R5` sin excepción: el
+beneficiario de que la deriva de Terraform se detecte es el ingeniero que
+despliega; el beneficiario de que la deriva del *loot pool* se detecte es el
+regulador. Donde nadie con las manos en el teclado quiere que la operación
+ocurra, el sustrato es 0.** ⚠️ **Y la pieza más capaz de todas está vetada: es
+BSL 1.1 con insignia `NOASSERTION` (`2048-R2`).**
+
+### 🆕 Tendencia 50 — **LA DIFERENCIA ENTRE REGIONES NO ES DE TRANSPARENCIA NI DE FORMATO, ES DE **SOPORTE**: el deber concreto se publica como ADJUNTO BINARIO, y ahí no llega ningún corpus**
+
+Refuerza y corrige la Tendencia 47 del cycle 47, que dijo que la diferencia
+entre regiones era de **formato de publicación**. Medido: es más específico y más
+grave. El articulado coreano es **texto plano, versionado por commit, con fecha
+de promulgación real y `sha256`** — y el **contenido operativo del deber** (qué
+exactamente hay que mostrar y cómo) está en el `별표 3의2`, que el propio índice
+del reglamento publica como **un HWP y un PDF** en `law.go.kr`
+(`flSeq=162751843` y `162751845`).
+
+📌 **Lección de flota para las doce KB: un corpus legal en Git cierra el
+ARTICULADO y NO cierra los ANEXOS. Cuando el deber vive en un `별표`, una
+`Anlage`, un `Annex` o un `Anexo`, la vía del corpus NO alcanza — y hay que
+declararlo en vez de dar el articulado por completo.** Y el bloqueo que lo
+impide **ya no es un misterio**: los seis hosts normativos dan
+`connect_rejected, HTTP 403 — this session's network settings don't allow this
+host`, idéntico en los **dos** canales (`2048-R7`). **Deja de llamarlo «defecto
+de canal»: es política de red, y no se arregla reintentando.**
+
+### 🔵 Corrección a la Tendencia 45 (cycle 47)
+
+La Tendencia 45 dijo «un objeto, cuatro operaciones» y listó **North America =
+nada general**. Se sostiene y se **refina con una quinta jurisdicción**: **China
+sí obliga a publicar nombre, propiedades, contenido, cantidad y probabilidad de
+los ítems de sorteo** (aviso del Ministerio de Cultura de **diciembre de 2016**,
+vigente **2017-05-01**, supervisión pasada a la NPPA en 2019), con la exigencia
+de que la divulgación sea *«verdadera y efectiva»*. ⇒ **El mapa del plano no es
+«cuatro operaciones» sino cinco jurisdicciones y cuatro operaciones, y la quinta
+—China— es la más antigua del mundo y la más parecida a Corea.** 🔴 **NO
+CITABLE: `nppa.gov.cn` está rechazado por la política de red; todo lo anterior
+es blog de cumplimiento, concordante entre tres fuentes, y el borrador de
+«Medidas de administración de juegos en línea» de la NPPA de dic-2023 **no se
+pudo confirmar como aprobado**.** Era el aviso del `2047-G7` y se cumple: la
+Tendencia 45 cambia.
+
+### ⚠️ Huecos declarados del cycle 48
+
+| Id | Hueco | Coste |
+| --- | --- | --- |
+| `2048-G1` | **El `별표 3의2` en sí.** Tengo los identificadores exactos (`flSeq=162751843` HWP, `162751845` PDF) y **no el contenido**: `law.go.kr` está rechazado por política de red. **Sigue siendo el de más valor del plano** | ~5 min **con el host permitido** |
+| `2048-G2` | **China sin primario** y el borrador NPPA de dic-2023 sin confirmar. Si se aprobó, la Tendencia 45 cambia otra vez | ~1 h |
+| `2048-G3` | **Brasil sin primario**: no probé `planalto.gov.br` y **no leí el `Decreto 12.880/2026 art. 23`**, que es justo el que explica cómo cumplir | ~30 min |
+| `2048-G4` | **El art. 15 del DFA sin articulado**: `commission.europa.eu` y `eur-lex` rechazados en los dos canales. Todo lo de EMEA es despacho | ~20 min con host permitido |
+| `2048-G5` | **Por qué el propietario `great-expectations` entero es invisible al canal de búsqueda** mientras git y raw lo sirven. Refuté el guion bajo; no tengo la causa | ~15 min |
+| `2048-G6` | **Las fechas de commit de `FINGERPRINT` vs `prob-table.txt`**, que localizarían el rezago del `2048-R6`: la API por repo está fuera del scope de esta sesión | ~10 min |
+| `2048-G7` | **Regenerar la cadena canónica desde `tables/*.csv`** para aislar exactamente en qué se separan los dos artefactos de `maplechange-prob`. **El más interesante** | ~1,5 h |
+| `2048-G8` | **Japón sin medir, quinto cycle consecutivo.** India tampoco | ~1,5 h |
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 47 (2026-12-11): **el plano de lo que el jugador no puede verificar — el primer plano de esta KB en que las cuatro regiones no regulan el mismo objeto con intensidad distinta sino con CUATRO OPERACIONES DISTINTAS, y sólo una de ellas produce un número que una máquina pueda comprobar; y el primero en 47 cycles con texto legal PRIMARIO leído, en dos regiones, por checksum**
 
 **Frontera declarada antes de enumerar.** Cycle 13: **el dato de edad**. Cycle

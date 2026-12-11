@@ -8527,3 +8527,171 @@ AUTOMÁTICA, porque si depende de que alguien quiera hacerla, no se hará.**
 | Citar una fecha de vigencia desde el `git log` de un clon `--depth 1` | Atribuye **todos** los ficheros al único commit presente: me devolvió **1988** para el art. 33 (`2047-R6`) |
 | Dar por bueno `age assurance` o `age rating api` como censo | **Ruido medido:** `assurance` → *quality assurance*; `age rating` → *Age of Empires* (`ruido #64` y `#65`) |
 | Prometer cifra de mercado de este sub-segmento | **No existe**, y el coste real se reparte entre honorarios legales, ingeniería y multas evitadas. **No lo sustituí por el adyacente de apuestas** |
+
+## 🆕 Recetas del pass cycle 48 (2026-12-11) — el plano de mantener el número declarado
+
+### 🆕 Receta 167: **Leer y fechar el texto legal coreano sin tocar `law.go.kr`** (APAC, y reutilizable en las doce)
+
+El entorno **no alcanza `law.go.kr`, `mcst.go.kr`, `nppa.gov.cn`,
+`eur-lex.europa.eu` ni `commission.europa.eu`** — y esta vez con **causa
+nombrada por el proxy** (`connect_rejected, HTTP 403: this session's network
+settings don't allow this host`), no con el `HTTP 000` ambiguo que esta KB
+arrastra desde el cycle 24. El camino es el corpus en Git:
+
+```sh
+B=https://raw.githubusercontent.com/legalize-kr/legalize-kr/main/kr
+# regla de ruta publicada en el README: kr/{nombre sin espacios}/{법률|시행령|시행규칙}.md
+D=$(python3 -c "import urllib.parse;print(urllib.parse.quote('게임산업진흥에관한법률'))")
+for f in 법률 시행령 시행규칙; do
+  n=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$f")
+  curl -sS -o "kr-$f.md" "$B/$D/$n.md"
+  echo "$f $(wc -c <"kr-$f.md") B  sha256=$(sha256sum "kr-$f.md" | cut -c1-16)"
+done
+```
+
+Medido este pass: `법률.md` **139.251 B / `2d1ac1a85f351f1a`**, `시행령.md`
+**65.524 B / `e1cb87e50c7a4487`**, `시행규칙.md` **73.955 B / `35c17600d9dd5960`**.
+🥇 **Y resuelve el `2047-R6`** (la fecha falsa que devuelve un clon `--depth 1`):
+en este corpus **cada revisión es un commit con la fecha de promulgación real**,
+así que la vigencia se lee del `git log` y no de la prensa. ⚠️ **El repo no tiene
+fichero de licencia**: el README concede **MIT** a estructura y metadatos y deja
+el texto legal bajo los términos del Estado coreano. Cita el texto, no revendas
+el corpus.
+
+### 🆕 Receta 168: **La identidad de una licencia, de dos niveles, ahora también para Apache-2.0** (Global)
+
+El cycle 47 dejó el invariante del MIT (**1.020 B / `fe2a9817987f`**). Este pass
+cierra el de Apache-2.0 y el mecanismo es **el mismo**: quitar los campos que
+cada repo rellena. En MIT son el título y las líneas de copyright; en
+Apache-2.0 es **el APÉNDICE**.
+
+```sh
+# identidad de Apache-2.0, tier 1 (concesión): 9984 B / 2fe6060f4405
+python3 - "$1" <<'PY'
+import sys, hashlib
+t = open(sys.argv[1], 'rb').read().replace(b'\r', b'')   # el CR fuera, lección del cycle 46
+i = t.find(b'TERMS AND CONDITIONS')
+j = t.find(b'END OF TERMS AND CONDITIONS')
+b = t[i:j]
+print(len(b), hashlib.sha256(b).hexdigest()[:12])        # 9984 2fe6060f4405 == Apache-2.0 canónica
+PY
+```
+
+**8 de 8, residuo 0, con ocho tamaños crudos distintos** (11.344 / 11.348 /
+11.351 / 11.353 / 11.357 / 11.358 / 11.380 / 11.547 B, el último con `CRLF`).
+⚠️ **Y la sonda del MIT no tiene guarda de tipo: le pasé una MPL-2.0 y devolvió
+`15.566`, y una AGPL-3.0 y devolvió `33.449`** — números con pinta de válidos.
+**Comprueba primero que el texto ES de la licencia que crees, luego mide.**
+
+### 🆕 Receta 169: **Detectar que el número declarado dejó de ser verdad, con pieza permisiva** (Global)
+
+El detector no hay que escribirlo, hay que elegirlo bien:
+
+1. **No uses [`SeldonIO/alibi-detect`](https://github.com/SeldonIO/alibi-detect)** aunque sea el más capaz: es **BSL 1.1**, su
+   propio texto dice que **no es open source**, y concede producción sólo a
+   educativas sin ánimo de lucro. La insignia dice `NOASSERTION` y lo esconde.
+2. Usa [`polyaxon/traceml`](https://github.com/polyaxon/traceml) (Apache-2.0, cuerpo `9.984/2fe6060f4405`) o
+   [`evidentlyai/evidently`](https://github.com/evidentlyai/evidently) (Apache-2.0, 8.131 ★) como motor de deriva.
+3. El contraste es un **chi-cuadrado de bondad de ajuste** de las tiradas
+   observadas contra la **tabla declarada**, por *banner* y por ventana.
+4. Envuélvelo con [`unStone/dsh-xray`](https://github.com/unStone/dsh-xray) (Apache-2.0) como patrón de
+   **«capacidades declaradas vs comportamiento real» + insignia**, que es
+   literalmente la forma del entregable.
+
+### 🆕 Receta 170: **El registro fechado de la declaración — el hueco de producto más limpio del pass, y el art. 33의2④.4 lo convierte en dinero** (APAC)
+
+Lo que **no existe ni una vez en GitHub**: la pieza que guarde **qué
+probabilidad estuvo publicada, en qué canal y entre qué fechas**. Importa porque
+el art. 33의2 coreano, **leído verbatim este pass**, no castiga el cambio: pondera
+el **`기간ㆍ횟수`** del embuste (④.4) e invierte la carga (①: el estudio debe
+probar que no hubo dolo ni culpa). Sin registro, **no hay con qué probarlo**.
+
+Construcción, una semana: `tables/*.csv` como fuente única → cadena canónica
+normalizada → `sha256` → **log encadenado por hash** (cada entrada incluye el
+hash de la anterior) → publicación de la huella en los **tres canales que el
+art. 33② exige con `마다`** → alerta de `traceml` cuando la observación se separa
+de la tabla vigente. **Entregable: un acta que dice «este número, este canal,
+desde este instante hasta este otro», firmada y encadenada.**
+
+### 🆕 Receta 171: **Auditar desde fuera la tabla de un operador, con el único precedente que existe** (APAC)
+
+[`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) es el único repo del mundo que publica tabla +
+cadena canónica + `FINGERPRINT` + verificador `commit-reveal`, y **su ventana
+`[확률 공시]` dentro del juego muestra las dos líneas de 64 caracteres** para que
+el jugador compare. **Cópiale la forma y no el estado:** este pass reprodujo su
+estructura **exactamente** (1.794/1.794 líneas en v6, 284/284 en el subconjunto
+`scroll` reconstruido desde la regla de prefijos publicada, orden por bytes
+UTF-8 confirmado) y **ninguna de 8 variantes de normalización reprodujo su
+`sha256`**. ⇒ **Pon la huella y el dato en el MISMO artefacto y regenéralos en
+el mismo paso**, o publicarás dos verdades que se contradicen (`2048-R6`).
+
+### 🆕 Receta 172: **Vigilar el 고시 coreano, que es por donde va a entrar este deber** (APAC)
+
+El art. 19의2①2 del reglamento, **verbatim**, deja que el Ministro añada por
+**고시** cualquier cosa «que pueda influir decisivamente en la decisión de compra
+o uso» o «que pueda desviar notablemente el juicio razonable» del jugador. **Ahí
+cabe el deber de re-declarar un pool compuesto por un modelo, sin tocar la
+ley.** Vigílalo con un `diff` diario contra
+[`legalize-kr/admrule-kr`](https://github.com/legalize-kr/admrule-kr) (935.827 KB, reglas administrativas, un commit
+por fecha de emisión), misma mecánica que la Receta 161 para EMEA. Coste cero.
+
+### 🆕 Receta 173: **Brasil: cumplir una ORDEN JUDICIAL de exhibición, que es el único instrumento CONTINUO de las cuatro regiones** (LATAM)
+
+Brasil no tiene deber legal general de publicar probabilidades: tiene una
+**condena**. Un juzgado del Distrito Federal condenó a Garena (Free Fire) a
+**R$ 15 M** por daño moral colectivo y a **exhibir «de forma ostensiva e
+visível, as probabilidades exatas de obtenção de cada item ou categoria»**.
+🥇 **Una orden de exhibir corre hasta que se revoque, así que es la única de las
+cuatro regiones donde el deber ES de tracto continuo por naturaleza** — si el
+pool cambia, la orden sigue vigente sobre el pool nuevo. El entregable es un
+**pipeline de exhibición** atado a la tabla viva (Receta 170) más el acta de
+cumplimiento. ⚠️ **`Lei 15.211/2025` (ECA Digital, en vigor 2026-03-17,
+fiscalización plena anunciada para 2027-01-01) prohíbe la caja a menores y NO
+obliga a publicar probabilidades; y el Ministerio de Justicia dice que
+publicarlas NO sustituye al bloqueo efectivo por edad.** 🔴 **Todo esto es
+prensa y blogs jurídicos: `planalto.gov.br` no se probó y el `Decreto
+12.880/2026 art. 23` no se leyó. NO CITABLE en un SOW sin verificación.**
+
+### 🆕 Receta 174: **North America: no vendas cumplimiento, vende coherencia de afirmaciones** (North America)
+
+Medido otra vez y sigue igual: **ningún estado y ninguna ley federal obligan a
+publicar probabilidades.** NY **A9044** (reimpresa como **A9044B** y devuelta a
+comisión el **2026-09-11**) es una **prohibición** de cajas de pago instantáneo
+convertibles en dinero, no un deber de divulgación; Washington **SB 5783**
+(2019), que sí era de divulgación, murió en comisión. ⇒ El entregable es
+**auditoría de afirmaciones**: que la tienda, el EULA y la pantalla de compra
+digan lo mismo que la tabla, y que el cambio de tabla dispare revisión de los
+tres textos. **Tercera confirmación independiente del patrón regional de los
+cycles 46 y 47: en North America el riesgo del plano es de AFIRMACIÓN, no
+regulatorio.**
+
+### 🆕 Receta 175: **EMEA: preparar el art. 15 del DFA cuando el texto primario no se puede leer** (EMEA)
+
+La propuesta de **Digital Fairness Act** (publicada **2026-11-11**) trae un
+**art. 15 «Variable reward systems»**: informar de los tipos de ítems y de **la
+probabilidad de obtenerlos** (15.1) y ofrecer **herramienta para desactivar**
+las recompensas variables de pago (15.2), más prohibición a menores. 🥇 **Y la
+definición del objeto regulado dice «random rewards or VARIABLE ODDS»: es el
+único texto de las cuatro regiones que nombra la VARIABILIDAD de la
+probabilidad como parte de la clase.** ⇒ Prepara el **interruptor** (15.2) junto
+al registro (Receta 170), porque el interruptor es ingeniería de producto y
+tarda más que el informe. 🔴 **NO CITABLE: es una PROPUESTA, y no se leyó el
+articulado — `commission.europa.eu` y `eur-lex.europa.eu` están rechazados por
+la política de red de este entorno, en los DOS canales (`curl` y `WebFetch`).
+Todo lo anterior es comentario de despachos, concordante entre sí.**
+
+## 🧭 Qué **no** proponer en este plano (medido en el pass cycle 48)
+
+| No propongas | Por qué, medido |
+| --- | --- |
+| `alibi-detect` para un encargo de cliente | **BSL 1.1**: su propio texto dice *«is not an Open Source license»*; producción sólo para educativas sin ánimo de lucro. **La insignia `NOASSERTION` no lo deja ver** |
+| Un «deber de re-declarar» como si existiera en Corea | El reglamento delega **contenido y método** de la visualización (art. 19의2③) y **nada de cadencia**. `변경` aparece **1 vez** en el reglamento y es una transitoria de 2019 sobre clasificación; `지속적` y `갱신` = **0** en la ley **y** en el reglamento |
+| Citar «la ley coreana obliga a avisar antes del cambio» | Eso está en el **해설서 del Ministerio**, que es **guía no vinculante**, no en el articulado. Misma forma que el `2050-R2` de `enterprise`: deber de **encendido**, sin limbo de mantenimiento |
+| Prometer que el `별표 3의2` dice X | **No se puede leer desde aquí**: el índice del reglamento lo publica como **adjunto binario** (`flSeq=162751843` HWP y `...845` PDF) en `law.go.kr`, host **rechazado por la política de red**. Tengo el identificador exacto, no el contenido |
+| Vender «35 repos chinos que implementan 概率公示» | **Falso y lo cacé antes de publicarlo:** la cabeza del censo son **listas de palabras y volcados documentales** (`funNLP` 85.004 ★, `Some-Many-Books` 27.181 ★). El token CJK vive en corpus, no en implementaciones (`ruido #66`) |
+| Usar `pool dilution` como censo del mecanismo del plano | **24 repos y ninguno es de videojuego**: son **isótopos** (`PoolDilutionR`) y **dilución de cap table** (`ruido #67`) |
+| Usar `rng audit` como censo de auditoría de sorteos | **35 repos y la cabeza es genómica** («Zero-RNG», toro de codones): 6 de los 7 primeros son del mismo autor (`ruido #68`) |
+| Censar licencias MIT con `grep -i mit` | Encuentra **`commit`** — y en **este** plano `commit-reveal` es la primitiva de equidad, así que el falso positivo es **sistemático, no raro**. Me devolvió un «MIT» que era `commit-reveal` (`ruido #69`) |
+| Dar por bueno un ★ de segunda mano | La búsqueda web dio **271 ★** para `lmgame-org/GamingAgent`; medido, son **1.017** — y lleva **trece meses sin push** |
+| Prometer cifra de mercado de este sub-segmento | **No existe.** Y el informe que domina las cuatro búsquedas regionales, *UNLV/KPMG State of AI in Gaming 2026*, encuesta **83 empresas de APUESTAS**: no es videojuego. **No lo sustituí por el adyacente** |
+| Repetir la orden de la FTC del cycle 47 | **La busqué expresamente y no la confirmé.** Sigue **NO CITABLE**, como el 47 la dejó |
