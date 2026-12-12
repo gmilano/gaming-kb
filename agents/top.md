@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -7350,3 +7350,57 @@ la probabilidad cuando el pool cambia (`dynamic loot pool` = **0 repos en todo
 GitHub**, `동적 확률` = **0**), y ni una que emita el **registro fechado** de qué
 número estuvo publicado y cuándo — que es exactamente lo que el art. 33의2④.4
 coreano pone precio (ver `2048-R4`).
+
+## 🏆 Pass 2026-12-12 (cycle 49) — el plano del **INTERRUPTOR**: trece piezas verificadas, y la **18ª lección: una constante publicada como prosa no se hereda — la misma Receta publicó una como código (3/3) y otra como prosa (0/3)**
+
+**Qué es el plano.** La herramienta con la que el jugador **desactiva** las
+recompensas variables de pago (art. 15(2) del DFA, **propuesta** de 11-11-2026),
+y qué pasa con ella **cuando el producto cambia**. **El deber de mantenerla no
+existe en ninguna de las cuatro regiones** (`2049-R3`).
+
+🔴 **Todas las filas: handle verificado con `git ls-remote` (26 vivos / 2
+muertos, y los 2 muertos son los controles inventados), estrellas y licencia
+leídas por API, y las marcadas «bytes» además leídas byte a byte.**
+
+### Agentes de IA para videojuego — tier verificado
+
+| Agente / repo | ★ | Licencia | Qué hace y para qué sirve aquí |
+| --- | --- | --- | --- |
+| [`lmgame-org/GamingAgent`](https://github.com/lmgame-org/GamingAgent) | 1.017 | **MIT** | Agentes LLM/VLM que **juegan** y evalúan modelos a través de juegos (ICLR 2026). Es el candidato natural para **conducir la prueba de regresión del interruptor**: un agente que juega dos builds y comprueba si la mecánica sigue apagada |
+| [`MineDojo/Voyager`](https://github.com/MineDojo/Voyager) | 7.364 | **MIT** | Agente corporeizado de final abierto con LLM. El patrón de *curriculum* + librería de habilidades es reutilizable para exploración dirigida de mecánicas |
+| [`google-deepmind/open_spiel`](https://github.com/google-deepmind/open_spiel) | 5.656 | **Apache-2.0** | Colección de entornos y algoritmos de juegos. Base para modelar el **valor esperado** de un *loot pool* antes y después de un cambio |
+| [`Farama-Foundation/PettingZoo`](https://github.com/Farama-Foundation/PettingZoo) | 3.566 | **MIT** | API estándar de RL **multi-agente**. El sustrato para simular poblaciones de jugadores con y sin el interruptor activado |
+| [`Farama-Foundation/Gymnasium`](https://github.com/Farama-Foundation/Gymnasium) | 12.912 | **MIT** | API estándar de RL de un agente; el sucesor mantenido de Gym. Es la pieza de integración por defecto |
+| [`openai/retro`](https://github.com/openai/retro) | 3.581 | **MIT** | Juegos retro como entornos de Gym. Útil como banco de pruebas **determinista** y barato |
+| [`EricSun0218/OpenGameAgent`](https://github.com/EricSun0218/OpenGameAgent) | 63 | **MIT** | Runtime TypeScript para personajes y mundos «IA-nativos». Pequeño, pero es el único de la lista **nacido para producto**, no para investigación |
+| [`Eurekaleo/awesome-ai-for-games`](https://github.com/Eurekaleo/awesome-ai-for-games) | 390 | **MIT** | Índice buscable de investigación en IA y *foundation models* para juegos. Punto de entrada, no dependencia |
+| [`Unity-Technologies/ml-agents`](https://github.com/Unity-Technologies/ml-agents) | 19.945 | 🔴 **`NOASSERTION`** | El *toolkit* de ML de Unity, el más estrellado del tier. **No lo metas en un SBOM como permisivo sin leer sus bytes**: la insignia no resuelve |
+
+### Las piezas del interruptor (no son agentes, pero son el plano)
+
+| Repo | ★ | Licencia | Rol en el amarre |
+| --- | --- | --- | --- |
+| [`open-feature/spec`](https://github.com/open-feature/spec) | 1.309 | **Apache-2.0** (bytes: `9.984 / 2fe6060f4405`) | El **estándar** de *feature flags*. Es donde tendría que vivir la procedencia jurídica de un flag |
+| [`open-feature/flagd`](https://github.com/open-feature/flagd) | 1.036 | **Apache-2.0** (bytes: `9.984 / 2fe6060f4405`) | Demonio de evaluación de flags, filosofía Unix. El punto de apagado |
+| [`thomaspoignant/go-feature-flag`](https://github.com/thomaspoignant/go-feature-flag) | 2.164 | **MIT** (bytes: `1.023 / f9c4c77baa38`) | Implementación autoalojada y ligera; la más fácil de empotrar en un backend de juego |
+| [`Flagsmith/flagsmith`](https://github.com/Flagsmith/flagsmith) | 10.614 | **BSD-3-Clause** | Plataforma de flags con *remote config*; permisiva y con UI, para que el interruptor lo opere alguien que no compila |
+
+🔴 **Y los que NO sirven para esto, dicho con la razón:**
+[`Unleash/unleash`](https://github.com/Unleash/unleash) (**14.376 ★**) es la
+plataforma más capaz del tier **y es `AGPL-3.0`**: no es base para producto
+cerrado de cliente. [`growthbook/growthbook`](https://github.com/growthbook/growthbook)
+(**8.712 ★**) es **«MIT Expat» salvo tres directorios `enterprise/`**
+propietarios, y por eso su insignia dice `NOASSERTION` (`2049-R8`).
+
+🔴 **El amarre, que es lo que de verdad hace falta, no existe** (`2049-R7`): la
+única familia con SDK de Unity es **Allow2**
+([`Allow2Unity`](https://github.com/Allow2/Allow2Unity) 2 ★,
+[`Allow2node`](https://github.com/Allow2/Allow2node) 3 ★,
+[`Allow2iOS`](https://github.com/Allow2/Allow2iOS) 14 ★), **las tres
+`NOASSERTION`**, y **gobiernan tiempo y cuota, no dinero**.
+
+**Lectura para una oferta.** El tier de agentes es **permisivo y sano** —8 de 9
+MIT/Apache— así que el riesgo del proyecto **no está en las licencias de los
+agentes**: está en el amarre, que hay que construir, y en que el deber que lo
+justifica **todavía es una propuesta** (`2049-R4`). La receta concreta está en la
+**Receta 177**.

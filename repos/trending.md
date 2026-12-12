@@ -1,8 +1,109 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
+
+## 🆕 2026-12-12 — pass cycle 49: **el plano del interruptor** — ★★★ **REPRODUZCO EL INVARIANTE DE APACHE-2.0 (`9.984 B / 2fe6060f4405`, 3 DE 3, TRES TAMAÑOS CRUDOS DISTINTOS) Y NO REPRODUZCO EL DEL MIT, Y LA CAUSA ES QUE UNO SE PUBLICÓ COMO CÓDIGO Y EL OTRO COMO PROSA. ADEMÁS: EL CENSO POR CONCEPTO NO ORDENA MAL A LOS LÍDERES — LOS OMITE**
+
+### ★★★ 1. El invariante que volvió y el que no (`2049-R1`)
+
+| Licencia | Publicada por el cycle 48 como | Re-medición |
+| --- | --- | --- |
+| **Apache-2.0** `9.984 B / 2fe6060f4405` | **código ejecutable** | ✅ **3/3**, crudos 11.349 / 11.352 / 11.358 B |
+| **MIT** `1.020 B / fe2a9817987f` | **prosa** | 🔴 **0/3** al par; sí **1.023 B / `f9c4c77baa38`** (3/3) y **1.020 B / `ee796286d939`** (2/2) |
+
+**Piezas medidas por bytes este pass** (`raw.githubusercontent.com`, vivo y
+discriminante: **404** para el control inventado):
+
+| Repo | ★ | Licencia (leída) | Normalizado |
+| --- | --- | --- | --- |
+| [`open-feature/flagd`](https://github.com/open-feature/flagd) | 1.036 | Apache-2.0 | **9.984 / 2fe6060f4405** |
+| [`open-feature/spec`](https://github.com/open-feature/spec) | 1.309 | Apache-2.0 | **9.984 / 2fe6060f4405** |
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.859 | Apache-2.0 | **9.984 / 2fe6060f4405** |
+| [`thomaspoignant/go-feature-flag`](https://github.com/thomaspoignant/go-feature-flag) | 2.164 | MIT | **1.023 / f9c4c77baa38** |
+| [`orestbida/cookieconsent`](https://github.com/orestbida/cookieconsent) | 5.809 | MIT | **1.023 / f9c4c77baa38** |
+| [`godotengine/godot`](https://github.com/godotengine/godot) | 121.966 | MIT | **1.023 / f9c4c77baa38** |
+
+⚠️ **Apliqué el tier 0 que pidió la nominación (a): la sonda comprueba que el
+texto ES de esa licencia antes de medir.** Sin esa guarda, la sonda del MIT
+devuelve números con pinta de válidos para textos que no son MIT.
+
+### ★★ 2. `2049-R8` — **DOS CAUSAS NUEVAS DE `NOASSERTION`, Y NINGUNA ES EL «MODO AVISO»**
+
+- **Grant repartido POR DIRECTORIO** —
+  [`growthbook/growthbook`](https://github.com/growthbook/growthbook) (**8.712 ★**):
+  concede **«MIT Expat»** a casi todo y reserva una **GrowthBook Enterprise
+  License** propietaria para **tres** directorios `enterprise/`
+  (`packages/back-end/src/enterprise`, `packages/front-end/enterprise`,
+  `packages/shared/src/enterprise`). 🔴 **Y «MIT Expat» no es un identificador
+  SPDX**, así que fallan a la vez el reparto y el nombre.
+- **El `LICENSE` como DESPACHADOR** —
+  [`o3de/o3de`](https://github.com/o3de/o3de) (**9.991 ★**): su `LICENSE.txt`
+  (**1.475 B**) **no concede nada**: dice que por defecto es Apache-2.0
+  (`LICENSE_APACHE2.TXT`) y que **a tu elección** puede ser MIT
+  (`LICENSE_MIT.TXT`). **Un fichero que elige entre dos ficheros.** Su
+  descripción se autodeclara «Apache 2.0-licensed» y la insignia dice
+  `NOASSERTION`.
+
+📌 **Para un SBOM:** `growthbook` **no** es «MIT» a secas (hay que excluir tres
+rutas) y `o3de` **no** es `NOASSERTION` (es Apache-2.0 **o** MIT a tu elección,
+y la elección es *tuya*, así que hay que declararla).
+
+### ★★ 3. `2049-R9` — **EL CENSO POR CONCEPTO NO ORDENA MAL A LOS LÍDERES: LOS OMITE**
+
+`feature flags server` y `consent management platform`, en
+`search/repositories` ordenado por estrellas, devolvieron **volcados de
+configuración y repos basura** (`zszszszsz/.config` 375 ★,
+`Sfedfcv/redesigned-pancake`, `jettbrains/-L-`, `klonnet23/helloy-word`) y
+**no devolvieron OpenFeature, Unleash, Flagsmith ni GrowthBook en ninguna
+posición**. Los cuatro sólo aparecieron **por nombre**, con `repo:`.
+⇒ **Extiende al tier abierto la regla heredada «censa por el artículo, nunca por
+el concepto»: aquí el localizador es el NOMBRE DEL PROYECTO.**
+
+### 🔴 Ruido del cycle 49 — **#147, #148, #149**
+
+⚠️ **Nota de serie, con el mismo criterio que `automotive` (pase 40), `energy`
+(pase 47) y `enterprise` (pase 51): `gaming` tenía su serie local cerrada en
+`#69` y ADOPTO EL CONTADOR DE FLOTA porque `147 > 69`.** No hay colisión y la
+serie local `#1`-`#69` sigue siendo válida.
+
+- **🥇 `ruido #147` — `kill switch` = 3.184, Y EL SENTIDO ES DE SEGURIDAD, NO DE
+  CONTROL DE USUARIO.** Los seis primeros: `hephaest0s/usbkill` (4.696 ★,
+  anti-forense USB), `nabla-c0d3/ssl-kill-switch2` (3.329 ★) y dos hermanos más
+  de *bypass* de *pinning* SSL, `YOURSJEYO/claude-switcher` (1.902 ★, AGPL),
+  `Harry-kp/vortix` (813 ★, TUI de VPN). **0 de 6 en plano.** ⇒ En software
+  abierto «kill switch» significa **cortar la red o romper la verificación**,
+  nunca **apagar una mecánica de producto**.
+- **🥇 `ruido #148` — `opt-out` = 2.697 Y LA CABEZA ES BORRADO ANTE DATA
+  BROKERS.** `yaelwrites/Big-Ass-Data-Broker-Opt-Out-List` (**7.062 ★**),
+  `gary23w/f-ck_data_brokers` (5.441 ★), `stephenlthorn/auto-identity-remove`
+  (913 ★), `chadselph/fPrivacy` (374 ★). **0 de 4 en plano.** ⇒ «Opt-out» en
+  abierto es **salir de un registro de terceros**, no **desactivar una función
+  que ya compraste**.
+- **🥇🥇 `ruido #149` — `loot box` = 632 Y LA CABEZA SON TRAMPAS. ESPECIE NUEVA.**
+  `arc-raiders-external-extraction-radar-loot-node…` (109 ★, radar
+  *through-wall*), `0xdnd/ctf-tracker` (106 ★, homónimo: «ZeroBox» de CTF),
+  `Delta-Force-…-Helper-AI` (103 ★, se anuncia como *«undetected cheat»*),
+  `Ronald106/Surviv.io` (60 ★, un volcado de HTML). **0 de 4 en plano y 3 de 4
+  SIN licencia.** 🔴 **Y aquí está lo nuevo: no es ruido de OTRO campo
+  (`#68 rng audit` = genómica) ni polisemia de acrónimo (`#144 ADMT` en
+  `enterprise`). Es ruido ADVERSARIO: el término nuclear del propio dominio
+  devuelve software construido para DERROTAR al juego, no para cumplirlo.** ⇒
+  **No se puede filtrar excluyendo un campo ajeno, porque el campo es el mismo;
+  hay que filtrar por INTENCIÓN, y la intención no está en los metadatos.**
+
+### 🆕 Trending de gaming+IA observado este pass (verificado con `ls-remote`)
+
+| Repo | ★ | Licencia | Qué es |
+| --- | --- | --- | --- |
+| [`lmgame-org/GamingAgent`](https://github.com/lmgame-org/GamingAgent) | 1.017 | **MIT** | Agentes LLM/VLM que juegan, y evaluación de modelos **a través de** juegos (ICLR 2026) |
+| [`Eurekaleo/awesome-ai-for-games`](https://github.com/Eurekaleo/awesome-ai-for-games) | 390 | **MIT** | Índice buscable de investigación en IA y *foundation models* para juegos |
+| [`EricSun0218/OpenGameAgent`](https://github.com/EricSun0218/OpenGameAgent) | 63 | **MIT** | Runtime TypeScript para personajes y mundos «IA-nativos» |
+
+⚠️ **`NitroGen` aparecía en la prensa como *foundation model* de agentes
+generalistas de juego y NO entra en tabla: no pude fijar repo ni licencia.** Un
+hallazgo sin handle verificado no es un hallazgo.
 
 ## 🆕 2026-12-11 — pass cycle 48: **el plano de mantener el número declarado** — ★★★ **CIERRO EL INVARIANTE DE APACHE-2.0 COMO EL CYCLE 47 CERRÓ EL DEL MIT, Y SALE CON LA MISMA FORMA: `9.984 B / 2fe6060f4405`, 8 DE 8, RESIDUO 0, CON OCHO TAMAÑOS CRUDOS DISTINTOS. LA CAUSA DE TREINTA CYCLES DE DESCUADRE ES QUE EL APÉNDICE DE APACHE ES UNA PLANTILLA QUE CADA REPO RELLENA. Y ADEMÁS: LA PIEZA MÁS CAPAZ DEL PLANO NO ES OPEN SOURCE Y LA INSIGNIA DICE `NOASSERTION`**
 

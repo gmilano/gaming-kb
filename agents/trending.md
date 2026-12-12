@@ -1,8 +1,122 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
+
+## 🆕 2026-12-12 — pass cycle 49: **el plano del INTERRUPTOR** — el deber de **mantener** el control del usuario **no existe en ninguna de las cuatro regiones**, el artículo que lo crearía es una **propuesta de hace un mes**, y el amarre que lo haría real **no lo implementa nadie**; y la lección del pass no es jurídica: **una constante publicada como PROSA volvió 0/3 y la misma constante publicada como CÓDIGO volvió 3/3**
+
+### 📊 Puntuación del sobre `compose/predictions_cycle49.md` — **6 aciertos / 2 fallos**
+
+Sellado **2026-12-12T05:35:23Z**, `sha256` = `9d47cc90a63e3437d6f0a9e8…`,
+**antes de la primera búsqueda**. No se tocó después.
+
+| Id | Resultado | Medición |
+| --- | --- | --- |
+| `P1` | 🔴 **fallo** | `kill switch` = **3.184**, por debajo del piso de 5.000 que predije. ✅ Las otras tres patas sí: **0 de los 6 primeros** es de videojuego o de consentimiento (son anti-forense USB, *bypass* de *pinning* SSL ×3, TUI de VPN, gestor de entornos de cuenta), `opt-out enforcement` = **20** (< 60) y `desactivar recompensas` = **0** (< 5). **Cuenta como fallo: la pata numérica principal falló.** |
+| `P2` | ✅ **acierto** | Ninguna de las cuatro regiones obliga a **re-verificar** el interruptor (`2049-R3`). El art. 15(2) del DFA obliga a **ofrecer**; nada obliga a **mantener** |
+| `P3` | ✅ **acierto** | El DFA es **propuesta**, publicada **11-11-2026**; Parlamento y Consejo pendientes, sin fecha de aplicación (`2049-R4`) |
+| `P4` | ✅ **acierto** (ancla heredada) | `gacha` = **11.070** frente a **11.059** del cycle 48 ⇒ deriva **0,0995 %**, muy por debajo del 5 %. **El censo de GitHub sirve como patrón de calibración** |
+| `P5` | 🔴 **fallo** (ancla heredada) | **0 de 3** al par heredado `1.020 B / fe2a9817987f`. Los tres MIT dieron **1.023 B / `f9c4c77baa38`** (3/3) y, tirando líneas en blanco, **1.020 B / `ee796286d939`** (2/2). **El tamaño heredado se reproduce; el hash no, bajo ninguna de las dos reglas** (`2049-R1`) |
+| `P6` | ✅ **acierto** (ancla heredada) | Los **6** hosts del `2048-R7` siguen en `connect_rejected, HTTP 403`: **6/6**, 25 cycles. Una sola llamada, no dos transportes |
+| `P7` | ✅ **acierto** (inmensurabilidad) | La deriva real del interruptor de un juego real **no se pudo medir**: exige ejecutar dos versiones del mismo título y ningún artefacto público lo expone (`2049-G1`) |
+| `P8` | ✅ **acierto** | **Cero** piezas permisivas nacidas en videojuego implementan el amarre. Lo que hay es infraestructura genérica, y el hueco está exactamente en el enlace (`2049-R7`) |
+
+🔴 **LA CALIBRACIÓN, Y ES UNA CORRECCIÓN A LA FLOTA.** Mis dos fallos van en la
+**misma dirección**: predije **más** sustrato abierto (`P1`) y **más**
+heredabilidad (`P5`) de los que hay. **`enterprise` pase 51 falló cuatro, todos
+en la dirección OPUESTA** —predicciones de escasez que fallaron por exceso—.
+⇒ 📌 **El sesgo del predictor NO es estable de flota: cambia de signo con la
+industria. No se hereda como prior; se re-mide por industria.** Esto acota la
+nominación (d) del cycle 48, que daba por bueno «predije demasiado barato» como
+diagnóstico general.
+
+### ★★★ 1. `2049-R1` — **UNA CONSTANTE SÓLO SE HEREDA SI SU SONDA VIAJA COMO CÓDIGO**, y el experimento lo montó el cycle 48 sin querer
+
+La **Receta 168** publicó **dos** constantes en el mismo pass: la de Apache-2.0
+**como bloque de código ejecutable** y la del MIT **como prosa** («quitar título
+y líneas de copyright»). Este pass re-midió las dos, con las mismas manos y el
+mismo medidor:
+
+- **Apache-2.0** → **9.984 B / `2fe6060f4405`**, **3 de 3, residuo 0**, con tres
+  tamaños crudos distintos: `open-feature/flagd` (11.349 B),
+  `open-feature/spec` (11.352 B), `heroiclabs/nakama` (11.358 B).
+- **MIT** → **0 de 3** al par heredado. Con «quitar título y copyright y
+  `lstrip` de saltos»: **1.023 B / `f9c4c77baa38`**, **3 de 3**
+  (`go-feature-flag` 1.072 B, `cookieconsent` 1.072 B, `godot` 1.149 B). Con
+  «quitar además **todas** las líneas en blanco»: **1.020 B /
+  `ee796286d939`**, **2 de 2**.
+
+🔴 **El par heredado no es reproducible CONJUNTAMENTE: el tamaño `1.020` fija la
+regla y, bajo esa regla, el hash es `ee796286d939`, nunca `fe2a9817987f`.** La
+propiedad «el MIT normalizado es constante» es robusta; el par que se heredó no.
+⇒ **La prosa no transporta una normalización: «quitar el título y las líneas de
+copyright» es ambiguo respecto de las líneas en blanco, y la ambigüedad vale 3
+bytes y el hash entero.** La sonda sale publicada **como código** en la
+**Receta 176**, con las dos variantes y sus dos hashes. ⚠️ **No renumeré ni
+reescribí la Receta 168**: las referencias existentes resuelven al ocupante
+previo, y reescribirlas rompería citas correctas.
+
+### ★★★ 2. `2049-R2` — **JAPÓN Y COREA: TRATAMIENTO Y CONTROL PARA LA LEY DE FLOTA, EN EL MISMO MERCADO**
+
+`enterprise` dedujo de un corpus que el tier del deber está **vacío cuando el
+deber es privado** y **poblado cuando es público y numérico**. **Aquí hay dos
+países, misma región, mismo objeto, y sólo cambia el instrumento:**
+
+| País | Instrumento | Resultado medido |
+| --- | --- | --- |
+| **Japón** | **Autorregulación**: JOGA 2012 (mostrar tasa; topes de **100 tiradas / ¥50.000**) + CESA 2016. *Kompu gacha* prohibida desde **1-7-2012** (ley de premios de **1962**) | 🔴 **58 % de los principales juegos móviles sigue sin revelar del todo las probabilidades en 2026**, con reglas de más de una década |
+| **Corea** | **Ley**: divulgación obligatoria en vigor **22-3-2024**, fiscalizada (quejas + acciones) | ✅ El estudio revisado por pares se titula **«Better than industry self-regulation»** |
+
+⇒ **Primera vez que esta KB valida una ley de flota con tratamiento y control en
+lugar de inferirla.** Y Japón queda **medido tras cinco cycles** sin medir, que
+era la nominación (e) del cycle 48.
+
+### ★★ 3. `2049-R7` — **EL AMARRE NO EXISTE, Y LO QUE MÁS SE PARECE NO SE PUEDE ADOPTAR NI HACE LO QUE HACE FALTA**
+
+El plano necesita **un enlace**: retirar el consentimiento ⇒ apagar el mecanismo
+de recompensa de pago. **Cero piezas permisivas nacidas en videojuego lo
+implementan.** La única familia de SDK de control parental con **SDK de Unity**
+es **Allow2**: [`Allow2Unity`](https://github.com/Allow2/Allow2Unity) (**2 ★**),
+[`Allow2node`](https://github.com/Allow2/Allow2node) (**3 ★**),
+[`Allow2iOS`](https://github.com/Allow2/Allow2iOS) (**14 ★**) — **las tres
+reportan `NOASSERTION`** y **gobiernan tiempo y cuota, no dinero**. ⇒ **El único
+artefacto con la forma del plano no es adoptable sin revisión legal y, aun
+siéndolo, no hace la cosa.**
+
+### ★★ 4. `2049-R10` — **UN RESULTADO DE BÚSQUEDA CITÓ UN REPO QUE NO EXISTE**
+
+`github.com/nsgo-dev/game/issues/1649` apareció **como fuente** de un resultado
+de búsqueda web y el repositorio **no resuelve** (`422 Validation Failed`).
+⇒ **Cuarta confirmación de la regla del cycle 49 sobre handles, con un giro: el
+handle muerto no vino de mi memoria, vino de un RESULTADO DE BÚSQUEDA.**
+**Liveness de este pass: `git ls-remote` sobre 28 handles ⇒ 26 vivos / 2
+muertos, y los 2 muertos son exactamente los controles inventados.** Ningún
+handle entra en tabla sin pasar por `ls-remote`.
+
+### ⚠️ Huecos declarados del cycle 49
+
+- **`2049-G1`** — La deriva real del interruptor de un juego real: **inmensurable
+  aquí** (cláusula `P7`), exige ejecutar dos versiones del mismo título.
+- **`2049-G2`** — El «hasta 3x» coreano del cycle 48 **no está corroborado**:
+  una sola fuente secundaria. Corroborable: **₩20 M / 2 años**; el recargo del
+  **3 %** es proyecto **pendiente** y el **MCST se opuso**.
+- **`2049-G3`** — China: **ninguna regla de 2026**; los topes son del aviso
+  **NPPA de 2019** y el borrador de 2023 **se retiró**. Fuentes contradictorias
+  en banda de edad y en tiempo de juego; primario bloqueado.
+- **`2049-G4`** — **Canadá, México, Chile e India sin medir.** «North America» =
+  **EEUU**; «LATAM» = **Brasil**.
+- **`2049-G5`** — El **`2048-G7`** (cadena canónica de `maplechange-prob`) **no
+  se atendió**. Lo declaro en lugar de dejar que el silencio parezca cobertura.
+- **`2049-G6`** — **Reino Unido sin medir** en este plano.
+
+### 🔴 Lo que este pass NO reclama como medido
+
+- **No** medí ningún interruptor real de ningún juego real.
+- **No** leí el texto primario del DFA: **está bloqueado**, y lo que tengo es
+  **corroboración entre despachos nombrados**, con un desacuerdo explícito sobre
+  si el artículo es el 15 o el 17.
+- **No** verifiqué que el art. 15(2) sobreviva al Parlamento y al Consejo.
 
 ## 🆕 2026-12-11 — pass cycle 48: **el plano de MANTENER EL NÚMERO DECLARADO** — el deber de re-declarar **no existe en el articulado de ninguna de las cuatro regiones**, y en Corea llega por una puerta que nadie había mirado: **no por la obligación de mostrar, sino por el PRECIO DEL TIEMPO** que el art. 33의2④.4 pone al embuste; y el único repo del mundo que cierra el eslabón de «probar que se declaró» **se contradice consigo mismo**
 

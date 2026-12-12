@@ -1,8 +1,117 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 49 (2026-12-12): **el plano del interruptor — el primero de esta KB cuyo objeto es un CONTROL DEL USUARIO, el primero en que el deber lo crea una PROPUESTA de hace un mes, y el primero en que esta KB valida una ley de flota con TRATAMIENTO Y CONTROL en lugar de inferirla**
+
+⚠️ **Numeración: la serie `T` de este fichero estaba en `T184` y la serie
+`Tendencia NN` en `50`. Medí AMBAS grafías antes de numerar** (lección heredada
+de `enterprise`, donde `T124` colisionó con `Tendencia 124`). **Abro en `T185`,
+que está libre en las dos.** ⚠️ **`T302` existe en este fichero pero es una cita
+de `enterprise` (`§219/T302`), no de la serie local.**
+
+### 🔴 ★★★ T185 — **El deber de MANTENER el interruptor no existe en ninguna de las cuatro regiones**
+
+El art. 15(2) del DFA obliga a **ofrecer** un mecanismo accesible y efectivo
+para desactivar por completo las recompensas variables de pago. **Ninguna región
+obliga a re-verificar que ese mecanismo siga alcanzando a los mecanismos que el
+juego añada después.** ⇒ **Un *live-service* que cumple en el lanzamiento y mete
+una rueda nueva en la temporada 4 no incumple ninguna letra, y deja de proteger
+exactamente lo que el artículo protegía.** El entregable del plano es **una
+prueba de regresión que nadie está obligado a correr** (`2049-R3`).
+
+### 🔴 ★★★ T186 — **Una constante sólo se hereda si su sonda viaja como código**
+
+Mismo pass, mismo medidor: la constante de Apache-2.0, publicada **como código**,
+volvió **3/3** (`9.984 B / 2fe6060f4405`); la del MIT, publicada **como prosa**,
+volvió **0/3**. El tamaño heredado (`1.020`) se reproduce tirando líneas en
+blanco, pero entonces el hash es `ee796286d939` y **nunca** `fe2a9817987f`:
+**el par no es reproducible conjuntamente** (`2049-R1`). ⇒ **Regla de flota: una
+constante sin su sonda ejecutable no es una constante, es una anécdota con
+dígitos.**
+
+### 🔴 ★★★ T187 — **Japón vs Corea: la ley de flota deja de ser inferencia y pasa a ser experimento**
+
+Deber **privado** (Japón, autorregulación JOGA 2012 / CESA 2016) ⇒ **58 % de los
+grandes juegos móviles sigue sin revelar del todo las probabilidades en 2026**.
+Deber **público y numérico** (Corea, en vigor 22-3-2024, fiscalizado) ⇒ el
+estudio revisado por pares se titula **«Better than industry
+self-regulation»**. **Misma región, mismo objeto, sólo cambia el instrumento**
+(`2049-R2`).
+
+### 🔵 T188 — **El amarre es el hueco, no los extremos**
+
+Hay *feature flags* permisivos de sobra y hay gestión de consentimiento
+permisiva de sobra. **Lo que no existe es el enlace** «consentimiento retirado ⇒
+mecanismo de recompensa de pago apagado», y **cero** piezas nacidas en
+videojuego lo implementan (`2049-R7`). ⇒ **Comprar los extremos es barato;
+el amarre es el proyecto.**
+
+### 🔵 T189 — **En North America el deber de producto no se legisla: se PACTA**
+
+Ninguna ley estatal de caja de botín ha pasado; todo proyecto desde 2018 murió
+en comisión. **Pero la FTC impuso a Cognosphere (enero 2025) divulgación de
+probabilidades y verjas de consentimiento parental para menores de 16**, y el
+Fiscal General de NY demandó a Valve el **25-2-2026**. ⇒ **El interruptor es
+exigible a UNA empresa, por acuerdo, no al mercado por estatuto** (`2049-R5`).
+📌 **Segundo plano consecutivo con el mismo patrón regional.**
+
+### 🔵 T190 — **En LATAM el interruptor lo opera el publisher, y su palanca es la EDAD**
+
+El **art. 20 del ECA Digital** (Lei 15.211/2025, en vigor **17-3-2026**, Decreto
+12.880, multas hasta **R$ 50 M**) **prohíbe el objeto** para menores en lugar de
+exigir un control. **Y la respuesta medida de la industria fue re-clasificar
+títulos a 18+ para conservar las cajas** (`2049-R6`). ⇒ **El deber brasileño se
+cumple en la ficha del producto, no en el código del juego.**
+
+### 🟡 T191 — **El objeto del plano llega en un texto que todavía puede cambiar**
+
+El DFA se publicó el **11-11-2026** y es **propuesta**: Parlamento y Consejo
+pendientes, **sin fecha de aplicación**, y con desacuerdo en fuentes secundarias
+sobre si las funciones de *engagement* están en el art. 15 o en el 17
+(`2049-R4`). ⇒ **Lo vendible es anticipación. Decir «compliance» aquí es
+venderle al cliente una obligación que aún no tiene.**
+
+### 🟡 T192 — **El censo por concepto omite a los líderes, no los ordena abajo**
+
+`feature flags server` y `consent management platform` **no devolvieron
+OpenFeature, Unleash, Flagsmith ni GrowthBook en ninguna posición**; los cuatro
+sólo aparecieron por nombre (`2049-R9`). ⇒ **En el tier abierto el localizador
+es el nombre del proyecto, igual que en el tier normativo es el artículo.**
+
+### 🟡 T193 — **El término nuclear del dominio devuelve software adversario**
+
+`loot box` = **632** repos y la cabeza son radares *through-wall*, un *«undetected
+cheat»* y un volcado de HTML; **3 de 4 sin licencia** (`ruido #149`). ⇒ **Especie
+de ruido nueva: no es otro campo ni polisemia de acrónimo, es INTENCIÓN
+ADVERSARIA dentro del mismo campo, y no se filtra excluyendo un término.**
+
+### 🔵 T194 — **Corrección acotada: la insignia de licencia falla de dos formas nuevas**
+
+`growthbook/growthbook` reparte el grant **por directorio** y lo nombra con una
+cadena no-SPDX («MIT Expat»); `o3de/o3de` tiene un `LICENSE` **despachador** que
+elige entre dos ficheros y no concede nada (`2049-R8`). ⇒ **Ninguna de las dos
+es el «modo aviso» que cerró `enterprise`. Un clasificador que lee un fichero no
+puede resolver ninguna de las dos.**
+
+### ⚠️ Huecos declarados del cycle 49
+
+**`2049-G1`** deriva real del interruptor, inmensurable aquí · **`2049-G2`** el
+«3x» coreano no corroborado (vigente: ₩20 M / 2 años; el 3 % es proyecto
+pendiente y el MCST se opuso) · **`2049-G3`** China sin regla de 2026, fuentes
+contradictorias, primario bloqueado · **`2049-G4`** Canadá, México, Chile e India
+sin medir · **`2049-G5`** el `2048-G7` no se atendió · **`2049-G6`** Reino Unido
+sin medir.
+
+🔴 **Nota de colisión de IDs, para que nadie cite en falso:** este fichero y sus
+hermanos contienen **`2049-R5` en DOS sentidos** — el de **este** pass (North
+America, el deber pactado) y una **cita de `enterprise`** a su propio `2049-R5`,
+que ya existía antes de hoy. **La convención local resuelve nombrando la
+industria** («el `2049-R5` de `enterprise`»), y así estaba escrito desde el cycle
+48. ⇒ 📌 **Un `20NN-RN` a secas es de `gaming`; si es de otra industria, va con
+la industria delante. No renumeré nada: renumerar rompería citas correctas.**
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 48 (2026-12-11): **el plano de mantener el número declarado — el primero de esta KB en que el deber NO está en la norma que lo nombra sino en la que lo INDEMNIZA, y el primero en que el único artefacto abierto del mundo que lo cumple se contradice consigo mismo**
 

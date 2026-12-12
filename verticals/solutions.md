@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2768,3 +2768,50 @@ que emitan el **registro fechado e inmutable** de qué probabilidad estuvo
 publicada en qué canal; y **cero** nacidas en videojuego. **Lo que se compra en
 abierto es el detector; lo que hay que construir es el adaptador que le enseñe
 qué es un *loot pool*** — y es media Receta 170.
+
+## 🏆 Pass 2026-12-12 (cycle 49) — el tier de **plataforma donde el interruptor puede VIVIR**: cinco zonas de aterrizaje alojables, y la que decide el plano **no es de videojuegos**
+
+**La pregunta del tier.** El art. 15(2) del DFA exige un mecanismo **accesible y
+efectivo** para desactivar las recompensas variables de pago. Un mecanismo así
+necesita **un sitio donde guardar la decisión del jugador** y **un sitio donde
+hacerla efectiva**. Este tier mide qué plataformas alojables sirven para eso.
+
+| Plataforma | ★ | Licencia | Qué aporta al interruptor | Veredicto |
+| --- | --- | --- | --- | --- |
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.859 | **Apache-2.0** (bytes `9.984 / 2fe6060f4405`) | Backend de juego completo: cuentas, perfil, almacenamiento, RPC. **Es el «Odoo» de este plano**: el interruptor es un campo del perfil y una RPC que lo lee | 🥇 **la zona de aterrizaje por defecto** |
+| [`Flagsmith/flagsmith`](https://github.com/Flagsmith/flagsmith) | 10.614 | **BSD-3-Clause** | Plataforma de *flags* con UI y *remote config*; permite que **cumplimiento o soporte** opere el apagado sin tocar código | 🥇 **la pieza que hace el deber auditable** |
+| [`open-feature/flagd`](https://github.com/open-feature/flagd) | 1.036 | **Apache-2.0** (bytes `9.984 / 2fe6060f4405`) | Evaluador conforme al estándar CNCF; evita atarse a un proveedor | ✅ **el camino estándar** |
+| [`colyseus/colyseus`](https://github.com/colyseus/colyseus) | 7.647 | **MIT** | Servidor autoritativo en Node.js: el único sitio donde el apagado **no lo puede revertir el cliente** | ✅ **donde el apagado es de verdad** |
+| [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | 3.428 | **Apache-2.0** | Emparejamiento extensible, por si desactivar recompensas segmenta población | 🟡 **sólo si el interruptor afecta al matchmaking** |
+
+🔴 **Y el hallazgo del tier, que repite el patrón que esta KB ya ha medido tres
+veces: la plataforma que decide el plano NO es de videojuegos.** Las dos piezas
+que convierten «tenemos un interruptor» en «podemos demostrar que el interruptor
+funcionaba el martes» son **Flagsmith** y **OpenFeature**, y las dos vienen de
+*software delivery* genérico. **El sector aporta dónde guardar el estado
+(Nakama, Colyseus); la gobernanza del apagado hay que importarla.**
+
+⚠️ **Dos candidatas descartadas, con la razón medida y no intuida:**
+
+- [`Unleash/unleash`](https://github.com/Unleash/unleash) (**14.376 ★**) es la
+  plataforma **más capaz** del tier y es **`AGPL-3.0`**. Para un producto cerrado
+  de cliente queda fuera; para un servicio interno del estudio, no. **Dilo con
+  el matiz, no la borres de la lista.**
+- [`growthbook/growthbook`](https://github.com/growthbook/growthbook)
+  (**8.712 ★**) es **«MIT Expat» salvo tres directorios `enterprise/`**
+  propietarios (`2049-R8`). **Adoptable, pero el SBOM tiene que excluir rutas**,
+  y su insignia (`NOASSERTION`) no te va a avisar.
+
+🔴 **Lo que NO hay en este tier, y es el centro del plano:** ninguna de las cinco
+plataformas trae **el amarre** —el enlace entre «el jugador retiró el
+consentimiento» y «esta mecánica concreta de recompensa de pago está apagada»—
+ni **la procedencia jurídica del flag** (qué artículo lo obliga, desde cuándo,
+para qué clase de usuario). **Eso es construcción**, y se cotiza como
+construcción. ⇒ **Receta 177** y **Receta 178**.
+
+📌 **Nota de alcance regional, para no vender de más:** este tier es el mismo en
+las cuatro regiones, pero **lo que el cliente tiene que demostrar NO lo es**:
+EMEA pide un **control** (y todavía en propuesta), APAC pide un **número**,
+Brasil **quita el objeto** a los menores y North America **pacta** el remedio
+caso por caso. **La plataforma se elige una vez; el entregable se escribe cuatro
+veces.**

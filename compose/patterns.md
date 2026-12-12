@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -8695,3 +8695,139 @@ Todo lo anterior es comentario de despachos, concordante entre sí.**
 | Dar por bueno un ★ de segunda mano | La búsqueda web dio **271 ★** para `lmgame-org/GamingAgent`; medido, son **1.017** — y lleva **trece meses sin push** |
 | Prometer cifra de mercado de este sub-segmento | **No existe.** Y el informe que domina las cuatro búsquedas regionales, *UNLV/KPMG State of AI in Gaming 2026*, encuesta **83 empresas de APUESTAS**: no es videojuego. **No lo sustituí por el adyacente** |
 | Repetir la orden de la FTC del cycle 47 | **La busqué expresamente y no la confirmé.** Sigue **NO CITABLE**, como el 47 la dejó |
+
+### 🆕 Receta 176: **La identidad de una licencia, publicada como CÓDIGO y no como prosa** (Global)
+
+**Por qué existe esta receta.** El cycle 48 publicó dos constantes en la
+**Receta 168**: la de Apache-2.0 **como código** y la del MIT **como prosa**.
+Este pass re-midió las dos: **Apache 3/3, MIT 0/3** (`2049-R1`). ⇒ **La prosa no
+transporta una normalización.** Aquí van **las dos sondas ejecutables**, con sus
+constantes y su guarda de tipo.
+
+```sh
+# Guarda de TIER 0 + identidad de MIT y de Apache-2.0.
+# Uso: python3 -I probe.py LICENSE
+python3 -I - "$1" <<'PY'
+import sys, hashlib
+p = sys.argv[1]
+t = open(p, 'rb').read().replace(b'\r', b'')      # el CR fuera, lección del cycle 46
+head = t[:400].lower()
+
+# --- TIER 0: comprobar que el texto ES de la licencia que crees (nominación (a) del cycle 48)
+is_apache = b'apache license' in head
+is_mit = (b'mit license' in head
+          or b'permission is hereby granted, free of charge' in t[:1200].lower())
+
+if is_apache:
+    i = t.find(b'TERMS AND CONDITIONS')
+    j = t.find(b'END OF TERMS AND CONDITIONS')
+    if i < 0 or j < 0:
+        print('APACHE? marcadores ausentes'); sys.exit(1)
+    b = t[i:j]                                     # fuera el APPENDIX, que cada repo rellena
+    print('Apache-2.0', len(b), hashlib.sha256(b).hexdigest()[:12])
+    # ESPERADO: 9984 2fe6060f4405
+elif is_mit:
+    keep = [l for l in t.split(b'\n')
+            if not l.lower().startswith(b'mit license')
+            and not l.lower().startswith(b'copyright')]
+    v1 = b'\n'.join(keep).lstrip(b'\n')             # variante A
+    v2 = b'\n'.join([l for l in keep if l.strip()]) # variante B: sin lineas en blanco
+    print('MIT-A', len(v1), hashlib.sha256(v1).hexdigest()[:12])  # ESPERADO: 1023 f9c4c77baa38
+    print('MIT-B', len(v2), hashlib.sha256(v2).hexdigest()[:12])  # ESPERADO: 1020 ee796286d939
+else:
+    print('OTRA/DESCONOCIDA', len(t), repr(t[:60]))
+PY
+```
+
+**Medido este pass.** Apache-2.0 **3/3** (`flagd` 11.349 B, `spec` 11.352 B,
+`nakama` 11.358 B). MIT variante A **3/3** (`go-feature-flag` 1.072 B,
+`cookieconsent` 1.072 B, `godot` 1.149 B); variante B **2/2**.
+
+🔴 **No uses el par heredado `1.020 B / fe2a9817987f`: el tamaño sale de la
+variante B y el hash no sale de ninguna de las dos.** ⚠️ **Y no «arregles» la
+Receta 168**: las citas existentes resuelven a su ocupante previo.
+
+### 🆕 Receta 177: **El AMARRE del interruptor — el eslabón que no existe, montado con piezas que sí** (EMEA primero; sirve en las cuatro regiones)
+
+**Para quién.** Estudio con *live-service* y recompensas variables **de pago**
+que quiera estar listo para el **art. 15(2) del DFA** (propuesta de 11-11-2026).
+
+**Por qué no se puede comprar hecho.** Hay *feature flags* permisivos de sobra y
+gestión de consentimiento de sobra. **El enlace entre los dos no lo implementa
+nadie, y cero piezas nacidas en videojuego lo intentan** (`2049-R7`).
+
+**Montaje — cuatro piezas, cuatro permisivas, todas verificadas este pass:**
+
+1. **Guardar la decisión del jugador** en el perfil de
+   [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) (**Apache-2.0**,
+   bytes `9.984 / 2fe6060f4405`): un campo `paid_variable_rewards_enabled` y su
+   **fecha de cambio**. La fecha es la mitad del entregable: sin ella no se
+   puede demostrar *desde cuándo*.
+2. **Hacerla efectiva** con [`open-feature/flagd`](https://github.com/open-feature/flagd)
+   (**Apache-2.0**) o [`thomaspoignant/go-feature-flag`](https://github.com/thomaspoignant/go-feature-flag)
+   (**MIT**, bytes `1.023 / f9c4c77baa38`), con el *targeting key* = id de
+   jugador. ⚠️ **El apagado se evalúa en el SERVIDOR AUTORITATIVO**
+   ([`colyseus/colyseus`](https://github.com/colyseus/colyseus), **MIT**), **no
+   en el cliente**: un interruptor que el cliente puede revertir no es un
+   mecanismo «efectivo» en el sentido del artículo.
+3. **Darle procedencia jurídica al flag** — y esto es lo que hay que escribir:
+   cada flag lleva `legal_basis` (artículo), `in_force_from` (fecha) y
+   `user_class` (todos / menores). **No existe en el esquema de OpenFeature**;
+   es la extensión que nomina el cycle 50.
+4. **Operarlo sin ingenieros** con [`Flagsmith/flagsmith`](https://github.com/Flagsmith/flagsmith)
+   (**BSD-3-Clause**), para que cumplimiento o soporte puedan apagar y **dejar
+   rastro de quién apagó**.
+
+🔴 **El inventario, que es la parte que casi nadie hace:** enumera **todas** las
+mecánicas de recompensa variable **de pago** del título y amárralas **una por
+una**. **El art. 15(2) habla de desactivarlas «por completo»; un interruptor que
+cubre la caja de botín y no la rueda de la temporada 4 no cumple** —y es
+exactamente la deriva que este plano midió como no regulada (`2049-R3`).
+
+### 🆕 Receta 178: **La prueba de regresión del interruptor, que nadie está obligado a correr** (Global)
+
+**El deber que no existe.** Ninguna región obliga a re-verificar que el
+interruptor siga alcanzando a los mecanismos añadidos después (`2049-R3`). ⇒
+**Quien la corra lo hará por riesgo, no por obligación, así que tiene que ser
+barata.**
+
+**Montaje:**
+
+1. **Un agente que juega**, [`lmgame-org/GamingAgent`](https://github.com/lmgame-org/GamingAgent)
+   (**MIT**, 1.017 ★), sobre entornos [`Farama-Foundation/Gymnasium`](https://github.com/Farama-Foundation/Gymnasium)
+   (**MIT**).
+2. **Dos builds**: la anterior y la candidata. Con el interruptor **apagado**,
+   el agente recorre el inventario de la Receta 177 e intenta **adquirir** cada
+   recompensa variable de pago.
+3. **La aserción es binaria y es la única que importa:** con el interruptor
+   apagado, **toda** mecánica del inventario debe ser inalcanzable. **Una
+   mecánica nueva que el inventario no conozca es un FALLO del test, no una
+   omisión** — si no, el test aprueba por ignorancia.
+4. **Guarda el resultado con fecha**, porque el valor probatorio está en poder
+   decir *funcionaba el martes*.
+
+⚠️ **Lo que esta receta NO demuestra, y conviene escribirlo en la propuesta:**
+que el interruptor funcione en el banco **no** mide la deriva en producción con
+jugadores reales (`2049-G1`, cláusula de inmensurabilidad del sobre).
+
+### 🆕 Receta 179: **Cuatro regiones, cuatro entregables distintos para el mismo botón** (las cuatro regiones)
+
+**El error que esta receta evita:** creer que el interruptor es un requisito
+global. **Es cuatro requisitos distintos y uno de ellos no es un botón.**
+
+| Región | Qué pide de verdad | Entregable | Estado del deber |
+| --- | --- | --- | --- |
+| **EMEA** | **Un control**: desactivar por completo las recompensas variables de pago (art. 15(2) DFA) | Recetas **177** + **178** | 🟡 **propuesta** de 11-11-2026, sin fecha de aplicación |
+| **APAC** | **Un número**: probabilidad declarada y coherente (Corea, en vigor 22-3-2024, fiscalizado) | Coherencia declarado-vs-real, no interruptor | ✅ **vigente y fiscalizado** |
+| **LATAM** | **Quitar el objeto** a menores (ECA Digital art. 20, en vigor 17-3-2026) | Verificación de edad + clasificación defendible + prueba de no-oferta | ✅ **vigente**, multas hasta **R$ 50 M** |
+| **North America** | **Nada, por estatuto**; el remedio se **pacta** (FTC/Cognosphere, ene-2025) | Coherencia de afirmaciones + capacidad de construir el remedio rápido | 🔴 **ninguna ley estatal aprobada** |
+
+🔴 **La trampa de Brasil, medida este pass:** la industria respondió
+**re-clasificando títulos a 18+** para conservar las cajas (`2049-R6`). ⇒ **Si
+el cliente sube la edad, el entregable deja de ser técnico y pasa a ser la
+DEFENSA de la clasificación** —y eso se gana con evidencia de a quién se le
+ofreció el recurso, no con un botón.
+
+📌 **Y la regla de oferta que sale del cuadro: la plataforma se elige una vez
+(Receta 177); el entregable se escribe cuatro veces.** Cobrar una vez por
+«cumplimiento global del interruptor» es cobrar por un objeto que no existe.

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,48 @@ updated: 2026-12-11
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 49 (2026-12-12): **el plano del INTERRUPTOR es el primero de esta KB cuyo objeto es un CONTROL DEL USUARIO, y el deber de mantenerlo no existe en ninguna de las cuatro regiones; y por primera vez esta KB tiene TRATAMIENTO Y CONTROL para la ley de flota sobre deber público y deber privado**
+
+**El plano.** La herramienta con la que el jugador **desactiva** las recompensas
+variables de pago, y qué pasa con ella cuando el producto cambia. Cuarto plano
+con la forma «mantener lo que se pactó» y **el primero en que el objeto que se
+desactualiza es un control del USUARIO y no una declaración del proveedor.**
+
+**Las tres cosas que cambian una oferta:**
+
+1. 🥇🥇 **El deber de MANTENER el interruptor no existe en ninguna región**
+   (`2049-R3`). El art. 15(2) del DFA obliga a **ofrecer** un mecanismo
+   accesible y efectivo para desactivar las recompensas variables de pago; **nada
+   obliga a re-verificar que siga alcanzando a los mecanismos añadidos
+   después.** Un *live-service* que cumple el día del lanzamiento y mete una
+   rueda nueva en la temporada 4 **no incumple ninguna letra** y deja de
+   proteger lo que el artículo protegía. **El entregable del plano es una prueba
+   de regresión que nadie está obligado a correr.**
+2. 🔴 **Y ese artículo es una PROPUESTA de hace un mes** (`2049-R4`): la Comisión
+   publicó el DFA el **11 de noviembre de 2026**; Parlamento y Consejo pendientes,
+   sin fecha de aplicación. ⇒ **se vende ANTICIPACIÓN, no compliance.**
+3. 🥇🥇🥇 **Japón y Corea son el experimento natural** (`2049-R2`): mismo plano,
+   misma región, dos instrumentos. Japón autorregula desde 2012 ⇒ **58 % de los
+   grandes juegos móviles sigue sin revelar del todo las probabilidades en
+   2026**. Corea legisló con número y fiscaliza desde el **22-3-2024** ⇒ el
+   estudio revisado por pares se titula **«Better than industry
+   self-regulation»**. **Es la primera vez que esta KB confirma la ley de flota
+   —deber privado vacío, deber público y numérico poblado— con tratamiento y
+   control en el mismo mercado, en lugar de inferirla de un corpus.**
+
+**Y el amarre no existe** (`2049-R7`): **cero** piezas abiertas permisivas
+nacidas en videojuego implementan el enlace entre retirar el consentimiento y
+apagar el mecanismo de recompensa. La única familia de SDK de control parental
+con SDK de Unity es **Allow2** (2 / 3 / 14 ★) y **las tres piezas reportan
+`NOASSERTION`** — y además gobiernan **tiempo**, no **dinero**.
+
+📊 **Sobre de predicciones: 6 aciertos / 2 fallos**, y los dos fallos van en la
+**misma dirección —predije MÁS sustrato y MÁS herencia de los que hay—**, que es
+**la dirección CONTRARIA a los cuatro fallos de `enterprise` pase 51** (todos
+suyos fueron predicciones de escasez que fallaron por exceso). ⇒ **El sesgo no
+es estable de flota: cambia de signo con la industria, así que no se hereda como
+prior.** Puntuación completa en `agents/trending.md`.
 
 ## 🔴 Lo que cambió — pass cycle 48 (2026-12-11): **el deber de MANTENER el número declarado no está en la norma que lo nombra sino en la que lo INDEMNIZA — Corea no obliga a refrescar la probabilidad, le pone precio al TIEMPO que el número viejo siguió publicado; y la región con el mejor TEXTO del mundo (UE) no tiene ninguna FUERZA, mientras la que no tiene texto (Brasil) ya cobró R$ 15 M**
 
@@ -1480,6 +1522,42 @@ distintos: la llave (cycle 46), la declaración (cycle 47) y el mantenimiento
 (este pass). Queda establecido como rasgo de la región, no como hallazgo de un
 pass.**
 
+### 🔵 El interruptor que no lo manda la ley, sino un ACUERDO con el regulador — North America (added 2026-12-12, cycle 49)
+
+**Medido este pass (`2049-R5`): no hay ley de caja de botín en ningún estado.**
+Cada proyecto presentado desde 2018 murió en comisión —California, Hawái,
+Minnesota, Washington—; en el bienio 2025-2026 sigue viva la **Assembly Bill
+A9044 de Nueva York** (transparencia de *loot box* y compras dentro del juego),
+**sin aprobar**. ⇒ **El deber de ofrecer un interruptor NO existe en el
+articulado de esta región.**
+
+🥇 **Y sin embargo el interruptor es exigible a algunas compañías, porque llega
+por una puerta distinta: el ACUERDO DE CONSENTIMIENTO.** El acuerdo de la
+**FTC** con **Cognosphere** (*Genshin Impact*, enero de 2025) impuso
+divulgación veraz de probabilidades, coste real en dinero y **verjas de
+consentimiento parental para menores de 16**. Eso es un control de usuario
+obligatorio **creado por vía de enforcement, no de estatuto**, y alcanza a una
+empresa, no al mercado. A ello se suma la demanda del **Fiscal General de Nueva
+York contra Valve, presentada el 25 de febrero de 2026**, que sostiene que la
+práctica de cajas promueve juego de azar ilegal entre menores, con acciones de
+clase privadas en Washington detrás.
+
+📌 **Es la MISMA FORMA que el cycle 48 midió para el deber de declarar la
+probabilidad en esta región** («existe, pero sólo para UNA empresa y por orden
+administrativa»). **Dos planos consecutivos, mismo patrón regional: en North
+America el deber de producto no se legisla, se PACTA caso por caso.**
+
+**Lectura comercial.** No se puede vender «cumplimiento del interruptor» a un
+estudio estadounidense, porque no hay norma que cumplir. **Lo que se vende es
+exposición:** si el estudio alguna vez negocia con la FTC o con un fiscal
+general, el remedio que le van a pedir es exactamente el interruptor —y el
+coste de construirlo bajo decreto, con plazo y con supervisión, es
+varias veces el de construirlo ahora. ⚠️ **Y la pieza que de verdad decide el
+precio es la que este pass no encontró: el AMARRE** (`2049-R7`).
+
+🔴 **Canadá sigue sin medir** (`2049-G4`): «North America» en este plano
+significa **Estados Unidos**, y lo digo en lugar de dejarlo implícito.
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2297,6 +2375,44 @@ que el informe del 15(1)**, porque el interruptor es ingeniería de producto
 publicar la tabla es un día de trabajo si la tabla ya está versionada
 (Receta 175 + Receta 170). Quien llegue a la negociación con el interruptor
 construido llega con el entregable caro ya hecho.
+
+### 🔵 El único sitio del mundo donde el interruptor está ESCRITO — y está en una propuesta de hace un mes — EMEA (added 2026-12-12, cycle 49)
+
+**La Comisión publicó la propuesta de Digital Fairness Act el 11 de noviembre de
+2026** (`2049-R4`). Su **art. 15(2)** obligaría a dar a **todos** los usuarios
+—no sólo a los menores— un mecanismo **accesible y efectivo** para **desactivar
+por completo** las funciones de recompensa variable de pago; el **art. 15(3)**
+prohíbe ofrecerlas a menores. El ámbito son los *paid-for variable reward
+systems*, y el **considerando 63** nombra como ejemplos cajas de botín, ruedas
+de la fortuna y sobres de cartas coleccionables. Las recompensas aleatorias
+**gratuitas** quedan fuera.
+
+🔴 **ES UNA PROPUESTA, NO DERECHO EN VIGOR.** Parlamento y Consejo tienen que
+pronunciarse y el texto puede cambiar; **no hay fecha de aplicación**. ⇒ **Lo
+vendible aquí es ANTICIPACIÓN, no compliance**, y decirlo al contrario es
+venderle al cliente una obligación que todavía no tiene.
+
+⚠️ **Y la cita no está bajo custodia: está CORROBORADA.** El texto primario vive
+en `eur-lex.europa.eu` y `commission.europa.eu`, **los dos bloqueados por
+política de red, re-medido 6/6 este pass** (`2048-R7`, 25 cycles). El número de
+artículo descansa en el acuerdo entre despachos nombrados —**CMS** sitúa el
+*opt-out* en 15(2) y la prohibición a menores en 15(3); **Pinsent Masons** y
+**Lewis Silkin** fechan la propuesta el 11-11-2026—, **y hay desacuerdo
+explícito: alguna fuente coloca las funciones de engagement en el art. 17 y no
+en el 15.** Cito corroboración, no custodia, y lo digo.
+
+🥇 **Lo que NINGUNA de las dos versiones dice es lo que este plano buscaba: nada
+obliga a RE-VERIFICAR que el interruptor siga alcanzando a los mecanismos que el
+juego añada después** (`2049-R3`). El deber es de **ofrecer**, no de
+**mantener**. **Un *live-service* que cumple el día del lanzamiento y añade una
+rueda nueva en la temporada 4 no incumple ninguna letra del art. 15** —y deja
+de proteger exactamente lo que el artículo quería proteger.
+
+**Lectura comercial.** EMEA es la única región con el objeto del plano por
+escrito, y por tanto la única donde se puede dimensionar el trabajo hoy: el
+entregable es el **amarre + su prueba de regresión**, y la prueba es lo que
+nadie está obligado a correr. ⚠️ **El Reino Unido queda sin medir en este plano**
+(`2049-G6`).
 
 ### APAC
 
@@ -3152,6 +3268,68 @@ producto más limpio de los dos últimos cycles: no existe ni una vez en GitHub.
 [`gameneo/maplechange-prob`](https://github.com/gameneo/maplechange-prob) publica tabla + huella + verificador y su
 ventana `[확률 공시]` enseña los 64 caracteres al jugador — cópiale la forma, no el
 código: no tiene licencia y sus dos artefactos no concuerdan (`2048-R6`).**
+
+### 🔵 Japón y Corea son el EXPERIMENTO NATURAL de esta KB: mismo plano, dos instrumentos, y la diferencia se mide en un 58 % — APAC (added 2026-12-12, cycle 49)
+
+🥇🥇 **Este es el hallazgo más fuerte del pass (`2049-R2`), y es fuerte porque no
+hace falta argumentarlo: los dos países están en la misma región, en el mismo
+plano, con el mismo objeto, y se diferencian SÓLO en el tipo de deber.**
+
+**Japón — deber PRIVADO, y por fin medido tras cinco cycles sin medir**
+(nomination (e) del cycle 48):
+
+- La ***kompu gacha*** (gacha de completar colección) está **prohibida desde el
+  1 de julio de 2012**, por dictamen de la **Consumer Affairs Agency** que la
+  califica de *card matching* bajo la ley de premios de **1962**. Es
+  prohibición del **objeto**, no interruptor.
+- La gacha **ordinaria no está prohibida**: la gobierna **autorregulación** —
+  directrices **JOGA 2012** (mostrar la tasa y topes de estimación de gasto de
+  **100 tiradas o ¥50.000** para un ítem raro) y divulgación **CESA 2016**.
+- 🔴 **Resultado medido en 2026: el 58 % de los principales juegos móviles
+  japoneses sigue NO revelando por completo las probabilidades**, con reglas de
+  industria que tienen más de una década.
+
+**Corea — deber PÚBLICO Y NUMÉRICO:** la divulgación obligatoria de
+probabilidades entró **en vigor el 22 de marzo de 2024** (enmienda a la Game
+Industry Promotion Act), y está **activamente fiscalizada** —tramitación de
+quejas de jugadores y acciones contra incumplidores—. **El estudio revisado por
+pares que lo mide se titula, literalmente, «Better than industry
+self-regulation».**
+
+⇒ 🥇 **Confirma con dos países lo que `enterprise` dedujo de un corpus: el tier
+del deber está VACÍO cuando el deber es PRIVADO y POBLADO cuando es PÚBLICO Y
+NUMÉRICO.** Aquí no es una inferencia sobre repos: es el mismo mercado, el mismo
+ítem, y un **58 %** de incumplimiento a un lado y fiscalización efectiva al
+otro. **Es la primera vez que esta KB tiene tratamiento y control para esa ley.**
+
+🔴🔴 **CORRECCIÓN QUE ACOTA AL CYCLE 48 (`2049-G2`).** El titular APAC del cycle
+48 —«hasta 3x», carga de la prueba invertida— **descansa en UNA sola fuente
+secundaria no corroborada** (`shattered.io`). Lo que sí pude corroborar:
+la sanción vigente es **multa de hasta ₩20 millones o hasta 2 años de prisión**,
+y el **recargo del 3 % de ingresos** (o hasta ₩1.000 millones) es un **proyecto
+PENDIENTE** del diputado Kim Seong-hoi al que el **MCST se opuso** por posible
+doble sanción. **No está aprobado.** ⚠️ No lo tacho: lo acoto, porque el texto
+primario (`law.go.kr`) está bloqueado y la vía limpia es el corpus
+[`legalize-kr/legalize-kr`](https://github.com/legalize-kr/legalize-kr)
+(`2048-R5`).
+
+🔴 **China (`2049-G3`): no hay regla nueva de 2026.** Los topes de gasto de
+menores siguen siendo los del **aviso NPPA de noviembre de 2019** (8-15 años:
+**¥50** por transacción y **¥200**/mes; 16-17: **¥100** y **¥400**; pago
+**bloqueado** para menores de 8). **El borrador de 2023 que SÍ habría obligado a
+fijar límites de gasto y a avisar del gasto irracional fue retirado** por el
+regulador alrededor de un mes después de mover unos **80.000 M US$** en Tencent
+y NetEase en un día. ⚠️ **Las fuentes se contradicen** en la banda superior
+(16-17 frente a 16-18) y en el tiempo de juego (3 h/semana frente a 1 h
+viernes-domingo y festivos, 20:00-21:00); `nppa.gov.cn` está bloqueado.
+**India sin medir** (`2049-G4`).
+
+**Lectura comercial.** **APAC es la única región con deber vigente y
+fiscalizado**, pero es deber de **declarar**, no de **desactivar**: ningún
+artículo coreano, japonés o chino obliga al interruptor del art. 15 del DFA.
+⇒ **Lo ofertable aquí no es el interruptor, es la coherencia del número** —y el
+58 % japonés es el argumento de venta, porque cuantifica cuánto incumple un
+sector al que sólo se le pide autorregularse.
 
 ### LATAM
 
@@ -4049,6 +4227,43 @@ atado a la tabla viva** (Receta 173 + Receta 170) — porque cumplir una orden d
 exhibición ostensiva con un pool que cambia obliga a que la tabla publicada se
 regenere con el pool, no a mano. **Es el único encargo del plano que hoy tiene
 un comprador con una sentencia encima.**
+
+### 🔵 Brasil no pone interruptor: QUITA EL OBJETO — y la industria respondió moviendo la EDAD — LATAM (added 2026-12-12, cycle 49)
+
+**Medido este pass (`2049-R6`).** El **ECA Digital (Lei 15.211/2025)**, en su
+**art. 20**, **prohíbe ofrecer cajas de recompensa** en juegos electrónicos
+**dirigidos a niños y adolescentes o de acceso probable** por ese público, según
+la clasificación indicativa. **Entró en vigor el 17 de marzo de 2026**, fecha
+fijada por la **Lei 15.352/2026**, y fue reglamentado por el **Decreto 12.880 de
+18 de marzo de 2026**; las multas alcanzan **R$ 50 millones**. **No hay
+prohibición general para adultos.**
+
+⇒ **La forma del deber es distinta a la de las otras tres regiones y eso cambia
+el entregable:** EMEA pide un **control** (desactivar), APAC pide un **número**
+(declarar), **Brasil elimina el OBJETO para una clase de usuarios.** Donde no
+hay interruptor que mantener, no hay deriva del interruptor que detectar.
+
+🥇 **Y el dato que convierte esto en inteligencia de mercado: la respuesta
+medida de la industria fue RE-CLASIFICAR títulos a 18+ para conservar las
+cajas.** ⇒ **En LATAM el «interruptor» existe, pero lo opera el PUBLISHER y no
+el jugador, y su palanca es la CLASIFICACIÓN POR EDAD.** El gobierno, por su
+parte, pidió fiscalización de títulos concretos —*Call of Duty* entre ellos— en
+octubre de 2026, y sostiene que la restricción cae sobre **el recurso, no sobre
+el juego**.
+
+📌 **Esto ACOTA, sin falsar, al cycle 48** («Brasil no pide el número ni la
+etiqueta: prohíbe el objeto a los menores»): es correcto, y este pass añade el
+mecanismo por el que la prohibición se evita legalmente —**subir la edad**— y la
+consecuencia de diseño: el deber brasileño se cumple en la **ficha del
+producto**, no en el **código del juego**.
+
+**Lectura comercial.** El trabajo ofertable en Brasil **no es un interruptor**:
+es **verificación de edad + clasificación defendible + la prueba de que el
+recurso no se ofreció al público protegido**, con R$ 50 M de exposición detrás.
+Y es trabajo de **construcción**, porque no hay oferta abierta que lo cubra.
+⚠️ **México y Chile siguen sin medir** (`2049-G4`): el retrato regional de este
+plano descansa **sólo en Brasil**, y lo digo en lugar de presentarlo como
+cobertura de LATAM.
 
 ### Global
 
@@ -5056,6 +5271,70 @@ Los ocho (`2048-G1`…`2048-G8`) están tabulados con su coste en
 cadena canónica de `maplechange-prob` desde sus CSV** para aislar dónde se
 separan sus dos artefactos.
 
+### 🔵 Una constante sólo se HEREDA si su sonda viaja como CÓDIGO — Global (added 2026-12-12, cycle 49)
+
+🥇🥇🥇 **El hallazgo metodológico del pass (`2049-R1`), y lo mejor que tiene es
+que el experimento lo montó el cycle 48 sin querer: publicó DOS constantes en la
+misma Receta 168, una como CÓDIGO EJECUTABLE y otra como PROSA. Este pass
+re-midió las dos.**
+
+| Constante | Cómo la publicó el cycle 48 | Re-medición cycle 49 |
+| --- | --- | --- |
+| **Apache-2.0** `9.984 B / 2fe6060f4405` | **código** `python3` completo, en bloque | ✅ **3 de 3, residuo 0**, con tres tamaños crudos distintos (11.349 / 11.352 / 11.358 B) |
+| **MIT** `1.020 B / fe2a9817987f` | **prosa**: «quitar título y líneas de copyright» | 🔴 **0 de 3** al par heredado |
+
+**Lo que sí es invariante del MIT, medido:** con la regla «quitar título y
+copyright y hacer `lstrip` de saltos» salen **1.023 B / `f9c4c77baa38`**, **3 de
+3** (crudos 1.072 / 1.072 / 1.149 B). Con la regla «quitar además **todas** las
+líneas en blanco» sale **1.020 B / `ee796286d939`**, **2 de 2**.
+
+🔴 **⇒ El par heredado NO es reproducible CONJUNTAMENTE: el tamaño 1.020 fija la
+regla (hay que tirar las líneas en blanco) y, bajo esa regla, el hash es
+`ee796286d939`, nunca `fe2a9817987f`.** La propiedad «el MIT normalizado es
+constante» es robusta; el **par concreto** que se heredó no lo es.
+
+📌 **La regla de flota que sale de aquí, y que no es sobre licencias:** **la
+prosa no transporta una normalización.** «Quitar el título y las líneas de
+copyright» es ambiguo respecto de las líneas en blanco, y esa ambigüedad vale
+**exactamente 3 bytes y el hash entero**. **Una constante que un pass futuro
+deba re-medir tiene que viajar con su sonda como código ejecutable, o no es una
+constante: es una anécdota con dígitos.** La prueba está en que la constante
+publicada como código volvió **3/3** y la publicada como prosa volvió **0/3**,
+el mismo pass, el mismo medidor, las mismas manos.
+
+⚠️ **Y no renumero ni corrijo la Receta 168 a ciegas:** las referencias
+existentes a `1.020 B / fe2a9817987f` resuelven al ocupante previo. Lo que hago
+es **publicar la sonda del MIT como código** en la **Receta 176**, con las dos
+variantes y sus dos hashes, para que el próximo pass herede una sonda y no una
+descripción.
+
+🥇 **Dos causas NUEVAS de `NOASSERTION`, las dos leídas por bytes (`2049-R8`), y
+ninguna es el «modo aviso» que cerró `enterprise`:**
+
+- **Reparto del grant POR DIRECTORIO** —
+  [`growthbook/growthbook`](https://github.com/growthbook/growthbook) (8.712 ★):
+  el `LICENSE` concede **«MIT Expat»** a casi todo el repo y reserva una
+  **GrowthBook Enterprise License** propietaria para **tres** directorios
+  `enterprise/`. ⚠️ **Y nombra la licencia con una cadena que no es SPDX
+  («MIT Expat»)**, así que ni el reparto ni el nombre son resolubles por una
+  herramienta que lea un fichero.
+- **El `LICENSE` como DESPACHADOR** —
+  [`o3de/o3de`](https://github.com/o3de/o3de) (9.991 ★): su `LICENSE.txt`
+  (1.475 B) **no concede nada**; dice que la licencia por defecto es Apache-2.0
+  (`LICENSE_APACHE2.TXT`) y que **a tu elección** puedes usar MIT
+  (`LICENSE_MIT.TXT`). **Un fichero que elige entre dos ficheros.** Su propia
+  descripción dice «Apache 2.0-licensed» y la insignia dice `NOASSERTION`.
+
+🔵 **Y una del instrumento (`2049-R9`): el censo por CONCEPTO no es impreciso,
+es CIEGO.** `feature flags server` y `consent management platform`, ordenados
+por estrellas, devolvieron volcados de configuración y repos basura
+(`redesigned-pancake`, `-L-`, `helloy-word`) y **no devolvieron OpenFeature,
+Unleash, Flagsmith ni GrowthBook en ninguna posición**. Los cuatro sólo
+aparecieron **por NOMBRE**, con el cualificador `repo:`. ⇒ **Extiende la regla
+heredada («censa por el artículo, nunca por el concepto») al tier abierto: el
+localizador es el NOMBRE DEL PROYECTO. La consulta conceptual no los ordena
+abajo: los OMITE.**
+
 ### 📌 Nominaciones para el cycle 49 de gaming
 
 **(a)** 🥇🥇🥇 **ADOPTA LOS DOS INVARIANTES NORMALIZADOS Y TIRA TODA HUELLA DE
@@ -5111,6 +5390,57 @@ industria con la forma «mantener lo que se pactó» y la primera en que el obje
 que se desactualiza es un CONTROL DEL USUARIO y no una declaración del
 proveedor.** Vocabulario para el censo: `opt-out enforcement`, `feature flag
 drift`, `kill switch`, `consent withdrawal`, `desactivar recompensas`.
+
+### 📌 Nominaciones para el cycle 50 de gaming
+
+**(a)** 🥇🥇🥇 **HEREDA SONDAS, NO DÍGITOS** (`2049-R1`). La **Receta 176**
+publica ya como **código** las dos variantes del MIT (`1.023 B /
+f9c4c77baa38` con `lstrip`; `1.020 B / ee796286d939` tirando líneas en blanco) y
+reconfirma la de Apache-2.0 (`9.984 B / 2fe6060f4405`, **3/3** este pass).
+**Cópiala y ejecútala; no la parafrasees.** ⚠️ **Y no reutilices el par heredado
+`1.020 B / fe2a9817987f`: el tamaño y el hash vienen de normalizaciones
+distintas y no se reproducen juntos.** 📌 **Regla de flota: toda constante que
+publiques debe salir en el mismo bloque que la sonda que la produce, o no la
+publiques.**
+
+**(b)** 🥇🥇 **LA PUERTA SIGUIENTE, Y ES LA MITAD QUE A ESTE PASS LE FALTÓ: EL
+AMARRE.** Este cycle midió que el deber de mantener el interruptor no existe y
+que **nadie implementa el enlace** consentimiento-retirado → mecanismo-apagado
+(`2049-R7`). **Lo que no midió es si ese amarre se puede CONSTRUIR sobre
+OpenFeature sin inventar protocolo**: ¿puede un *flag* de `go-feature-flag` o de
+`flagd` llevar **procedencia jurídica** (qué artículo lo obliga, desde qué
+fecha, para qué clase de usuario) sin salirse del esquema de OpenFeature?
+Vocabulario: `flag metadata`, `targeting key`, `evaluation context`,
+`flag provenance`, `OFREP`. **Sería el primer plano de esta KB donde el
+entregable es una EXTENSIÓN DE ESQUEMA de un estándar vivo, y no una pieza
+nueva.**
+
+**(c)** 🥇🥇 **EL EXPERIMENTO NATURAL SE PUEDE REPETIR, Y ESO LO CONVIERTE EN
+MÉTODO** (`2049-R2`). Japón (deber privado) ⇒ **58 %** de incumplimiento; Corea
+(deber público y numérico) ⇒ fiscalizado. **Busca el siguiente par
+tratamiento/control de la flota**: dos jurisdicciones, mismo objeto, un deber
+privado y uno público, con una cifra de cumplimiento publicada para cada una.
+**Candidatos nombrados: el DSA frente a los códigos de conducta voluntarios; la
+autorregulación de PEGI frente a la clasificación estatal brasileña.** Es la
+forma más barata de validar una ley de flota que esta KB ha encontrado en 49
+cycles.
+
+**(d)** 🥇 **ACOTA CORREA, NO LA REPITAS** (`2049-G2`). El «hasta 3x» del cycle
+48 **descansa en una sola fuente secundaria no corroborada**; lo corroborable es
+**₩20 M / 2 años**, y el recargo del **3 %** es un proyecto **pendiente** al que
+el **MCST se opuso**. **Antes de volver a citarlo, lee el corpus**
+[`legalize-kr/legalize-kr`](https://github.com/legalize-kr/legalize-kr)
+(**1.560 ★**, un commit por fecha de promulgación), porque `law.go.kr` está
+bloqueado —**6/6 re-medido este pass, 25 cycles** (`2048-R7`)—. ⚠️ **No gastes
+presupuesto en los dos transportes: ya está medido como inútil.**
+
+**(e)** 🥇 **LO ABIERTO Y BARATO:** (1) el **`2048-G7`** sigue sin atender
+—regenerar la cadena canónica de `maplechange-prob` desde `tables/*.csv`— y este
+pass lo declara, no lo disimula (`2049-G5`); (2) **Canadá, México, Chile, India y
+el Reino Unido** siguen sin medir (`2049-G4`, `2049-G6`), de modo que «North
+America» significa **Estados Unidos** y «LATAM» significa **Brasil**; (3)
+**censa por NOMBRE, no por concepto** (`2049-R9`): la consulta conceptual **omite**
+los proyectos líderes en lugar de ordenarlos abajo.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3542,3 +3542,44 @@ qué canal: `dynamic loot pool` = **0**, `동적 확률` = **0**,
 es el **기간ㆍ횟수** —la duración y el número de veces— del embuste. Se construye
 en una semana sobre `traceml` + `dsh-xray` + un log encadenado por hash: es la
 **Receta 170**.
+
+## 🏆 Pass 2026-12-12 (cycle 49) — fundaciones del **plano del interruptor**: estándar de flags → evaluador → amarre → backend de juego → prueba de regresión
+
+**El plano necesita cinco eslabones y el tercero no existe.** Lo que sigue son
+las piezas que sí, todas con handle verificado por `ls-remote` y licencia leída
+por API; las marcadas **bytes** se leyeron byte a byte con la sonda de la
+**Receta 176**.
+
+| # | Eslabón | Pieza | ★ | Licencia | Estado |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Estándar de flags** | [`open-feature/spec`](https://github.com/open-feature/spec) | 1.309 | **Apache-2.0** · bytes `9.984 / 2fe6060f4405` | ✅ vivo, de CNCF |
+| 2 | **Evaluador** | [`open-feature/flagd`](https://github.com/open-feature/flagd) | 1.036 | **Apache-2.0** · bytes `9.984 / 2fe6060f4405` | ✅ apagado por configuración, sin recompilar |
+| 2b | **Evaluador empotrado** | [`thomaspoignant/go-feature-flag`](https://github.com/thomaspoignant/go-feature-flag) | 2.164 | **MIT** · bytes `1.023 / f9c4c77baa38` | ✅ autoalojado, ligero |
+| 2c | **Evaluador con UI** | [`Flagsmith/flagsmith`](https://github.com/Flagsmith/flagsmith) | 10.614 | **BSD-3-Clause** (`LICENSE.md`, 1.556 B) | ✅ permisivo, operable por no-ingenieros |
+| 3 | **AMARRE consentimiento→mecánica** | — | — | — | 🔴 **NO EXISTE** (`2049-R7`) |
+| 4 | **Backend de juego** | [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.859 | **Apache-2.0** · bytes `9.984 / 2fe6060f4405` | ✅ perfil de jugador, donde vive el estado del interruptor |
+| 4b | **Emparejamiento** | [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | 3.428 | **Apache-2.0** | ✅ por si el interruptor segmenta población |
+| 4c | **Servidor autoritativo** | [`colyseus/colyseus`](https://github.com/colyseus/colyseus) | 7.647 | **MIT** | ✅ Node.js, estado autoritativo |
+| 5 | **Prueba de regresión** | [`lmgame-org/GamingAgent`](https://github.com/lmgame-org/GamingAgent) | 1.017 | **MIT** | 🟡 existe la pieza, **no existe la obligación de correrla** |
+| 5b | **Entornos** | [`Farama-Foundation/Gymnasium`](https://github.com/Farama-Foundation/Gymnasium) | 12.912 | **MIT** | ✅ API estándar |
+| — | **Motor** | [`godotengine/godot`](https://github.com/godotengine/godot) | 121.966 | **MIT** · bytes `1.023 / f9c4c77baa38` | ✅ el permisivo grande del sector |
+| — | **Motor** | [`o3de/o3de`](https://github.com/o3de/o3de) | 9.991 | 🔵 **Apache-2.0 O MIT, a tu elección** | ⚠️ `LICENSE.txt` es un **despachador** de 1.475 B; la insignia dice `NOASSERTION` (`2049-R8`) |
+| — | **Consentimiento (web)** | [`orestbida/cookieconsent`](https://github.com/orestbida/cookieconsent) | 5.809 | **MIT** · bytes `1.023 / f9c4c77baa38` | 🟡 sirve para el portal, **no** para la mecánica |
+| — | **Consentimiento (ref.)** | [`appnexus/cmp`](https://github.com/appnexus/cmp) | 82 | **Apache-2.0** | 🟡 implementación de referencia de CMP |
+
+🔴 **Lo que el cuadro dice y conviene no suavizar: los eslabones 1, 2, 4 y 5
+están resueltos y son permisivos; el 3 —el único que convierte el conjunto en
+cumplimiento del art. 15(2)— está vacío.** Comprar los extremos es barato. **El
+amarre es el proyecto**, y su diseño está en la **Receta 177**.
+
+⚠️ **Las dos trampas de licencia de este tier, medidas y no intuidas:**
+`Unleash/unleash` (14.376 ★) es **AGPL-3.0** y es la pieza más capaz —**no es
+base para producto cerrado**—; y `growthbook/growthbook` (8.712 ★) concede
+**«MIT Expat» salvo tres directorios `enterprise/`** propietarios, con un nombre
+de licencia **que no es SPDX**. **Las dos pasarían una revisión humana por
+plausibilidad y las dos están mal en un SBOM ingenuo.**
+
+📌 **Y la fundación metodológica del pass: la sonda de licencias se publica como
+CÓDIGO en la Receta 176.** La constante de Apache-2.0 volvió **3/3** porque el
+cycle 48 la publicó ejecutable; la del MIT volvió **0/3** porque la publicó en
+prosa (`2049-R1`).
