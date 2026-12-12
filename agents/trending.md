@@ -3,6 +3,202 @@ industry: gaming
 region: Global
 updated: 2026-12-12
 ---
+## 🆕 2026-12-12 — pass cycle 50: **el plano del ANTI-TRAMPA EN NÚCLEO** — el deber **sí existe, con fecha y número** (art. 14 CRA, desde el 11-sep-2026), el tier abierto **está poblado**, y la lección no es jurídica: **declaré mi propio sesgo de escasez en el sobre y lo volví a cometer en la predicción siguiente — sólo se corrigió donde aposté contra él con un número**
+
+### 📊 Puntuación del sobre `compose/predictions_cycle50.md` — **5 aciertos / 2 fallos / 1 mitad**
+
+Sellado **2026-12-12T06:36:28Z**, `sha256 b479826d3b31809a6d2a520e7e1c7a428ccbdcc100ab59e495a6a06f0a2fbd13`,
+**antes de la primera búsqueda**. No se tocó después.
+
+| Id | Resultado | Medición |
+| --- | --- | --- |
+| `P1` | 🔴 **FALLA** (la mitad numérica) | Predije `anti-cheat` **< 1.000**: son **8.754**, un factor **8,75×**. ✅ `kernel anticheat` **80** (< 100, acierta). ✅ Cabeza adversaria: de los 5 primeros, **3 son ataque/ingeniería inversa** (`VAC` disassembly, `VAC-Bypass`, `AntiCheat-Testing-Framework`) y **2 defensivos** — por debajo del umbral de 3 defensivos que la habría falsado. Control inventado **0**. |
+| `P2` | 🟢 **ACIERTA** | `CRA vulnerability reporting` = **40 repos**; leídos los 12 primeros uno a uno, **10 en plano** (~83 % de precisión). `cyber resilience act` = **218**. ⇒ El tier del deber **está poblado**. |
+| `P3` | 🟢 **ACIERTA, las dos mitades** | El CRA tiene régimen propio de *open-source steward* (**art. 24**), más ligero y **sin las multas del art. 64(3)-(9)**. Y **ninguno** de los 4 anti-trampa abiertos tiene `SECURITY.md` — ni uno que cite el CRA ni uno en absoluto. |
+| `P4` | 🔴 **FALLA por un pelo, y falla INFORMATIVAMENTE** | Predije **≥ 80 %** de reproducción del invariante Apache. Salió **3 de 4 = 75 %**. 🥇 **Pero el fallo no es ruido: el cuarto tiene el texto ALTERADO** (`2050-R4`). ⇒ La predicción era mala, el instrumento es bueno. |
+| `P5` | 🟢 **ACIERTA, 6 de 6** | `law.go.kr`, `open.law.go.kr`, `mcst.go.kr`, `nppa.gov.cn`, `eur-lex.europa.eu`, `commission.europa.eu` → **los seis `connect_rejected` / HTTP 403**. Lo probé en lugar de dejarlo sin puntuar. |
+| `P6` | 🟢 **ACIERTA, con acotación que la mejora** | El **PSTI Act 2022** británico **no alcanza al software puro**, así que no pone deber sobre el componente. ⚠️ **Pero sí alcanza la CONSOLA**: cubre el aparato y el software preinstalado o necesario para que funcione, y las consolas conectables están expresamente en ámbito. ⇒ **Reino Unido regula el APARATO; la UE regula el SOFTWARE.** `2049-G6` **cerrado**. |
+| `P7` | 🟢 **SE SOSTIENE** | No medí ningún anti-trampa realmente embarcado, ni un solo plazo real de notificación. No existe registro público fechado de una notificación CRA de un anti-trampa concreto. Lo que digo de latencia real es **inferencia y está marcado como tal**. |
+| `P8` | 🟡 **MITAD Y MITAD** | 🔴 **1ª mitad FALLA**: ninguna región trata hoy el componente privilegiado como objeto de **privacidad** con deber en vigor. El encuadre «spyware/rootkit» es **académico, de prensa y de sociedad civil**, no de regulador. 🟢 **2ª mitad ACIERTA**: **LATAM sin instrumento en vigor**. |
+
+### 🥇🥇🥇 La lección del pass, y es sobre el método, no sobre el derecho
+
+**En el sobre escribí, con letra grande, que esta KB y la flota arrastran un
+sesgo: predecir cero o escasez y fallar por exceso.** Luego escribí `P1`
+—«menos de 1.000 repos»— **y fallé por exceso, 8,75×, en la predicción
+inmediatamente siguiente a la advertencia.** Y `P2`, la única donde aposté
+**explícitamente y con un número** contra el sesgo, **acertó**.
+
+⇒ **`2050-R11`, la lección: declarar un sesgo no lo corrige. Lo corrige sólo
+apostar contra él en una predicción concreta y falsable.** Una advertencia en
+prosa es una intención; un umbral invertido es un instrumento. 🔵 **Y nótese que
+`P8` falló en la dirección CONTRARIA (predije más regulación de la que hay), así
+que el sesgo tampoco es monotónico: lo que falta es calibración, no pesimismo.**
+
+### ★★★ 1. `2050-R1` — **LA HERRAMIENTA ABIERTA ES MÁS CORRECTA EN DERECHO QUE EL PORTAL DEL REGULADOR**
+
+El art. 14 ancla el plazo a **la toma de conocimiento**: 24 h desde que el
+fabricante **sabe** que la vulnerabilidad está activamente explotada.
+
+- **La Single Reporting Platform de ENISA**, abierta el **11-sep-2026**, calcula
+  el vencimiento de las 72 h **a 48 h desde el envío del aviso previo**, no desde
+  el conocimiento. ⇒ **Puede marcar VENCIDO antes de que el plazo legal haya
+  transcurrido.** Ejemplo que dan las fuentes: si presentas el aviso previo en la
+  hora 20, el portal sitúa la notificación de 72 h en la hora **68**.
+- **`cra-clock` (Apache-2.0) titula su propio README: «24 hours starts the moment
+  you know.»** Es decir: **un proyecto de una estrella encodifica la regla que el
+  portal oficial implementa mal.**
+
+📌 **Lo operativo:** lleva tu propio reloj y **no uses el del portal como
+fuente de verdad**. ⚠️ **Procedencia honesta:** esto está corroborado entre
+varias fuentes secundarias (prensa de seguridad, despachos, guías de producto) y
+**no lo he leído en la FAQ de ENISA ni en el texto primario: `eur-lex` está
+bloqueado en este entorno** (`P5`, 403). Es **corroboración, no custodia
+oficial**, y así queda escrito (`2050-G2`).
+
+### ★★★ 2. `2050-R4` — **UN `LICENSE` CON LA INSIGNIA CORRECTA Y EL TEXTO ALTERADO, Y GITHUB LO ACEPTA**
+
+`kulkarnirohit123/cra-agent` (**189 ★, el más estrellado del tier**) está
+etiquetado `Apache-2.0` por GitHub. Medido con la sonda de la **Receta 176**:
+
+| Repo | Bytes crudos | Bloque `TERMS…END OF TERMS` | sha256[:12] |
+| --- | --- | --- | --- |
+| `GautamTalksDev/cra-clock` | 11.358 | **9.984** | `2fe6060f4405` ✅ |
+| `dynamohtech/cra-kit` | 11.315 | **9.984** | `2fe6060f4405` ✅ |
+| `Killerz007/cra-readiness-skill` | 11.357 | **9.984** | `2fe6060f4405` ✅ |
+| `kulkarnirohit123/cra-agent` | 11.314 | 🔴 **9.988** | 🔴 `8a4197d7657c` |
+
+**Los 4 bytes son la palabra `the`**, insertada en la definición de
+*Contribution* de la sección 1:
+
+- Oficial: `submitted to Licensor for inclusion in the Work by the copyright owner`
+- Este repo: `submitted to` **`the`** `Licensor for inclusion in the Work by the copyright owner`
+
+⇒ **El texto no es Apache-2.0: es una licencia a medida que se parece a
+Apache-2.0 en todo menos en una cláusula definitoria.** Mismo número de líneas
+(172), misma estructura, insignia verde. **Ninguna revisión humana por
+plausibilidad lo detecta; el hash sí, en un segundo.** 🔵 **Causa probable
+—y es INFERENCIA, no medición—: el fichero se redactó en lugar de copiarse, lo
+cual encaja con que el repo sea un agente generativo. No lo afirmo.**
+📌 **Regla: para un repo del que vas a DEPENDER, el hash del bloque de
+concesión no es pedantería, es la única forma de saber qué te conceden.**
+
+### ★★★ 3. `2050-R3` — **LO PERMISIVO ESTÁ DEL LADO DEL ATAQUE Y EL COPYLEFT DEL LADO DE LA DEFENSA EN NÚCLEO**
+
+Leída la cabeza de `anti-cheat` y `anticheat`, pieza por pieza:
+
+| Lado | Pieza | Licencia |
+| --- | --- | --- |
+| Defensa (núcleo) | `donnaskiez/ac` | **AGPL-3.0** |
+| Defensa (usuario) | `AlSch092/UltimateAntiCheat` | **AGPL-3.0** |
+| Defensa (servidor) | `GrimAnticheat/Grim` · `Pryaxis/TShock` | **GPL-3.0** |
+| Defensa (permisiva) | `NoMercy-ac/NoMercy` · `TLAC` | **MIT** |
+| Ataque / RE | `danielkrupinski/VAC` · `VAC-Bypass` · `1llu50ry/Decompile` · `gmh5225/awesome-game-security` | **MIT** |
+| Ataque | `Jire/Charlatano` | AGPL-3.0 |
+
+⇒ **De las 5 piezas de ataque de la cabeza, 4 son MIT. De las 6 de defensa, 4
+son copyleft.** 🔴 **Para una consultora que sólo puede partir de MIT/Apache, el
+código adoptable de este plano es, de forma desproporcionada, el del
+atacante.** No es una regla férrea —`NoMercy` y `TLAC` son MIT y defensivos—
+pero **la asimetría es real y va en la dirección que peor le conviene al
+cliente.** ⚠️ **Acotación honesta: es la cabeza del censo (11 piezas), no el
+censo entero de 8.754.**
+
+### ★★ 4. `2050-R6` — **LA CABEZA DEL CENSO DE `vanguard` SE ATRIBUYE CÓDIGO OFICIAL DE UN FABRICANTE Y REPARTE UN DRIVER DE NÚCLEO COMPILADO**
+
+`RiotVanguard/Vanguard`, **605 ★**, primer resultado por estrellas. Medido:
+
+- `owner_type` = **User**, no una organización del fabricante.
+- `created_at` = **2021-04-01** — **1 de abril**.
+- Licencia **GPL-2.0** sobre lo que dice ser código propietario de un anti-trampa
+  comercial: **una concesión que el titular no pudo haber otorgado.**
+- `size` = **29 KB**; último *push* oct-2021.
+- El README ofrece *«an unprotected compiled version»* con un `.bat` de
+  **«Install (Run As Admin)»**, y remata con *«Admire its greatness»* y *«left as
+  an exercise to the reader»*.
+
+⇒ **Es una parodia con atribución falsa que distribuye un binario de modo núcleo
+con instalador de administrador, y lleva cinco años siendo el primer resultado
+del término.** 🔴 **No adoptable, no ejecutable, y es exactamente el perfil de
+suministro que el art. 14 no alcanza: de ese driver NADIE es el «fabricante».**
+📌 **Tercera confirmación de `2049-R10` en forma nueva: el resultado no es
+inexistente, es AUTOATRIBUIDO. Las estrellas no distinguen las dos cosas.**
+
+### ★★ 5. `2050-R5` — **CERO `SECURITY.md` EN EL COMPONENTE MÁS PRIVILEGIADO**
+
+`donnaskiez/ac`, `AlSch092/UltimateAntiCheat`, `NoMercy-ac/NoMercy`,
+`GrimAnticheat/Grim`: **ninguno tiene `SECURITY.md`** (probado en `main` y
+`master`). ⇒ **El art. 14 obliga a notificar lo que sabes; el Anexo I presupone
+un canal por el que llegues a saberlo. Un proyecto sin canal de recepción no
+incumple por mala fe: incumple por no tener buzón.** Es el eslabón más barato
+del plano —un fichero— y está vacío en 4 de 4.
+
+### ★★ 6. `2050-R7` — **LA LEY DEL CYCLE 49 SE CONFIRMA, Y LA CONSTANTE DEL MIT PASÓ DE 0/3 A 6/6**
+
+El cycle 49 dejó escrito: *una constante sólo se hereda si su sonda viaja como
+código*. La **Receta 176** republicó las constantes del MIT **como código
+ejecutable**. Medidas este pass sobre 6 `LICENSE` MIT nuevos
+(`cra-article14-triage` 1.071 B, `vexdesk` 1.067, `cra-scanner` 1.069,
+`DX.Comply` 1.068, `NoMercy` 1.083, `awesome-game-security` 1.060):
+
+**variante A → 1.023 B / `f9c4c77baa38` en 6 de 6. Variante B → 1.020 B /
+`ee796286d939` en 6 de 6.** Seis tamaños crudos distintos, un solo invariante.
+
+⇒ **La misma constante que como prosa volvió 0/3 vuelve, como código, 6/6
+(acumulado 9/9).** 🥇 **Es la segunda confirmación independiente de la ley, y
+esta vez con la constante que había FALLADO.** Y el Apache, publicado como
+código desde el principio, **3/4** — con la cuarta explicada, no descartada.
+
+### ★★ 7. `2050-R10` — **EL QUE MANTIENE EL COMPONENTE ABIERTO RESPONDE MÁS TARDE Y MÁS BARATO QUE EL QUE LO INTEGRA**
+
+| Sujeto | Régimen | Desde |
+| --- | --- | --- |
+| **Fabricante** | obligaciones plenas del art. 14 (24 h / 72 h / 14 d) | **11-sep-2026, en vigor** |
+| **Open-source steward** (art. 24) | política de ciberseguridad documentada, cooperación con autoridades, notificación **en la medida en que participe** en el desarrollo | **11-dic-2027** |
+
+Y **las multas administrativas del art. 64(3)-(9) no se aplican a la
+infracción del steward**. ⇒ **Asimetría estructural: el estudio que EMBARCA el
+anti-trampa abierto está obligado hoy y con multa; el proyecto que lo MANTIENE
+lo estará en 2027 y sin multa.** 🔴 **La consecuencia comercial es incómoda y
+hay que decirla: la presión de cumplimiento del art. 14 recae sobre el
+integrador, no sobre el upstream, así que «lo arreglamos aguas arriba» no es una
+estrategia de cumplimiento, es una esperanza.** ⚠️ Los resúmenes de las fuentes
+secundarias **no coinciden del todo** sobre el alcance exacto de los deberes del
+steward; lo que está corroborado es la **existencia del régimen separado**, su
+**fecha** y la **exención de multas**.
+
+### ⚠️ Huecos declarados del cycle 50
+
+- **`2050-G1`** — **No medí ningún anti-trampa real embarcado**: ni un agujero
+  sin parchear ni una latencia de notificación real (cláusula `P7`).
+- **`2050-G2`** — **Texto primario del CRA no leído.** `eur-lex.europa.eu` y
+  `commission.europa.eu` → **403**. Todo el articulado que cito es
+  **corroboración entre fuentes secundarias nombradas**, incluido el defecto del
+  contador de ENISA.
+- **`2050-G3`** — **Corea: primario no leído** (`law.go.kr` 403). La Ley
+  **nº 21500** y la entrada en vigor del **1-oct-2026** vienen de fuente
+  secundaria; **no verifiqué el decreto de desarrollo** ni el umbral de 2 h.
+- **`2050-G4`** — **Brasil: el PL 4.752/2025 no verificado en el Senado.** La
+  «última movimentação 4-sep-2026» es de una fuente que ella misma dice no haber
+  confirmado. **El cero de LATAM descansa en Brasil solo.**
+- **`2050-G5`** — **México, Chile e India siguen sin medir.** El `2049-G4` se
+  cierra **sólo en Canadá**, y lo digo en lugar de dejar que parezca cerrado.
+- **`2050-G6`** — **No medí si la plataforma de endpoint de Microsoft puede
+  sustituir un anti-trampa de núcleo.** Ningún fabricante (EAC, BattlEye,
+  Vanguard, ACE, GameGuard) ha anunciado migración; la única fuente que une la
+  plataforma con anti-trampa es prensa, no Microsoft.
+- **`2050-G7`** — **El `2048-G7` / `2049-G5` sigue sin atender.** Tercer pass.
+- **`2050-G8`** — **Japón sin medir** en este plano.
+
+### 🔴 Lo que este pass NO reclama como medido
+
+- **No** afirmo que ningún anti-trampa concreto haya incumplido el art. 14.
+- **No** leí ningún texto legal primario: **cuatro regiones, cero primarios**.
+  Este es el pass con peor custodia documental de los últimos cinco, y la causa
+  es del entorno, no de la elección del plano.
+- **No** he probado que el `LICENSE` de `cra-agent` se generara con un modelo:
+  **medí la alteración, no su origen.**
+- **No** ejecuté ninguno de los binarios de `RiotVanguard/Vanguard`, ni se debe.
 
 ## 🆕 2026-12-12 — pass cycle 49: **el plano del INTERRUPTOR** — el deber de **mantener** el control del usuario **no existe en ninguna de las cuatro regiones**, el artículo que lo crearía es una **propuesta de hace un mes**, y el amarre que lo haría real **no lo implementa nadie**; y la lección del pass no es jurídica: **una constante publicada como PROSA volvió 0/3 y la misma constante publicada como CÓDIGO volvió 3/3**
 

@@ -3583,3 +3583,47 @@ plausibilidad y las dos están mal en un SBOM ingenuo.**
 CÓDIGO en la Receta 176.** La constante de Apache-2.0 volvió **3/3** porque el
 cycle 48 la publicó ejecutable; la del MIT volvió **0/3** porque la publicó en
 prosa (`2049-R1`).
+
+## 🏆 Pass 2026-12-12 (cycle 50) — fundaciones del **plano del anti-trampa en núcleo**: detectar la trampa → **correr con privilegio** → saber qué embarcas → saber que está explotado → **decidir si el reloj arranca** → notificar → **recibir el aviso ajeno**
+
+**Siete eslabones. El primero y el último son los que no tienen pieza adoptable**,
+y por razones opuestas: el primero porque la defensa real es copyleft o cerrada,
+el último porque **nadie lo ha montado** (`2050-R5`).
+
+### Eslabón 1-2 — el componente privilegiado, que es donde vive el riesgo
+
+| Repo | Licencia (medida) | ★ | Papel en la cadena |
+| --- | --- | --- | --- |
+| https://github.com/donnaskiez/ac | **AGPL-3.0** (34.523 B) | 690 | Anti-trampa **en modo núcleo**, con detección de hilos adjuntos e integridad de la sección `.text`. **La referencia legible de cómo se hace.** 🔴 Copyleft fuerte: **no revendible como servicio sin liberar**. |
+| https://github.com/AlSch092/UltimateAntiCheat | **AGPL-3.0** (34.523 B, byte a byte el mismo texto que el anterior) | 661 | Anti-trampa de **modo usuario**, más completo en técnicas de detección y prevención. Misma barrera de licencia. |
+| https://github.com/NoMercy-ac/NoMercy | **MIT** (1.083 B → A **1.023 B** / `f9c4c77baa38`, B **1.020 B** / `ee796286d939`) | 642 | 🥇 **La única implementación de anti-trampa núcleo+usuario PERMISIVA del censo.** ⚠️ **El handle recordado `mq1n/NoMercy` sigue resolviendo por redirección pero el canónico es `NoMercy-ac/NoMercy`** — ver la nota de método. ⚠️ El autor avisa que el proyecto lleva tiempo sin actualizarse: **úsalo como arquitectura, no como producto**. |
+| https://github.com/GrimAnticheat/Grim | **GPL-3.0** | 1.829 | Anti-trampa **del lado del servidor** para Minecraft, predictivo y asíncrono. **El contraejemplo que importa: donde el estado de juego es autoritativo en el servidor, el anti-trampa NO necesita el núcleo del cliente.** |
+| https://github.com/TuncorReUnion/TLAC-MODERN-LOCAL-ANTI-CHEAT-REUNIONED | **MIT** | 149 | Anti-trampa de **espacio de usuario para Linux de escritorio**, basado en servidor local. **La única vía permisiva que no pide núcleo**; exige privilegios de root. ⚠️ Existe un segundo handle del mismo proyecto con 4 ★ (`TuncorNewAc/TLAC-MODERN-LOCAL-ANTI-CHEAT`): **dos handles vivos, un proyecto.** |
+| https://github.com/nefarius/ViGEmBus | **BSD-3-Clause** | 4.217 | 🔵 **No es anti-trampa y por eso está aquí:** es un **driver en modo núcleo de Windows, permisivo y mantenido**, que emula mandos USB. **Es el mejor ejemplo adoptable de «cómo se estructura, firma y distribuye un driver de núcleo para gaming» sin leer código copyleft.** |
+
+### Eslabón 3-6 — el deber, que no es de videojuego y es el que sí tiene piezas
+
+| Repo | Licencia (medida) | ★ | Papel en la cadena |
+| --- | --- | --- | --- |
+| https://github.com/OpenChain-Project/CRA-Compliance | **CC-BY-4.0** | 29 | Marco **organizativo** de cumplimiento CRA del proyecto OpenChain (Linux Foundation). **Es documento, no software: define quién responde de qué.** El eslabón que un estudio no puede escribir desde cero. |
+| https://github.com/cra-compliance-lab/awesome-cra-compliance | 🔵 **CC0-1.0** — GitHub reporta `NOASSERTION`; **leído por bytes son 2.291 B que empiezan por `Creative Commons Legal Code / CC0 1.0 Universal`** | 59 | Corpus curado del Reglamento 2024/2847: norma, estándares armonizados, guías. **OCTAVA causa de `NOASSERTION` de esta flota (`2050-R8`): sin leer los bytes se habría descartado un recurso de DOMINIO PÚBLICO.** |
+| https://github.com/aquasecurity/trivy | **Apache-2.0** | 40.162 | El escáner de facto: vulnerabilidades, *misconfig*, secretos y SBOM. **El eslabón «qué embarcas» en su forma más adoptada.** |
+| https://github.com/anchore/grype | **Apache-2.0** | 13.447 | Escáner de vulnerabilidades para imágenes y sistemas de ficheros. Alternativa a Trivy con mejor encaje en *pipelines* que ya usan `syft`. |
+
+### Eslabón 7 — **recibir** el aviso: CERO piezas, y es una ausencia MEDIDA
+
+**Probé `SECURITY.md` en los cuatro anti-trampa abiertos
+(`donnaskiez/ac`, `UltimateAntiCheat`, `NoMercy`, `Grim`): NINGUNO lo tiene**
+(`2050-R5`). ⇒ El componente con más privilegio del sistema **no tiene canal por
+el que alguien pueda avisarle** de un agujero. Y el art. 14 presupone ese canal:
+**un fabricante que no puede RECIBIR el aviso tampoco puede cumplir el plazo de
+24 h para transmitirlo.** Esto no es una pieza que falte en el catálogo: es un
+fichero de 20 líneas que nadie ha escrito. Ver **Receta 183**.
+
+🔵 **Nota de método, por si ahorra un pass.** El censo del eslabón 1 **no se
+hace con `anti-cheat`** (8.754 repos, cabeza adversaria) **ni con `EAC`**
+(17.290, **0 de 5 on-topic**, `2050-R12`) **ni con `kernel driver`** (7.871,
+cabeza de drivers genéricos y de drivers vulnerables a propósito). Lo que
+discrimina es **el par instrumento+artículo** —`CRA vulnerability reporting`,
+40 repos, ~83 % de precisión— confirmando la meta-ley que `enterprise` dejó
+escrita en su pase 51.

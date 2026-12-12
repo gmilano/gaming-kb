@@ -7404,3 +7404,61 @@ MIT/Apache— así que el riesgo del proyecto **no está en las licencias de los
 agentes**: está en el amarre, que hay que construir, y en que el deber que lo
 justifica **todavía es una propuesta** (`2049-R4`). La receta concreta está en la
 **Receta 177**.
+
+## 🏆 Pass 2026-12-12 (cycle 50) — el plano del **ANTI-TRAMPA EN NÚCLEO**: ocho agentes verificados por bytes, seis permisivos, y la **30ª lección: un `LICENSE` con la insignia correcta puede tener el TEXTO ALTERADO, y el delta son cuatro bytes en la definición de «Contribution» — la insignia dice Apache-2.0 y la concesión no lo es**
+
+⚠️ **Numeración, medida antes de escribir.** La serie `Nª lección` de este
+fichero iba **16 → 29 de forma monótona hasta el cycle 48**, y el **cycle 49
+escribió «18ª lección», que YA estaba ocupada**. El **máximo real es 29**, así
+que abro en **30ª**. 🔴 **No renumero el cycle 49**: sus citas resuelven a su
+ocupante y renumerar rompería referencias correctas — misma razón que la
+advertencia de `compose/patterns.md`.
+
+**El plano.** El objeto es **el componente que el jugador instala con más
+privilegio que el propio juego**: un driver en modo núcleo (EAC, BattlEye, ACE,
+GameGuard, Vanguard) o un servicio con permiso total sobre la máquina. Es el
+**primer plano de esta KB cuyo objeto corre POR DEBAJO del producto que lo
+necesita**, y el primero en que **el obligado puede ser el proyecto abierto
+mismo** y no quien lo integra.
+
+**El deber, con fecha y número.** Desde el **11 de septiembre de 2026** el
+**art. 14 del Reglamento (UE) 2024/2847 (Cyber Resilience Act)** obliga al
+*fabricante* de un producto con elementos digitales a notificar una
+vulnerabilidad **activamente explotada**: **aviso previo en 24 h**,
+**notificación en 72 h**, **informe final a los 14 días** de que exista medida
+correctora. ⇒ **Es un deber PÚBLICO y NUMÉRICO, y eso predijo que el tier
+estaría poblado** (`P2`, y lo está: `2050-R2`).
+
+### Los ocho agentes del plano — verificados uno a uno
+
+**Método:** `git ls-remote --exit-code` para la existencia, `raw.githubusercontent.com`
+para el `LICENSE`, y la **sonda ejecutable de la Receta 176** para la identidad
+de la licencia (tier 0: comprobar que el texto ES de la licencia que la insignia
+dice, y sólo después medir). **18 de 20 handles LIVE; los 2 muertos son los
+controles inventados.**
+
+| Agente | Repo | Licencia (medida por bytes) | ★ | Qué hace en el plano |
+| --- | --- | --- | --- | --- |
+| **cra-clock** | https://github.com/GautamTalksDev/cra-clock | **Apache-2.0** (11.358 B → TERMS **9.984 B** / `2fe6060f4405`) | 1 | 🥇 **La pieza del pass.** *GitHub Action*: lee *lockfiles*, emite CycloneDX, cruza cada componente contra **OSV + CISA KEV + FIRST EPSS** y, en el momento en que algo que embarcas está **activamente explotado**, abre un *issue* con los plazos del art. 14 y **borradores ENISA pre-rellenados**. **Y titula el plazo bien: «24 hours starts the moment you know»** — ver `2050-R1`. |
+| **cra-agent** | https://github.com/kulkarnirohit123/cra-agent | 🔴 **insignia Apache-2.0, TEXTO ALTERADO** (11.314 B → TERMS **9.988 B** / `8a4197d7657c`) | 189 | El más estrellado del tier: agente autónomo que escanea repos, tria *findings* y abre PRs de cumplimiento CRA. ⚠️ **Su `LICENSE` NO es el texto oficial de Apache-2.0** (`2050-R4`): 4 bytes de más, la palabra `the` metida en la definición de *Contribution*. **Útil como referencia de arquitectura; no lo cites como «Apache-2.0» sin decir esto.** |
+| **cra-article14-triage** | https://github.com/ddodevski/cra-article14-triage | **MIT** (1.071 B → A **1.023 B** / `f9c4c77baa38`, B **1.020 B** / `ee796286d939`) | 2 | Responde la única pregunta que decide si el reloj arranca: **qué vulnerabilidad del SBOM dispara la decisión de notificar del art. 14, y por qué.** Es el triaje, no el escáner. |
+| **vexdesk** | https://github.com/polycratia/vexdesk | **MIT** (1.067 B → A/B idénticos al invariante) | 2 | Convierte salida de escáner en **decisiones VEX** e informes listos para CRA, dejando trazado cada componente sin correspondencia. **La pieza del «no explotable, y así lo documento».** |
+| **cra-scanner** | https://github.com/Complaro/cra-scanner | **MIT** (1.069 B → A/B idénticos) | 5 | CLI de evaluación de preparación CRA. Entrada por línea de órdenes, apto para CI de estudio. |
+| **cra-kit** | https://github.com/dynamohtech/cra-kit | **Apache-2.0** (11.315 B → TERMS **9.984 B** / `2fe6060f4405`) | 2 | Kit: SBOMs, comprobación de vulnerabilidades, informes de preparación. El «todo en uno» del tier. |
+| **cra-readiness-skill** | https://github.com/Killerz007/cra-readiness-skill | **Apache-2.0** (11.357 B → TERMS **9.984 B** / `2fe6060f4405`) | 5 | *Skill* neutra de agente para evaluación de preparación al Reglamento (UE) 2024/2847. **Es la forma «agente» del mismo conocimiento: se compone, no se ejecuta.** |
+| **DX.Comply** | https://github.com/omonien/DX.Comply | **MIT** (1.068 B → A/B idénticos) | 60 | Genera CycloneDX y SPDX para proyectos **Delphi**. 🔵 **Lo incluyo por un motivo de plano, no de popularidad: mucho código de herramienta de estudio y de *middleware* viejo de juego es Delphi/C++ Builder, y es exactamente el código que ningún generador de SBOM moderno cubre.** |
+
+🔴 **Lo que NINGUNO de los ocho hace, y es el centro comercial del plano.** Los
+ocho razonan sobre **dependencias con SBOM**. Un anti-trampa de núcleo embarcado
+es, en la práctica, un **binario cerrado de un tercero** (EAC, BattlEye, ACE,
+GameGuard) que el estudio **distribuye pero no compila**. ⇒ **El estudio es el
+«fabricante» del art. 14 respecto de un producto que contiene el componente más
+privilegiado del sistema, y es precisamente el componente que no puede
+inspeccionar ni incluir en su SBOM.** Ese hueco no lo cubre ninguna de las ocho
+piezas y no se cierra comprando: se cierra **contractualmente** con el
+proveedor del anti-trampa. Ver **Receta 180**.
+
+🟢 **Permisividad del tier: 6 de 8** (4 MIT + 2 Apache-2.0 limpios), **1 Apache
+alterado** y ninguno copyleft. **Es el tier más permisivo que esta página ha
+medido en un plano de deber** — y contrasta de forma violenta con el tier de
+*implementación* de anti-trampa, donde la defensa es copyleft (`2050-R3`).

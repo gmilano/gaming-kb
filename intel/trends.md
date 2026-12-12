@@ -3,6 +3,198 @@ industry: gaming
 region: Global
 updated: 2026-12-12
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 50 (2026-12-12): **el plano del anti-trampa en núcleo — el primero de esta KB cuyo objeto corre POR DEBAJO del producto que lo necesita, el primero en que el deber está EN VIGOR con tres plazos numéricos, y el primero en que el entregable abierto es más correcto en derecho que el portal del regulador**
+
+⚠️ **Numeración: medí AMBAS grafías antes de numerar.** La serie `T` de este
+fichero estaba en **`T194`** (cycle 49 usó `T185`-`T194`) y la serie
+`Tendencia NN` en **`50`**. **Abro en `T195`, libre en las dos.**
+⚠️ **`Tendencia 124` y `T302` existen en este fichero pero son citas de
+`enterprise`, no de la serie local.** 📌 **Recordatorio de la convención de IDs,
+vigente desde el cycle 48: un `20NN-RN` a secas es de `gaming`; si es de otra
+industria va con la industria delante.**
+
+### 🔴 ★★★ T195 — **El deber de este plano SÍ existe, está EN VIGOR y tiene tres números — y es el primero así en esta KB**
+
+Desde el **11 de septiembre de 2026**, el **art. 14 del Reglamento (UE)
+2024/2847** obliga al fabricante de un producto con elementos digitales a
+notificar una vulnerabilidad **activamente explotada**: **aviso previo 24 h**,
+**notificación 72 h**, **informe final 14 días** tras existir medida correctora
+(y **1 mes** tras la notificación, para incidentes graves).
+
+**Por qué importa que sea así y no como los nueve planos anteriores:** los
+cycles 42-49 encontraron deberes **futuros** (propuestas), **tarifados**
+(indemnización en vez de obligación) o **inexistentes**. Este es **exigible
+hoy**, **alcanza a producto ya puesto en el mercado antes del reglamento** si
+contiene una vulnerabilidad activamente explotada, y **se presenta en un portal
+único**. ⇒ **Es el primer plano de esta KB que se vende como *compliance* y no
+como anticipación.**
+
+### 🔴 ★★★ T196 — **El portal del regulador implementa mal su propio plazo, y una herramienta abierta lo implementa bien**
+
+El plazo legal cuelga de **la toma de conocimiento**. La **Single Reporting
+Platform** de ENISA calcula el vencimiento de las 72 h **a 48 h desde el envío
+del aviso previo**: presenta el aviso en la hora 20 y el portal sitúa el
+vencimiento en la hora **68**, pudiendo marcar **VENCIDO antes del plazo legal**.
+Las fuentes dicen que ENISA lo corregirá en una versión futura.
+
+Mientras tanto, **`cra-clock` (Apache-2.0) titula su README «24 hours starts the
+moment you know»** (`2050-R1`). ⇒ 📌 **Lleva tu propio reloj. El portal es el
+canal de PRESENTACIÓN, no la fuente de verdad del plazo.**
+
+### 🔴 ★★★ T197 — **`2050-R9`: la última milla es manual POR DISEÑO REGULATORIO — la SRP no tiene API**
+
+La plataforma de ENISA **no expone API**: sólo presentación manual. ⇒ **Se puede
+automatizar la detección (OSV + KEV + EPSS), el triaje (art. 14) y el borrador;
+la PRESENTACIÓN la hace una persona, dentro de 24 h, posiblemente de madrugada.**
+
+🔵 **La consecuencia de producto, que es la que se cobra:** el entregable no es
+«notificación automática» —no existe— sino **un turno de guardia con un borrador
+ya escrito**. 🥇 **Y es una inversión de la intuición de esta KB: en los nueve
+planos anteriores lo que faltaba era la MÁQUINA. Aquí la máquina está y lo que
+falta es el PROCEDIMIENTO HUMANO que la ley exige que exista.**
+
+### 🥇 ★★★ T198 — **CUATRO REGIONES, CUATRO NATURALEZAS JURÍDICAS DEL MISMO COMPONENTE — y ninguna es la que predije**
+
+| Región | Qué es el componente privilegiado, en derecho | Instrumento | Estado |
+| --- | --- | --- | --- |
+| **EMEA** | **Objeto de SEGURIDAD DE PRODUCTO** | CRA art. 14 | **En vigor 11-sep-2026** |
+| **Reino Unido** | **Objeto que viaja dentro de un APARATO** | PSTI Act 2022 | En vigor, **pero el software puro queda fuera** |
+| **North America** | **Objeto de MERCADO y de DECLARACIÓN** (engaño, no inseguridad) | FTC Act §5; acuerdo de consumo de Nueva Jersey | Sin deber específico |
+| **APAC** | **Objeto de CONTINUIDAD DE SERVICIO** (Corea) y de **IDENTIDAD** (China) | Ley nº 21500 (1-oct-2026); avisos NPPA | En vigor, **sobre otra cosa** |
+| **LATAM** | **No es objeto de nada** | — | **Nada en vigor** |
+
+⇒ **La divergencia regional de esta KB vuelve a ser de TIPO y no de grado**
+(confirma la Tendencia 45 del cycle 47 en un plano nuevo), **pero con una
+corrección sobre mí mismo: predije que alguna región lo trataría como objeto de
+PRIVACIDAD y NINGUNA lo hace.** El encuadre «rootkit/spyware» es **académico, de
+prensa y de sociedad civil** —y comercialmente eficaz: Riot sacó **Vanguard
+On-Demand** en junio de 2026 para que el driver arranque sólo con el juego—
+**pero no es un deber de ningún regulador.** 📌 **Lección: la presión que
+efectivamente movió el objeto en 2026 no fue regulatoria, fue reputacional y de
+PLATAFORMA.**
+
+### 🟡 T199 — **Lo que de verdad está sacando el anti-trampa del núcleo es Microsoft, no un legislador**
+
+La **Windows endpoint security platform** alcanzó disponibilidad general en
+Windows 11: APIs de modo usuario para que los productos de seguridad observen el
+sistema **sin componentes en el núcleo**, respuesta directa al incidente que
+pantalló millones de equipos en 2024.
+
+🔴 **Y aquí el límite de lo que puedo afirmar (`2050-G6`):** la única fuente que
+conecta esa plataforma con **anti-trampa** es prensa. **Ni Microsoft ni EAC ni
+BattlEye ni Vanguard ni ACE ni GameGuard han anunciado migración.** Los
+calendarios que circulan (Bitdefender/Sophos Q4-2026; Defender/CrowdStrike/ESET
+principios de 2027) son de **antivirus**, no de anti-trampa, y vienen de
+agregadores. ⇒ **Lo que sí se puede decir a un cliente: el privilegio de núcleo
+dejó de ser una decisión sólo técnica y pasó a ser una decisión de PLATAFORMA con
+calendario ajeno.**
+
+### 🟡 T200 — **La asimetría de licencias de este plano juega contra el cliente**
+
+De la cabeza del censo: **4 de 5 piezas de ATAQUE son MIT; 4 de 6 piezas de
+DEFENSA son copyleft (AGPL-3.0 / GPL-3.0)** (`2050-R3`). ⇒ **Para quien sólo
+puede partir de permisivo, el código adoptable es desproporcionadamente el del
+atacante.** Las dos salidas permisivas y defensivas que existen —`NoMercy` (MIT,
+sin mantenimiento reciente) y **TLAC** (MIT, espacio de usuario, Linux)— son
+**ambas de espacio de usuario o sin soporte**, no sustitutos de un anti-trampa
+comercial de núcleo.
+
+🔵 **Hipótesis, no medición:** quien escribe defensa quiere impedir que su
+detección se estudie y se evada, y **AGPL es la licencia que obliga a publicar al
+que la despliega modificada**; quien escribe ataque quiere difusión. **No lo he
+probado; lo anoto para falsarlo en otra industria.**
+
+### 🟡 T201 — **El obligado y el mantenedor no coinciden, y el calendario los separa 15 meses**
+
+Fabricante: **en vigor desde 11-sep-2026, con multas**. *Open-source steward*
+(art. 24): **desde 11-dic-2027, sin las multas del art. 64(3)-(9)** (`2050-R10`).
+⇒ **El estudio que EMBARCA responde antes y más caro que el proyecto que
+MANTIENE.** 📌 **«Lo arreglamos aguas arriba» no es una estrategia de
+cumplimiento.**
+
+### 🟡 T202 — **El componente obligado es justo el que el estudio no puede inspeccionar**
+
+El anti-trampa embarcado suele ser un **binario cerrado de tercero**. Las seis
+plataformas de aterrizaje del plano razonan sobre **SBOM de dependencias**. ⇒
+**El estudio es «fabricante» de un producto cuyo componente más privilegiado es
+opaco para todas sus herramientas.** El cierre no es técnico: es **una cláusula
+contractual con el proveedor del anti-trampa** que obligue a entregar SBOM y a
+avisar en plazo compatible con 24 h. Ver **Receta 181**.
+
+### 🟡 T203 — **Corea y China HACEN el objeto y regulan otra cosa**
+
+**Los dos únicos fabricantes no occidentales relevantes de anti-trampa de núcleo
+son asiáticos** —**nProtect GameGuard** (Corea) y **Anti-Cheat Expert** de
+Tencent (China)— y **ninguna de las dos jurisdicciones pone deber sobre la
+vulnerabilidad del componente**:
+
+- **Corea:** la Ley nº **21500** (red e información) hace entrar en vigor el
+  **1-oct-2026** deberes de **respuesta a incidentes y notificación a usuarios**;
+  un borrador de decreto obligaría a avisar al usuario cuando una brecha cause
+  **interrupción de servicio ≥ 2 horas**. ⇒ **Se regula la CAÍDA, no el agujero.**
+- **China:** el *banhao* del NPPA exige **SDK de verificación de nombre real** y
+  **corte de sesión de menores**; **nada de anti-trampa ni de seguridad del
+  componente**. ⇒ **Se regula la IDENTIDAD, no el privilegio.**
+
+⇒ 🥇 **La región que FABRICA el componente es la que menos lo regula.** Inversión
+limpia de la intuición, y hermana del experimento natural del cycle 49.
+
+### 🔵 T204 — **`2049-G4` se cierra SÓLO en Canadá, y lo que hay allí no alcanza a un estudio**
+
+El **Bill C-26 murió** con la 44ª legislatura; su sucesor, el **Bill C-8**,
+recibió **sanción real el 15-jun-2026** y crea la **Critical Cyber Systems
+Protection Act**. Su art. **17** fija un tope: notificar el incidente al CSE en
+el plazo que fije el reglamento, **que no podrá exceder 72 horas**; y programa de
+ciberseguridad documentado **en 90 días** desde la designación.
+
+🔴 **Pero el sujeto obligado es un «operador designado» de sistemas críticos, y
+el calendario de designación estaba VACÍO** según la fuente más reciente (ago-2026),
+con la ley **aún no en vigor**. **Una editora de videojuegos no es un operador
+designado.** Y la CCSPA **no impone programa de divulgación de vulnerabilidades
+ni `security.txt`**. ⇒ **Canadá: medido y VACÍO en plano.** ⚠️ **Las fuentes
+discrepan sobre el estado actual (una dice «ya es ley», otra «aún no en vigor»);
+lo reporto como discrepancia, no la resuelvo** (`2050-G5` deja México, Chile e
+India sin medir).
+
+### 🔵 T205 — **LATAM: el cero es REAL y es de construcción, no de incumplimiento**
+
+**Brasil no tiene marco legal de ciberseguridad en vigor.** El **PL 4.752/2025**
+—Marco Legal da Cibersegurança— sigue en tramitación (aprobado en la CCJ del
+Senado en dic-2025). La minuta del **CNCiber** habla de comunicar
+**vulnerabilidades relevantes** al **CENCiber** y de estimular la divulgación
+coordinada, **pero no encontré dispositivo que obligue a un fabricante de
+software a notificar vulnerabilidades**. Y lo que salió del diseño original fue
+**un comité, no una agencia con poder de fiscalización y sanción**.
+
+⇒ **La venta en LATAM es EXTRATERRITORIAL**, igual que concluyó `enterprise`:
+**el estudio brasileño que publica en la UE está obligado por el art. 14 desde
+septiembre de 2026, y su regulador local no le va a avisar.** ⚠️ **Y el aviso de
+método que me costó un barrido: buscar esto en portugués devuelve la *Lei n.º
+13/2026* de **Mozambique** (`2050-R13`). El idioma no identifica la
+jurisdicción.**
+
+### ⚠️ Huecos declarados del cycle 50
+
+**`2050-G1`** anti-trampa real no medido (cláusula `P7`) · **`2050-G2`** primario
+del CRA no leído, `eur-lex` 403 · **`2050-G3`** Corea, primario no leído ·
+**`2050-G4`** Brasil, PL no verificado en el Senado · **`2050-G5`** México, Chile
+e India sin medir · **`2050-G6`** migración del anti-trampa fuera del núcleo sin
+confirmar por fabricante · **`2050-G7`** el `2048-G7`/`2049-G5` sigue sin
+atender, tercer pass · **`2050-G8`** Japón sin medir.
+
+### 🔴 Correcciones que este pass hace a su propio sobre y a esta KB
+
+1. **A mí mismo, en el mismo documento:** declaré el sesgo de escasez y volví a
+   cometerlo en `P1` (8,75× por defecto). **Sólo `P2`, donde invertí el umbral
+   con un número, lo corrigió.** (`2050-R11`)
+2. **A la serie `Nª lección` de `agents/top.md`:** iba 16→29 y el cycle 49
+   escribió **18ª**, ya ocupada. **Máximo real 29; abro en 30ª. No renumero.**
+3. **Al contador de ruido de `rotation.json`:** traía `next = 147` y **el cycle
+   49 ya había gastado #147-#149**. **Abro en #150.** El contador de flota venía
+   atrasado porque otra industria lo fijó sin ver el gasto de ésta.
+4. **A la lectura del `422` de `search/repositories`:** `enterprise` lo leyó como
+   «handle muerto». **`ls-remote` LIVE + `search` 422 = handle RENOMBRADO con
+   redirección**, que es un tercer estado (`mq1n/NoMercy` → `NoMercy-ac/NoMercy`).
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 49 (2026-12-12): **el plano del interruptor — el primero de esta KB cuyo objeto es un CONTROL DEL USUARIO, el primero en que el deber lo crea una PROPUESTA de hace un mes, y el primero en que esta KB valida una ley de flota con TRATAMIENTO Y CONTROL en lugar de inferirla**
 

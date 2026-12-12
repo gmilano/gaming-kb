@@ -8831,3 +8831,203 @@ ofreció el recurso, no con un botón.
 📌 **Y la regla de oferta que sale del cuadro: la plataforma se elige una vez
 (Receta 177); el entregable se escribe cuatro veces.** Cobrar una vez por
 «cumplimiento global del interruptor» es cobrar por un objeto que no existe.
+
+## 🆕 Recetas del pass cycle 50 (2026-12-12) — el plano del anti-trampa en núcleo
+
+⚠️ **Numeración, con la sonda que este fichero exige en su propia advertencia:**
+`grep -oE 'Receta P?[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n | tail -1`
+→ **179**. **Abro en 180**, libre en la serie llana y sin tocar la serie `PN`
+(`P87`-`P95`). 🔵 **Mi primera sonda (`^#+ Receta`) devolvió 59 y era FALSA**:
+las recetas recientes son `###`, no `##`, y la advertencia de este fichero ya lo
+decía. **Usé la sonda publicada en lugar de la que improvisé.**
+
+### 🆕 Receta 180: **El alta del objeto en la plataforma que el cliente YA tiene desplegada** (Global)
+
+**Para quién:** estudio o editora que embarca un anti-trampa de núcleo (propio o
+de tercero) y vende en la UE.
+
+**El problema real, que no es de herramienta:** **Dependency-Track**
+(Apache-2.0) y **DefectDojo** (BSD-3-Clause) suelen estar ya instalados en el
+cliente, operados por seguridad corporativa, **y el driver de anti-trampa no
+figura en ningún inventario** porque lo decide ingeniería de juego (`T202`).
+
+**Montaje:**
+
+1. **Inventario de privilegio** (una hoja, no un producto): por cada artefacto
+   de la build, qué permiso pide, quién lo firma, quién lo compiló, y si el
+   estudio tiene su código. **El anti-trampa de tercero saldrá como «no
+   inspeccionable», y ése es el hallazgo, no el fallo.**
+2. **SBOM con `syft`/`trivy`** del resto, publicado en **CycloneDX**.
+3. **Alta manual del componente opaco en Dependency-Track** como componente sin
+   SBOM, con el proveedor como contacto. **Esto es el entregable: convertir una
+   caja negra en una fila con dueño.**
+4. **`cyclonedx-cli diff`** entre la build anterior y la nueva en CI: deja
+   probado y fechado que el componente privilegiado **cambió**.
+
+**Lo que NO prometer:** cobertura de vulnerabilidades del binario de tercero.
+**No se puede: no hay SBOM.** Eso lo cierra la Receta 181, y es contractual.
+
+### 🆕 Receta 181: **La cláusula del proveedor de anti-trampa — el único cierre real del plano** (EMEA primero; sirve en las cuatro regiones)
+
+**Por qué existe:** desde el **11-sep-2026** el estudio es *fabricante* a
+efectos del **art. 14 del CRA** y debe notificar en **24 h** una vulnerabilidad
+**activamente explotada** de su producto. **El componente más privilegiado de ese
+producto es de un tercero y es opaco.** Ninguna herramienta cierra eso.
+
+**Las cuatro cláusulas, en orden de importancia:**
+
+1. **Aviso compatible con 24 h:** el proveedor avisa al estudio en un plazo que
+   **deje margen dentro de las 24 h legales** desde que el proveedor lo sabe.
+   🔴 **Sin esto, el estudio incumple por un hecho de otro.**
+2. **SBOM del componente** en CycloneDX o SPDX, por versión embarcada.
+3. **Canal de divulgación del proveedor** nombrado, con dirección y SLA.
+4. **Derecho a declarar:** permiso explícito para nombrar el componente y su
+   versión en la notificación a ENISA y en el SBOM del producto.
+
+**Montaje técnico de apoyo:** `cra-article14-triage` (MIT) para fijar **por
+escrito y por código** qué dispara la decisión de notificar, de modo que la
+discusión con el proveedor sea sobre un criterio, no sobre una impresión.
+
+### 🆕 Receta 182: **El reloj propio del art. 14, porque el del regulador está mal** (EMEA)
+
+**Hecho medido (`2050-R1`):** la **SRP de ENISA** calcula el vencimiento de las
+72 h **a 48 h desde el envío del aviso previo**, no desde el conocimiento. Puede
+marcar **VENCIDO antes del plazo legal**.
+
+**Montaje:**
+
+1. **`GautamTalksDev/cra-clock`** (**Apache-2.0**, TERMS 9.984 B /
+   `2fe6060f4405`) como *GitHub Action*: lee *lockfiles*, emite CycloneDX, cruza
+   contra **OSV + CISA KEV + FIRST EPSS** y abre un *issue* con los plazos del
+   art. 14 y **borradores ENISA pre-rellenados**.
+2. **El sello de conocimiento es el `issue`**, no el envío al portal: la fecha y
+   hora en que el estudio **supo** queda en un objeto inmutable con autor.
+3. **`polycratia/vexdesk`** (MIT) para lo que **no** se notifica: la decisión
+   **VEX** de «no explotable» documentada, que es la otra mitad del art. 14.
+
+🔴 **Lo que no se puede automatizar:** la presentación. **Ver Receta 184.**
+
+### 🆕 Receta 183: **El `SECURITY.md` del componente privilegiado — el eslabón de veinte líneas que falta en 4 de 4** (Global)
+
+**Hecho medido (`2050-R5`):** `donnaskiez/ac`, `UltimateAntiCheat`, `NoMercy` y
+`Grim` **no tienen `SECURITY.md`**. ⇒ **El art. 14 obliga a notificar lo que
+sabes; sin buzón no hay forma de llegar a saberlo.**
+
+**Montaje (una tarde):** `SECURITY.md` en la raíz con (a) dirección de contacto
+que alguien lea, (b) ventana de respuesta comprometida **más corta que 24 h**,
+(c) alcance —qué componentes y versiones—, (d) qué NO es vulnerabilidad
+(trampas, no agujeros), (e) política de divulgación coordinada. Añadir
+`security.txt` si hay servicio web.
+
+🔵 **Por qué vale dinero aunque sea un fichero:** es el **único eslabón del plano
+que un estudio puede cerrar sin negociar con nadie**, y es condición previa de
+todo lo demás. 🔴 **Y para quien mantiene un anti-trampa ABIERTO: es, además,
+parte del deber del *open-source steward* del art. 24, exigible desde el
+11-dic-2027** (`2050-R10`).
+
+### 🆕 Receta 184: **El turno de guardia de 24 horas, porque la SRP no tiene API** (EMEA)
+
+**Hecho medido (`2050-R9`):** la plataforma de ENISA **no expone API**; sólo
+presentación manual.
+
+**Montaje — y es procedimiento, no software:**
+
+1. **Detección automática** (Receta 182) que abre un *issue* etiquetado
+   `cra-24h` y **despierta a una persona**, no a un bot.
+2. **Rol de guardia nombrado** con suplente, y **cuenta en la SRP ya creada y
+   probada**: 🔴 **el día del incidente no es el día de darse de alta.**
+3. **Borrador pre-escrito** por plantilla: producto, versión, componente, CVE,
+   evidencia de explotación activa, medidas provisionales.
+4. **Ensayo trimestral** con una vulnerabilidad simulada, cronometrado. **Lo que
+   se mide es el tiempo hasta el envío, no hasta la detección.**
+
+**Lo que se cobra:** no «cumplimiento CRA», sino **la capacidad de presentar en
+plazo a las 3 de la mañana de un sábado**.
+
+### 🆕 Receta 185: **North America: vende coherencia entre el instalador y la política, no cumplimiento** (North America)
+
+**Por qué:** aquí **no hay deber** sobre la vulnerabilidad del componente. Lo que
+hay es **FTC Act §5** (desleal o engañoso) y un precedente de **1 M USD** en
+Nueva Jersey por el abuso del anti-trampa de un juego para distribuir ransomware
+—**acción de protección del consumidor**, no de seguridad de producto.
+
+**Montaje:**
+
+1. **Inventario de privilegio** (Receta 180) como insumo.
+2. **Diff declarativo:** lo que el componente **hace** (procesos observados,
+   datos recogidos, cuándo arranca) contra lo que la **política de privacidad y
+   el instalador dicen**. **Toda divergencia es el riesgo.**
+3. **Arranque bajo demanda** como mitigación de producto: es exactamente lo que
+   hizo **Riot con Vanguard On-Demand** en junio de 2026 — el driver arranca sólo
+   cuando el juego arranca. **Precedente de industria, no exigencia legal.**
+
+**Lo que NO proponer:** un proyecto de «cumplimiento CRA» en EEUU. **No aplica**,
+salvo que el cliente exporte a la UE — y entonces es la Receta 186.
+
+### 🆕 Receta 186: **El expediente de exportación para quien no tiene regulador local** (LATAM y APAC)
+
+**Para quién:** estudio brasileño, coreano, chino, japonés o indio que **publica
+en la UE**. **Está obligado por el art. 14 desde el 11-sep-2026 y su regulador
+local no se lo va a decir** (`T203`, `T205`).
+
+**Montaje:** Recetas 180 + 181 + 182 + 183 + 184, **vendidas como acceso a
+mercado y no como miedo a la multa**, porque no hay multa local. El criterio de
+cierre es **una sola pregunta auditable**: ¿puede este estudio presentar un aviso
+previo válido en la SRP dentro de 24 h de enterarse? **Hoy la respuesta honesta
+en casi todos es no, y no por falta de herramientas.**
+
+🔵 **Y el activo propio de APAC:** la ingeniería de anti-trampa **está allí**
+(nProtect, Tencent ACE). El encargo de mayor margen no es el del integrador sino
+**el del PROVEEDOR**: ponerle SBOM, canal y compromiso de 24 h al componente,
+que es la cláusula que los integradores europeos empezarán a exigir (Receta 181).
+
+### 🆕 Receta 187: **La sonda de licencia, ampliada para detectar un texto ALTERADO con la insignia correcta** (Global)
+
+**Por qué existe:** `kulkarnirohit123/cra-agent` (189 ★) está badged
+`Apache-2.0` y su bloque de concesión mide **9.988 B / `8a4197d7657c`** en vez de
+**9.984 B / `2fe6060f4405`**. **El delta son 4 bytes: la palabra `the` insertada
+en la definición de *Contribution*** (`2050-R4`). Mismo número de líneas, misma
+estructura, insignia verde.
+
+**La sonda, que es la de la Receta 176 más UN paso:**
+
+```sh
+# Paso nuevo: cuando el hash NO coincide, no descartes — LOCALIZA el delta.
+python3 -I - A_oficial.txt B_del_repo.txt <<'PY'
+import sys, difflib
+def terms(p):
+    t = open(p,'rb').read().replace(b'\r', b'')
+    i = t.find(b'TERMS AND CONDITIONS'); j = t.find(b'END OF TERMS AND CONDITIONS')
+    return t[i:j].decode('utf8','replace').split('\n')
+a, b = terms(sys.argv[1]), terms(sys.argv[2])
+print('lineas', len(a), len(b))          # iguales => alteracion DENTRO de una linea
+for d in difflib.unified_diff(a, b, lineterm='', n=0):
+    if d[:1] in '+-' and d[:3] not in ('---', '+++'): print(d)
+PY
+```
+
+**Cómo leer el resultado:**
+
+- **Mismo número de líneas y un solo par `-/+`** ⇒ **texto reescrito, no
+  reformateado.** Es una licencia a medida con apariencia de estándar.
+- **Distinto número de líneas** ⇒ probablemente `APPENDIX` o saltos; **no es
+  alteración de la concesión.**
+
+🔴 **La regla operativa:** para un repo del que vas a **depender**, el hash del
+bloque de concesión es lo único que distingue «Apache-2.0» de «se parece a
+Apache-2.0». **Una revisión humana por plausibilidad no detecta cuatro bytes.**
+⚠️ **Y lo que NO se puede afirmar:** por qué está alterado. **Medí la
+alteración, no su origen.**
+
+## 🧭 Qué **no** proponer en este plano (medido en el pass cycle 50)
+
+| No proponer | Por qué, medido |
+| --- | --- |
+| «Notificación CRA automática de punta a punta» | **La SRP de ENISA no tiene API** (`2050-R9`). La presentación es manual: lo automatizable es detección, triaje y borrador. |
+| «Cumplimiento CRA» a un cliente de EEUU sin exportación a la UE | **No aplica.** En North America el eje es engaño/declaración (FTC §5), no seguridad de producto (`T198`). |
+| Partir de un anti-trampa abierto para un producto cerrado | **4 de 6 piezas de defensa son AGPL-3.0 / GPL-3.0** (`2050-R3`). Las dos permisivas son de espacio de usuario o sin mantenimiento reciente. |
+| Adoptar, ejecutar o citar `RiotVanguard/Vanguard` | **605 ★, `owner_type=User`, creado el 1-abr-2021, GPL-2.0 sobre código que dice ser propietario de un fabricante, y reparte un driver de núcleo COMPILADO con instalador de administrador** (`2050-R6`). Es el primer resultado del término y no es adoptable. |
+| Citar `kulkarnirohit123/cra-agent` como «Apache-2.0» sin más | **Su texto está alterado** (`2050-R4`). Cítalo diciéndolo. |
+| Prometer que el upstream abierto arreglará el cumplimiento | **El steward del art. 24 responde desde el 11-dic-2027 y sin multas; el integrador, desde el 11-sep-2026 y con ellas** (`2050-R10`). |
+| Censar este plano con `anti-cheat`, `EAC` o `kernel driver` | **8.754 con cabeza adversaria / 17.290 con 0 de 5 on-topic / 7.871 con 0 de 5** (`2050-R12`, ruido #150-#152). El par que discrimina es **instrumento + artículo** (~83 %). |
+| Dar por bueno que el regulador calcula bien su propio plazo | **No lo hace** (`2050-R1`). |

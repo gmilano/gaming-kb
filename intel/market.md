@@ -36,6 +36,42 @@ updated: 2026-12-12
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 50 (2026-12-12): **el plano del ANTI-TRAMPA EN NÚCLEO es el primero de esta KB cuyo objeto corre POR DEBAJO del producto que lo necesita y el primero cuyo deber está EN VIGOR con tres plazos numéricos; y el hallazgo que ordena el pass es que la herramienta abierta lee el plazo BIEN y el portal del regulador lo lee MAL**
+
+**Resumen del sobre** (`compose/predictions_cycle50.md`, sellado
+2026-12-12T06:36:28Z, `sha256 b479826d…`, antes de la primera búsqueda):
+**5 aciertos / 2 fallos / 1 mitad.** Aciertan `P2` (el tier del deber está
+poblado: 40 repos, ~83 % de precisión), `P3` (régimen separado de *steward* y
+cero `SECURITY.md`), `P5` (6 de 6 hosts normativos en 403), `P6` (el PSTI
+británico no alcanza al software puro, pero **sí a la consola** — cierra
+`2049-G6`) y `P7` (inmensurabilidad sostenida). Fallan `P1` —predije
+`anti-cheat` **< 1.000** y son **8.754**, un factor 8,75×— y `P4` —el invariante
+de Apache-2.0 se reprodujo **3 de 4** (75 %) y no el ≥ 80 % prometido, **pero el
+cuarto falla porque su `LICENSE` está ALTERADO**, lo que convierte un fallo de
+predicción en un hallazgo de instrumento (`2050-R4`). `P8` sale a medias:
+**ninguna** región trata hoy el componente privilegiado como objeto de
+privacidad con deber en vigor, y **LATAM sigue sin instrumento**.
+
+🥇 **La lección honesta del pass es sobre calibración, y es incómoda:** en el
+sobre escribí con letra grande que esta KB y la flota arrastran un sesgo de
+predecir escasez y fallar por exceso — **y lo volví a cometer en `P1`, la
+predicción inmediatamente siguiente a la advertencia.** La única que lo corrigió
+fue `P2`, donde **invertí el umbral con un número** en lugar de advertirlo en
+prosa (`2050-R11`). ⇒ **Declarar un sesgo no lo corrige; apostar contra él sí.**
+
+**El mapa regional de este plano no es de intensidad sino de naturaleza
+jurídica del mismo objeto** (`T198`): **EMEA** lo trata como objeto de
+**seguridad de producto** (art. 14 CRA, en vigor desde el 11-sep-2026, 24 h /
+72 h / 14 d) · **Reino Unido** como objeto que viaja **dentro de un aparato**
+(PSTI 2022; el software puro queda fuera, la consola no) · **North America** como
+objeto de **declaración y mercado** (FTC §5; acuerdo de 1 M USD en Nueva Jersey
+por el abuso del anti-trampa de un juego para repartir ransomware) · **APAC** como
+objeto de **continuidad de servicio** (Corea, Ley nº 21500, 1-oct-2026) y de
+**identidad** (China, *banhao* del NPPA) · **LATAM**, **nada en vigor**.
+🥇 **Y la inversión más limpia: la región que FABRICA el componente —Corea con
+nProtect, China con Tencent ACE— es la que menos lo regula.**
+
+
 ## 🔴 Lo que cambió — pass cycle 49 (2026-12-12): **el plano del INTERRUPTOR es el primero de esta KB cuyo objeto es un CONTROL DEL USUARIO, y el deber de mantenerlo no existe en ninguna de las cuatro regiones; y por primera vez esta KB tiene TRATAMIENTO Y CONTROL para la ley de flota sobre deber público y deber privado**
 
 **El plano.** La herramienta con la que el jugador **desactiva** las recompensas
@@ -1558,6 +1594,38 @@ precio es la que este pass no encontró: el AMARRE** (`2049-R7`).
 🔴 **Canadá sigue sin medir** (`2049-G4`): «North America» en este plano
 significa **Estados Unidos**, y lo digo en lugar de dejarlo implícito.
 
+
+### 🔵 Aquí el componente privilegiado no es objeto de seguridad sino de DECLARACIÓN, y lo que lo mueve es la plataforma — North America (added 2026-12-12, cycle 50)
+
+**Medido:** **no hay deber federal** de notificar la vulnerabilidad de un
+componente embarcado en un videojuego. Lo que existe es **otro eje**:
+
+- **FTC Act §5** — autoridad para investigar si la recolección de datos en modo
+  núcleo está **adecuadamente divulgada** y si constituye acto desleal o
+  engañoso. ⚠️ **Es autoridad, no investigación confirmada.**
+- **Acuerdo de consumo de Nueva Jersey, 1 M USD** — tras el incidente de 2022 en
+  que el anti-trampa de *Genshin Impact* fue **abusado para distribuir
+  ransomware**. 🥇 **El único precedente del mundo en que el privilegio de un
+  anti-trampa se convirtió en dinero: y la causa de acción fue PROTECCIÓN DEL
+  CONSUMIDOR, no seguridad de producto.**
+- **Microsoft, Windows endpoint security platform (GA)** — APIs de modo usuario
+  para que la seguridad salga del núcleo (`T199`). **Calendario de plataforma, no
+  de legislador.**
+
+**La oportunidad, y es distinta de la europea.** En EMEA se vende **cumplir un
+plazo**; aquí se vende **coherencia entre lo que el instalador hace y lo que la
+política de privacidad dice**. El entregable es un **inventario de privilegio**:
+qué componente de la build corre con qué permiso, qué recoge, y si eso está
+declarado. 🔵 **Y una pieza concreta para empezar: `cyclonedx-cli` da el `diff`
+entre dos SBOMs, que convierte «cambiamos el anti-trampa» en un hecho
+auditable.**
+
+🔴 **Y la advertencia de alcance, que esta KB debe seguir marcando:** «North
+America» aquí significa **Estados Unidos**. **Canadá está medido y vacío**
+(`T204`: Bill C-8, sanción real 15-jun-2026, sujeto obligado = operador
+designado de sistemas críticos, calendario de designación vacío; una editora de
+videojuegos no lo es). **México sin medir** (`2050-G5`).
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2413,6 +2481,43 @@ escrito, y por tanto la única donde se puede dimensionar el trabajo hoy: el
 entregable es el **amarre + su prueba de regresión**, y la prueba es lo que
 nadie está obligado a correr. ⚠️ **El Reino Unido queda sin medir en este plano**
 (`2049-G6`).
+
+
+### 🔵 La única región con el deber EN VIGOR, con tres plazos y un portal que calcula mal uno de ellos — EMEA (added 2026-12-12, cycle 50)
+
+**Medido:** **art. 14 del Reglamento (UE) 2024/2847 (CRA), aplicable desde el
+11-sep-2026.** Vulnerabilidad **activamente explotada** → **aviso previo 24 h**,
+**notificación 72 h**, **informe final 14 días** tras existir medida correctora.
+Alcanza **producto ya en el mercado** antes del reglamento. Canal: **Single
+Reporting Platform de ENISA**, abierta el mismo 11-sep-2026.
+
+**Las tres cosas que convierten esto en trabajo facturable hoy:**
+
+1. **El portal calcula el vencimiento de las 72 h desde el ENVÍO del aviso, no
+   desde el conocimiento** (`2050-R1`/`T196`) ⇒ hay que llevar reloj propio.
+2. **No hay API** (`2050-R9`/`T197`) ⇒ el entregable incluye **turno de guardia**,
+   no sólo automatización.
+3. **El componente obligado es opaco** (`T202`) ⇒ **cláusula contractual con el
+   proveedor del anti-trampa**, que es lo que ninguna herramienta resuelve.
+
+**Y la asimetría del sujeto, que hay que decirle al cliente antes de firmar:**
+el **fabricante** responde **hoy y con multa**; el **open-source steward** del
+art. 24 responde **desde el 11-dic-2027 y sin las multas del art. 64(3)-(9)**
+(`2050-R10`). ⇒ **Si el estudio embarca un anti-trampa abierto, el obligado es
+el estudio.**
+
+🔵 **Reino Unido, medido y acotado (cierra `2049-G6`):** el **PSTI Act 2022**
+**no alcanza al software puro**, así que no pone deber sobre el componente; **sí
+alcanza la consola** —el aparato más el software preinstalado o necesario para
+que funcione— y las consolas conectables están expresamente en ámbito. ⇒ **El
+Reino Unido regula el APARATO, la UE regula el SOFTWARE.** Un juego vendido como
+descarga suelta queda fuera; **esa última inferencia es mía, no una posición
+publicada** de la autoridad británica.
+
+⚠️ **Procedencia:** `eur-lex.europa.eu` y `commission.europa.eu` devuelven
+**403** en este entorno (`P5`, 6 de 6). **Todo el articulado citado es
+corroboración entre fuentes secundarias nombradas, no custodia primaria**
+(`2050-G2`).
 
 ### APAC
 
@@ -3330,6 +3435,35 @@ artículo coreano, japonés o chino obliga al interruptor del art. 15 del DFA.
 ⇒ **Lo ofertable aquí no es el interruptor, es la coherencia del número** —y el
 58 % japonés es el argumento de venta, porque cuantifica cuánto incumple un
 sector al que sólo se le pide autorregularse.
+
+
+### 🔵 La región que FABRICA el componente privilegiado es la que menos lo regula — APAC (added 2026-12-12, cycle 50)
+
+**Medido, y es la inversión más limpia del pass.** Los dos fabricantes no
+occidentales relevantes de anti-trampa de núcleo son de aquí —**nProtect
+GameGuard** (Corea) y **Anti-Cheat Expert** de Tencent (China)— y **ninguna de
+las dos jurisdicciones pone deber sobre la vulnerabilidad del componente**:
+
+- **Corea** — Ley nº **21500** (utilización de redes de información y protección
+  de la información): deberes de **respuesta a incidentes y notificación a
+  usuarios** en vigor desde el **1-oct-2026**. Borrador de decreto: avisar al
+  usuario cuando una brecha cause **interrupción de servicio ≥ 2 horas**. ⇒ **Se
+  regula la CAÍDA del servicio, no el agujero del componente.**
+- **China** — el *banhao* del **NPPA** exige **SDK de verificación de nombre
+  real** y **protocolo de corte de sesión de menores**; **nada sobre anti-trampa
+  ni sobre seguridad del componente**. ⇒ **Se regula la IDENTIDAD, no el
+  privilegio.**
+
+**La oportunidad.** Un estudio asiático que exporta a la UE **está obligado por
+el art. 14 y su regulador local no se lo va a decir**. Y hay un activo propio de
+la región: **el conocimiento de ingeniería de anti-trampa está aquí**, así que el
+encargo natural es **el lado del proveedor** —SBOM del componente, canal de
+divulgación, compromiso de aviso compatible con 24 h— que es exactamente la
+cláusula que los integradores europeos van a empezar a pedir (`T202`).
+
+⚠️ **`law.go.kr`, `open.law.go.kr`, `mcst.go.kr` y `nppa.gov.cn` → 403** (`P5`).
+**Corea y China citadas por fuente secundaria** (`2050-G3`). 🔴 **Japón e India
+sin medir** (`2050-G8`, `2050-G5`).
 
 ### LATAM
 
@@ -4264,6 +4398,36 @@ Y es trabajo de **construcción**, porque no hay oferta abierta que lo cubra.
 ⚠️ **México y Chile siguen sin medir** (`2049-G4`): el retrato regional de este
 plano descansa **sólo en Brasil**, y lo digo en lugar de presentarlo como
 cobertura de LATAM.
+
+
+### 🔵 El cero es real, y por eso la venta es EXTRATERRITORIAL — LATAM (added 2026-12-12, cycle 50)
+
+**Medido:** **Brasil no tiene marco legal de ciberseguridad en vigor.** El
+**PL 4.752/2025** (Marco Legal da Cibersegurança, que crea el Programa Nacional
+de Segurança e Resiliência Digital) sigue **en tramitación**, aprobado en la
+**CCJ del Senado en diciembre de 2025**. La **minuta del CNCiber** (GSI) habla de
+comunicar **vulnerabilidades relevantes** al **CENCiber** y de estimular la
+divulgación coordinada, **pero no hallé dispositivo que obligue a un fabricante
+de software a notificar vulnerabilidades**. Del diseño original salió **un
+comité, no una agencia con poder de fiscalización y sanción**.
+
+⇒ **No hay instrumento en vigor sobre el componente privilegiado en ningún país
+LATAM que haya podido medir.** Y **lo escribo como cero medido, no como
+silencio**: el cero descansa en **Brasil solo** (`2050-G4`); **México y Chile
+siguen sin medir** (`2050-G5`).
+
+**La oportunidad, que es la misma forma que `enterprise` encontró en su plano.**
+El estudio brasileño que **publica en la UE** está obligado por el **art. 14
+desde el 11-sep-2026**. ⇒ **Lo que se vende aquí no es cumplimiento local: es la
+capacidad de exportar.** El entregable es el mismo de EMEA, vendido a quien no
+tiene regulador que se lo exija — y por eso hay que vender **el acceso al
+mercado**, no el miedo a la multa.
+
+🔴 **Aviso de método que este pass pagó:** buscar el marco brasileño **en
+portugués** devuelve la **Lei n.º 13/2026 de Segurança Cibernética de
+MOZAMBIQUE** y el Diário da República **portugués** (`2050-R13`). **El idioma no
+identifica la jurisdicción: exige dominio `.gov.br` / `senado.leg.br` o número de
+PL.**
 
 ### Global
 
@@ -5441,6 +5605,41 @@ el Reino Unido** siguen sin medir (`2049-G4`, `2049-G6`), de modo que «North
 America» significa **Estados Unidos** y «LATAM» significa **Brasil**; (3)
 **censa por NOMBRE, no por concepto** (`2049-R9`): la consulta conceptual **omite**
 los proyectos líderes en lugar de ordenarlos abajo.
+
+
+### 🔵 El obligado no puede inspeccionar el componente que le obligan a declarar — Global (added 2026-12-12, cycle 50)
+
+**La forma del plano, en una frase:** el estudio es **«fabricante»** de un
+producto cuyo **componente más privilegiado es un binario cerrado de un
+tercero** (EAC, BattlEye, ACE, GameGuard, Vanguard), y las **seis** plataformas
+de aterrizaje del plano **razonan sobre SBOM de dependencias** (`T202`).
+
+**Lo que eso implica, ordenado por lo que cuesta:**
+
+1. **Gratis y nadie lo ha hecho:** un `SECURITY.md`. **4 de 4 anti-trampa
+   abiertos no lo tienen** (`2050-R5`). Sin buzón no hay forma de **saber**, y el
+   art. 14 obliga a notificar **lo que sabes**.
+2. **Contractual, y es el cierre real:** cláusula con el proveedor del
+   anti-trampa — SBOM del componente, canal de divulgación y **aviso en plazo
+   compatible con 24 h**. Ninguna herramienta lo sustituye.
+3. **Organizativo, y es el obstáculo que esta KB no había visto:** la plataforma
+   de aterrizaje (**Dependency-Track**, **DefectDojo**) **probablemente ya está
+   desplegada en el cliente**, operada por **seguridad corporativa**, mientras la
+   decisión de embarcar el driver la toma **ingeniería de juego**. **El objeto no
+   está en el inventario porque quien lleva el inventario no sabe que existe.**
+   ⇒ **UNDÉCIMO veredicto** de `verticals/solutions.md`.
+
+**El estado del mundo abierto, medido:** el tier del **deber** está **poblado y
+es permisivo** (40 repos, ~83 % de precisión; **6 de 8 agentes MIT/Apache
+limpios**). El tier del **objeto** está **poblado y mal alineado**: **4 de 5
+piezas de ataque son MIT y 4 de 6 de defensa son copyleft** (`2050-R3`). ⇒ 🔴
+**Un plano donde lo que hay que cumplir se puede construir con piezas
+adoptables, y lo que hay que proteger no.**
+
+🥇 **Y el dato que mejor resume el pass: la pieza que lee el plazo
+correctamente tiene UNA estrella, y el portal oficial que lo lee mal es el único
+canal admitido** (`2050-R1`, `2050-R9`). **La corrección jurídica y la autoridad
+están en objetos distintos, y sólo uno de los dos es obligatorio.**
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

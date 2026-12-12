@@ -2815,3 +2815,46 @@ EMEA pide un **control** (y todavía en propuesta), APAC pide un **número**,
 Brasil **quita el objeto** a los menores y North America **pacta** el remedio
 caso por caso. **La plataforma se elige una vez; el entregable se escribe cuatro
 veces.**
+
+## 🏆 Pass 2026-12-12 (cycle 50) — el tier de **plataforma que recibe, tria y notifica la vulnerabilidad del componente privilegiado**: **seis zonas de aterrizaje alojables, cinco permisivas y todas maduras**, y el **UNDÉCIMO veredicto que esta página no había tenido — por primera vez la zona de aterrizaje probablemente YA ESTÁ DESPLEGADA en el cliente, y el obstáculo no es la licencia ni la capacidad sino que la plataforma la OPERA OTRO DEPARTAMENTO, que no sabe que el objeto existe**
+
+⚠️ **Numeración medida:** la serie de veredictos de esta página llegaba a
+**DÉCIMO** (cycle 48); el cycle 49 no reclamó ninguno. Abro en **UNDÉCIMO**.
+
+### Las seis zonas de aterrizaje, verificadas
+
+| Plataforma | Repo | Licencia | ★ | Qué resuelve del plano | Alojable |
+| --- | --- | --- | --- | --- | --- |
+| **Dependency-Track** | https://github.com/DependencyTrack/dependency-track | **Apache-2.0** | 4.614 | 🥇 **La zona de aterrizaje del plano.** Plataforma de análisis de componentes que ingiere SBOMs **de forma continua** y re-evalúa el inventario cuando aparece una vulnerabilidad nueva. **Es la única que modela «qué versión de qué componente está embarcada AHORA», que es lo que el art. 14 obliga a saber en 24 h.** | Sí, autoalojada |
+| **DefectDojo** | https://github.com/DefectDojo/django-DefectDojo | **BSD-3-Clause** | 5.387 | Gestión unificada de vulnerabilidades y orquestación DevSecOps. **El eslabón de TRIAJE y de expediente: quién decidió qué, cuándo, y con qué prueba.** Es lo más parecido a un PSIRT alojable. | Sí, autoalojada |
+| **Trivy** | https://github.com/aquasecurity/trivy | **Apache-2.0** | 40.162 | El escáner. Vulnerabilidades, secretos, *misconfig* y generación de SBOM en un binario. | Sí |
+| **Grype** | https://github.com/anchore/grype | **Apache-2.0** | 13.447 | Escáner alternativo, encaja con `syft` para el lado SBOM. | Sí |
+| **CycloneDX CLI** | https://github.com/CycloneDX/cyclonedx-cli | **Apache-2.0** | 571 | Análisis, fusión y **`diff` de SBOMs**. 🔵 **El `diff` es la pieza no obvia: deja probar que el componente privilegiado CAMBIÓ entre dos builds, que es lo que convierte «actualizamos el anti-trampa» en un hecho auditable.** | Sí |
+| **OpenVAS / Greenbone Scanner** | https://github.com/greenbone/openvas-scanner | 🔴 **GPL-2.0** | 5.003 | Escaneo de infraestructura del lado servidor del juego. **La única copyleft del tier: integrable, no revendible embebida sin cuidado.** | Sí |
+
+### 🔴 El veredicto, dicho sin adornos
+
+Las seis existen, cinco son permisivas, todas están mantenidas y varias tienen
+decenas de miles de estrellas. **No hay escasez de plataforma.** Y aun así el
+plano no se cumple, por tres razones **medidas**, no supuestas:
+
+1. **Las seis razonan sobre SBOM de dependencias.** El anti-trampa embarcado es
+   un **binario cerrado de tercero** (EAC, BattlEye, ACE de Tencent, GameGuard de
+   nProtect, Vanguard de Riot). **Un binario sin SBOM es invisible para las
+   seis**, y es justo el componente con más privilegio del sistema.
+2. **La plataforma la opera otro departamento.** Dependency-Track y DefectDojo
+   viven en el equipo de seguridad corporativa; la decisión de embarcar un
+   anti-trampa de núcleo la toma ingeniería de juego. **El objeto del plano no
+   aparece en el inventario porque quien mantiene el inventario no sabe que
+   existe.** ⇒ **El entregable no es desplegar la plataforma: es dar de alta el
+   objeto en la que ya está desplegada.** (Hermano exacto del hallazgo de
+   `enterprise` pase 51: la decisión que determina el cumplimiento la toma una
+   vez, temprano, alguien que no sabe que es una decisión jurídica.)
+3. **La última milla es manual por diseño.** La Single Reporting Platform de
+   ENISA **no tiene API** (`2050-R9`). Se automatiza la detección, el triaje y el
+   borrador; **la presentación la hace una persona**. Cualquier promesa de
+   «notificación CRA automática de punta a punta» es falsa hoy.
+
+🟢 **Y ninguna de las seis nació en videojuego** — el undécimo pass consecutivo
+en que la zona de aterrizaje del plano es de fuera del sector. Ver **Receta
+180** para el montaje concreto.

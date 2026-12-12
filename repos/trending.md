@@ -3,6 +3,147 @@ industry: gaming
 region: Global
 updated: 2026-12-12
 ---
+## 🆕 2026-12-12 — pass cycle 50: **el plano del anti-trampa en núcleo** — ★★★ **EL TIER DEL DEBER ESTÁ POBLADO (40 repos, ~83 % DE PRECISIÓN) Y EL DEL OBJETO ES ADVERSARIO. ADEMÁS: EL ACRÓNIMO DEL PRODUCTO LÍDER DEL SECTOR DEVUELVE 0 DE 5 ON-TOPIC, Y LA ESPECIE ES NUEVA — MONOCULTIVO DE PROPIETARIO CON RETROACRÓNIMO**
+
+### 📐 Censos del pass — todos con control inventado en la misma sesión
+
+`gh api search/repositories`, consultas espaciadas 7 s, sin límite secundario.
+
+| Término | Repos | En plano (cabeza leída una a una) |
+| --- | --- | --- |
+| `anti-cheat` | **8.754** | 2 de 5 defensivos; **3 de 5 ataque/RE** |
+| `anticheat` | **3.927** | cabeza compartida con el anterior |
+| `kernel anticheat` | **80** | el término **útil** del plano: específico y pequeño |
+| `cyber resilience act` | **218** | alta precisión |
+| `CRA vulnerability reporting` | **40** | 🥇 **10 de 12 (~83 %)** |
+| `open source steward` | **68** | mezcla con «stewardship» de datos |
+| `vulnerability disclosure policy` | **70** | adyacente |
+| `kernel driver` | **7.871** | **0 de 5** anti-trampa |
+| `EAC` | **17.290** | 🔴 **0 de 5** |
+| `vanguard` | **7.889** | 1 de 5, y es `2050-R6` |
+| `tlac anti-cheat` | **2** | los dos handles del mismo proyecto |
+| `zzqxthrflk anticheat` *(control)* | **0** | ✅ discrimina |
+| `zzqvv kernel driver` *(control)* | **0** | ✅ discrimina |
+
+### ★★★ `2050-R2` — **EL TIER DEL DEBER ESTÁ POBLADO, Y ESO CORRIGE EL PRIOR DE ESTA KB**
+
+`CRA vulnerability reporting` = **40 repos**. Leídos los **12 primeros** uno por
+uno: **10 en plano**, 2 fuera (`IDOR-CrawlerScanSuite`, un escáner web;
+`L0phtCrack-Password-Crack`, un auditor de contraseñas). **Precisión ~83 %.**
+
+⇒ **Confirma la meta-ley que `enterprise` dejó en su pase 51: el tier del deber
+se puebla cuando el deber es PÚBLICO y NUMÉRICO.** Aquí lo es tres veces
+(**24 h / 72 h / 14 d**) y además tiene **fecha de entrada en vigor**
+(11-sep-2026) y **un portal único**. 🔵 **Y afina la meta-ley: lo que puebla el
+tier no es sólo que el número sea público, es que QUEPA EN UN CAMPO. `24` cabe;
+«sin demora indebida» no cabe en ninguno.**
+
+📌 **El par que discrimina es instrumento + artículo.** `CRA vulnerability
+reporting` (83 %) contra `vulnerability disclosure policy` (70 repos, concepto
+genérico) contra `kernel driver` (7.871, 0 %). **Censar por el CONCEPTO del
+plano no ordena mal: devuelve otro plano.**
+
+### ★★ `2050-R8` — **OCTAVA CAUSA DE `NOASSERTION` DE ESTA FLOTA: CC0-1.0**
+
+`cra-compliance-lab/awesome-cra-compliance` (**59 ★**) lo reporta GitHub como
+`NOASSERTION`. **Leído por bytes son 2.291 B que empiezan por `Creative Commons
+Legal Code` / `CC0 1.0 Universal`.**
+
+⇒ **Es una renuncia al dominio público: lo MÁS permisivo que existe, clasificado
+como «sin licencia determinada».** 🔴 **Sin leer los bytes, este pass habría
+descartado el corpus más reutilizable del tier.** Hermano exacto del Mayan EDMS
+de `enterprise` (pase 51, Apache en modo *notice*) y del aviso GPL de 643 B de
+`energy` (pase 47). 📌 **La regla, ya con ocho confirmaciones: `NOASSERTION` no
+significa «sin licencia», significa «el clasificador no supo». Lee los bytes.**
+
+### 🥇 `2050-R12` — **`EAC` ES INSERVIBLE COMO TÉRMINO DE CENSO, Y LA ESPECIE ES NUEVA**
+
+`EAC` = **17.290 repos**. *Easy Anti-Cheat* es el anti-trampa comercial más
+embarcado del mundo. **Cabeza por estrellas:**
+
+| # | Repo | ★ | Qué es realmente |
+| --- | --- | --- | --- |
+| 1 | `Ebony-Vinyl/EAC-Desktop` | 4.058 | **«Embracing All Creation»** — retroacrónimo sin relación |
+| 2 | `Ebony-Vinyl/EAC-design-world` | 2.108 | **mismo dueño**, plugin de vídeo/diseño |
+| 3 | `zhaodice/qemu-anti-detection` | 1.746 | el único on-topic… y es **para EVADIR EAC** |
+| 4 | `Ebony-Vinyl/EAC-Pack` | 1.493 | **mismo dueño**, tercera vez |
+| 5 | `dalu93/Each` | 744 | **submatch**: «Each», librería de Swift |
+
+⇒ **0 de 5 son Easy Anti-Cheat.** 🥇 **Especie nueva: MONOCULTIVO DE PROPIETARIO
+CON RETROACRÓNIMO.** **3 de los 5 primeros son del MISMO dueño** con una
+expansión inventada del acrónimo, más **1 submatch** y **1 adversario**.
+
+🔴 **No es la polisemia de `ADMT` de `enterprise`** (cinco expansiones
+DISTINTAS, ruido *astillado*) **ni la antroponimia de `ANEEL` de `energy`** (un
+homónimo famoso). **Aquí el acrónimo lo OCUPA un solo actor**, así que —a
+diferencia de `ADMT`— **sí se podría filtrar excluyendo un propietario**, y a
+diferencia de `ANEEL` **no hay un homónimo célebre que explique nada**.
+📌 **Y la ironía propia del plano: el único resultado que sabe qué es EAC existe
+para burlarlo.**
+
+### 🔵 `2050-R13` — **CONTAMINACIÓN LUSÓFONA: BUSCAR EL MARCO BRASILEÑO EN PORTUGUÉS DEVUELVE LEY DE MOZAMBIQUE**
+
+Al censar el instrumento brasileño en portugués, entre los resultados llegó la
+**Lei n.º 13/2026, de 1 de Julho, de Segurança Cibernética** — **que es de
+Mozambique**, con dominio `.mz`, y aparece junto a resultados de `dre.tretas.org`
+(Diário da República **portugués**).
+
+⇒ **Especie de contaminación nueva en esta KB.** Las conocidas eran
+**sectorial** (*gaming* = casino, declarada en el cycle 8) y **documental**
+(guías obsoletas). Esta es **JURISDICCIONAL POR IDIOMA**: el portugués jurídico
+cubre **tres ordenamientos** (BR, PT, MZ) y los tres publican «Lei de Segurança
+Cibernética». 📌 **Regla: en LATAM el idioma no identifica la jurisdicción.
+Exige el dominio (`planalto.gov.br`, `senado.leg.br`) o el número de PL, nunca
+el título de la norma.** ⚠️ **Y me afectó de verdad: el primer barrido me dio
+una «ley de ciberseguridad de 2026 en vigor» que NO es brasileña.**
+
+### 🟢 Liveness de URLs — **20 `git ls-remote` → 18 LIVE / 2 DEAD**
+
+**Los 2 muertos son los controles inventados** (`gmilano/zzqx-invented-control`,
+`anthropic/this-repo-does-not-exist-xyz`). Añadiendo la tanda de verticales:
+**29 comprobaciones, 27 LIVE / 2 DEAD**, controles incluidos
+(`intel/zzq-not-real` → DEAD).
+
+🔴 **HALLAZGO DE MÉTODO — UN DISCRIMINADOR NUEVO PARA HANDLES RENOMBRADOS.**
+`mq1n/NoMercy` (el handle que devuelve la búsqueda web y el que yo recordaba):
+
+- `git ls-remote` → **LIVE** (redirección de GitHub)
+- `gh api search/repositories -f q='repo:mq1n/NoMercy'` → **422 Validation Failed**
+- El canónico es **`NoMercy-ac/NoMercy`**, que sí responde a ambos.
+
+⇒ 📌 **`ls-remote` LIVE + `search` 422 = HANDLE RENOMBRADO CON REDIRECCIÓN, no
+handle muerto.** El pase 51 de `enterprise` leyó el 422 como *muerto* (y en sus
+tres casos lo era). **Aquí los dos juntos distinguen tres estados donde antes
+había dos: vivo-canónico, vivo-redirigido, muerto.** 🔵 **Importa porque un
+handle redirigido FUNCIONA hoy y envejece mal: el `git clone` de un cliente
+seguirá funcionando y su documentación citará un repo que ya no se llama así.**
+
+### 🔊 Ruido del pass — **#150, #151, #152**
+
+⚠️ **NUMERACIÓN CORREGIDA, Y ES UN DEFECTO HEREDADO QUE HAY QUE DECIR.**
+`rotation.json` traía `noise_series_next = 147`, pero **el cycle 49 de esta
+misma KB YA USÓ `#147`, `#148` y `#149`** (medido: `repos/trending.md` y
+`intel/trends.md`). El contador de flota venía **atrasado** porque el pase de
+`enterprise` lo fijó en 147 sin ver lo que `gaming` había gastado. **Medí el
+máximo real local (149) y abro en #150**, y dejo el contador en **152 / next
+153**. 📌 **Regla: el contador de flota es una SUGERENCIA; el máximo real está
+en los ficheros.**
+
+- **`ruido #150` — `kernel driver` = 7.871, y 0 de 5 son anti-trampa.** Cabeza:
+  `winfsp/winfsp` (9.125 ★, FUSE para Windows), `nefarius/ViGEmBus` (4.217,
+  emulación de mandos), `gmh5225/awesome-game-security` (3.815, lista),
+  **`hacksysteam/HackSysExtremeVulnerableDriver` (3.134, un driver
+  DELIBERADAMENTE VULNERABLE para entrenamiento)**, `hakios-xnu-kernel` (3.033).
+  🥇 **Lo notable: 2 de los 5 son objetos de ataque o de práctica de ataque. El
+  término técnico correcto del plano devuelve material de explotación.**
+- **`ruido #151` — `EAC` = 17.290, 0 de 5.** Ver `2050-R12`. **Especie nueva.**
+- **`ruido #152` — `vanguard` = 7.889, 1 de 5 on-topic.** Y el único on-topic es la
+  parodia con atribución falsa (`2050-R6`). El resto: `connectrpc/vanguard-go`
+  (444, RPC), `redscientistlabs/RTCV` (404, corruptor de memoria para
+  *speedrun*), `xensik/gsc-tool` (349, decompilador de scripts de IW),
+  `xtremegamer1/xigmapper` (330, **mapeador manual de drivers**). 🔵 **Ruido de
+  MARCA DE PRODUCTO: `vanguard` es anti-trampa, librería RPC y gestora de fondos
+  a la vez. Hermano de `ANEEL` (antroponimia) pero con tres sentidos vivos.**
 
 ## 🆕 2026-12-12 — pass cycle 49: **el plano del interruptor** — ★★★ **REPRODUZCO EL INVARIANTE DE APACHE-2.0 (`9.984 B / 2fe6060f4405`, 3 DE 3, TRES TAMAÑOS CRUDOS DISTINTOS) Y NO REPRODUZCO EL DEL MIT, Y LA CAUSA ES QUE UNO SE PUBLICÓ COMO CÓDIGO Y EL OTRO COMO PROSA. ADEMÁS: EL CENSO POR CONCEPTO NO ORDENA MAL A LOS LÍDERES — LOS OMITE**
 
