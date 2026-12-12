@@ -7462,3 +7462,74 @@ proveedor del anti-trampa. Ver **Receta 180**.
 alterado** y ninguno copyleft. **Es el tier más permisivo que esta página ha
 medido en un plano de deber** — y contrasta de forma violenta con el tier de
 *implementación* de anti-trampa, donde la defensa es copyleft (`2050-R3`).
+
+## 🔴 Lo más importante del pass 2026-12-12 (cycle 51): **el plano del CAMINO DE VUELTA** — el tier del deber está **VACÍO** aunque el deber sea más antiguo que el del cycle 50, y la **18ª lección: `NOASSERTION` se resolvió de TRES maneras distintas en UN SOLO censo**
+
+**El plano.** El cycle 50 tabuló el componente que **impone** la sanción. Este
+tabula lo que se le debe **al sancionado**: la reclamación interna, la vía
+extrajudicial y la reversión. **Censo de virginidad ANTES de buscar**, sobre
+**49.623 líneas**: `redress` **0**, `account ban` **0**, `due process` **0**,
+`trusted flagger` **0**, `Article 28` **0**, `moderation SLA` **0**,
+`appeal` **5**.
+
+🔴 **Advertencia de lectura, y es el hecho central de esta tabla: NO hay ocho
+agentes del deber como en el cycle 50. Hay CUATRO piezas en plano y ninguna es
+un agente de recurso.** `DSA Article 20 internal complaint` devuelve **0 repos**.
+**Escribo las filas que medí y digo cuántas son, en lugar de rellenar hasta
+cinco con software que no hace esto** — que es la regla de esta KB desde el
+cycle 33.
+
+### El tier del DEBER — cuatro piezas, y las cuatro son de TRANSPARENCIA, no de recurso
+
+| Pieza | Repo | Licencia (medida por bytes) | ★ | Qué hace en el plano |
+| --- | --- | --- | --- | --- |
+| **rationale** | https://github.com/afkzonagroup/rationale | **Apache-2.0** (11.358 B → TERMS **9.984 B** / `2fe6060f4405`) | 0 | 🥇 **La única pieza que escribe hacia el regulador:** SDK para **presentar** *statements of reasons* a la base de datos de transparencia de la Comisión. Es el art. 17 (motivar), no el art. 20 (oír el recurso). |
+| **eu-dsa-transparency-db-sor-data-downloader** | https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader | **Apache-2.0** (11.357 B → TERMS **9.984 B** / `2fe6060f4405`) | 1 | Descarga y convierte los *statements of reasons* publicados. **Lectura del corpus ajeno: sirve para calibrar qué motivan otros, no para tramitar lo tuyo.** |
+| **eu-dsa** | https://github.com/bytepotato-ug/eu-dsa | **MIT** (1.056 B, cláusulas **completas**) | 0 | Kit de cumplimiento DSA que nombra *statement of reasons*. **Es el más cercano al plano y tiene 0 ★: el tier no está consolidado, está naciendo.** |
+| **keel-moderation** | https://github.com/keel-foundation/keel-moderation | **AGPL-3.0** (34.523 B → normalizado **33.690 B** / `2cd0fb7883a3`) | 0 | 🔵 **El único que nombra `appeals` Y `audit ledger` juntos** — señales, casos, recursos y libro de auditoría. ⚠️ **AGPL: inservible como base de producto cerrado de cliente.** |
+
+### El tier del RECURSO REALMENTE EXISTENTE — y no es regulatorio, es **comunitario**
+
+🥇 **Esto es el acierto de `P1` y conviene leerlo bien (`2051-R12`): el censo
+`ban appeal` devuelve 638 repos y la cabeza son CINCO formularios de apelación de
+Discord y Roblox.** No son software fuera de tema —**son exactamente herramientas
+de recurso**— pero **su acoplamiento regulatorio es cero**: ninguno conoce un
+plazo, un motivo tipificado ni una reversión probable. ⇒ 📌 **`2051-R12` es una
+especie nueva en la taxonomía de censos de esta KB: no es «cabeza fuera de
+plano» (como `anti-cheat` en el cycle 50, donde la cabeza era software
+ADVERSARIO) ni «cabeza en plano». Es CABEZA EN EL OBJETO Y FUERA DEL DEBER: hace
+exactamente lo que el plano nombra, sin saber que existe una norma que lo
+exige.**
+
+| Pieza | Repo | Licencia (medida por bytes) | ★ | Qué hace en el plano |
+| --- | --- | --- | --- | --- |
+| **discord-ban-appeals** | https://github.com/sylveon/discord-ban-appeals | **MIT** (1.072 B, completas) | 140 | El más usado del tier: página de apelación con **OAuth2**, de modo que **el que apela está autenticado como el que fue expulsado**. 🥇 **Esa es la única pieza difícil del art. 20 que ya está resuelta en abierto: la identidad del recurrente.** |
+| **discord-ban-appeal** | https://github.com/jcsumlin/discord-ban-appeal | **MIT** (1.063 B, completas) | 62 | Aplicación ReactJS equivalente, con formulario y encaminamiento al servidor. |
+| **rbx-enforcement-ban-tool** | https://github.com/Tokyo17S0/rbx-enforcement-ban-tool | **MIT** (1.065 B, completas) | 8 | 🔵 **El único del tier que es de un ENTORNO DE JUEGO y no de un chat** (Roblox, autoalojado en Bun + TypeScript). **Es el punto de partida más cercano a un título real.** |
+| **Discord-Ban-Appeal-Manager** | https://github.com/furSUDO/Discord-Ban-Appeal-Manager | **AGPL-3.0** (34.523 B) | 12 | Gestión del lado del moderador: la **cola**, que es la mitad que los formularios no cubren. ⚠️ **AGPL.** |
+| **ban-appeals** | https://github.com/DiscordSafe/ban-appeals | **MIT** (1.072 B, completas) | 3 | Formulario mínimo; útil como referencia de superficie, no como base. |
+
+### 🔴 Lo que NINGUNA de las nueve hace, y es el centro comercial del plano
+
+Las nueve o **motivan hacia el regulador** o **recogen el formulario del
+usuario**. **Ninguna** sostiene las tres obligaciones que el art. 20 exige de
+verdad: **(1)** probar que la ventana estuvo **abierta seis meses** desde el
+día en que se informó al usuario; **(2)** acreditar tramitación **«no
+arbitraria»**, que es un requisito sobre **el procedimiento**, no sobre el
+resultado; **(3)** ejecutar la **reversión sin demora indebida** y dejarla
+trazada. ⇒ **El amarre no se compra: se monta sobre un *helpdesk* alojable
+(ver `verticals/solutions.md`) con las Recetas 188-189.**
+
+🥇🥇 **LA 18ª LECCIÓN, Y ES DE LICENCIA (`2051-R4`): `NOASSERTION` se resolvió
+de TRES maneras en UN censo de ocho plataformas, y ninguna era «sin licencia».**
+`bluesky-social/ozone` → **MIT/Apache-2.0 DUAL a elección** (307 B: es una
+**referencia** válida, no un cuerpo mutilado) ⇒ **permisivo y embarcable**;
+`chatwoot/chatwoot` (41.354 ★) → **open-core** con `enterprise/` propietario, la
+**misma especie que el `2049-R8`** de `growthbook`, ahora confirmada como
+**repetible**; `Peppermint-Lab/peppermint` (3.156 ★) → **open-core comercial**.
+⇒ 📌 **`enterprise` (pase 52) dejó que `NOASSERTION` es «bandera roja
+comercial»: queda CONFIRMADO en 2 de 3 y FALSADO en 1 de 3 — porque uno de los
+tres esconde el mejor resultado posible.** 🔴 **Y el fallo de sonda que lo
+acompaña (`2051-R8`): mi primer barrido declaró «peppermint no tiene fichero de
+licencia». Lo tiene, y se llama `license` EN MINÚSCULA. La CAJA DEL NOMBRE es un
+cuarto eje de fallo de sonda, junto a host, repo y rama.**

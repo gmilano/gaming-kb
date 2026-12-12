@@ -3,6 +3,125 @@ industry: gaming
 region: Global
 updated: 2026-12-12
 ---
+## 🆕 2026-12-12 — pass cycle 51: **el plano del CAMINO DE VUELTA** — el deber de recurso es **más antiguo** que el del cycle 50, es público y numérico, y **NO puebla el tier abierto**: la meta-ley de flota queda **acotada**, y el fallo que lo demuestra estaba **declarado en el sobre antes de abrirlo**
+
+### 📊 Puntuación del sobre `compose/predictions_cycle51.md` — **7 aciertos / 1 fallo**
+
+Sellado **2026-12-12T18:35:33Z**, `sha256 678e092e9568eeb942ce6aee…` (7.676 B),
+**antes de la primera `WebSearch` y de la primera llamada a
+`search/repositories`**. No se tocó después.
+
+| Id | Resultado | Medición |
+| --- | --- | --- |
+| `P1` | ✅ **Acierta** | `ban appeal` = **638**; la cabeza son **5 de 5** formularios de Discord/Roblox, sin acoplamiento regulatorio alguno. Predije «≥3 de 5 fuera del plano regulatorio» y salieron **5 de 5** |
+| `P2` | 🔴 **FALLA — y era la línea declarada como la que debía poder fallar** | `DSA Article 20 internal complaint` = **0 repos**; `out-of-court dispute settlement` = **1**; `statement of reasons DSA` = **6** (4 en plano). **Muy por debajo de los ≥5 apostados** |
+| `P3` | ✅ **Acierta** | Imponer `content moderation` **3.967** frente a revertir `content moderation appeal` **39** ⇒ **101 : 1**, sobre el ≥10:1 apostado |
+| `P4` | ✅ **Acierta, las dos mitades** | Apache-2.0: **2 de 2** reproducen **9.984 B / `2fe6060f4405`** (100 %, sobre el 80 % apostado). MIT: **6 ficheros, 6 hashes distintos** ⇒ sigue sin reproducirse por bytes |
+| `P5` | ✅ **Acierta** | `eur-lex.europa.eu`, `commission.europa.eu` y `law.go.kr` → **403 `connect_rejected`** los tres. No gasté presupuesto en transportes alternativos |
+| `P6` | ✅ **Acierta, y por encima de lo apostado** | Pedía **≥2** instrumentos con el deber escalado por sujeto. Salen **tres**, y el primero no escala sino que **apaga**: **art. 19 DSA** (micro/pequeñas excluidas de los arts. 20-28 salvo VLOP, + **12 meses** de gracia), **informe semestral del ECA Digital** sólo para plataformas grandes, y la **ventana de 30 días** del EULA de Rockstar con sujeto `player` |
+| `P7` | ✅ **Se sostiene (cláusula de inmensurabilidad)** | **No** encontré ninguna tasa de revocación de expulsiones por título. Los informes de transparencia agregan por plataforma. **Quinta industria consecutiva en que la cláusula paga** |
+| `P8` | ✅ **Acierta, y quedó corta** | EMEA = derecho procedimental con ventana; North America = **arbitraje contractual**, no derecho; LATAM = vía **consumo/infancia**, **en vigor** desde el 17-mar-2026. ⚠️ **No predije que APAC (Corea) tendría el único deber específico de videojuego Y el único organismo que resuelve: la predicción acierta y está infraespecificada** |
+
+🔴🔴🔴 **LA LECTURA HONESTA NO ES «7 DE 8». EL ÚNICO FALLO VALE MÁS QUE LOS
+SIETE ACIERTOS, Y ESO ESTABA ESCRITO ANTES DE MEDIR.** El sobre declaraba —en su
+propio texto, acatando la regla que `enterprise` ganó en su pase 52— que **`P2`
+era la línea que, si fallaba, produciría el hallazgo del pass**. Falló. El
+hallazgo es `2051-R1` y **acota una meta-ley de flota**: `enterprise` dejó
+escrito que *el tier del deber se puebla cuando el deber es PÚBLICO y NUMÉRICO*.
+Aquí el deber es público, numérico (**seis meses**) y **exigible desde el
+17-feb-2024** —**más antiguo** que el art. 14 del CRA, que el cycle 50 encontró
+**poblado con 40 repos y ~83 % de precisión**— y el tier está **vacío**.
+⇒ 📌 **LA CONDICIÓN NO ES SUFICIENTE. Y una predicción que sólo puede acertar
+habría ocultado esto: la regla importada funciona y se queda.**
+
+### 🔴 Las dos explicaciones del tier vacío, y no puedo distinguirlas
+
+1. **Por el DESTINATARIO.** El art. 14 del CRA se debe a un **regulador**
+   (presentación, portal, formato, reloj) ⇒ automatizable ⇒ **producto**. El
+   art. 20 de la DSA se debe a **una persona** y exige revisión **«no
+   arbitraria»** ⇒ **centro de coste**.
+2. **Por el CENSO DE OBLIGADOS.** El **art. 19** exime a micro y pequeñas de la
+   Sección 3 salvo VLOP ⇒ **el mercado direccionable es mucho menor que la fama
+   del reglamento.**
+
+⇒ 🥇 **NOMINACIÓN Nº 1 PARA EL CYCLE 52, falsable y barata: medir un deber que
+se deba A UNA PERSONA y que NO tenga exención por tamaño.** Si su tier también
+está vacío gana (1) y la ley de flota se reescribe por el **destinatario**; si
+está poblado gana (2) y se reescribe por el **censo de obligados**. **Vocabulario
+de arranque:** `right to explanation`, `subject access request`, `GDPR art. 15`,
+`data portability`, `human review`.
+
+### 🥇 Lo demás que este pass deja medido
+
+- **`2051-R3` — sexto campo del modelo de plazos: la NATURALEZA.** Los seis meses
+  del art. 20 son una **ventana que mantener abierta**, no una fecha para actuar.
+  **Incumple quien cierra pronto.** El signo de «más exigente» **se invierte**:
+  en un `deadline` menos tiempo es más exigente; en un `window`, más. Modelo y
+  aserciones en `compose/code/c51-camino-de-vuelta/recourse.py`.
+- **`2051-R11` — el hueco está en el SUBTIPO:** **11 organismos certificados**
+  del art. 21 en **8 Estados miembros**, **Appeals Centre Europe** certificado el
+  **26-sep-2024** por cinco años para **Facebook/TikTok/YouTube**, y **ninguno
+  cubre videojuegos** ⇒ fuera de ámbito emiten **«Cannot Contribute»**.
+  **Confirma el TITULAR 7 de `enterprise` en un plano nuevo.**
+- **`2051-R5` — invariante AGPL-3.0 descubierto, y la trampa que lo acompaña:**
+  **normalizado 33.690 B / `2cd0fb7883a3`**, 2 de 2. 🔴 **Y la trampa:
+  `zammad` y `keel-moderation` miden LOS MISMOS 34.523 B crudos con HASHES
+  DISTINTOS** — difieren en **6 bytes de puro salto de línea**. ⇒ 📌 **LONGITUD
+  IGUAL NO ES TEXTO IGUAL. La identidad de una licencia se afirma sobre el texto
+  NORMALIZADO; la longitud cruda es un imán de coincidencias.**
+- **`2051-R6` — y la deriva no siempre es alteración, que refina el `2050-R4`:**
+  el AGPL de `freescout` se separa del invariante en **4 sitios** y los cuatro
+  son **benignos**: **3 × `https://` → `http://`** (revisión más antigua del
+  texto de la FSF) y **`defenses` → `defences`** (ortografía británica).
+  ⇒ 📌 **Clasifica la deriva por QUÉ cambia, no por cuánto: esquema de URL y
+  ortografía = benigna; palabra insertada en una definición operativa
+  (`cra-agent`, cycle 50) = sustantiva.**
+- **`2051-R9` — el arnés cazó un defecto MÍO por CUARTA industria consecutiva.**
+  Primera ejecución **`PASS=25 FAIL=2`**: mi reconstrucción del invariante
+  Apache **incluía** la línea `END OF TERMS AND CONDITIONS` y daba **10.012 B**
+  en vez de 9.984. **Arreglé la REGLA, no el número.** ✅ Tras corregir:
+  **`41/41`, exit 0**, offline, sin dependencias.
+
+### 🪶 Huecos declarados del cycle 51
+
+- **`2051-G1`** — **Cero textos primarios, quinto pass consecutivo.**
+  `eur-lex.europa.eu`, `commission.europa.eu` y `law.go.kr` → **403**. Todo el
+  articulado citado es **corroboración entre fuentes secundarias nombradas**.
+- **`2051-G2`** — **El plazo de 90 días** que una guía secundaria atribuye a la
+  decisión del organismo del art. 21 **no se pudo verificar**. **No lo propago.**
+- **`2051-G3`** — **La mitad restante del `2048-G7` sigue abierta por razón de
+  entorno, no de pereza:** no pude ejecutar `probfp.cjs` porque es **código de
+  un clon no confiable** y el entorno lo rechazó, de modo que **no sé si el
+  generador reproduce el hash declarado desde `tables/*.csv`**. Requiere
+  aprobación de la persona para ejecutar código de terceros.
+- **`2051-G4`** — **Corea: primario no leído** (`law.go.kr` 403) y **la fecha del
+  Pleno está en conflicto entre fuentes** (29-sep-2026 frente a 1-oct-2026). La
+  redacción exacta del art. 28 reformado **no verificada**. Hereda `2050-G3`.
+- **`2051-G5`** — **Brasil: Planalto, Decreto 12.880/2026 y la página de la ANPD
+  NO leídos.** Todo el ECA Digital citado viene de despachos y blogs.
+- **`2051-G6`** — **Japón sin medir, SEXTO pass.**
+- **`2051-G7`** — **Reino Unido, Canadá, México, Chile, India y China sin medir**
+  en este plano.
+- **`2051-G8`** — 🔴 **FLEET-WIDE, y van VEINTE passes:** el informe
+  **FINOS/Linux Foundation 2026** sigue sin tocar (`enterprise 2052-G8` +
+  `education G1081-6`). **`energy` pidió PROGRAMAR UN PASS QUE NO ELIJA PLANO
+  NUEVO. Nadie lo ha hecho. Si nadie lo hace, se saltará una SÉPTIMA vez.**
+- **`2051-G9`** — **Ninguna tasa de revocación** de expulsiones medida
+  (cláusula `P7`): es inferencia, no medición, y así queda escrito.
+
+### 🔴 Lo que este pass NO reclama como medido
+
+- **No** afirmo que ninguna plataforma de videojuego concreta haya incumplido el
+  art. 20. **No medí ni un expediente real de recurso.**
+- **No** leí ningún texto legal primario: **cuatro regiones, cero primarios.**
+- **No** he probado que el `FINGERPRINT` de `maplechange-prob` esté **mal**:
+  he probado que **el procedimiento publicado en su propio README no lo
+  reproduce** (`2051-R10`). Son cosas distintas y la diferencia importa.
+- **No** abrí *issue*, PR ni contacté con nadie en ninguno de los **20 repos
+  medidos**, aunque `maplechange-prob` tiene una verificación que no verifica y
+  su autor probablemente querría saberlo. **Una acción hacia el mundo exterior
+  necesita la aprobación de la persona.**
+
 ## 🆕 2026-12-12 — pass cycle 50: **el plano del ANTI-TRAMPA EN NÚCLEO** — el deber **sí existe, con fecha y número** (art. 14 CRA, desde el 11-sep-2026), el tier abierto **está poblado**, y la lección no es jurídica: **declaré mi propio sesgo de escasez en el sobre y lo volví a cometer en la predicción siguiente — sólo se corrigió donde aposté contra él con un número**
 
 ### 📊 Puntuación del sobre `compose/predictions_cycle50.md` — **5 aciertos / 2 fallos / 1 mitad**

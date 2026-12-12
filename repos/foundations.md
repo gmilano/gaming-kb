@@ -3627,3 +3627,79 @@ cabeza de drivers genéricos y de drivers vulnerables a propósito). Lo que
 discrimina es **el par instrumento+artículo** —`CRA vulnerability reporting`,
 40 repos, ~83 % de precisión— confirmando la meta-ley que `enterprise` dejó
 escrita en su pase 51.
+
+## 🏆 Pass 2026-12-12 (cycle 51) — fundaciones del **plano del camino de vuelta**: identidad del recurrente → cola → motivación → corpus de calibración → libro de auditoría
+
+**Virgen medido ANTES de abrir el plano**, sobre **49.623 líneas**: `redress`
+**0**, `account ban` **0**, `due process` **0**, `trusted flagger` **0**,
+`Article 28` **0**, `moderation SLA` **0**, `self-exclusion` **0**,
+`minor protection` **0**, `resale`/`secondhand` **0**,
+`notice and action` **1**, `appeal` **5**. 🔵 **Lo que NO era virgen se declara:**
+`DSA` **71** —pero **nunca** sobre los arts. 17/20/21—, `parental` **82**,
+`loot box` **80**, `tutor` **47**, `VLOP` **7**, `refund` **6**.
+
+🔴 **Y la fundación honesta de este plano es que NO HAY CINCO REPOS
+FUNDACIONALES DE RECURSO.** Hay **cinco piezas que resuelven cada una un tramo**,
+y ninguna es del tramo central. Las escribo así, por tramo, en lugar de
+presentarlas como un tier consolidado que no existe.
+
+| Tramo del camino de vuelta | Repo | Licencia (byte-leída) | ★ | Qué resuelve, y qué NO |
+| --- | --- | --- | --- | --- |
+| **1. Identidad del recurrente** | https://github.com/sylveon/discord-ban-appeals | **MIT** (1.072 B, cláusulas completas) | 140 | 🥇 **El único tramo difícil que ya está resuelto en abierto:** OAuth2 ⇒ **el que apela se prueba como el que fue expulsado.** NO conoce plazo ni motivo tipificado |
+| **2. Cola del moderador** | https://github.com/furSUDO/Discord-Ban-Appeal-Manager | **AGPL-3.0** (34.523 B) | 12 | La mitad que los formularios no cubren: tramitación y estado. ⚠️ **AGPL ⇒ no es base de producto cerrado** |
+| **3. Motivación hacia el regulador** | https://github.com/afkzonagroup/rationale | **Apache-2.0** (11.358 B → TERMS **9.984 B** / `2fe6060f4405`) | 0 | Presenta *statements of reasons* a la base de la Comisión. **Es el art. 17, no el art. 20** |
+| **4. Corpus de calibración** | https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader | **Apache-2.0** (11.357 B → TERMS **9.984 B** / `2fe6060f4405`) | 1 | Descarga y convierte los SoR publicados ⇒ **permite ver cómo motivan otros antes de escribir tu propia plantilla.** No tramita nada |
+| **5. Libro de auditoría del caso** | https://github.com/keel-foundation/keel-moderation | **AGPL-3.0** (34.523 B → norm. **33.690 B** / `2cd0fb7883a3`) | 0 | El único que nombra `appeals` **y** `audit ledger` juntos. ⚠️ **AGPL** |
+| 🔵 Entorno de JUEGO (no de chat) | https://github.com/Tokyo17S0/rbx-enforcement-ban-tool | **MIT** (1.065 B, completas) | 8 | Roblox, autoalojado (Bun + TS). **El punto de partida más cercano a un título real** |
+| 🔵 Base de transparencia de la UE | https://github.com/digital-services-act/transparency-database | **GPL-2.0 por insignia** ⚠️ **fichero NO localizado en 10 rutas** | 55 | El repo más estrellado del plano. ⚠️ **No pude leer su licencia por bytes: la insignia dice GPL-2.0 y el fichero no está en la raíz** |
+| 🔵 Extracción por plataforma | https://github.com/MrBoombastic/DSAcord | **MIT** (`LICENSE.md` 1.069 B, completas) | 1 | Baja los datos de una plataforma concreta de la base de transparencia |
+
+🔵 **Y uno que parecía del plano y NO lo es, dicho con la razón:**
+https://github.com/lovon-spec/intendment (**MIT**, 1.067 B, completas, 0 ★) es
+el **único** resultado de `out-of-court dispute settlement` en todo GitHub, y
+**es de sistemas de disputa optimistas de *rollups*** — resolución extrajudicial
+**entre contratos**, no entre una plataforma y una persona. ⚠️ **Su dueño tiene
+43 repos**, censado antes de citarlo (nominación nº 5 de `enterprise`).
+
+🥇🥇 **LA FUNDACIÓN QUE FALTA, Y ES LA QUE SE VENDE.** Los ocho repos cubren
+**identidad, cola, motivación, corpus y libro**. **Ninguno** sostiene las tres
+obligaciones operativas del art. 20: **probar la ventana de seis meses abierta
+desde el día del aviso**, **acreditar tramitación «no arbitraria»** (requisito
+sobre el **procedimiento**, no sobre el resultado) y **ejecutar la reversión sin
+demora indebida**. ⇒ **Eso no se compra: se monta, y el sitio donde se monta es
+un *helpdesk* alojable.** Ver `verticals/solutions.md` y **Recetas 188-189**.
+
+### 🔴 `2048-G7` CERRADO A MEDIAS, tras TRES passes de aplazamiento — y el resultado es peor de lo que el hueco suponía (`2051-R10`)
+
+El `2048-G7` (reabierto como `2049-G5` y `2050-G7`) pedía **regenerar la cadena
+canónica de `gameneo/maplechange-prob` para aislar en qué se separan
+`prob-table.txt` y `FINGERPRINT`**. Medido, sin ejecutar nada del clon:
+
+- **La regla está documentada en el propio README** (línea 27): cadena = primera
+  línea `mc-prob-v6` + las siguientes **ordenadas por bytes UTF-8**, unidas por
+  salto de línea, **sin salto final**. La cadena de pergaminos = `mc-prob-scroll-v5`
+  + **sólo** las líneas con prefijo `S|`, `T|`, `M|rare…`, `F|`, `R|`, `L|`,
+  `C|starforce…`, `E|`, `V|`, `C|lvup…`, misma regla.
+- 🟢 **La ESTRUCTURA reproduce exactamente.** El cuerpo **ya viene ordenado por
+  bytes** (comprobado: `body == sorted(body)`). **Cadena v6: 1.794 líneas,
+  declaradas 1.794.** **Cadena de pergaminos reconstruida por el filtro de
+  prefijos del README: 284 líneas, declaradas 284.** ⇒ **Acertar 284/284 con un
+  filtro reconstruido no es casualidad: la regla de selección está bien leída.**
+- 🔴 **Y NINGUNO de los dos `sha256` declarados reproduce.** Probadas **3
+  envolturas** (cabecera+cuerpo sin salto final, con salto final, y cuerpo
+  solo): v6 da `bcea1747fec2…` frente al declarado `790decaadc7d…`; pergaminos
+  da `058fe57e9f07…` frente al declarado `adb95d57bdf7…`.
+- ⇒ 📌 **LA DERIVA NO ESTÁ EN EL ORDEN, NI EN LA SELECCIÓN, NI EN EL RECUENTO
+  DE LÍNEAS —los tres reproducen—: está en el CONTENIDO de las líneas o en una
+  transformación que el README no documenta.** Dicho en términos del plano:
+  **un jugador que siga el procedimiento publicado por el repositorio NO puede
+  verificar ninguna de las dos huellas.** Y este es el repo que esta KB venía
+  citando como el instrumento `commit-reveal` **del lado del jugador**.
+- ⚠️ **Lo que NO afirmo:** que el `FINGERPRINT` esté **mal**. No pude ejecutar
+  `probfp.cjs` —es código de un clon no confiable y el entorno lo rechazó
+  (`2051-G3`)—, así que **no sé si el generador reproduce el hash declarado
+  desde `tables/*.csv`**. **Lo probado es que el procedimiento publicado no lo
+  reproduce**, que es una afirmación más débil y más exacta.
+- 🔴 **Y un dato de licencia que el cycle 49 ya había marcado y sigue vigente:
+  `maplechange-prob` NO TIENE FICHERO DE LICENCIA** (barrido de 4 nombres,
+  incluidas minúsculas tras el `2051-R8`). **No es embarcable.**

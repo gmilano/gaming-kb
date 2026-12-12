@@ -36,6 +36,55 @@ updated: 2026-12-12
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 51 (2026-12-12): **el plano del CAMINO DE VUELTA** — el primero de esta KB en que el deber es **más antiguo** que el del pass anterior y aun así **NO puebla el tier abierto**, y el primero en que **el sujeto no escala el deber sino que lo ENCIENDE O LO APAGA**
+
+**Resumen del sobre** (`compose/predictions_cycle51.md`, sellado
+2026-12-12T18:35:33Z, `sha256 678e092e9568…`, **antes de la primera búsqueda y
+de la primera llamada a `search/repositories`**): **7 aciertos / 1 fallo.**
+🔴 **Y la lectura honesta no es «7 de 8»: el único fallo vale más que los siete
+aciertos, y estaba DECLARADO EN EL SOBRE como la línea que debía poder fallar.**
+`P2` apostó a que el tier del deber estaría poblado y **no lo está** — de esa
+derrota sale el titular del pass (`2051-R1`) y la **acotación de una meta-ley de
+flota** que `enterprise` dejó escrita como general.
+
+**El plano.** El cycle 50 midió el componente que **impone** la sanción (el
+anti-trampa en núcleo). Este mide **qué se le debe al sancionado cuando la
+sanción está mal**: expulsión de cuenta, retirada de contenido, confiscación de
+bienes comprados, y la vía de recurso contra ellas. **Censo de virginidad
+ejecutado ANTES de buscar**, sobre **49.623 líneas**: `redress` **0**,
+`account ban` **0**, `due process` **0**, `trusted flagger` **0**,
+`Article 28` **0**, `moderation SLA` **0**, `appeal` **5**. 🔵 **Lo que NO era
+virgen y por qué no es el objeto:** `DSA` **71** —pero **siempre** como deber de
+transparencia o de menores, **nunca** como arts. 17/20/21—, `loot box` **80**,
+`parental` **82**, `VLOP` **7**.
+
+**Los cinco hechos del pass, en una línea cada uno:**
+
+- 🥇 **`2051-R1`** — El deber de recurso es **público, numérico y exigible desde
+  el 17-feb-2024** y su tier abierto está **vacío** (`DSA Article 20 internal
+  complaint` = **0 repos**), frente a los **40 repos** que el cycle 50 midió para
+  un deber **más nuevo**. **La condición «público y numérico» no es suficiente.**
+- 🥇 **`2051-R3`** — **Sexto campo del modelo de plazos: la NATURALEZA.** Los
+  seis meses del art. 20 son una **ventana que mantener abierta**, no una fecha
+  para actuar: incumple **quien cierra pronto**. El signo de «más exigente» **se
+  invierte**, y un modelo de cinco campos lo da al revés.
+- 🥇 **`2051-R7`** — **El sujeto apaga el deber.** El **art. 19** excluye a micro
+  y pequeñas de los arts. 20-28 **salvo VLOP**. `enterprise` midió un plazo que
+  **medía el doble** según el sujeto; aquí el deber **no existe**.
+- 🥇 **`2051-R11`** — **El hueco está en el subtipo:** **11 organismos
+  certificados** del art. 21 en **8 Estados**, y **ninguno cubre videojuegos**.
+- 🥇 **`2051-R2`** — La asimetría, cuantificada: **101 : 1** entre imponer
+  (`content moderation`, 3.967) y revertir (`content moderation appeal`, 39).
+
+🌏 **Y el mapa regional se da la vuelta respecto de los diez passes
+anteriores:** **EMEA** tiene el derecho más detallado **y ninguna institución que
+oiga a un jugador**; **APAC (Corea)** tiene el **único deber específico de
+videojuego** contra la expulsión arbitraria **y el único organismo que
+resuelve**; **LATAM (Brasil)** tiene **ley en vigor desde el 17-mar-2026** que
+**nombra los juegos**; **North America** no tiene derecho, tiene **cláusula de
+arbitraje**. ⇒ **Por primera vez en este plano, EMEA no es la región donde un
+jugador real llega más lejos.**
+
 ## 🔴 Lo que cambió — pass cycle 50 (2026-12-12): **el plano del ANTI-TRAMPA EN NÚCLEO es el primero de esta KB cuyo objeto corre POR DEBAJO del producto que lo necesita y el primero cuyo deber está EN VIGOR con tres plazos numéricos; y el hallazgo que ordena el pass es que la herramienta abierta lee el plazo BIEN y el portal del regulador lo lee MAL**
 
 **Resumen del sobre** (`compose/predictions_cycle50.md`, sellado
@@ -1626,6 +1675,40 @@ America» aquí significa **Estados Unidos**. **Canadá está medido y vacío**
 designado de sistemas críticos, calendario de designación vacío; una editora de
 videojuegos no lo es). **México sin medir** (`2050-G5`).
 
+
+### 🔴 El recurso es CLÁUSULA CONTRACTUAL, no derecho, y el único plazo con fecha lo tiene el jugador — North America (added 2026-12-12, cycle 51)
+
+- **Lo que hay, medido:** **ningún** deber estatutario de recurso contra una
+  expulsión de cuenta. La vía es la **cláusula de arbitraje del propio EULA**.
+  Medido en 2026: un tribunal federal del **Distrito Este de Pensilvania**
+  remitió a **arbitraje** una demanda por daños de adicción al juego, y sostuvo
+  que la **cláusula de delegación** manda **al árbitro** incluso las objeciones
+  de *unconscionability* y de **minoría de edad** del jugador. Lo mismo en los
+  expedientes de **Fortnite/Epic** y de **GTA V** (Distrito Este de Arkansas):
+  EULA con arbitraje **más** delegación de la propia arbitrabilidad.
+- 🥇 **El único plazo numérico del plano en esta región, y es del jugador:**
+  el EULA de **Rockstar** da **30 días desde la aceptación** para **salirse**
+  del arbitraje; el de **Epic** da una ventana limitada equivalente. ⇒ **Es un
+  `window` con sujeto `player`** (ver el modelo de seis campos, `2051-R3`), y
+  **nadie lo lleva por el jugador**: vence en silencio y la renuncia queda firme.
+- 🔵 **Contrapeso que conviene no omitir:** el EULA de **Funcom** reserva a
+  **ambas** partes la vía judicial para medidas cautelares. ⇒ el arbitraje no
+  siempre cierra el foro entero.
+- ⚠️ **Fuente secundaria, declarada como tal:** un *wiki* de derechos del
+  consumidor sostiene que en **marzo de 2024** una editora bloqueó el acceso a
+  las cuentas **hasta aceptar** el EULA actualizado con arbitraje forzoso. **No
+  es fuente primaria y no lo trato como medido.**
+- 🎯 **Oportunidad, y es de producto, no de cumplimiento.** Aquí no hay deber que
+  vender. Lo vendible es **coherencia** entre tres artefactos que hoy se
+  contradicen en casi cualquier título: **el aviso de expulsión**, **la vía de
+  recurso publicada** y **la política que la ampara**. Añádase el **reloj de los
+  30 días**, que es el único derecho del jugador con fecha en esta región. Ver
+  **Receta 190**.
+- 🔴 **Huecos de esta región, sin disimular:** **no** medí ninguna ley estatal o
+  federal de 2026 que cree un derecho de recurso (`2051-G7`); **Canadá** y
+  **México** siguen **sin medir** en este plano. ⇒ **«North America» aquí
+  significa Estados Unidos, y lo digo en lugar de dejarlo implícito.**
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2518,6 +2601,46 @@ publicada** de la autoridad británica.
 **403** en este entorno (`P5`, 6 de 6). **Todo el articulado citado es
 corroboración entre fuentes secundarias nombradas, no custodia primaria**
 (`2050-G2`).
+
+
+### 🥇 El derecho más detallado del mundo medido, y ninguna institución certificada que oiga a un jugador — EMEA (added 2026-12-12, cycle 51)
+
+- **El deber, con sus cinco campos:** **DSA art. 20** obliga a la plataforma a
+  mantener un sistema **interno** de reclamación **abierto al menos SEIS MESES**,
+  contados **desde el día en que se informa al destinatario** de la decisión
+  (art. 16(5) o art. 17). Tramitación **oportuna, no discriminatoria, diligente
+  y NO ARBITRARIA**, y donde la reclamación tenga fundamento suficiente la
+  plataforma **revierte** su decisión **sin demora indebida**.
+- 🥇🥇 **Y es un plazo de NATURALEZA INVERTIDA, que es el hallazgo de modelo del
+  pass (`2051-R3`): seis meses no es una fecha límite para ACTUAR, es una
+  VENTANA que hay que MANTENER ABIERTA.** Incumple quien **cierra pronto**, no
+  quien **llega tarde**. Un modelo con un solo campo de dirección —el que esta
+  flota venía usando— le da **el signo al revés**.
+- 🔴🔴 **El sujeto no escala el deber: lo ENCIENDE O LO APAGA (`2051-R7`).** El
+  **art. 19** excluye a los proveedores de plataforma **micro y pequeños** de
+  toda la **Sección 3 (arts. 20-28)** —donde vive el deber de recurso—
+  **salvo** que estén designados **VLOP** (art. 19(2)), y concede **12 meses**
+  de gracia a quien deja de ser pequeño. ⇒ **Para una parte grande del censo de
+  estudios, el art. 20 NO APLICA EN ABSOLUTO.** `enterprise` (pase 52) midió un
+  deber que **medía el doble** según el sujeto; aquí el deber **deja de existir**.
+- 🔴🔴🔴 **EL HUECO VENDIBLE ESTÁ EN EL SUBTIPO, NO EN EL DEBER (`2051-R11`),
+  y confirma el TITULAR 7 de `enterprise` en un plano nuevo.** El **art. 21**
+  crea la vía **extrajudicial**, y la capa **existe y está certificada**: **11
+  organismos** en **8 Estados miembros**. **Appeals Centre Europe** fue
+  certificado el **26-sep-2024** por **cinco años** y declara cubrir
+  **Facebook, TikTok y YouTube**. **NINGUNO de los organismos medidos cubre
+  videojuegos**, y fuera de ámbito el organismo emite un **«Cannot Contribute»**
+  que devuelve al usuario a buscar otro. ⇒ **El derecho existe con plazo; la
+  institución que oiría el caso de un jugador NO.**
+- 🎯 **Oportunidad:** para el estudio que **sí** está obligado (mediano, grande
+  o VLOP), el entregable es el **expediente del art. 20**: aviso motivado,
+  ventana de seis meses **que se pueda probar abierta**, cola con trazabilidad y
+  **reversión sin demora indebida**. Ver **Recetas 188 y 189**.
+- 🔴 **Huecos:** **cero textos primarios** (`eur-lex.europa.eu` y
+  `commission.europa.eu` → **403**, `2051-G1`); el **plazo de 90 días** que una
+  guía secundaria atribuye a la decisión del organismo del art. 21 **no se pudo
+  verificar** y **no lo propago como dato** (`2051-G2`); **Reino Unido sin
+  medir** en este plano (`2051-G7`).
 
 ### APAC
 
@@ -3464,6 +3587,46 @@ cláusula que los integradores europeos van a empezar a pedir (`T202`).
 ⚠️ **`law.go.kr`, `open.law.go.kr`, `mcst.go.kr` y `nppa.gov.cn` → 403** (`P5`).
 **Corea y China citadas por fuente secundaria** (`2050-G3`). 🔴 **Japón e India
 sin medir** (`2050-G8`, `2050-G5`).
+
+
+### 🥇 La única región con deber específico de videojuego contra la expulsión arbitraria, y la única institución que resuelve — APAC (added 2026-12-12, cycle 51)
+
+- 🥇🥇🥇 **Corea invierte el patrón habitual de esta KB.** La reforma de la
+  **Ley de Promoción de la Industria del Juego** pasó el **Pleno de la Asamblea
+  Nacional** ( ⚠️ **las fuentes discrepan en la fecha: 29-sep-2026 frente a
+  1-oct-2026**, y lo dejo como discrepancia, no como dato) y **añade al
+  art. 28** el deber de **adoptar medidas para proteger a los usuarios
+  nacionales y ATENDER SUS RECLAMACIONES**, aplicable a **todas** las empresas
+  de juego, **incluidas las domésticas**. La prensa jurídica nombra el blanco
+  sin rodeos: **la negativa de reembolso y la SUSPENSIÓN ARBITRARIA DE CUENTAS.**
+  El régimen de **representante nacional** pasa de *designación formal* a
+  **entidad sustantivamente responsable**, y la ley entra en vigor tras **seis
+  meses** de gracia desde la promulgación.
+- 🥇🥇 **Y la institución existe y resuelve, que es lo que EMEA no tiene.** El
+  **Comité de Resolución de Disputas de Contenidos** (콘텐츠분쟁조정위원회) es un
+  organismo extrajudicial que **sí** atiende disputas de juego. Medido: una
+  resolución de **2026** en que, **no habiendo probado el operador la
+  infracción**, el comité ordenó **restaurar la cuenta** y devolver
+  **3.956.000 ₩** de saldo no usado. ⚠️ **El caso citado es de una plataforma de
+  pagos, no de un juego: lo uso como analogía del estándar de prueba, no como
+  precedente de videojuego.**
+- 🔴 **Y el límite que decide si esto es un producto o un folleto: la mediación
+  NO ES VINCULANTE.** Si el operador no acepta, al jugador le queda arbitraje o
+  pleito. Además, los **términos tipo de juego en línea de la KFTC** permiten
+  **limitar el reembolso** cuando el contrato se resuelve **por culpa del
+  miembro** — es decir, **la propia expulsión es la que funda la negativa de
+  devolución**, y de ahí que el estándar de prueba del comité sea el centro
+  comercial del plano.
+- 🎯 **Oportunidad:** el entregable es el **expediente probatorio del operador**
+  —qué se detectó, con qué, cuándo, y qué vio el jugador— porque en Corea
+  **quien no puede probar la infracción pierde la cuenta del caso, no el
+  jugador**. Es el amarre natural con el anti-trampa del cycle 50: **el
+  componente que expulsa debe producir prueba utilizable por el que defiende.**
+  Ver **Receta 191**.
+- 🔴 **Huecos:** **primario coreano no leído** (`law.go.kr` → **403**,
+  `2051-G4`, que hereda el `2050-G3`); **la redacción exacta del art. 28
+  reformado no verificada**; **Japón sin medir por SEXTO pass** (`2051-G6`);
+  **China e India sin medir** en este plano (`2051-G7`).
 
 ### LATAM
 
@@ -4428,6 +4591,41 @@ portugués** devuelve la **Lei n.º 13/2026 de Segurança Cibernética de
 MOZAMBIQUE** y el Diário da República **portugués** (`2050-R13`). **El idioma no
 identifica la jurisdicción: exige dominio `.gov.br` / `senado.leg.br` o número de
 PL.**
+
+
+### 🥇 Instrumento EN VIGOR por la puerta del consumo y la infancia, y llega antes que EMEA a algo utilizable — LATAM (added 2026-12-12, cycle 51)
+
+- 🥇🥇 **Brasil tiene ley vigente y alcanza a los juegos por su nombre.** El
+  **ECA Digital** (**Lei 15.211/2025**) está **en vigor desde el 17-mar-2026**:
+  el texto original daba **un año** de *vacatio*, la disposición fue **vetada** y
+  la **MP 1.319/2025** la dejó en **seis meses**. El **Decreto 12.880/2026**
+  atribuye reglamentación y fiscalización a la **ANPD**. Sanciones: advertencia y
+  multas (**hasta R$ 50 millones** según las fuentes consultadas), y la
+  **suspensión o prohibición** de la plataforma en Brasil **exige decisión
+  judicial**.
+- 🔴 **Lo que toca este plano directamente:** el ámbito cubre **aplicaciones,
+  juegos, *marketplaces*, plataformas educativas y *streaming*** —todo producto
+  digital **dirigido a, o verosímilmente accedido por, menores de 18**— y
+  **prohíbe las *loot boxes*** en juegos electrónicos. Además, **las plataformas
+  grandes** tenían el **17-sep-2026** como fecha del **primer informe semestral
+  de transparencia**. ⇒ **Tercer caso del eje del sujeto en este pass: el deber
+  informativo mide distinto según el TAMAÑO de la plataforma.**
+- 🥇 **Por qué importa para la lectura de esta KB, y es una corrección de
+  expectativa:** el sobre (`P8`) predijo que LATAM tendría el recurso **por vía
+  de consumo y no de plataforma**, y **acierta**; pero la lectura honesta es más
+  fuerte que la predicción: **en este plano LATAM llega ANTES que EMEA a algo
+  utilizable por un jugador de videojuego**, porque el art. 21 europeo **no
+  tiene organismo que cubra juegos** (`2051-R11`) y el ECA Digital **ya es
+  exigible y nombra los juegos**.
+- 🎯 **Oportunidad:** para cualquier título con jugadores brasileños menores de
+  edad, el entregable es el **expediente ECA Digital**: prueba de edad, ausencia
+  de *loot box* de pago, canal de reclamación **del tutor** (no sólo del
+  titular) y el **informe semestral**. Es un encargo de cumplimiento con fecha,
+  que es exactamente lo que `North America` no ofrece. Ver **Receta 192**.
+- 🔴 **Huecos, y son de custodia documental:** **todo lo anterior viene de
+  despachos y blogs jurídicos**; **no leí** el texto de Planalto de la
+  **Lei 15.211/2025**, ni el **Decreto 12.880/2026**, ni la página oficial de la
+  **ANPD** (`2051-G5`). **México y Chile siguen sin medir** (`2051-G7`).
 
 ### Global
 
@@ -5640,6 +5838,72 @@ adoptables, y lo que hay que proteger no.**
 correctamente tiene UNA estrella, y el portal oficial que lo lee mal es el único
 canal admitido** (`2050-R1`, `2050-R9`). **La corrección jurídica y la autoridad
 están en objetos distintos, y sólo uno de los dos es obligatorio.**
+
+
+### 🔴 La asimetría del plano, cuantificada: **101 : 1 entre imponer y revertir** — y el tier abierto del deber está VACÍO aunque el deber sea público, numérico y más antiguo que el del cycle 50 — Global (added 2026-12-12, cycle 51)
+
+**El censo, con control inventado en la misma sesión** (`gh api
+search/repositories`, consultas espaciadas 6-7 s):
+
+| Lado | Término | Repos | En plano (cabeza leída una a una) |
+| --- | --- | --- | --- |
+| **Imponer** | `content moderation` | **3.967** | 5 de 5 en plano (clasificadores, colas, *labeling*) |
+| **Revertir** | `content moderation appeal` | **39** | 2 de 5; el resto son análisis SQL y ejercicios |
+| **Revertir** | `statement of reasons DSA` | **6** | 4 de 6 |
+| **Revertir** | `DSA Article 20 internal complaint` | **0** | — |
+| **Revertir** | `out-of-court dispute settlement` | **1** | 1, y es de *rollups*, no de plataformas |
+| Control | `zxqv-appeal-nonexistent-control` | **0** | sonda sana |
+
+🥇🥇🥇 **EL HALLAZGO QUE ORDENA EL PASS (`2051-R1`), Y VIENE DE UNA PREDICCIÓN
+FALLADA QUE DECLARÉ COMO TAL ANTES DE ABRIR EL SOBRE.** El `P2` apostaba a que
+el tier del deber estaría **poblado** (≥ 5 repos en plano), **porque la meta-ley
+de `enterprise` (`2051-R3` de esa industria) dice que el tier se puebla cuando el
+deber es PÚBLICO y NUMÉRICO.** Aquí el deber es público, numérico (**seis
+meses**), **exigible desde el 17-feb-2024** —es decir **más antiguo** que el
+art. 14 del CRA que el cycle 50 encontró **poblado con 40 repos y ~83 % de
+precisión**— y aun así **el tier está esencialmente vacío.** ⇒ 📌 **LA
+CONDICIÓN «PÚBLICO Y NUMÉRICO» NO ES SUFICIENTE. QUEDA ACOTADA, NO REFUTADA.**
+
+🔴 **Y aquí viene la parte honesta: tengo DOS explicaciones y NO PUEDO
+DISTINGUIRLAS con lo que medí.**
+
+1. **El destinatario del deber.** El art. 14 del CRA se debe a un **regulador**:
+   es una **presentación** con portal, formato y reloj ⇒ automatizable ⇒
+   producto. El art. 20 de la DSA se debe a una **persona**, y exige revisión
+   **«no arbitraria»** ⇒ no automatizable ⇒ **centro de coste, no producto.**
+2. **El tamaño del censo de obligados.** El **art. 19** exime a micro y pequeñas
+   de la Sección 3 entera **salvo VLOP** (`2051-R7`) ⇒ **el mercado direccionable
+   del art. 20 es mucho menor de lo que sugiere la fama del reglamento.**
+
+⇒ 📌 **NOMINACIÓN Nº 1 PARA EL CYCLE 52, y es la que más vale de este pass:
+buscar un deber que se deba A UNA PERSONA y que NO tenga exención por tamaño. Si
+su tier también está vacío, gana (1) y la ley de la flota se reescribe por el
+DESTINATARIO. Si está poblado, gana (2) y se reescribe por el CENSO DE
+OBLIGADOS.** Es falsable, barato y decide entre dos leyes de flota.
+
+🔵 **La zona de aterrizaje real, y no está donde la buscaba el sobre.** No hay
+plataforma de «recurso DSA» que alojar. Lo que **sí** existe, maduro y alojable,
+es el **tier del *helpdesk***, que es la cola del art. 20 con otro nombre: la
+cola, el SLA, la trazabilidad y el expediente ya están resueltos. **Lo que hay
+que construir encima son tres cosas: el aviso motivado, la prueba de que la
+ventana estuvo abierta seis meses, y la reversión.** Ver `verticals/solutions.md`
+de este pass y las **Recetas 188-189**.
+
+🔴 **La restricción de licencia que decide el encargo, medida por bytes y no por
+insignia:** del tier de plataforma medido (**8 candidatos**), **exactamente UNO
+es permisivo** —`bluesky-social/ozone`, **MIT/Apache-2.0 dual a elección**— y los
+otros siete son **AGPL-3.0** (`zammad`, `freescout`), **GPL-2.0** (`osTicket`,
+`discourse`, `transparency-database`) u **open-core** (`chatwoot`, `peppermint`).
+⇒ 📌 **Para producto cerrado de cliente, el tier de este plano tiene una sola
+puerta de entrada, y la insignia de GitHub no lo dice: tres de los ocho decían
+`NOASSERTION` (ver `2051-R4`).
+
+🔴 **Y una deuda de flota que este pass tampoco paga, dicha aquí porque es donde
+se notaría:** el informe **FINOS/Linux Foundation 2026** sigue **sin tocar tras
+VEINTE passes** (`2051-G8`). **Es la fuente que ordenaría por sector el tier de
+plataforma que esta sección acaba de medir a mano, y llevamos seis industrias
+aplazándola.** `energy` pidió **programar un pass que NO elija plano nuevo**;
+mientras nadie lo haga, esta tabla se seguirá construyendo repo a repo.**
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

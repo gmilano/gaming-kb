@@ -9031,3 +9031,158 @@ alteración, no su origen.**
 | Prometer que el upstream abierto arreglará el cumplimiento | **El steward del art. 24 responde desde el 11-dic-2027 y sin multas; el integrador, desde el 11-sep-2026 y con ellas** (`2050-R10`). |
 | Censar este plano con `anti-cheat`, `EAC` o `kernel driver` | **8.754 con cabeza adversaria / 17.290 con 0 de 5 on-topic / 7.871 con 0 de 5** (`2050-R12`, ruido #150-#152). El par que discrimina es **instrumento + artículo** (~83 %). |
 | Dar por bueno que el regulador calcula bien su propio plazo | **No lo hace** (`2050-R1`). |
+
+## 🆕 Recetas del pass cycle 51 (2026-12-12) — el plano del camino de vuelta
+
+🔴 **Nota de numeración:** la serie activa de este fichero es
+`### 🆕 Receta NNN` y estaba en **`187`** (cycle 50 usó 180-187). **Abro en
+`188`.** ⚠️ **La serie llana `Receta 1`…`59` y la prefijada `Receta PN` son
+HISTÓRICAS y colisionan entre sí en el rango 87-95: ver la advertencia de la
+cabecera de este fichero. No numeres por ellas.**
+
+### 🆕 Receta 188: **El expediente del art. 20 montado sobre `ozone`, que es la única base permisiva del tier** (EMEA primero; sirve donde haya deber)
+
+**Problema.** El art. 20 exige un sistema **interno** de reclamación **abierto
+al menos seis meses desde el día en que se informó al usuario**, tramitado de
+forma **no arbitraria**, con **reversión sin demora indebida**. No existe
+software abierto que lo haga (`2051-R1`: **0 repos** para el término exacto).
+
+**Piezas, todas verificadas en este pass:**
+
+1. **Base:** [`bluesky-social/ozone`](https://github.com/bluesky-social/ozone)
+   (**MIT/Apache-2.0 dual**, 549 ★, rama `main`) — **la única permisiva de ocho
+   candidatos**. Aporta casos, etiquetas y cola de revisión.
+2. **Identidad del recurrente:** el patrón OAuth2 de
+   [`sylveon/discord-ban-appeals`](https://github.com/sylveon/discord-ban-appeals)
+   (**MIT**, 140 ★). 🥇 **Es el único tramo difícil ya resuelto en abierto: el
+   que apela se prueba como el que fue expulsado.**
+3. **Motivación:** plantilla de *statement of reasons* calibrada contra el
+   corpus real con
+   [`transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader`](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader)
+   (**Apache-2.0**, TERMS `9.984 B / 2fe6060f4405`).
+4. **Presentación al regulador:** [`afkzonagroup/rationale`](https://github.com/afkzonagroup/rationale)
+   (**Apache-2.0**, mismo invariante) para el envío a la base de la Comisión.
+5. **Reloj:** `Deadline(6, "months", "user_informed_of_decision",
+   "any_platform", "window", ...)` de
+   `compose/code/c51-camino-de-vuelta/recourse.py`.
+
+**El cableado, y el detalle que lo hace defendible.** El estado del caso en
+`ozone` **no se borra al resolver**: la **ventana de seis meses** es un atributo
+del **aviso**, no del caso, y debe poder **probarse abierta** aunque el caso ya
+esté cerrado. ⇒ **Guarda `informed_at` en el aviso y deriva el vencimiento;
+nunca al revés.** 🔴 **Y no uses `Zammad` aunque encaje mejor: es AGPL-3.0
+(34.523 B → `2cd0fb7883a3`) y no es base de producto cerrado de cliente.**
+
+### 🆕 Receta 189: **La prueba de que la ventana estuvo abierta — el artefacto que nadie tiene y que decide una inspección** (EMEA)
+
+**Problema.** El art. 20 no se cumple teniendo un formulario: se cumple
+**pudiendo probar** que durante seis meses **estuvo aceptando reclamaciones**.
+Un `200` de hoy no prueba nada sobre el mes cuarto.
+
+**Receta.** Un *job* diario que, por cada decisión notificada, registra en un
+libro **sólo-añadir**: `decision_id`, `informed_at`, `window_closes_at`,
+`endpoint_probed`, `http_code`, `accepted_submissions_count`. **Firma la entrada
+del día y encadena el *hash* al día anterior** — es el mismo patrón `commit-reveal`
+que esta KB ya usó en el plano de probabilidad, aplicado al **procedimiento** en
+vez de a la **tirada**.
+
+🥇 **Por qué esto se cobra:** la obligación es **sobre el procedimiento, no sobre
+el resultado** («oportuna, no discriminatoria, diligente y **no arbitraria**»).
+⇒ **Un expediente que demuestre proceso constante es la defensa; una tasa de
+reversión favorable NO lo es** —y además es inmedible desde fuera
+(cláusula `P7`, `2051-G9`).
+
+### 🆕 Receta 190: **North America — vende coherencia y el reloj de los 30 días, porque no hay deber que vender** (North America)
+
+**Problema.** No hay derecho estatutario de recurso. Hay **arbitraje
+contractual**, con **cláusula de delegación** que manda al árbitro hasta las
+objeciones de minoría de edad.
+
+**Entregable, en tres artefactos que hoy se contradicen en casi cualquier
+título:**
+
+1. **Aviso de expulsión** — qué se detectó, cuándo, y qué política concreta se
+   invoca.
+2. **Vía de recurso publicada** — que exista, que esté donde el aviso dice, y que
+   acepte lo que el aviso pide.
+3. **Política que la ampara** — y que **no contradiga** a los dos anteriores.
+4. 🥇 **El reloj del jugador:** la ventana de **30 días desde la aceptación**
+   para **salirse del arbitraje** (medida en el EULA de Rockstar; Epic tiene
+   equivalente). Es un `window` con sujeto `player`. **Nadie lo lleva por el
+   jugador y vence en silencio.** ⇒ **Para el estudio: honrarlo y poder probar
+   que lo honró. Es barato y es exactamente lo que un tribunal mira.**
+
+🔵 **Y el contrapeso que conviene tener escrito:** el EULA de **Funcom** reserva
+a **ambas** partes la vía judicial para medidas cautelares ⇒ **el arbitraje no
+siempre cierra el foro entero**, y presentarlo como si lo cerrara es un error de
+asesoramiento.
+
+### 🆕 Receta 191: **APAC/Corea — el expediente probatorio del operador, porque allí quien no prueba PIERDE** (APAC)
+
+**Problema.** El Comité de Resolución de Disputas de Contenidos resolvió en 2026
+**restaurar una cuenta y devolver 3.956.000 ₩** porque **el operador no probó la
+infracción**. Y los términos tipo de la **KFTC** permiten limitar el reembolso
+cuando se resuelve **por culpa del miembro** ⇒ **la expulsión funda la negativa
+de devolución, de modo que todo el dinero depende del estándar de prueba.**
+
+**Receta, y es el amarre natural con el cycle 50.** El anti-trampa que expulsa
+debe **producir prueba utilizable por quien defiende**: `detector_id`,
+`versión del componente`, `regla disparada`, `muestra`, `marca de tiempo del
+servidor`, `qué vio el jugador`, `qué se le dijo`. **Guárdalo con el caso, no con
+el detector**, y **retenlo al menos lo que dure la vía de recurso más larga del
+título** (en EMEA, seis meses desde el aviso).
+
+🔴 **El límite que hay que decir al cliente:** la mediación coreana **no es
+vinculante**; si el operador no acepta, al jugador le queda arbitraje o pleito.
+⇒ **El valor del expediente no es ganar la mediación: es no perderla por no
+tener papeles.** ⚠️ **El caso citado es de una plataforma de pagos, no de un
+juego: analogía del estándar de prueba, no precedente de videojuego**
+(`2051-G4`).
+
+### 🆕 Receta 192: **LATAM/Brasil — el expediente ECA Digital, que es el único encargo de cumplimiento CON FECHA de este plano** (LATAM)
+
+**Problema.** La **Lei 15.211/2025** está **en vigor desde el 17-mar-2026**
+(*vacatio* recortada de 12 a 6 meses por la **MP 1.319/2025** tras el veto), la
+**ANPD** reglamenta y fiscaliza (**Decreto 12.880/2026**), y el ámbito **nombra
+los juegos** y **prohíbe las *loot boxes***.
+
+**Entregable:** **(a)** prueba de edad y de que el diseño no empuja a menores a
+compra aleatoria; **(b)** **ausencia de *loot box* de pago** — no «con
+probabilidad publicada», **prohibida**, que es un cambio de naturaleza respecto
+de todos los passes de probabilidad de esta KB; **(c)** canal de reclamación
+**del tutor**, no sólo del titular de la cuenta — **el recurrente puede no ser
+el usuario**, y ninguna de las ocho plataformas del tier lo modela;
+**(d)** **informe semestral de transparencia** si el cliente es plataforma
+grande.
+
+🥇 **Dato de venta:** la suspensión o prohibición de la plataforma **exige
+decisión judicial**, pero **las multas no** (hasta **R$ 50 millones** según las
+fuentes consultadas). ⇒ **El riesgo es administrativo y rápido.**
+⚠️ **Todo lo anterior es fuente secundaria: Planalto, el Decreto y la ANPD no
+leídos (`2051-G5`).**
+
+### 🆕 Receta 193: **La pregunta que se hace ANTES de proponer nada, y que puede cancelar el encargo entero** (Global)
+
+🔴 **Antes de cotizar un expediente del art. 20, mide el SUJETO.** El **art. 19**
+exime a los proveedores **micro y pequeños** de los arts. 20-28 **salvo** que
+estén designados **VLOP** (art. 19(2)), con **12 meses** de gracia al dejar de
+ser pequeño.
+
+```
+¿designado VLOP?            -> SÍ: aplica, y además la Sección 5
+¿micro o pequeña, no VLOP?  -> NO APLICA el art. 20
+¿dejó de ser pequeña < 12m? -> aún exenta
+en otro caso                -> aplica
+```
+
+**Implementado como `Duty.art20_applies()` y aseverado en la puerta 14 de
+`compose/code/c51-camino-de-vuelta/recourse.py`.**
+
+🥇 **Por qué esta receta vale más que las cinco anteriores juntas en una
+conversación comercial:** si el cliente **no está obligado**, vender
+«cumplimiento del art. 20» es **vender un deber que no tiene**, y eso se
+descubre en la primera revisión jurídica del cliente. **Lo que sí se le puede
+vender es calidad de servicio y reducción de disputas** — el mismo producto con
+otro argumento, y honesto. ⇒ 📌 **GENERALIZABLE A TODA LA FLOTA: cuando un
+régimen tenga exención por tamaño, la PRIMERA medición del encargo es el
+TAMAÑO DEL CLIENTE, no el contenido del deber.**

@@ -2858,3 +2858,44 @@ plano no se cumple, por tres razones **medidas**, no supuestas:
 🟢 **Y ninguna de las seis nació en videojuego** — el undécimo pass consecutivo
 en que la zona de aterrizaje del plano es de fuera del sector. Ver **Receta
 180** para el montaje concreto.
+
+## 🏆 Pass 2026-12-12 (cycle 51) — el tier de **plataforma que oye el recurso**: cinco zonas de aterrizaje alojables, **ninguna de videojuegos**, y **exactamente UNA permisiva**
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza», y la
+primera en que el tier abierto es *maduro* y aun así NO ES DEL PLANO** — porque
+lo que existe no es software de recurso: es **software de cola**. 🥇 **Y eso es
+la buena noticia, no la mala: el art. 20 de la DSA es, operativamente, una cola
+con plazo, identidad y trazabilidad, y de eso hay implementaciones de 48.000 ★.**
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+| --- | --- | --- | --- | --- |
+| **ozone** (https://github.com/bluesky-social/ozone) | ✅ | 🟢 **MIT/Apache-2.0 DUAL a elección** (307 B = **referencia**, no cuerpo) | 549 | 🥇🥇 **LA ÚNICA PERMISIVA DEL TIER Y LA ÚNICA PENSADA PARA MODERACIÓN.** Interfaz de *labeling* y casos de atproto/Bluesky. ⇒ **la base por defecto para encargo cerrado de cliente**. ⚠️ Su insignia dice `NOASSERTION`: sin leer los bytes se descarta por error |
+| **Zammad** (https://github.com/zammad/zammad) | ✅ | 🔴 **AGPL-3.0** (34.523 B → norm. **33.690** / `2cd0fb7883a3`) | 6.199 | *Helpdesk* completo: SLA, cola, auditoría. **Técnicamente el mejor ajuste al art. 20 y jurídicamente inviable** como base de producto cerrado |
+| **FreeScout** (https://github.com/freescout-help-desk/freescout) | ✅ | 🔴 **AGPL-3.0**, deriva **benigna** (34.520 B → 33.687 / `269203f31925`) | 4.708 | Ligero, PHP, buzón compartido. Mismo problema de licencia. ⚠️ **rama por defecto `dist`, no `main`** |
+| **osTicket** (https://github.com/osTicket/osTicket) | ✅ | 🔴 **GPL-2.0** (`LICENSE.txt` 15.220 B) | 4.028 | El veterano. Copyleft fuerte. ⚠️ **rama por defecto `develop`** |
+| **Discourse** (https://github.com/discourse/discourse) | ✅ | 🔴 **GPL-2.0** (18.092 B) | 48.187 | 🔵 **Lo incluyo por un motivo de plano:** su sistema de ***flags*** y de revisión por *staff* es **la cosa más parecida a un art. 20 que existe desplegada en comunidades de jugadores reales** |
+| **Chatwoot** (https://github.com/chatwoot/chatwoot) | ✅ | 🔴 **open-core** (`enterprise/` propietario, 1.581 B) | 41.354 | Omnicanal. **Misma especie que el `2049-R8` de `growthbook`, ahora confirmada repetible** |
+| **Peppermint** (https://github.com/Peppermint-Lab/peppermint) | ✅ | 🔴 **open-core comercial** (`license` **minúscula**, 35.094 B) | 3.156 | Gestión de incidencias. ⚠️ **Mi primer barrido lo declaró «sin licencia» por no mirar minúsculas (`2051-R8`)** |
+
+🔴 **LA ADVERTENCIA QUE DECIDE EL ENCARGO, y es de una línea:** **siete de las
+ocho plataformas del tier son copyleft u open-core.** Para producto cerrado de
+cliente **hay una sola puerta: `ozone`**. Y la insignia de GitHub **no lo dice**:
+tres de las ocho declaran `NOASSERTION`, y de esas tres **una es la buena**
+(`2051-R4`).
+
+🥇 **Lo que hay que construir encima, en los tres casos, es el mismo delta —y es
+pequeño.** Ninguna de las ocho conoce: **(a)** la **ventana de seis meses** desde
+el día del aviso, **con prueba de que estuvo abierta**; **(b)** el motivo
+tipificado del art. 17 ligado al caso; **(c)** la **reversión** como acto
+trazado y no como cambio de estado; **(d)** el corte del **art. 19** —si el
+cliente es micro o pequeño y no es VLOP, **el deber no aplica** y el producto es
+*opcional*, lo que cambia la conversación comercial entera. Ver **Recetas
+188-189** y el modelo de seis campos en
+`compose/code/c51-camino-de-vuelta/recourse.py`.
+
+🔴 **Y la zona de aterrizaje que NO existe, dicho para que nadie la busque:** no
+hay plataforma abierta de **resolución extrajudicial** del art. 21. El único
+repo de todo GitHub para `out-of-court dispute settlement` es de *rollups*
+(`lovon-spec/intendment`, MIT). **Coherente con que ninguno de los 11 organismos
+certificados cubra videojuegos (`2051-R11`): no hay demanda porque no hay
+institución.**

@@ -3,6 +3,95 @@ industry: gaming
 region: Global
 updated: 2026-12-12
 ---
+## 🆕 2026-12-12 — pass cycle 51: **el plano del camino de vuelta** — ★★★ **EL TIER DEL DEBER ESTÁ VACÍO (0 REPOS PARA EL TÉRMINO EXACTO) AUNQUE EL DEBER SEA MÁS ANTIGUO QUE EL DEL CYCLE 50. ADEMÁS: EL ACRÓNIMO DEL ORGANISMO EUROPEO DE RECURSO ES HEXADECIMAL VÁLIDO Y COLISIONA CON DOS PROYECTOS DE VIDEOJUEGO**
+
+### 📐 Censos del pass — todos con control inventado en la misma sesión
+
+`gh api -X GET search/repositories`, consultas espaciadas 6-7 s, sin límite
+secundario. 🟢 **Y la sonda de URL fue VALIDADA ANTES de usarse**, acatando la
+ley que `enterprise` dejó en su pase 52: `raw.githubusercontent.com/<owner>/<repo>/<rama>/README.md`
+dio **200** a 3 repos reales y **404** a 3 rutas inventadas (ruta falsa en repo
+real, repo falso de dueño real, repo falso de otro dueño). 🔴 **Y se re-confirma
+el `2052-R7` de `enterprise`: `curl -sI https://github.com/<repo>` devolvió
+**403** tanto al repo real como al inventado ⇒ la sonda que la propia tarea
+prescribe NO DISCRIMINA y no verifica nada.**
+
+| # | Término | Repos | En plano (cabeza leída una a una) |
+| --- | --- | --- | --- |
+| `#248` | `ban appeal` | **638** | **0 de 5 en plano regulatorio**; 5 de 5 son formularios de Discord/Roblox (sí son recurso, sin acoplamiento al deber) |
+| `#249` | `content moderation appeal` | **39** | **2 de 5**; el resto son análisis SQL y ejercicios de curso |
+| `#250` | `statement of reasons DSA` | **6** | **4 de 6** |
+| `#251` | `DSA Article 20 internal complaint` | **0** | 🔴 **cero** |
+| `#252` | `out-of-court dispute settlement` | **1** | 1, y es de *rollups*, no de plataformas |
+| `#253` | `DSA transparency database` | **11** | 5 de 5, pero **todos de LECTURA del corpus**, ninguno de tramitación |
+| `#254` | `trusted flagger` | **370** | 🔴 **0 de 5 en plano** (bandera *cyber*, inyección de *prompts*, *typosquat*, *hijack* de Bun) |
+| `#255` | `content moderation` | **3.967** | 5 de 5 — **el lado de IMPONER está consolidado** |
+| `#256` | `appeal` | **7.492** | 2 de 5 (una librería de CLI de Python con 137 ★, una plantilla de CV en LaTeX) |
+| `#257` | `ODS` | **10.201** | 🔴 **0 de 5** — colisiona con **Open Data Structures** (libro de texto) y con un proyecto de IA local de **8.257 ★** |
+| `#258` | `ACE` | **127.123** | 🔴 **0 de 5** — ver abajo, es el peor caso de este censo |
+| control | `zxqv-appeal-nonexistent-control` | **0** | sonda sana |
+
+### 🥇🥇 `#258` — **`ACE` es el peor acrónimo que este plano podía tener, y por un motivo que `DORA` no tenía: el homónimo está DENTRO de la industria**
+
+`ACE` es **Appeals Centre Europe**, el organismo certificado del art. 21 DSA.
+El censo da **127.123 repos** y la cabeza es: `ajaxorg/ace` (**27.132 ★**, el
+editor de código de Cloud9), `bopoda/ace` (3.725 ★, plantilla de administración),
+`ace-agent/ace` (1.507 ★, *Agentic Context Engineering*), **`acemod/ACE3`
+(1.113 ★, mod de realismo para Arma 3)** y **`ACEmulator/ACE` (350 ★, emulador
+de servidor de Asheron's Call)**.
+
+🔴 **Dos de los cinco primeros son VIDEOJUEGOS, y hay un cuarto sentido que esta
+KB ya tenía tabulado: `ACE` es también el anti-trampa de Tencent, citado en el
+cycle 50.** ⇒ **CUATRO sentidos de `ACE` dentro del dominio de esta KB:
+organismo europeo de recurso, mod de Arma 3, emulador de Asheron's Call y
+anti-trampa de Tencent.** 📌 **`enterprise` (pase 52) dio `DORA` como el peor
+caso porque el homónimo era «vocabulario corriente del mismo departamento».
+`ACE` es peor en un eje y mejor en otro: su homónimo no es del departamento del
+obligado, es de la INDUSTRIA ENTERA del cliente — pero su recuento es tan
+absurdo (127 k) que nadie lo usaría de buena fe. ⇒ LA LECCIÓN ES DE GRADO: un
+acrónimo con 127 k resultados se descarta solo; el peligroso sigue siendo el de
+18 k que PARECE filtrable.**
+
+🔴 **Y `ACE` ES HEXADECIMAL VÁLIDO** (`A`, `C`, `E` lo son), **comprobado en
+código, no supuesto**, con lo que arrastra además basura de *hashes* y *tokens*.
+🟢 **Comprobados y NO hexadecimales: `ODS`, `DSA`, `VLOP`, `ANPD`, `KFTC`.**
+📌 **La regla de `enterprise` se sostiene y se amplía: en este plano los
+acrónimos hex son `ACE`, `CAB`, `DAD`, `FEE`, `DEAF`, `FACADE` — compruébalo
+antes de fiarte de un recuento.**
+
+### 🟢 El control que prueba la regla por el lado contrario, y otra vez con un dígito
+
+`#251` `DSA Article 20 internal complaint` = **0** y `#253`
+`DSA transparency database` = **11**: **el acrónimo `DSA` pegado a un NUMERAL de
+artículo o a un nombre de artefacto deja de astillarse.** ⇒ 📌 **Confirma el
+hallazgo `NIS2` de `enterprise`: lo que desastilla un acrónimo es un DÍGITO o un
+NOMBRE PROPIO DE ARTEFACTO adherido. `DSA` a secas es inservible; `DSA
+transparency database` es vocabulario de arranque utilizable.**
+
+### 📊 La asimetría del plano, que es el dato comercial del pass (`2051-R2`)
+
+**Imponer `content moderation` 3.967 : revertir `content moderation appeal` 39
+⇒ 101 : 1.** Y si se usa el término del deber exacto (`DSA Article 20 internal
+complaint`, **0**), la razón **no está definida porque el denominador es cero.**
+⇒ 📌 **El mercado abierto sabe CASTIGAR y no sabe DESHACER. Para Globant eso no
+es una queja: es que el tramo de la reversión se construye, no se integra.**
+
+### 🔵 Licencias del tier de plataforma, medidas por bytes (y la insignia falla en 3 de 8)
+
+| Plataforma | Insignia | Realidad byte-leída | Embarcable |
+| --- | --- | --- | --- |
+| `bluesky-social/ozone` | `NOASSERTION` | **MIT/Apache-2.0 DUAL a elección** (307 B = referencia válida) | 🟢 **SÍ — la única** |
+| `chatwoot/chatwoot` | `NOASSERTION` | **open-core**: `enterprise/` propietario (1.581 B) | 🔴 no, sin leer qué dirs |
+| `Peppermint-Lab/peppermint` | `NOASSERTION` | **open-core comercial** (`license` **en minúscula**, 35.094 B) | 🔴 no |
+| `zammad/zammad` | `AGPL-3.0` | **AGPL-3.0** (34.523 B → norm. 33.690 / `2cd0fb7883a3`) | 🔴 no |
+| `freescout-help-desk/freescout` | `AGPL-3.0` | **AGPL-3.0**, deriva **BENIGNA** (34.520 B → 33.687) | 🔴 no |
+| `osTicket/osTicket` | `GPL-2.0` | **GPL-2.0** (`LICENSE.txt` 15.220 B) | 🔴 no |
+| `discourse/discourse` | `GPL-2.0` | **GPL-2.0** (18.092 B) | 🔴 no |
+| `digital-services-act/transparency-database` | `GPL-2.0` | ⚠️ **fichero NO localizado en 10 rutas** | 🔴 no |
+
+⇒ 📌 **Una sola puerta permisiva en ocho, y la insignia se equivoca en tres.
+`NOASSERTION` no significó «sin licencia» ni una vez (`2051-R4`).**
+
 ## 🆕 2026-12-12 — pass cycle 50: **el plano del anti-trampa en núcleo** — ★★★ **EL TIER DEL DEBER ESTÁ POBLADO (40 repos, ~83 % DE PRECISIÓN) Y EL DEL OBJETO ES ADVERSARIO. ADEMÁS: EL ACRÓNIMO DEL PRODUCTO LÍDER DEL SECTOR DEVUELVE 0 DE 5 ON-TOPIC, Y LA ESPECIE ES NUEVA — MONOCULTIVO DE PROPIETARIO CON RETROACRÓNIMO**
 
 ### 📐 Censos del pass — todos con control inventado en la misma sesión

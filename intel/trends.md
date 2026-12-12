@@ -3,6 +3,196 @@ industry: gaming
 region: Global
 updated: 2026-12-12
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 51 (2026-12-12): **el plano del camino de vuelta — el primero de esta KB en que un deber MÁS ANTIGUO que el del pass anterior NO puebla el tier abierto, el primero en que el sujeto APAGA el deber en lugar de escalarlo, y el primero en que EMEA no es la región donde un jugador real llega más lejos**
+
+⚠️ **Numeración: medí AMBAS grafías antes de numerar.** La serie `T` de este
+fichero estaba en **`T205`** (cycle 50 usó `T195`-`T205`) y la serie
+`Tendencia NN` en **`50`**. **Abro en `T206`, libre en las dos.**
+⚠️ **`T302` y `Tendencia 124` existen en este fichero pero son citas de
+`enterprise`, no de la serie local.** 📌 **Convención de IDs vigente desde el
+cycle 48: un `20NN-RN` a secas es de `gaming`; si es de otra industria va con la
+industria delante.**
+
+### 🔴 ★★★ T206 — **La condición «deber público y numérico» NO basta para que se puebla el tier abierto, y la prueba es un deber MÁS VIEJO que el del pass anterior**
+
+`enterprise` (pase 51) dejó como meta-ley de flota que **el tier del deber se
+puebla cuando el deber es PÚBLICO y NUMÉRICO**, y el cycle 50 de esta KB la
+confirmó con el art. 14 del CRA: **40 repos, ~83 % de precisión**, deber en vigor
+desde el **11-sep-2026**.
+
+Este pass la pone a prueba con un deber **más fuerte en los tres ejes**: el
+**art. 20 de la DSA** es público, numérico (**seis meses**) y **exigible desde el
+17-feb-2024** — **dos años y medio antes**. Resultado del censo:
+**`DSA Article 20 internal complaint` = 0 repos**, `out-of-court dispute
+settlement` = **1** (y es de *rollups*), `statement of reasons DSA` = **6** (4 en
+plano). ⇒ 📌 **LA CONDICIÓN ES NECESARIA Y NO SUFICIENTE. Queda ACOTADA, no
+refutada, y la acotación es el hallazgo del pass (`2051-R1`).**
+
+🔴 **Y lo honesto es que tengo dos mecanismos candidatos y no puedo
+distinguirlos con lo medido:** **(1) el DESTINATARIO** —el CRA se debe a un
+regulador (presentación con portal y formato ⇒ automatizable ⇒ producto), la DSA
+se debe a **una persona** y exige revisión **«no arbitraria»** ⇒ centro de
+coste—; **(2) el CENSO DE OBLIGADOS** —el art. 19 exime a micro y pequeñas
+(`T208`), de modo que el mercado direccionable es pequeño—. **Nominación nº 1
+para el cycle 52: un deber debido a una PERSONA y SIN exención por tamaño
+decide entre las dos.**
+
+### 🥇 ★★★ T207 — **Sexto campo del modelo de plazos de la flota: la NATURALEZA. Hay plazos que se incumplen por LLEGAR PRONTO**
+
+`energy` (pase 48) dejó el plazo como `(número, unidad, dirección,
+hecho_generador)`. `enterprise` (pase 52) añadió el **SUJETO** y la regla de no
+comparar dos plazos que no coincidan en los cuatro últimos campos. **Este pass
+añade el sexto, y lo obliga un solo instrumento.**
+
+Los **seis meses** del art. 20 **no son una fecha límite para actuar**: son una
+**ventana que la plataforma debe MANTENER ABIERTA**, contada desde el día en que
+se informó al usuario. ⇒ **Incumple quien CIERRA PRONTO, no quien llega tarde.**
+
+| Naturaleza | Ejemplo medido | Se incumple | «Más exigente» es |
+| --- | --- | --- | --- |
+| `deadline` | CRA art. 14: 24 h / 72 h desde el conocimiento | **llegando tarde** | **MENOS** tiempo |
+| `window` | DSA art. 20: ≥ 6 meses desde el aviso | **cerrando pronto** | **MÁS** tiempo |
+
+🔴 **El signo de «más exigente» SE INVIERTE entre las dos naturalezas.** Un
+modelo con un único campo de dirección —el que esta flota venía usando— **ordena
+los plazos al revés en la mitad de los casos**. Censo de este pass: **3 de 5
+plazos medidos son `window`**, no `deadline`. ⇒ 📌 **REGLA AMPLIADA PARA LA
+FLOTA: `(número, unidad, dirección, hecho_generador, SUJETO, NATURALEZA)`, y
+`comparable()` debe LANZAR al comparar un `window` con un `deadline`.**
+Implementado y aseverado en `compose/code/c51-camino-de-vuelta/recourse.py`
+(puertas 6, 7, 8 y 12).
+
+### 🥇 ★★★ T208 — **El sujeto no escala el deber: lo ENCIENDE O LO APAGA. Es un grado más fuerte que lo que midió `enterprise`**
+
+El **art. 19 de la DSA** excluye a los proveedores de plataforma **micro y
+pequeños** de **toda la Sección 3 (arts. 20-28)** —donde vive el deber de
+recurso— **salvo** que estén designados **VLOP**, caso en el que el art. 19(2)
+los alcanza **cualquiera que sea su tamaño**; y concede **12 meses** de gracia a
+quien deja de ser pequeño.
+
+⇒ **`enterprise` (pase 52) midió, en la ANPD brasileña, un deber que MEDÍA EL
+DOBLE según quién fuera el obligado. Aquí el deber NO EXISTE.** Mismo eje, un
+grado más fuerte: **del escalado al interruptor.** 🔴 **Y la consecuencia
+comercial es grande y poco intuitiva: para una parte considerable del censo de
+estudios de videojuego, el art. 20 NO APLICA EN ABSOLUTO**, de modo que el
+producto de recurso **no se vende como cumplimiento sino como calidad de
+servicio**, y conviene saberlo **antes** de la reunión. Ver **Receta 193**.
+
+### 🔴 ★★★ T209 — **El hueco vendible está en el SUBTIPO: hay 11 organismos europeos certificados para oír recursos y NINGUNO cubre videojuegos**
+
+El **art. 21** crea la vía extrajudicial y **la capa existe**: **11 organismos
+certificados en 8 Estados miembros**. **Appeals Centre Europe** fue certificado
+el **26-sep-2024** por **cinco años** y declara cubrir **Facebook, TikTok y
+YouTube**; fuera de su ámbito emite un **«Cannot Contribute»** que devuelve al
+usuario a buscar otro organismo.
+
+**Ninguno de los medidos cubre videojuegos.** ⇒ 📌 **CONFIRMA EL TITULAR 7 DE
+`enterprise` EN UN PLANO NUEVO: el hueco no se encuentra contando los deberes,
+se encuentra mirando el SUBTIPO. El recuento global de la capa de recurso parece
+sano (11 organismos, 5 años de certificación) y la cobertura del cliente de esta
+KB es CERO.**
+
+### 🥇 T210 — **La asimetría imponer/revertir, cuantificada: 101 : 1**
+
+`content moderation` **3.967** repos frente a `content moderation appeal` **39**.
+Con el término del deber exacto (**0 repos**) **la razón no está definida porque
+el denominador es cero.** ⇒ **El mercado abierto sabe castigar y no sabe
+deshacer.** Para Globant: **el tramo de la reversión se construye, no se
+integra.**
+
+### 🥇 T211 — **Invariante AGPL-3.0 descubierto — y la trampa de la longitud igual**
+
+**AGPL-3.0 normalizado = 33.690 B / `2cd0fb7883a3`**, confirmado **2 de 2**
+(`zammad`, `keel-moderation`). 🔴 **Y la trampa, que es la parte que vale:
+los dos ficheros miden LOS MISMOS 34.523 B CRUDOS y tienen HASHES DISTINTOS.**
+Difieren en **exactamente 6 bytes**, y la diferencia es **puro salto de línea**
+en el apéndice (`as published\n    by the` frente a `as published by\n    the`).
+⇒ 📌 **LONGITUD IGUAL NO ES TEXTO IGUAL. La identidad de una licencia se afirma
+sobre el texto NORMALIZADO; la longitud cruda es un imán de coincidencias.**
+🔵 **Esto explica retroactivamente por qué el invariante Apache del `2049-R1` se
+publicó sobre un cuerpo NORMALIZADO y no sobre bytes crudos: los crudos variaban
+(11.357 / 11.358) mientras el cuerpo coincidía.**
+
+### 🥇 T212 — **Una licencia que se separa del invariante no está necesariamente ALTERADA: puede ser una REVISIÓN MÁS ANTIGUA o una LOCALIZACIÓN**
+
+El AGPL de `freescout` normaliza a **33.687 B** — **3 bytes menos** que el
+invariante. Localizadas las **cuatro** diferencias: **3 × `https://` → `http://`**
+(fsf.org y gnu.org ×2 — **la revisión más antigua del texto oficial de la FSF**,
+los 3 bytes que faltan son las tres `s`) y **`defenses` → `defences`**
+(**ortografía británica**, misma longitud).
+
+⇒ 📌 **REFINA EL `2050-R4` (el Apache alterado de `cra-agent`, donde se había
+INSERTADO la palabra `the` en la definición de *Contribution*): clasifica la
+deriva por QUÉ cambia, no por cuánto. Esquema de URL y ortografía = BENIGNA;
+palabra añadida o quitada en una cláusula operativa = SUSTANTIVA.**
+`classify_drift()` lo implementa y lo asevera en las dos direcciones.
+
+### 🔴 T213 — **`NOASSERTION` se resolvió de TRES maneras en UN censo, y ninguna fue «sin licencia»**
+
+`bluesky-social/ozone` → **MIT/Apache-2.0 dual a elección** (307 B: **referencia
+válida**, no cuerpo mutilado) ⇒ **permisivo y embarcable**;
+`chatwoot/chatwoot` (41.354 ★) → **open-core** (`enterprise/` propietario);
+`Peppermint-Lab/peppermint` (3.156 ★) → **open-core comercial**.
+
+⇒ 📌 **`enterprise` (pase 52) dejó que `NOASSERTION` es una «bandera roja
+comercial, no un hueco de metadato». CONFIRMADO en 2 de 3 y FALSADO en 1 de 3,
+porque uno de los tres esconde el MEJOR resultado posible del tier.** 🔵 **Y
+el predictor heredado «`LICENSE.md` de menos de ~2 KB ⇒ es una referencia ⇒
+`spdx_id` no fiable» tiene AQUÍ UN CONTRAEJEMPLO LIMPIO: el `LICENSE.md` de
+`MrBoombastic/DSAcord` mide 1.069 B y es el cuerpo COMPLETO de MIT, con las
+ocho concesiones y los dos descargos.** ⇒ **El predictor vale para Apache y
+AGPL (≈11 KB y ≈34 KB) y NO vale para MIT, cuyo cuerpo entero mide ~1,06 KB.
+Es un predictor CONDICIONADO A LA FAMILIA, y así hay que escribirlo.**
+
+### 🔴 T214 — **La sonda falla por un cuarto eje: la CAJA DEL NOMBRE DEL FICHERO**
+
+Mi primer barrido de licencias probó `LICENSE`, `LICENSE.md`, `LICENSE.txt` y
+`COPYING` **sólo en mayúsculas**, y concluyó que **`Peppermint-Lab/peppermint`
+(3.156 ★) no tenía fichero de licencia**. **Lo tiene, y se llama `license`.**
+⇒ 📌 **A la taxonomía de desenlaces de sonda de `energy` (`HOST_RECHAZA` /
+`HOST_NO_EXISTE` / `LLAMADA_NO_EMITIDA`) y al `HOST_RESPONDE_LO_MISMO_A_TODO`
+de `enterprise`, añádase `RUTA_NO_BARRIDA_POR_CAJA`. Y la conclusión que iba a
+publicar —«sin licencia»— era la MÁS GRAVE POSIBLE sobre un repo de 3 k ★.**
+
+### 🔴 T215 — **El `2048-G7` cierra a medias después de TRES passes, y el resultado es que la verificación no verifica**
+
+`gameneo/maplechange-prob` publica un `FINGERPRINT` con dos cadenas y un README
+que **documenta la regla canónica**. Medido: **la estructura reproduce
+exactamente** —cuerpo ya ordenado por bytes; **v6 1.794 líneas declaradas 1.794**;
+cadena de pergaminos reconstruida por el filtro de prefijos del README
+**284 líneas declaradas 284**— y **ninguno de los dos `sha256` reproduce**, en
+**3 envolturas** probadas. ⇒ **La deriva no está en el orden, ni en la selección,
+ni en el recuento: está en el CONTENIDO o en una transformación no documentada.**
+🔴 **Dicho en términos del plano: un jugador que siga el procedimiento publicado
+NO puede verificar ninguna de las dos huellas, y éste es el repo que esta KB
+citaba como el instrumento `commit-reveal` del lado del jugador.**
+⚠️ **Lo que NO afirmo: que el `FINGERPRINT` esté mal.** No ejecuté `probfp.cjs`
+—código de un clon no confiable, rechazado por el entorno (`2051-G3`)—, luego
+**no sé si el generador lo reproduce desde `tables/*.csv`.**
+
+### 🥇 T216 — **El mapa regional se da la vuelta: EMEA tiene el mejor derecho y APAC la única institución que funciona**
+
+Por primera vez en este plano **EMEA no es donde un jugador real llega más
+lejos**. **Corea** reformó la **Ley de Promoción de la Industria del Juego**
+añadiendo al **art. 28** el deber de **atender reclamaciones**, con blanco
+declarado en **la negativa de reembolso y la suspensión arbitraria de cuentas**,
+aplicable a **todas** las empresas de juego; y su **Comité de Resolución de
+Disputas de Contenidos** **resuelve de hecho** (caso de 2026: cuenta restaurada
+y **3.956.000 ₩** devueltos **por no haber probado el operador la infracción**).
+⚠️ **La mediación NO ES VINCULANTE**, y los términos tipo de la **KFTC**
+permiten limitar el reembolso cuando se resuelve **por culpa del miembro** — de
+modo que **la propia expulsión funda la negativa de devolución**, y el estándar
+de prueba es el centro comercial del plano.
+
+🔴 **Frente a eso, EMEA tiene el derecho más detallado del mundo medido y CERO
+organismos que cubran juegos (`T209`); LATAM tiene ley EN VIGOR desde el
+17-mar-2026 que nombra los juegos y prohíbe las *loot boxes*; y North America no
+tiene derecho sino CLÁUSULA DE ARBITRAJE, con el único plazo con fecha —30 días
+para salirse— en manos del jugador y sin nadie que lo lleve por él.**
+⚠️ **Fechas del Pleno coreano en conflicto entre fuentes (29-sep / 1-oct-2026) y
+primario no leído (`2051-G4`); Brasil enteramente por fuente secundaria
+(`2051-G5`).**
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 50 (2026-12-12): **el plano del anti-trampa en núcleo — el primero de esta KB cuyo objeto corre POR DEBAJO del producto que lo necesita, el primero en que el deber está EN VIGOR con tres plazos numéricos, y el primero en que el entregable abierto es más correcto en derecho que el portal del regulador**
 
 ⚠️ **Numeración: medí AMBAS grafías antes de numerar.** La serie `T` de este
