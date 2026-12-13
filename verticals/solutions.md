@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2899,3 +2899,44 @@ repo de todo GitHub para `out-of-court dispute settlement` es de *rollups*
 (`lovon-spec/intendment`, MIT). **Coherente con que ninguno de los 11 organismos
 certificados cubra videojuegos (`2051-R11`): no hay demanda porque no hay
 institución.**
+
+
+## 🏭 Plataformas reales del plano — pass cycle 52 (2026-12-13): **la zona de aterrizaje no es una «plataforma de clasificación», es la TUBERÍA DE SUMISIÓN; y el ERP de este plano llegó con un error de licencia de fuente secundaria**
+
+### Lo que existe, maduro y personalizable, y lo que hay que construir encima
+
+| Capa | Plataforma real | Licencia (medida por bytes) | Rama | Cómo se personaliza con IA encima |
+| --- | --- | --- | --- | --- |
+| **Tubería de sumisión** | [`fastlane/fastlane`](https://github.com/fastlane/fastlane) | **MIT** (1.092 B) | `master` | Es el «Odoo» de este plano: **sustrato maduro, extensible por acciones**. Se le añade un paso que **reevalúa el cuestionario de edad cuando el *diff* de contenido lo toca** (Receta 194) |
+| **Flota de versiones** | [`agones-dev/agones`](https://github.com/agones-dev/agones) | **Apache-2.0** (TERMS 9.984 B) | `main` | Orquesta la **versión conservada** del art. 19(4). Encima: política de retirada y segmentación |
+| **Emparejamiento** | [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | **Apache-2.0** (TERMS 9.984 B) | `main` | Mantiene a cada jugador en **su** versión |
+| **ERP/CRM de editor** | [`Dolibarr/dolibarr`](https://github.com/Dolibarr/dolibarr) | 🔴 **GPL-3.0** (`COPYING`, **35.150 B**, *Version 3, 29 June 2007*) | **`develop`** | Gestión de cliente y facturación. **Copyleft: sirve para operación interna, no para embarcar cerrado** |
+| **ERP/CRM alternativo** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.905 B) | **`trunk`** | El permisivo del par. **Para un editor que quiera el ERP DENTRO de su producto, éste es el único de los dos elegible** |
+
+🔴🔴 **ERROR DE LICENCIA DE FUENTE SECUNDARIA, CAZADO EN ESTE PASS Y DE LA CLASE
+QUE MÁS CARO SALE.** Una ficha de directorio de GitLab presenta **Dolibarr como
+«Apache License 2.0»**. **Medido por bytes: es GPL-3.0** —`COPYING`, 35.150 B,
+título *GNU GENERAL PUBLIC LICENSE*, *Version 3, 29 June 2007*— y la insignia de
+GitHub coincide con los bytes (`GPL-3.0`). ⇒ 📌 **El error no estaba en el repo:
+estaba en el DIRECTORIO que lo cataloga.** Un equipo que eligiera su ERP leyendo
+ese directorio metería **copyleft fuerte** en un producto cerrado creyendo que es
+permisivo. **Y el detalle de método: `Dolibarr` no tiene `LICENSE` (404); tiene
+`COPYING`.** Una sonda de un solo nombre lo habría declarado sin licencia, que es
+el error opuesto y también falso.
+
+🔵 **La regla de rama, otra vez y con dos casos más:** `Dolibarr` vive en
+**`develop`** y `ofbiz-framework` en **`trunk`**. **Ninguno de los dos responde en
+`main`.** Junto a los cuatro `master` de este pass, son **6 de 9** handles fuera
+de `main` ⇒ **`ls-remote --symref` SIEMPRE, nunca una rama supuesta.**
+
+### 🔴 Lo que NO existe en este plano, y es la frase que se le dice al cliente
+
+**No hay plataforma de «gestión de clasificación por edad» que alojar, ni
+abierta ni cerrada, y la razón es medible:** el cuestionario IARC **no tiene API
+pública** (`IARC questionnaire` = **0 repos**; Google documenta que el
+cuestionario se rellena **en la consola**). Lo que sí tiene API es **App Store
+Connect**, y ahí **sí** hay tier. ⇒ 📌 **El entregable vendible no es «una
+plataforma»: es el PASO DE CI que decide si el cambio de contenido obliga a
+re-someter, más el expediente que lo demuestra.** Lo caro no es llamar a la API;
+es **saber que hay que llamarla**, y eso es un contrafáctico sobre un
+cuestionario anterior (`2052-R2`), no una fecha en un calendario.

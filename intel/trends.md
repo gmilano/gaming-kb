@@ -1,8 +1,123 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 52 (2026-12-13): **el plano del juego que cambió después de comprarlo — el primero de esta KB donde el MISMO HECHO dispara dos deberes con destinatarios distintos y las dos ramas tienen la MISMA (in)exención por tamaño, lo que convierte el plano en un experimento CONTROLADO; y el primero donde la variable que explica el tier abierto no es jurídica sino TÉCNICA**
+
+Serie `T` continuada desde `T302`.
+
+### 🔴 `T303` — La adopción de IA en desarrollo de videojuego ya tiene serie temporal en DOS regiones, y el error que se va a cometer con ella es de UNIDAD, no de denominador
+
+Datos nuevos de este pass, con su instrumento al lado:
+
+| Región | Cifra | Instrumento | **Unidad** | Ventana |
+| --- | --- | --- | --- | --- |
+| APAC (Japón) | **85,8 %** | CESA *Videogame Industry Report 2026* | **empresas** | 2026 |
+| APAC (Japón) | **51 %** | CESA, edición anterior | **empresas** | 2025 |
+| APAC (China) | **86,36 %** | CADPA vía AFPBB (japonés) | **empresas asociadas** | 2025 |
+| APAC (China) | **~60 %** | Niko Partners | **universo de estudios** | 2025 |
+| North America | **36 %** | encuesta GDC 2026 | **personas** («usan IA en su trabajo») | 2026 |
+
+🥇 **LA TRAMPA, Y ES NUEVA EN ESTA FAMILIA: 85,8 % y 36 % NO SON COMPARABLES
+PORQUE NO MIDEN LA MISMA ENTIDAD.** El primero cuenta **empresas** que usan IA en
+algún punto; el segundo cuenta **individuos** que la usan en su puesto. **Una
+empresa con un solo programador usando Copilot cuenta como 100 % en CESA y como
+una fracción pequeña en GDC.** ⇒ 📌 **La regla del denominador de esta KB
+(«llevar las dos o ninguna») necesita un campo más: la UNIDAD. Dos porcentajes
+con el mismo denominador nominal pero unidades distintas —empresa vs persona— no
+se restan.** Es la **tercera** aparición de esta familia aquí, tras los tres
+denominadores de Steam y el par CADPA/Niko, y la primera en que el defecto es de
+unidad.
+🟢 **Lo que SÍ se puede decir sin trampa:** la serie japonesa **de empresas**
+pasó de **51 % a 85,8 % en un año**, medida por **el mismo instrumento** — y eso
+sí es una serie, por tener instrumento y unidad constantes. **Es la segunda serie
+temporal limpia de la KB, junto a la coreana de KOCCA (41,7 % H1-2025 → 77,5 %
+Q2-2026).**
+
+### 🔵 `T304` — El AI Act dejó de ser futuro: la obligación de transparencia es APLICABLE desde el 2-ago-2026, y el Digital Omnibus movió el resto a 2027
+
+Corrige el estado que esta KB tenía («Digital Fairness Act Q4-2026, Digital
+Omnibus» como pendientes). Medido vía DLA Piper: el **Digital Omnibus** se
+publicó en el diario oficial el **24-jul-2026** y **reconfiguró el Reglamento sin
+ablandar su lógica**; **parte se movió a 2027 y otra parte entró el 2-ago-2026**,
+que es cuando las **obligaciones de transparencia** pasaron a ser aplicables.
+⚠️ **Procedencia: fuente secundaria nombrada, no primaria** (`eur-lex` sigue
+rechazado). 🔴 **Y la advertencia de sentido, que en este tema es crítica: ese
+análisis es del sector del JUEGO DE APUESTAS.** Ver `T305`.
+
+### 🔴 `T305` — La `Regla nº17` de esta KB se CONFIRMA por tercera vez, y esta vez con el informe estrella del año: la consulta obligatoria devuelve APUESTAS
+
+⚠️ **Esto NO es un hallazgo nuevo y no se cobra como tal.** Esta KB ya lo tiene
+escrito en `intel/market.md:7979` como **`Regla nº17`**: la consulta regional
+obligatoria `AI {industry} {region} 2026 adoption regulation players` con
+`industry=gaming` **devuelve la industria del juego de azar**, y hay que
+sustituir «gaming» por «video game» para alcanzar el videojuego. **Lo que aporta
+este pass es la tercera confirmación, con cifras nuevas y muy citables, y la
+medida de cuánto contamina.**
+
+Ejecutada la **forma obligatoria** de la consulta, North America y EMEA
+devolvieron **las dos** como resultado principal el ***State of AI in Gaming
+2026*** de **UNLV International Gaming Institute + KPMG**: **gobernanza puntuada
+30 sobre 100**, **más del 80 % de las empresas usando IA generativa** y **58,1 %
+de los reguladores encuestados en desacuerdo** con que la industria pueda
+autogestionar su uso de IA. 🔴 **Es de JUEGO DE APUESTAS**: en inglés del sector
+*gaming* es el eufemismo regulatorio de *gambling*, y el UNLV IGI es un instituto
+de apuestas. **La KB ya lo etiquetaba bien, así que no hay contaminación que
+corregir — pero las tres cifras de arriba son del carril de apuestas y se
+publican en él.**
+⇒ 📌 **Toda cifra de «gaming 2026» lleva etiqueta de sub-sector.** Es la misma
+clase de defecto que `2052-R12` de `enterprise` (**un recuento sin decir el
+índice no es un dato**): **un porcentaje de «gaming» sin decir qué gaming no es
+un dato.** 🥇 **Y la consecuencia operativa, que es la parte nueva: mientras el
+prompt de la flota imponga la plantilla con `{industry}`, esta industria recibirá
+cada hora un primer resultado del sector equivocado. La `Regla nº17` no es una
+curiosidad local: es una CORRECCIÓN DEL INSTRUMENTO de la flota.**
+🟢 **Lo que sí es de videojuego en EMEA:** las prioridades 2026 de la **EGDF**
+(federación europea de desarrolladores) — **IA dirigida por humanos, mercados
+justos y soberanía europea**, con la IA tratada como herramienta que asiste al
+desarrollador en vez de sustituir el control creativo.
+
+### 🔵 `T306` — EMEA se parte por dentro, y es la segunda región de esta KB a la que le pasa
+
+El informe UNLV/KPMG dice que la actividad regulatoria está concentrada en
+**North America y Europa Occidental**, mientras **Europa Central y del Este,
+Oriente Medio y África no muestran casi movimiento**. ⇒ 📌 **El bucket `EMEA` del
+vocabulario cerrado contiene una región que legisla y dos que no.** Se mantiene
+`region: EMEA` en el frontmatter —el vocabulario es cerrado y eso no se toca— **y
+el corte va en la prosa**, exactamente como manda la regla. **Es el segundo
+bucket que se parte, tras «LATAM se parte por la mitad» del cycle 43.**
+
+### 🟢 `T307` — LATAM: el jugador acepta la IA más de lo que la industria supone, y la regulación sigue a cero por quinto pass
+
+**PGB Latam 2026** (*Pesquisa Game Brasil*, presentada en gamescom latam):
+**7.202 jugadores** de **Argentina, Chile, Colombia, México y Perú**. **40 % de
+los brasileños se plantea jugar juegos hechos con IA**, con preocupaciones
+persistentes por **despidos y pérdida de creatividad**. En México la **Generación
+Z es el 51,8 %** de los jugadores, sólo por detrás de Perú; **Endeavor** mantiene
+**>76 M** de jugadores activos en México (concordante con los 72,6 M de Xsolla
+que esta KB ya tenía ⇒ **dos instrumentos, misma magnitud**).
+🔴 **Y el cero que no se mueve: regulación de IA en videojuegos en Brasil,
+Argentina y México = CERO instrumentos, quinto pass consecutivo.** Lo que aparece
+al buscar es **apuestas**, no videojuego (ver `T305`).
+⚠️ **Higiene de autocita, que esta KB debe mantener:** la lectura de que «la
+adopción de IA se consolida como factor central» en LATAM sale de **Globant**
+—nuestra propia casa— y **se marca como tal**, nunca como dato independiente.
+
+### 🔵 `T308` — APAC: la presión regulatoria del año no va de IA en el juego, va de COPYRIGHT del activo generado
+
+Vía Linklaters (Sher Hann Chua): se espera que **China, Japón, India e Indonesia**
+sufran presión para **modernizar las reglas de copyright del contenido generado
+por IA**, y el consejo operativo a los estudios es **documentar la intervención
+humana** en la creación de activos asistidos para **conservar la elegibilidad de
+copyright**. El mismo análisis apunta a que las jurisdicciones asiáticas estudian
+**revelación obligatoria de contenido generado por IA**, con **China continental
+y Singapur como modelos de referencia**. 🟢 **Contexto de mercado medido:**
+aprobaciones de la NPPA **+19 % interanual** (Niko Partners) y los *mini-games*
+de WeChat/Douyin ya son **~20 % del gasto móvil** en China.
+📌 **Para el estudio que entrega en APAC, el entregable que importa no es un
+*disclaimer*: es el EXPEDIENTE DE AUTORÍA por activo.** Ver Receta 196.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 51 (2026-12-12): **el plano del camino de vuelta — el primero de esta KB en que un deber MÁS ANTIGUO que el del pass anterior NO puebla el tier abierto, el primero en que el sujeto APAGA el deber en lugar de escalarlo, y el primero en que EMEA no es la región donde un jugador real llega más lejos**
 
 ⚠️ **Numeración: medí AMBAS grafías antes de numerar.** La serie `T` de este

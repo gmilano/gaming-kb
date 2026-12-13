@@ -1,8 +1,114 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
+## 🆕 2026-12-13 — pass cycle 52: **el plano del juego que cambió después de comprarlo** — ★★★ **TRES CONTAMINACIONES NUEVAS DEL CENSO, Y UNA ES LA PEOR CLASE VISTA HASTA AHORA: EL TÉRMINO DEL PLANO ES UN TROZO LITERAL DE LA DEFINICIÓN CANÓNICA DE OTRO PRODUCTO**
+
+### 📐 Censos del pass — todos con control inventado en la misma sesión
+
+`gh api search/repositories`, consultas **cortas** y espaciadas 6-7 s
+(las largas devuelven 0 — convención heredada), medidas **2026-12-13**:
+
+| Lado | Término | Repos | En plano (cabeza leída una a una) |
+| --- | --- | --- | --- |
+| **Persona** | `digital content modification` | **25** | 🔴 **0 de 6** — todos CMS |
+| **Persona** | `right of withdrawal digital content` | **1** | 🔴 **0** — volcado de los ToS de NiceHash |
+| **Institución** | `age rating submission` | **9** | 🟢 **3 de 5** — todos de App Store Connect |
+| **Institución** | `IARC questionnaire` | **0** | — (no hay API que envolver) |
+| **Institución** | `content rating api` | **229** | 🟡 **1 de 5** — el resto es *rating* de usuarios |
+| **Institución** | `game build certification` | **80** | 🔴 **0 de 5** — freeCodeCamp |
+| Contexto | `patch notes generator` | **31** | 🔴 **0 de 5** (`P1`) |
+| Control | `zxqv-ratingresub-nonexistent-control` | **0** | sonda sana |
+
+🥇🥇 **CONTAMINACIÓN NUEVA Nº 1, Y ES LA MÁS TRAICIONERA QUE ESTA KB HA MEDIDO:
+EL TÉRMINO DEL PLANO ES UNA SUBCADENA DE LA DEFINICIÓN CANÓNICA DE OTRO
+PRODUCTO.** `digital content modification` devuelve 25 repos y **6 de 6** de la
+cabeza son proyectos de estudiante de **gestor de contenidos**, porque la frase
+de diccionario de un CMS es *«software used to manage the creation **and
+modification** of **digital content**»*. **El término no colisiona con una
+palabra: colisiona con una ORACIÓN**, y la oración está copiada literal en miles
+de `README`. ⇒ 📌 **Antes de censar una frase, pregúntate si es un trozo de la
+definición de Wikipedia de otra cosa.** Es de la familia de `2052-R12` de
+`enterprise` (`DORA` con 5 sentidos) pero un grado peor: allí colisionaban
+**términos**, aquí colisiona una **definición entera**, y por eso la precisión
+cae a **0** en vez de degradarse.
+
+🔴 **CONTAMINACIÓN NUEVA Nº 2 — `certification` SIGNIFICA «CURSO APROBADO» EN EL
+CORPUS DOMINANTE DE GITHUB.** `game build certification` = 80 repos y **5 de 5**
+de la cabeza son ejercicios de **freeCodeCamp** y de un título de FP
+(*«Build a Number Guessing Game — Certification Project»*, *«XAMK certification
+practice»*). **Cero tienen que ver con la certificación de *first party* de una
+consola**, que es lo que la palabra significa en esta industria. ⇒ 📌 **En una KB
+de videojuego, `certification` es un término de DOS SECTORES y el otro sector es
+EDUCACIÓN, que es enorme en GitHub. Hay que desambiguarlo con el nombre de la
+plataforma (`submission`, `ASC`, `Play Console`), nunca solo.**
+
+🔴 **CONTAMINACIÓN NUEVA Nº 3 — EL ABANICO DE FORK CON DESCRIPCIÓN IDÉNTICA, Y
+EL RE-PUBLICADOR ES EL MISMO DUEÑO EN DOS PROYECTOS DISTINTOS.** Medido:
+**`VibeGame` aparece 3 veces** (`tettethu` ★413, `liangdabiao` ★1, `LUNCY579` ★0)
+y **`godogen` otras 3** (`htdt` ★7.669, `liangdabiao` ★135, `DocDamage` ★5), con
+la **misma descripción copiada**. 🥇 **Y `liangdabiao` es el re-publicador en
+AMBOS, con 289 repos propios** — censado hacia dentro como manda el titular 4 de
+`enterprise`. ⇒ 📌 **Deduplica por CONTENIDO y, cuando un dueño aparece dos veces
+en censos de planos distintos, cénsalo: es una fábrica de re-publicación, no un
+hallazgo doble.**
+
+### 🧪 Repos nuevos del pass, verificados y medidos
+
+**Los cuatro de tendencia real** (★ y licencia medidos, no de insignia):
+
+| Repo | ★ | Licencia (medida por bytes) | Rama | Qué es |
+| --- | --- | --- | --- | --- |
+| [`htdt/godogen`](https://github.com/htdt/godogen) | **7.669** | **MIT** (1.076 B) | `master` | *Skills* para que un agente de código construya proyectos Godot 4 completos. **El más grande del plano de autoría asistida** |
+| [`tettethu/VibeGame`](https://github.com/tettethu/VibeGame) | 413 | **Apache-2.0** (14.095 B → **TERMS 9.984 / `2fe6060f4405`**) | `main` | Motor «AI-native»: lenguaje natural → juego 2D web. **Ver la advertencia de licencia de abajo: es importante y es BUENA noticia** |
+| [`Eurekaleo/awesome-ai-for-games`](https://github.com/Eurekaleo/awesome-ai-for-games) | 390 | **MIT** (1.081 B) | `main` | Colección curada y buscable de investigación sobre IA y modelos fundacionales en juego |
+| [`wellingfeng/UltraGameStudio`](https://github.com/wellingfeng/UltraGameStudio) | 355 | **MIT** (1.067 B) | `main` | Agente de código para desarrollo: flujos de motor, código de *gameplay*, generación de activos |
+
+🥇🥇 **LA 31ª LECCIÓN DE LICENCIA, Y CORRIGE UN ERROR QUE CASI PUBLIQUÉ: EL
+FICHERO `LICENSE` COMO LISTA DE MATERIALES, Y LA DIFERENCIA ENTRE «Used in» Y
+«Inspired» SÓLO LA DICE LA PROSA.** El `LICENSE` de `VibeGame` mide **14.095 B**
+—2.737 B más que un Apache estándar— y mi primer detector lo marcó **«AGPL-3.0»**
+porque encontró la cadena *Affero* dentro. **Era un falso positivo y habría
+descartado un repo permisivo bueno.** Leído entero:
+
+- El **cuerpo propio** es Apache-2.0 **exacto** (`TERMS 9.984 B /
+  `2fe6060f4405``) ⇒ **la insignia de GitHub acierta.**
+- La cola es una sección **`Third-Party Notices`** con **dos** entradas:
+  `agent-sprite-forge` **(MIT)** con campo **`Used in:`** y dos ficheros
+  nombrados, y `Trellis` **(AGPL-3.0)** con campo **`Inspired:`** y la frase *«el
+  marco conceptual se **estudió** mientras se construía vibegame»*.
+- ⇒ 📌 **`Used in` es CÓDIGO y crea obligación; `Inspired` es CONCEPTO y no crea
+  ninguna.** Un barrido por palabra clave **no puede distinguirlos**, y el que no
+  lea la prosa marcará copyleft donde hay una cortesía.
+
+🔴 **Y el defecto de barrido que lo acompaña, de la misma forma que el `\bTODO\b`
+español:** la cola real dice **`GNU Affero General Public License v3.0`** en
+mayúscula/minúscula mezclada. **Un `grep` CASE-SENSITIVE de `AFFERO` NO LA VE.**
+Yo acerté por usar `-i`, no por saberlo. **Probado como `MUTACIÓN 2a/2b` del
+arnés de este pass.**
+
+🔴 **La pieza del tier que NO es embarcable, con el barrido completo:**
+[`anupamchugh/asc-mcp`](https://github.com/anupamchugh/asc-mcp) (servidor MCP de
+App Store Connect, **el lado de ESCRITURA**, con `submit_for_review` compuesto en
+3 pasos) **no tiene fichero de licencia en NINGUNA de 8 grafías** —`LICENSE`,
+`LICENSE.md`, `LICENSE.txt`, `COPYING`, `license`, `license.md`, `license.txt`,
+`LICENCE`, las minúsculas incluidas por la lección `2051-R8`— **y su `README` no
+declara ninguna.** ⇒ **Es el mejor documentado del tier y el único que no se
+puede embarcar.** Su `README` sí aporta el límite que ordena el pass: **«la
+creación de app no se puede hacer por API — obliga a la web de ASC (limitación de
+Apple)»**, y nombra dos servidores más del mismo tier
+([`JoshuaRileyDev`](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server),
+288★, y [`SardorbekR`](https://github.com/SardorbekR/appstore-connect-mcp), 13★)
+descritos como *read-heavy, write-light*.
+
+🔵 **Rama por defecto: 4 de 9 handles de este pass NO están en `main`.**
+`htdt/godogen`, `fastlane/fastlane`, `Triple-T/gradle-play-publisher` y
+`r0adkll/upload-google-play` están en **`master`**; `Dolibarr/dolibarr` en
+**`develop`** y `apache/ofbiz-framework` en **`trunk`**. **Confirma como norma
+—no como caso particular— lo que `energy` midió sobre uno solo:** una sonda que
+pruebe `main` declara «sin licencia» a seis repos de este pass.
+
 ## 🆕 2026-12-12 — pass cycle 51: **el plano del camino de vuelta** — ★★★ **EL TIER DEL DEBER ESTÁ VACÍO (0 REPOS PARA EL TÉRMINO EXACTO) AUNQUE EL DEBER SEA MÁS ANTIGUO QUE EL DEL CYCLE 50. ADEMÁS: EL ACRÓNIMO DEL ORGANISMO EUROPEO DE RECURSO ES HEXADECIMAL VÁLIDO Y COLISIONA CON DOS PROYECTOS DE VIDEOJUEGO**
 
 ### 📐 Censos del pass — todos con control inventado en la misma sesión

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -7533,3 +7533,78 @@ tres esconde el mejor resultado posible.** 🔴 **Y el fallo de sonda que lo
 acompaña (`2051-R8`): mi primer barrido declaró «peppermint no tiene fichero de
 licencia». Lo tiene, y se llama `license` EN MINÚSCULA. La CAJA DEL NOMBRE es un
 cuarto eje de fallo de sonda, junto a host, repo y rama.**
+
+
+## 🏆 Pass 2026-12-13 (cycle 52) — el plano del **JUEGO QUE CAMBIÓ DESPUÉS DE COMPRARLO**: nueve piezas verificadas por bytes, siete permisivas, y la **31ª lección: el fichero `LICENSE` como LISTA DE MATERIALES, donde `Used in` crea obligación y `Inspired` no, y ningún barrido por palabra clave puede distinguirlos**
+
+**El plano.** Un solo hecho —el parche que cambia lo ya vendido— dispara **dos
+deberes con destinatarios distintos**: avisar **al jugador** (y dejarle resolver)
+y **re-someter** a la clasificación por edad. Las dos ramas tienen **la misma
+(in)exención por tamaño**, lo que hace del plano un **experimento controlado**
+(ver `2052-R1` en `agents/trending.md`).
+
+### El tier de la INSTITUCIÓN — el único poblado, y está en la TIENDA, no en el clasificador
+
+🔴 **El hallazgo de forma: no existe «herramienta de clasificación por edad».
+Existe automatización de SUMISIÓN A LA TIENDA, y el cuestionario de edad es un
+campo dentro de ella.** El cuestionario IARC lo administran los escaparates
+(Google Play, Epic, Nintendo eShop, Xbox), así que el artefacto automatizable es
+la API de la tienda.
+
+| Pieza | Repo | ★ | Licencia (medida por bytes) | Veredicto |
+| --- | --- | --- | --- | --- |
+| **Acción de clasificación por edad** | [`fastlane/fastlane`](https://github.com/fastlane/fastlane) | **42.645** | **MIT** (1.092 B) | 🥇 **La pieza del pass.** Tiene la acción `update_app_age_rating`, que **actualiza la clasificación desde un JSON y con clave de API de App Store Connect, independientemente de una *release***. Es exactamente el deber de re-sumisión, ejecutable en CI. Rama **`master`**, push 2026-12-11 |
+| **Sumisión iOS extremo a extremo** | [`beydemirfurkan/appstore-release`](https://github.com/beydemirfurkan/appstore-release) | 4 | **MIT** (1.072 B) | CLI + servidor MCP que lleva una app iOS hasta revisión por la API de ASC. Pequeño pero **permisivo y en plano** |
+| **Trampas de la API, documentadas** | [`Kein-chronicle/app-store-connect-api-gotchas`](https://github.com/Kein-chronicle/app-store-connect-api-gotchas) | 1 | **MIT** (1.098 B) | **Secuencia de review-submission y clasificación por edad, probadas en campo.** Vale como lista de comprobación del encargo, no como código |
+| **Lado de ESCRITURA (MCP)** | [`anupamchugh/asc-mcp`](https://github.com/anupamchugh/asc-mcp) | 0 | 🔴 **SIN FICHERO DE LICENCIA** (404 en **8** grafías, minúsculas incluidas) | **El mejor documentado del tier y el único NO embarcable.** Trae `submit_for_review` compuesto en 3 pasos **y el límite que ordena el pass: la creación de app NO se puede hacer por API** |
+| **Lado de LECTURA (MCP)** | [`JoshuaRileyDev/app-store-connect-mcp-server`](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server) | **332** | **MIT** (1.068 B) | *read-heavy, write-light*: lista apps y TestFlight básico. 🔴 **Último push 2025-09-02: 15 meses parado** |
+| **Lado de LECTURA (MCP), vivo** | [`SardorbekR/appstore-connect-mcp`](https://github.com/SardorbekR/appstore-connect-mcp) | 24 | **MIT** (1.055 B) | Mismo nicho y **vivo** (push 2026-10-21). Es el que compondría yo de los dos |
+
+🔵 **Y una lección de higiene pequeña y mecánica: NO CITES EL ★ QUE DICE OTRO
+README.** El `README` de `asc-mcp` acredita a esos dos servidores con **288★ y
+13★**; medidos en este pass son **332★ y 24★**. ⇒ 📌 **Un recuento copiado de la
+prosa de un tercero nace caducado. Si va a una tabla de esta KB, se mide.**
+
+### El tier de la PERSONA — medido, y está VACÍO; esto es el fallo declarado del sobre
+
+Censo completo en `repos/trending.md`. **`digital content modification` = 25
+repos, 0 en plano; `right of withdrawal digital content` = 1, y es un volcado de
+los *Terms of Service* de NiceHash.** No hay pieza que proponer, y **la ausencia
+es el dato**: ver `2052-R1`.
+🔴 **Peor aún, el SUSTRATO del aviso tampoco es limpio.** El art. 19 exige
+«soporte duradero», que técnicamente es correo transaccional con archivo
+recuperable. Los dos motores obvios, medidos en este pass:
+
+| Sustrato de «soporte duradero» | ★ | Licencia medida | Veredicto para producto de cliente |
+| --- | --- | --- | --- |
+| [`knadh/listmonk`](https://github.com/knadh/listmonk) | **24.678** | **AGPL-3.0** (34.519 B) | 🔴 Copyleft fuerte de red: **no embarcable cerrado** |
+| [`postalserver/postal`](https://github.com/postalserver/postal) | **17.025** | 🔴 **CONTRADICCIÓN SIN RESOLVER** | La insignia de la API dice **MIT** y **no sirve fichero de licencia en 12 grafías** sobre `HEAD`, `main` y `master`, con `search/code` devolviendo **0** ficheros `LICENSE` en el repo — **y un repo de control responde 200 por el mismo canal**, así que el 404 es real. **Se imprime la discrepancia, no se resuelve: no hay texto de licencia que leer y embarcar** |
+
+⇒ 📌 **El lado de la persona no tiene tier NI sustrato permisivo limpio.** Para un
+encargo cerrado, el aviso del art. 19 se construye sobre un proveedor de correo
+con recibo (servicio, no repo) o sobre código propio.
+
+### Los tres de autoría asistida que aparecieron como tendencia
+
+| Repo | ★ | Licencia (medida) | Rama | Nota |
+| --- | --- | --- | --- | --- |
+| [`htdt/godogen`](https://github.com/htdt/godogen) | **7.669** | **MIT** (1.076 B) | `master` | *Skills* para construir proyectos Godot 4 completos con un agente de código |
+| [`tettethu/VibeGame`](https://github.com/tettethu/VibeGame) | 413 | **Apache-2.0** (14.095 B → **TERMS 9.984 / `2fe6060f4405`**) | `main` | Ver la 31ª lección abajo: **la insignia acierta y el fichero es una lista de materiales** |
+| [`wellingfeng/UltraGameStudio`](https://github.com/wellingfeng/UltraGameStudio) | 355 | **MIT** (1.067 B) | `main` | Flujos de motor, código de *gameplay* y generación de activos |
+
+### 🥇 La 31ª lección, y es la primera de esta serie que corrige un FALSO POSITIVO en lugar de cazar un falso negativo
+
+Las treinta lecciones anteriores de esta KB cazaban **permisivo declarado que no
+lo era**. Ésta caza lo contrario. El `LICENSE` de `VibeGame` mide **14.095 B** y
+contiene la cadena *Affero*; **mi primer detector lo clasificó AGPL-3.0 y habría
+descartado un repo bueno.** Leído entero: el **cuerpo propio es Apache-2.0 exacto
+por bytes**, y la cola es una sección `Third-Party Notices` con
+`agent-sprite-forge` **(MIT, campo `Used in:`, dos ficheros nombrados)** y
+`Trellis` **(AGPL-3.0, campo `Inspired:`, «el marco conceptual se estudió»)**.
+⇒ 📌 **`Used in` = código = obligación. `Inspired` = concepto = ninguna. La
+diferencia vive SÓLO en la prosa, y por eso el barrido por palabra clave tiene un
+modo de falso positivo que ninguna cantidad de bytes resuelve.**
+🔴 **Corolario de barrido, hermano del `\bTODO\b` español:** la cola real escribe
+**`GNU Affero General Public License v3.0`** en caja mezclada, así que **un `grep`
+CASE-SENSITIVE de `AFFERO` no la ve.** Acerté por usar `-i`, no por saberlo;
+**probado como `MUTACIÓN 2a/2b`** en `compose/code/c52-el-juego-que-cambio/`.

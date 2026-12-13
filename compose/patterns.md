@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -9186,3 +9186,104 @@ vender es calidad de servicio y reducción de disputas** — el mismo producto c
 otro argumento, y honesto. ⇒ 📌 **GENERALIZABLE A TODA LA FLOTA: cuando un
 régimen tenga exención por tamaño, la PRIMERA medición del encargo es el
 TAMAÑO DEL CLIENTE, no el contenido del deber.**
+
+
+## 🧩 Recetas del cycle 52 (2026-12-13) — el plano del **juego que cambió después de comprarlo**
+
+Las tres son concretas, nombran repos **verificados en este pass** y se apoyan en
+el arnés `compose/code/c52-el-juego-que-cambio/reloj.py` (**PASS=37 FAIL=0, 16
+mutaciones**).
+
+### 🥇 Receta 194 — **El portero de re-sumisión**: el paso de CI que decide si un parche obliga a re-clasificar, y que se NIEGA a inventar una fecha
+
+**El problema real del cliente.** La obligación de re-someter no tiene plazo:
+IARC dice *«si los cambios **cambiarían tus respuestas** al cuestionario, debes
+completarlo otra vez»*. **Es un contrafáctico sobre un documento anterior**
+(`AnchorClass = COUNTERFACTUAL`, `2052-R2`), así que **no se puede poner en un
+calendario**: hay que **evaluarlo en cada entrega**.
+
+**Cómo se cablea, con piezas de este pass:**
+
+1. **Guarda el cuestionario como código.** Las respuestas IARC/ASC vigentes van a
+   un `age-rating.json` **versionado en el repo del juego**. Ése es el
+   «artefacto previo» contra el que se compara.
+2. **Clasifica el *diff* de contenido.** En el *pipeline*, un agente lee el *diff*
+   de la entrega (textos nuevos, activos, tablas de botín, cambios de chat o de
+   compras) y responde **sólo** a esta pregunta: *¿alguna de estas respuestas
+   cambiaría?* Se compone con los *skills* de
+   [`htdt/godogen`](https://github.com/htdt/godogen) (**MIT**) o
+   [`wellingfeng/UltraGameStudio`](https://github.com/wellingfeng/UltraGameStudio)
+   (**MIT**), que ya saben recorrer un proyecto de juego.
+3. **Si cambia, ejecuta la sumisión.** `update_app_age_rating` de
+   [`fastlane/fastlane`](https://github.com/fastlane/fastlane) (**MIT**) actualiza
+   la clasificación **desde JSON y sin atarla a una *release***, que es
+   exactamente la forma del deber. Para Play, la publicación va por
+   [`Triple-T/gradle-play-publisher`](https://github.com/Triple-T/gradle-play-publisher)
+   o [`r0adkll/upload-google-play`](https://github.com/r0adkll/upload-google-play)
+   (**MIT** los dos) 🔴 **pero el cuestionario IARC NO tiene API: ese paso queda
+   como tarea humana con recordatorio, y así se le dice al cliente.**
+4. **Lista de comprobación de los errores de la API**, de
+   [`Kein-chronicle/app-store-connect-api-gotchas`](https://github.com/Kein-chronicle/app-store-connect-api-gotchas)
+   (**MIT**): la secuencia de *review-submission* tiene orden obligatorio.
+5. 🔴 **El paso que define la calidad del entregable: el portero NO estima una
+   fecha.** Cuando el ancla es contrafáctica o no hay numeral, **el arnés lanza
+   `Refusal`** y el *pipeline* **escala a una persona**. Está probado: los cuatro
+   instrumentos sin numeral del plano **se niegan**, y hay mutación que lo
+   comprueba. **Un motor de plazos que invente una fecha donde la norma no la da
+   es el defecto más caro que puede tener este producto.**
+
+⚠️ **Lo que NO se compone aquí:** `anupamchugh/asc-mcp` es el más completo del
+tier (`submit_for_review` en 3 pasos) y **no tiene licencia en 8 grafías** ⇒
+**queda fuera del entregable**, aunque se lea como documentación.
+
+### 🥇 Receta 195 — **El reloj de la modificación**: avisar al jugador del art. 19 con `LATEST_OF`, y la escotilla que casi nadie puede pagar
+
+**La trampa aritmética, y es la razón de ser de esta receta.** Los 30 días del
+art. 19(3) corren desde **la POSTERIOR** de dos fechas: la recepción del aviso y
+el momento de la modificación (*«whichever is later»*). **Implementar «30 días
+desde el aviso» es el error por defecto y acorta la ventana del jugador**, lo que
+convierte un cumplimiento en un incumplimiento. En el arnés, `MUTACIÓN 4` mide la
+diferencia: con aviso el 1-dic y modificación el 10-dic, lo correcto es
+**2027-01-09** y el error da **2026-12-31** — **nueve días menos**.
+
+**Cablear:**
+
+1. **Un registro de eventos con las DOS anclas por jugador**: `notice_received`
+   (soporte duradero, con recibo) y `modified_at` (despliegue efectivo del
+   cambio a esa cuenta). **No vale una sola columna.**
+2. **El cálculo**, tal cual está en `reloj.py`: `max(anclas) + 30 días`, y
+   **`Refusal` si falta una de las dos** (`MUTACIÓN 5`: se niega, no asume).
+3. **El soporte duradero.** 🔴 **Aquí no hay pieza permisiva limpia:**
+   [`knadh/listmonk`](https://github.com/knadh/listmonk) es **AGPL-3.0** (34.519 B
+   medidos) y [`postalserver/postal`](https://github.com/postalserver/postal)
+   tiene **insignia MIT y ningún fichero de licencia en 12 grafías**. ⇒ **se
+   recomienda proveedor de correo con recibo (servicio) o código propio**, y se
+   dice por qué.
+4. **La escotilla del art. 19(4)**, que apaga el derecho si el jugador puede
+   **conservar la versión sin modificar sin coste y en conformidad**:
+   [`agones-dev/agones`](https://github.com/agones-dev/agones) +
+   [`googleforgames/open-match`](https://github.com/googleforgames/open-match)
+   (**Apache-2.0** los dos, **TERMS 9.984 B** verificados). 🥇 **El consejo que
+   cambia el presupuesto: en servicio en vivo la escotilla es legalmente abierta
+   y económicamente cerrada** (flota paralela por versión, parcheada en
+   seguridad, con la población segmentada); **en un juego de un solo jugador con
+   *depot*, es una rama congelada y sale casi gratis.** Esa diferencia se decide
+   **antes** de escribir código.
+
+### 🔵 Receta 196 — **El expediente de autoría del activo** (APAC), porque allí el riesgo del año no es el aviso, es el copyright
+
+Vía Linklaters: la presión en **China, Japón, India e Indonesia** es sobre el
+**copyright del contenido generado por IA**, y el consejo operativo es
+**documentar la intervención humana** para conservar la elegibilidad; además se
+estudia **revelación obligatoria** con **China continental y Singapur** como
+modelos. ⇒ **El entregable no es un *disclaimer* en los créditos: es un
+expediente por activo** — *prompt*, modelo y versión, pasos de edición humana,
+autor responsable, y el *hash* del activo final— **emitido por el mismo
+*pipeline* de la Receta 194**, que ya recorre el *diff* de contenido. Se guarda
+junto al `age-rating.json`, versionado, **porque los dos responden a la misma
+pregunta: ¿qué cambió en este parche y quién lo hizo?**
+📌 **Y la composición que lo hace barato: un solo paso de CI alimenta los TRES
+entregables** —re-sumisión de clasificación (194), aviso al jugador (195) y
+expediente de autoría (196)—, porque los tres se disparan **del mismo *diff***.
+Es el argumento comercial del plano: **un recorrido, tres obligaciones de tres
+regiones distintas.**

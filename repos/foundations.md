@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3703,3 +3703,44 @@ canónica de `gameneo/maplechange-prob` para aislar en qué se separan
 - 🔴 **Y un dato de licencia que el cycle 49 ya había marcado y sigue vigente:
   `maplechange-prob` NO TIENE FICHERO DE LICENCIA** (barrido de 4 nombres,
   incluidas minúsculas tras el `2051-R8`). **No es embarcable.**
+
+
+## 🧱 Fundacionales del plano del **juego que cambió después de comprarlo** — pass cycle 52 (2026-12-13)
+
+**Seis piezas, todas verificadas con `git ls-remote --symref` (`rc` Y longitud) y
+con la licencia LEÍDA POR BYTES, no por insignia.** El criterio de este plano es
+duro: sólo entra lo que resuelve **uno de los tres artefactos** que el deber
+exige —**el aviso motivado, la prueba de que la ventana estuvo abierta, o la
+reversión/conservación de la versión anterior**— o la **sumisión a la tienda**.
+
+| Pieza | Repo | ★ | Licencia (medida por bytes) | Rama | Qué resuelve del plano |
+| --- | --- | --- | --- | --- | --- |
+| **Sumisión y clasificación en CI** | [`fastlane/fastlane`](https://github.com/fastlane/fastlane) | **42.645** | **MIT** (1.092 B) | `master` | 🥇 El cimiento del tier de institución. `update_app_age_rating` **desacopla la actualización de clasificación de la *release***, que es justo lo que pide una re-sumisión por cambio de contenido |
+| **Publicación en Google Play** | [`Triple-T/gradle-play-publisher`](https://github.com/Triple-T/gradle-play-publisher) | **4.325** | **MIT** (1.143 B) | `master` | Publica desde Gradle. 🔴 **No cubre el cuestionario de clasificación IARC: no hay API pública para él** (`2052-R1`) |
+| **Publicación en Play desde Actions** | [`r0adkll/upload-google-play`](https://github.com/r0adkll/upload-google-play) | **1.059** | **MIT** (1.096 B) | `master` | La misma sumisión como *GitHub Action*. El eslabón de CI más barato del tier |
+| **Flotas de servidor de juego** | [`agones-dev/agones`](https://github.com/agones-dev/agones) | **7.114** | **Apache-2.0** (11.359 B → **TERMS 9.984 / `2fe6060f4405`**) | `main` | 🥇 **El sustrato de la ESCOTILLA del art. 19(4):** mantener corriendo la versión **sin modificar** son flotas paralelas, y esto es lo que las orquesta. ⚠️ **Handle canónico: `googleforgames/agones` es una REDIRECCIÓN** (ver `2052-R12`) |
+| **Emparejamiento por versión** | [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | **3.428** | **Apache-2.0** (11.345 B → **TERMS 9.984 / `2fe6060f4405`**) | `main` | El complemento obligado de lo anterior: si hay dos versiones vivas, **hay que emparejar a cada jugador dentro de la suya**. 🔵 Push 2026-07-12: **el más quieto de los seis** |
+| **Trampas de la API de ASC** | [`Kein-chronicle/app-store-connect-api-gotchas`](https://github.com/Kein-chronicle/app-store-connect-api-gotchas) | 1 | **MIT** (1.098 B) | `main` | Secuencia de sumisión y campos de clasificación por edad **probados en campo**. Conocimiento, no código |
+
+🥇🥇 **EL HALLAZGO DE SUSTRATO DE ESTE PASS, Y ES CONTRAINTUITIVO: LA ESCOTILLA
+LEGAL BARATA ES LA MÁS CARA DE CONSTRUIR.** El art. 19(4) apaga el derecho de
+resolución **si el comerciante permite al consumidor conservar la versión sin
+modificar, sin coste adicional y en conformidad**. Sobre el papel es la salida
+elegante: no avisas, no te resuelven el contrato. **Técnicamente, en servicio en
+vivo, significa operar una FLOTA PARALELA POR CADA VERSIÓN que algún jugador haya
+decidido conservar, indefinidamente, y mantenerla «en conformidad»** —es decir,
+parcheada en seguridad— **mientras el emparejamiento segmenta la población entre
+ellas.** ⇒ 📌 **La escotilla está LEGALMENTE ABIERTA y ECONÓMICAMENTE CERRADA
+para cualquier título con servidor. Para un juego de un solo jugador con
+distribución por *depot*, en cambio, es casi gratis: una rama de *depot*
+congelada.** Esa frase es el consejo que distingue un encargo del otro, y se
+sostiene sobre `agones` + `open-match`, que son las dos piezas que la
+implementan.
+
+🔵 **Lo que se buscó y NO existe, dicho como ausencia informada y no omitido:**
+no hay ninguna pieza abierta que resuelva **la prueba de que la ventana de 30
+días estuvo abierta** —el *expediente* de que se avisó, cuándo, por qué soporte y
+qué se respondió—. Es el artefacto central del art. 19(3) y **el tier está a
+cero** (ver el censo). Lo más cercano es un *helpdesk* genérico, que es la
+conclusión que el cycle 51 ya dejó escrita para el art. 20 de la DSA: **la cola
+existe; el expediente con valor probatorio, no.**

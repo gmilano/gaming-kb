@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,75 @@ updated: 2026-12-12
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 52 (2026-12-13): **el plano del JUEGO QUE CAMBIÓ DESPUÉS DE COMPRARLO es el primer EXPERIMENTO CONTROLADO de esta KB —un hecho, dos deberes, la misma (in)exención por tamaño en las dos ramas— y resuelve la indecisión del cycle 51 con una variable que no era jurídica: EL TIER ABIERTO SIGUE A LA INTERFAZ DE MÁQUINA**
+
+**Resumen del sobre** (`compose/predictions_cycle52.md`, sellado
+**2026-12-13T06:34:11Z**, **9.799 B**, `sha256₁₂ a48cfc7b1042`, copia fuera del
+repo, **antes de la primera `WebSearch` y de la primera llamada a
+`search/repositories`**): **7 aciertos / 1 parcial / 1 fallo.**
+🔴 **Y la lectura honesta es la de siempre: el fallo vale más que los siete
+aciertos y estaba DECLARADO EN EL SOBRE como la línea que debía poder fallar.**
+`P2` apostó —al alza, contra mi propio sesgo de escasez— a que el tier del deber
+debido **a una persona** estaría poblado. **Está vacío**, y de esa derrota sale el
+titular del pass. 🟡 **El parcial (`P3`) es defecto MÍO de redacción, no del
+mundo:** pedí una razón «≥ 5 : 1» y **el denominador salió cero**; una razón
+contra cero no es un número. **Tercera vez consecutiva en la flota que un
+predicado mal declarado cuesta media puntuación.**
+
+**El plano.** El cycle 50 midió quién **impone** la sanción; el 51, qué se le debe
+al **sancionado**. Éste mide **lo que se le debe al que ya pagó cuando el
+producto cambia debajo de él**: el parche que quita un modo, la temporada que
+reescribe la economía, el contenido que sube de tono. **Censo de virginidad
+ejecutado ANTES de buscar**, sobre **50.628 líneas**: `2019/770` **0**,
+`Digital Content Directive` **0**, `right to terminate` **0**, `durable medium`
+**0**, `conformity` **0**, `material change` **0**, `re-submission` **0**,
+`Article 19` **0**, `sunset` **0**.
+🔵 **Lo que NO era virgen y por qué es contexto y no objeto:** `PEGI` **64**,
+`ESRB` **42**, `IARC` **21**, `age rating` **11** — **siempre** como clasificación
+de un producto nuevo, **nunca** como deber de RE-someter. Y el solape exacto,
+dicho antes de medir para no cobrarlo como nuevo: **`intel/market.md:1889` ya
+mide que PEGI re-clasifica de oficio títulos sólo-digitales. Eso es la iniciativa
+DEL CLASIFICADOR; este pass mide el DEBER DEL EDITOR.** Son el mismo hecho desde
+los dos lados y sólo uno estaba medido.
+
+🥇🥇🥇 **EL HALLAZGO QUE ORDENA EL PASS (`2052-R1`).** El cycle 51 dejó dos
+explicaciones rivales del tier vacío y **declaró que no podía distinguirlas**:
+(1) el **destinatario**, (2) el **censo de obligados**. Este plano **fija (2) en
+«ninguna exención» para las dos ramas** y deja variar sólo el destinatario — y
+entonces aparece una **tercera** variable que las subsume:
+
+| Rama | Destinatario | Exención por tamaño | ¿API pública? | Tier abierto |
+| --- | --- | --- | --- | --- |
+| Dir. (UE) 2019/770 art. 19 | **persona** | ninguna | no | **0 en plano** |
+| Cuestionario IARC | institución | ninguna | **no** | **0 repos** |
+| App Store Connect (edad) | institución | ninguna | **sí** | **poblado** |
+
+⇒ 📌 **Las dos ramas de institución comparten destinatario y (in)exención, y una
+está poblada y la otra a cero: el destinatario NO lo explica. Lo explica si hay
+una API que llamar.** La explicación (1) era casi correcta por la razón
+equivocada — el destinatario importa **sólo** en cuanto determina si existe
+interfaz de máquina. **Y la frontera se mide desde DENTRO del tier:** el `README`
+de `asc-mcp` dice que **crear una app no se puede hacer por API**, y el tier se
+detiene exactamente ahí.
+
+🥇🥇 **`2052-R2` — `AnchorClass` NECESITA DOS CLASES NUEVAS.** Primera prueba del
+quinto eje de `enterprise` fuera de `enterprise`, y el plano obligó a inventar
+**`LATEST_OF`** (el art. 19(3) toma **la POSTERIOR** de dos anclas: *«whichever is
+later»* — no es una ancla con selector, **son dos anclas y un `max()`**) y
+**`COUNTERFACTUAL`** (IARC: *«si los cambios cambiarían tus respuestas»* — un
+contrafáctico sobre un artefacto previo, **no convertible a fecha ni en
+principio**). 🔴 **De 6 instrumentos medidos, SÓLO 2 son convertibles a una fecha
+sin inventar nada**, y el arnés **se niega** en los otros cuatro.
+
+🔴 **`2052-R12` — EL MÉTODO DE VERIFICACIÓN DE LA FLOTA TIENE UN AGUJERO.**
+`googleforgames/agones` pasa **las dos puertas de la casa** (`ls-remote` → `rc=0`,
+71 B, `main`; `raw` sirve su `LICENSE`) **y es un nombre que ya no existe**: el
+canónico es `agones-dev/agones`. **Mismo `sha` por los dos nombres
+(`d420eaeeff0e…`)** ⇒ redirección, y `git` y `raw` **la siguen en silencio**. Sólo
+el índice la delata (**422**), y `googleforgames/open-match` del mismo dueño
+**indexa 1**, así que no fue mudanza de organización. ⇒ 📌 **`EXISTE_POR_REDIRECCIÓN`
+es un CUARTO estado que `rc` + longitud no ven.**
 
 ## 🔴 Lo que cambió — pass cycle 51 (2026-12-12): **el plano del CAMINO DE VUELTA** — el primero de esta KB en que el deber es **más antiguo** que el del pass anterior y aun así **NO puebla el tier abierto**, y el primero en que **el sujeto no escala el deber sino que lo ENCIENDE O LO APAGA**
 
@@ -1709,6 +1778,54 @@ videojuegos no lo es). **México sin medir** (`2050-G5`).
   **México** siguen **sin medir** en este plano. ⇒ **«North America» aquí
   significa Estados Unidos, y lo digo en lugar de dejarlo implícito.**
 
+### 🔵 Aquí el deber no cae cuando el juego cambia, sino en el MOMENTO DE LA VENTA — y la ley legitima la revocación obligando a confesarla — North America (added 2026-12-13, cycle 52)
+
+**El instrumento, y es el único de la región en este plano: California AB 2426**,
+en vigor **1-ene-2025**, que **enmienda la ley de publicidad engañosa** del
+estado. No da derecho a ser avisado cuando el contenido cambia, **ni derecho a
+resolver**: obliga a **revelar en la venta que lo que se compra es una LICENCIA
+REVOCABLE**, no propiedad.
+
+- **Dos vías de cumplimiento:** (a) **acuse de recibo afirmativo** del comprador,
+  que debe decir que el comerciante **puede revocar la licencia** por
+  incumplimiento de sus términos cuando ello aplique; o (b) **declaración clara y
+  visible** de que «comprar» significa licenciar, con enlace a los términos
+  completos.
+- **Alcance:** juegos, películas, música, libros, apps y códigos.
+- 🥇 **La exclusión que importa, y es la ESCOTILLA otra vez:** quedan fuera las
+  suscripciones, el contenido gratuito y **los bienes que el comprador puede
+  conservar permanentemente, por ejemplo por descarga offline.**
+- **Sanción:** delito menor (*misdemeanor*) y penalidades civiles.
+- ⚠️ **Hueco del propio instrumento:** la historia legislativa **calla sobre NFT y
+  activos en cadena**, así que su cobertura ahí es incierta.
+
+🥇 **LA SIMETRÍA QUE ESTE PASS PUEDE ESCRIBIR Y NINGÚN PASS ANTERIOR PODÍA: LAS
+DOS REGIONES CON INSTRUMENTO TIENEN LA MISMA ESCOTILLA, CON LA POLARIDAD
+INVERTIDA.** El art. 19(4) de la UE **apaga el derecho del consumidor a resolver**
+si el comerciante le deja conservar la versión sin modificar; AB 2426 **apaga el
+deber del vendedor de revelar** si el comprador puede conservar el bien
+permanentemente. ⇒ 📌 **«Que el jugador pueda quedarse con lo que compró» es, en
+las dos regiones, la condición que DESACTIVA la obligación — pero en EMEA
+desactiva un derecho del jugador y en NA desactiva un deber del vendedor.**
+**Mismo hecho, operaciones opuestas**, y es la cuarta vez que esta KB encuentra a
+las regiones operando en direcciones contrarias sobre el mismo hecho.
+
+🔴 **Y el contraste de punto de control, que es la forma de este plano:** NA
+regula **la ENTRADA** de la línea de tiempo (la venta) y EMEA regula **el MEDIO**
+(la modificación). **Nadie en NA regula el medio**, lo que confirma `P8`: el
+jugador norteamericano cuyo juego cambia **no tiene derecho estatutario de aviso
+ni de salida** — tiene lo que diga el contrato de plataforma.
+
+🔵 **Contexto de adopción de la región, con la etiqueta de sub-sector que este
+pass obliga a poner (`T305`):** el informe más citable del año, *State of AI in
+Gaming 2026* (**UNLV International Gaming Institute + KPMG**), puntúa la
+**gobernanza en 30 sobre 100**, mide **>80 %** de empresas usando IA generativa y
+**58,1 % de reguladores en desacuerdo** con que la industria pueda autogestionar
+su uso de IA — 🔴 **pero es de JUEGO DE APUESTAS, no de videojuego.** Lo de
+videojuego de esta región es la encuesta **GDC 2026: 36 % de los encuestados usan
+IA en su trabajo**, y es una cifra **por PERSONA**, no comparable con los
+porcentajes por empresa de APAC (ver `T303`).
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2641,6 +2758,73 @@ corroboración entre fuentes secundarias nombradas, no custodia primaria**
   guía secundaria atribuye a la decisión del organismo del art. 21 **no se pudo
   verificar** y **no lo propago como dato** (`2051-G2`); **Reino Unido sin
   medir** en este plano (`2051-G7`).
+
+### 🥇 La única región del mundo con el deber ESCRITO, numérico y debido A LA PERSONA — y su plazo pende de DOS anclas a la vez, que es una clase de ancla que la flota no tenía — EMEA (added 2026-12-13, cycle 52)
+
+**El instrumento: Directiva (UE) 2019/770, artículo 19** («Modificación del
+contenido o servicio digital»), aplicable a todo contrato de suministro de
+contenido digital **durante un período de tiempo** — que es la forma jurídica de
+un juego como servicio.
+
+**Lo que obliga, con el texto citado:**
+
+- **Aviso previo en SOPORTE DURADERO.** El consumidor debe ser *«informado con
+  antelación razonable, en un soporte duradero, de las características y el
+  momento de la modificación y del derecho a resolver el contrato»*. El
+  **«soporte duradero»** está definido en el art. 2(13) como un instrumento que
+  permite **almacenar la información para referencia futura y reproducirla sin
+  cambios** ⇒ **un *popup* en el cliente del juego no lo es.**
+- **Derecho a resolver**, pero sólo si la modificación **perjudica** el acceso o
+  el uso: *«el consumidor tendrá derecho a resolver el contrato si la
+  modificación afecta negativamente a su acceso o uso del contenido digital…
+  salvo que ese impacto negativo sea sólo menor»*.
+- 🥇 **EL PLAZO, Y AQUÍ ESTÁ EL HALLAZGO `2052-R2`:** *«within 30 days of the
+  receipt of the information or of the time when the digital content or digital
+  service has been modified by the trader, **whichever is later**»* ⇒ **30 días
+  desde LA POSTERIOR de dos anclas**, una de ellas un **hecho del mundo** (la
+  modificación) y la otra un **artefacto del procedimiento** (la recepción del
+  aviso). 📌 **La tupla de `enterprise` `(número, unidad, dirección,
+  hecho_generador, SUJETO)` tiene UN campo de ancla y aquí hacen falta DOS más la
+  regla de selección. Clase nueva: `LATEST_OF`.**
+- **La escotilla (art. 19(4)):** los párrafos 2 y 3 **no se aplican** si el
+  comerciante permite al consumidor **conservar, sin coste adicional, el
+  contenido sin la modificación**, y éste sigue **en conformidad**.
+- **Límite de alcance:** el art. 19 **no se aplica** cuando el paquete incluye un
+  servicio de acceso a internet o de comunicaciones basadas en numeración
+  (Directiva (UE) 2018/1972).
+
+🟡 **DISCREPANCIA DE FUENTES, IMPRESA Y NO RESUELTA (`2052-G3`):** un resumen de
+ADR de Chipre atribuye los 30 días al **art. 19(2)**; el resto de las fuentes y la
+estructura del texto los sitúan en el **19(3)**. **Sin `eur-lex` no puedo
+cerrarla**, así que se citan las dos lecturas. ⚠️ **Y la procedencia de toda esta
+sección: GRADO SECUNDARIO.** `eur-lex.europa.eu`, `konsument.gov.pl` (que aloja
+el PDF **CELEX** oficial) y `legislation.gov.uk` fueron **los tres rechazados por
+la política de red**, el último **probado por los dos canales** (`curl` → 403 del
+proxy; `WebFetch` → `ENOTFOUND`). **Es el vigésimo primer pass sin fuente
+primaria directa.** Lo que sí es de primera mano: el **texto citado llegó
+entrecomillado por el buscador**, que lee lo que `curl` no alcanza.
+
+🔴 **Y la otra mitad del plano en esta región está VACÍA: PEGI no publica regla de
+re-sumisión del editor.** `pegi.info` está fuera de la política de red (403) y
+ninguna fuente secundaria nombrada la enuncia. **Clasificado
+`UNRESOLVED_ANCHOR`** —que **no** es lo mismo que «sin plazo»— y el arnés **se
+niega** a tratarlo como cualquiera de los dos (`2052-G1`). Lo único documentado en
+la región es la **re-clasificación DE OFICIO** de PEGI sobre títulos
+sólo-digitales ya publicados (`intel/market.md:1889`), que corre en dirección
+contraria: **clasificador → título, no editor → clasificador.**
+
+🔵 **Novedad regulatoria de la región, que corrige el estado que esta KB tenía:**
+el **Digital Omnibus** se publicó en el diario oficial el **24-jul-2026** y
+reconfiguró el AI Act **sin ablandar su lógica**; **parte se movió a 2027 y las
+obligaciones de transparencia entraron el 2-ago-2026** (vía DLA Piper, análisis
+del sector de **apuestas** — etiqueta de sub-sector obligatoria, ver `T305`). Lo
+de videojuego son las prioridades 2026 de la **EGDF**: **IA dirigida por humanos,
+mercados justos y soberanía europea.**
+🔴 **El bucket se parte por dentro (`T306`):** la actividad regulatoria está
+concentrada en **Europa Occidental**, mientras **Europa Central y del Este,
+Oriente Medio y África no muestran casi movimiento**. **El campo `region` sigue
+siendo `EMEA` —vocabulario cerrado— y el corte va en la prosa**, como manda la
+regla.
 
 ### APAC
 
@@ -3627,6 +3811,55 @@ sin medir** (`2050-G8`, `2050-G5`).
   `2051-G4`, que hereda el `2050-G3`); **la redacción exacta del art. 28
   reformado no verificada**; **Japón sin medir por SEXTO pass** (`2051-G6`);
   **China e India sin medir** en este plano (`2051-G7`).
+
+### 🔵 La región que más rápido adopta la IA es la que no tiene nada que decir sobre este plano — y su riesgo del año es el COPYRIGHT DEL ACTIVO, no el aviso al jugador — APAC (added 2026-12-13, cycle 52)
+
+⚠️ **El sobre declaró APAC ABIERTA: `P8` no apostó dirección aquí**, porque es la
+región donde esta KB ha fallado más veces y un acierto barato no vale. **Medido,
+el resultado es un cero de plano con un desvío de riesgo.**
+
+🔴 **Cero medido en el plano: no se encontró en APAC ningún instrumento que
+obligue a avisar al jugador de una modificación del contenido ya vendido, ni
+derecho de resolución equivalente al art. 19.** Lo que la búsqueda regional
+devolvió fue adopción y copyright, no deber de aviso.
+🔴 **`2052-G2` — Corea no se midió en este plano, y es un CERO DE BÚSQUEDA, NO UN
+CERO MEDIDO.** La consulta regional no devolvió nada de Corea y **no gasté
+presupuesto en una segunda pasada**. La distinción es la que `enterprise` pagó en
+su pase 53 (declaró «no verificado» con una sola búsqueda algo que **sí
+existía**), y por eso se escribe como hueco y no como ausencia.
+
+🥇 **Lo que sí aporta la región, y es el desvío de riesgo que un estudio que
+entrega aquí necesita oír:** vía **Linklaters** (Sher Hann Chua), la presión de
+2026 sobre **China, Japón, India e Indonesia** es para **modernizar el copyright
+del contenido generado por IA**, y el consejo operativo es **documentar la
+intervención humana** en la creación de activos asistidos **para conservar la
+elegibilidad de copyright**. El mismo análisis señala que las jurisdicciones
+asiáticas estudian **revelación obligatoria de contenido generado por IA**, con
+**China continental y Singapur como modelos de referencia**. ⇒ 📌 **En APAC el
+entregable no es el aviso de modificación: es el EXPEDIENTE DE AUTORÍA por
+activo** (Receta 196), y se construye con el mismo paso de CI que la
+re-sumisión de clasificación.
+
+🟢 **Adopción, con la unidad declarada al lado de cada cifra (`T303`) — y aquí
+está la serie temporal más limpia que tiene esta KB:**
+
+| Cifra | Instrumento | **Unidad** | Ventana |
+| --- | --- | --- | --- |
+| **85,8 %** | CESA *Videogame Industry Report 2026* (Japón) | **empresas** | 2026 |
+| **51 %** | CESA, edición anterior (Japón) | **empresas** | 2025 |
+| **86,36 %** | CADPA vía AFPBB, en japonés (China) | **empresas asociadas** | 2025 |
+| **~60 %** | Niko Partners (China) | **universo de estudios** | 2025 |
+
+🥇 **La serie japonesa pasó de 51 % a 85,8 % en un año medida por el MISMO
+instrumento y la MISMA unidad**, así que **sí es una serie** — la segunda limpia
+de esta KB, junto a la coreana de KOCCA (41,7 % H1-2025 → 77,5 % Q2-2026).
+🔴 **Y la trampa nueva, que es de UNIDAD y no de denominador: 85,8 % (empresas de
+Japón) y 36 % (personas de GDC en North America) NO SE RESTAN.** Una empresa con
+un solo programador usando IA cuenta como 100 % en CESA y como una fracción en
+GDC. **Tercera aparición de esta familia en la KB y la primera por unidad.**
+🟢 **Contexto de mercado medido:** aprobaciones de la **NPPA +19 % interanual**
+(Niko Partners) y los *mini-games* de WeChat/Douyin ya son **~20 % del gasto
+móvil** en China.
 
 ### LATAM
 
@@ -5904,6 +6137,139 @@ VEINTE passes** (`2051-G8`). **Es la fuente que ordenaría por sector el tier de
 plataforma que esta sección acaba de medir a mano, y llevamos seis industrias
 aplazándola.** `energy` pidió **programar un pass que NO elija plano nuevo**;
 mientras nadie lo haga, esta tabla se seguirá construyendo repo a repo.**
+
+### 🥇 La región sin instrumento específico es la que tiene el plazo MÁS LARGO y el ancla MÁS LIMPIA del plano — y el proyecto que copiaría a la UE está sin aprobar — LATAM (added 2026-12-13, cycle 52)
+
+🔴 **No hay instrumento de videojuego, y tampoco de contenido digital: lo que hay
+es el CDC genérico, y basta.** El Código de Defensa del Consumidor de Brasil
+aplica a esta situación por cuatro vías, todas anteriores a la industria:
+
+| Vía | Qué dice | Qué aporta a este plano |
+| --- | --- | --- |
+| **Art. 51** | Son **nulas** las cláusulas abusivas que permitan **modificación unilateral** en desequilibrio del contrato original | **La cláusula de «podemos cambiar el juego» es NULA de raíz**, sin necesidad de deber de aviso |
+| **Art. 14** | Responsabilidad **objetiva** por vicio del servicio | **Retirar funcionalidad PAGADA es vicio del servicio**, y el cierre sin período de transición ni alternativa genera **deber de indemnizar** |
+| **Art. 35** | El consumidor puede **rescindir** con **restitución** de lo pagado más daños | El equivalente funcional del derecho de resolución del art. 19 de la UE |
+| **Art. 27** | Prescripción de **CINCO AÑOS**, contados **desde el conocimiento del daño** | 🥇 **El plazo más largo del plano, y el único anclado en un HECHO DEL MUNDO puro** |
+
+🥇🥇 **EL CONTRASTE DE ANCLA QUE ORDENA LA TABLA REGIONAL, Y SÓLO SE VE PONIENDO
+LAS CUATRO REGIONES JUNTAS:**
+
+| Región | Instrumento | Numeral | `AnchorClass` | ¿Se puede calcular una fecha? |
+| --- | --- | --- | --- | --- |
+| **EMEA** | Dir. (UE) 2019/770 art. 19(3) | **30 días** | 🆕 **`LATEST_OF`** (hecho + artefacto, el posterior) | **SÍ** |
+| **LATAM** | CDC art. 27 | **5 años** | **`WORLD_FACT`** (conocimiento del daño) | **SÍ** |
+| **North America** | California AB 2426 | ninguno | **`NO_NUMERAL`** (revelación en la venta) | **NO** |
+| Institución | Cuestionario IARC | ninguno | 🆕 **`COUNTERFACTUAL`** | **NO, ni en principio** |
+| Institución | Re-sumisión ESRB | ninguno | **`NO_NUMERAL`** (el proceso se reinicia) | **NO** |
+| Institución | Re-sumisión PEGI | no publicado | **`UNRESOLVED_ANCHOR`** | **NO, y no es lo mismo** |
+
+⇒ 📌 **2 de 6 instrumentos son convertibles a una fecha sin inventar nada**, y el
+arnés `compose/code/c52-el-juego-que-cambio/reloj.py` **se NIEGA en los otros
+cuatro**, con mutaciones que lo comprueban. 🥇 **Y el orden es el inverso del que
+cualquiera supondría: la región SIN instrumento específico (LATAM) tiene el ancla
+más limpia, y las instituciones —que son las que tienen procedimiento, portal y
+formulario— son las que NO tienen reloj.** Eso contradice de frente el hallazgo
+de `enterprise` (allí, 7 de 9 deberes hacia un regulador pendían de un artefacto
+del procedimiento **y eran calculables**): **aquí el deber hacia la institución no
+tiene plazo en absoluto.**
+
+🟡 **El proyecto que cambiaría esto NO está en vigor, y se escribe como proyecto.**
+Un análisis académico (Revista Direito Mackenzie) describe **propuestas** de
+reglas para servicios y contenido digital que incluirían **el deber de notificar
+al usuario en soporte claro y duradero** y **la nulidad expresa de las cláusulas
+de modificación unilateral** salvo que sean más beneficiosas. ⇒ **Es la Directiva
+2019/770 llegando a Brasil por vía legislativa, y hoy es un proyecto, no norma
+aplicable.** ⚠️ **Procedencia: artículos y blogs jurídicos, sin jurisprudencia
+consolidada de tribunales superiores. Marcado 🔴 NO CITABLE en un SOW sin
+verificación.**
+
+🟢 **Adopción y demanda de la región (`T307`):** **PGB Latam 2026** (*Pesquisa
+Game Brasil*, presentada en gamescom latam) con **7.202 jugadores** de
+**Argentina, Chile, Colombia, México y Perú**; **40 % de los brasileños se
+plantea jugar juegos hechos con IA**, con preocupación persistente por
+**despidos y pérdida de creatividad**. **México: Generación Z = 51,8 %** de los
+jugadores (sólo por detrás de Perú) y **>76 M de jugadores activos** (Endeavor),
+concordante con los 72,6 M de Xsolla que esta KB ya tenía ⇒ **dos instrumentos,
+misma magnitud.**
+🔴 **Y el cero que no se mueve: regulación de IA en videojuegos en Brasil,
+Argentina y México = CERO instrumentos, QUINTO pass consecutivo.** Lo que aparece
+al buscar es **apuestas**, no videojuego.
+⚠️ **Higiene de autocita, que esta KB mantiene desde el cycle 46:** la lectura de
+que «la adopción de IA se consolida como factor central» en LATAM sale de
+**Globant**, nuestra propia casa, y **se publica marcada como tal**, nunca como
+dato independiente.
+
+### 🔴 La asimetría del plano, cuantificada — y el denominador salió CERO, lo que convierte la razón pedida en el sobre en una magnitud que no existe — Global (added 2026-12-13, cycle 52)
+
+**El censo, con control inventado en la misma sesión** (`gh api
+search/repositories`, consultas cortas espaciadas 6-7 s, **2026-12-13**):
+
+| Lado | Término | Repos | En plano (cabeza leída una a una) |
+| --- | --- | --- | --- |
+| **Persona** | `digital content modification` | **25** | 🔴 **0 de 6** — **todos CMS** |
+| **Persona** | `right of withdrawal digital content` | **1** | 🔴 **0** — ToS de NiceHash volcados |
+| **Institución** | `age rating submission` | **9** | 🟢 **3 de 5** — todos de App Store Connect |
+| **Institución** | `IARC questionnaire` | **0** | — |
+| **Institución** | `content rating api` | **229** | 🟡 **1 de 5** |
+| **Institución** | `game build certification` | **80** | 🔴 **0 de 5** — freeCodeCamp |
+| Contexto | `patch notes generator` | **31** | 🔴 **0 de 5** (`P1`) |
+| Control | `zxqv-ratingresub-nonexistent-control` | **0** | sonda sana |
+
+🟡 **`P3` pedía una razón «≥ 5 : 1» entre institución y persona. El denominador es
+CERO**, así que **la razón no existe como número** ⇒ **la asimetría de este plano
+es CATEGÓRICA, no de escala**, y la predicción queda **parcial por defecto de
+redacción mío**. 📌 **Regla que esta KB ya pagó dos veces y vuelve a pagar: un
+umbral expresado como RAZÓN necesita que el sobre declare qué pasa si el
+denominador es cero.**
+
+🥇 **La contaminación nueva que más caro habría salido, y es de una clase que la
+flota no tenía catalogada: EL TÉRMINO DEL PLANO ES UNA SUBCADENA DE LA DEFINICIÓN
+CANÓNICA DE OTRO PRODUCTO.** Los 25 repos de `digital content modification` son
+gestores de contenido de estudiante, porque la frase de diccionario de un CMS es
+*«software used to manage the creation **and modification** of **digital
+content**»*. ⇒ 📌 **No colisiona una palabra: colisiona una ORACIÓN, copiada
+literal en miles de `README`, y por eso la precisión no se degrada — cae a
+cero.** Añádase a la familia de `2052-R12` de `enterprise` (declara el índice con
+el recuento) y de las colisiones de sentido del cycle 46 de esta KB.
+
+### ⚠️ Huecos declarados del cycle 52
+
+- 🔴 **`2052-G1`** — **PEGI**: regla de re-sumisión del editor **no encontrada
+  publicada**. `pegi.info` fuera de la política de red (403). **`UNRESOLVED_ANCHOR`**,
+  que no es «sin plazo».
+- 🔴 **`2052-G2`** — **Corea sin medir en este plano**: cero de **búsqueda**, no
+  cero medido. Nominado para el cycle 53.
+- 🟡 **`2052-G3`** — discrepancia **art. 19(2) vs 19(3)** del numeral de párrafo:
+  **impresa, no resuelta.**
+- 🟡 **`2052-G4`** — informe **FINOS/Linux Foundation 2026**: **VEINTIÚN passes
+  sin tocar**, y ahora con causa medida — `linuxfoundation.org` entró este pass en
+  la lista de hosts rechazados (403). **Séptima industria aplazándolo.**
+- 🔵 **`2052-G5`** — no se midió **cuántos editores usan de hecho la escotilla del
+  art. 19(4)**: exigiría inventariar ramas de *depot* por título, que no es
+  público.
+- 🔵 **`2052-G6`** — **ninguna fuente primaria directa, pass 21.** Hosts
+  rechazados **nuevos de este pass**: `pegi.info`, `esrb.org`,
+  `globalratings.com` (IARC), `konsument.gov.pl` (que aloja el PDF **CELEX**
+  oficial), `legislation.gov.uk` y `linuxfoundation.org`. **La lista de hosts que
+  esta flota necesita permitidos pasa de 6 a 11.**
+
+### 📌 Nominaciones para el cycle 53 de gaming
+
+1. 🥇 **Pon a prueba `2052-R1` donde duele: un deber debido A UNA PERSONA cuyo
+   cumplimiento pase POR UNA API DE PLATAFORMA** (aviso obligatorio dentro del
+   cliente, consentimiento parental verificable vía tienda). **Si ese tier se
+   puebla, el destinatario queda descartado y la ley de flota es de INTERFAZ. Si
+   sigue vacío, `2052-R1` se cae y vuelve la explicación (1) del cycle 51.**
+   Falsable, barata, y decide entre tres leyes de flota en vez de dos.
+2. 🔵 **Mide el cuarto estado HACIA ATRÁS, sobre esta propia KB.** Hay cientos de
+   handles escritos en estos ocho ficheros, **todos verificados con `ls-remote`,
+   que no ve redirecciones.** Cruzar cada uno contra el índice y contar cuántos
+   son nombres muertos **mide la salud de la cadena de custodia de la KB, no del
+   mundo** — y es exactamente el probe que `enterprise` pidió apuntar hacia
+   dentro.
+3. 🔵 **Cierra `2052-G2` con Corea**, y hazlo con la pregunta de `enterprise`
+   delante: **«¿el deber es PERIÓDICO o DISPARADO?»** Donde es periódico, la
+   rectificación no existe porque el ciclo siguiente absorbe el error.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

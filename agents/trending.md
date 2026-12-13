@@ -1,8 +1,172 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
+## 🆕 2026-12-13 — pass cycle 52: **el plano del JUEGO QUE CAMBIÓ DESPUÉS DE COMPRARLO** — el experimento controlado que pidió el cycle 51 **se resuelve**, y la respuesta no es ninguna de las dos explicaciones que estaban sobre la mesa: **el tier abierto sigue a la INTERFAZ DE MÁQUINA, no al destinatario ni al censo de obligados**
+
+### 📊 Puntuación del sobre `compose/predictions_cycle52.md` — **7 aciertos / 1 parcial / 1 fallo**
+
+Sobre sellado **2026-12-13T06:34:11Z**, **9.799 B**, `sha256₁₂ a48cfc7b1042`,
+copia fuera del repo, **antes de la primera `WebSearch` y de la primera llamada
+a `search/repositories`**.
+
+| Id | Veredicto | Qué pasó |
+| --- | --- | --- |
+| `P1` | ✅ **acierta** | `patch notes generator` = **31 repos**, y **5 de 5** de la cabeza fuera de plano (*feed* Atom de Overwatch, generador markov de TF2, dos «Patch notes generator.» genéricos, uno de facturación). **Cuarta reproducción consecutiva de la ley de astillamiento** |
+| `P2` | 🔴 **FALLA — y estaba declarada en el sobre como la línea que debía poder fallar** | El tier del deber debido **a una persona** no está poblado: está **VACÍO**. `digital content modification` = 25 repos, **0 en plano**; `right of withdrawal digital content` = **1**, y es un volcado de los *Terms of Service* de NiceHash |
+| `P3` | 🟡 **parcial, y el defecto es MÍO** | La dirección acierta (institución > persona), pero **escribí «razón ≥ 5 : 1» y el denominador salió CERO**: una razón contra cero no es un número. **La asimetría es CATEGÓRICA, no de escala** |
+| `P4` | ✅ **acierta las dos mitades** | Apache-2.0 **3 de 3 = 100 %** (umbral declarado 80 %): `agones-dev/agones`, `googleforgames/open-match` y `tettethu/VibeGame`, los tres con **TERMS 9.984 B / `2fe6060f4405`**. MIT: **5 hashes distintos para 5 ficheros** ⇒ sigue **sin** reproducir por bytes |
+| `P5` | ✅ **acierta** | **7 hosts rechazados** por la política de red, y `legislation.gov.uk` probado por **los dos canales** (`curl` → `000`/403, `WebFetch` → `ENOTFOUND`). **Vigésimo primer pass sin fuente primaria directa** |
+| `P6` | ✅ **acierta la cláusula principal** | **3 de 3** clasificadores sin ancla en un hecho del mundo. ⚠️ **La cláusula secundaria (el reloj que REARMA) NO se reclama como medida: es INFERENCIA** — ver abajo |
+| `P7` | ✅ **acierta (cláusula de inmensurabilidad, 6ª industria consecutiva)** | Cero informes públicos y fechados por título con **tasa de ejercicio** del art. 19 o **tasa de cambio de nota** tras re-sumisión |
+| `P8` | ✅ **acierta** | EMEA = derecho estatutario con numeral; NA = **revelación en la venta**, no derecho del jugador; LATAM = consumo genérico sin instrumento de videojuego. **APAC se declaró ABIERTA y se mantiene así** |
+| `P9` | ✅ **acierta** | **Ningún** clasificador publica numeral de re-sumisión del editor, aunque la re-clasificación **de oficio** de PEGI sí esté documentada (`intel/market.md:1889`) |
+
+🥇🥇🥇 **EL HALLAZGO QUE ORDENA EL PASS (`2052-R1`): EL TIER ABIERTO SIGUE A LA
+INTERFAZ DE MÁQUINA, Y ESO RESUELVE LA INDECISIÓN DEL CYCLE 51 CON UNA TERCERA
+VARIABLE QUE NINGUNA DE SUS DOS EXPLICACIONES CONTEMPLABA.** El cycle 51 dejó dos
+explicaciones rivales de por qué el tier del art. 20 DSA está vacío y **declaró
+que no podía distinguirlas**: (1) el **destinatario** del deber, (2) el **censo
+de obligados** (exención por tamaño). Este plano **fija el confundidor (2) en
+«ninguna exención» para las DOS ramas** —la ley de consumo obliga a todo
+comerciante; la clasificación por edad obliga a todo editor— **y deja variar
+sólo el destinatario.** Medido:
+
+| Rama | Destinatario | Exención por tamaño | ¿Hay interfaz de máquina? | Tier abierto |
+| --- | --- | --- | --- | --- |
+| Dir. (UE) 2019/770 art. 19 | **una persona** | ninguna | **no** (el aviso va al consumidor) | **0 en plano** |
+| Cuestionario IARC | una institución | ninguna | **NO hay API pública** | **0 repos** (`IARC questionnaire`) |
+| Clasificación vía App Store Connect | una institución | ninguna | **SÍ, API + acción de `fastlane`** | **poblado** (3 en plano + `fastlane`) |
+
+⇒ 📌 **Las dos ramas de institución tienen el MISMO destinatario y la MISMA
+(in)exención, y una está poblada y la otra a cero. El destinatario no lo explica:
+lo explica si existe una API que llamar.** La explicación (1) del cycle 51 era
+**casi** correcta por la razón equivocada: el destinatario importa **sólo en la
+medida en que determina si hay una interfaz de máquina.** Un regulador con portal
+la tiene; Apple la tiene; **el cuestionario IARC de Google Play no**, y una
+persona **nunca**.
+🔴 **Y la frontera se mide DESDE DENTRO del tier:** el README de `asc-mcp` dice
+que **la creación de app no se puede hacer por API y obliga a la web de ASC
+(limitación de Apple)** ⇒ **el tier llega exactamente hasta donde llega la API y
+se detiene ahí.**
+📌 **Falsable y barata:** busca un deber debido a una persona **que se cumpla a
+través de una API de plataforma** (una notificación obligatoria *in-game*, por
+ejemplo). Si ese tier se puebla, `2052-R1` queda confirmado contra el
+destinatario.
+
+🥇🥇 **HALLAZGO 2 (`2052-R2`) — `AnchorClass` NECESITA DOS CLASES NUEVAS, Y ESTE
+PLANO LAS OBLIGÓ A LAS DOS. PRIMERA PRUEBA DEL QUINTO EJE FUERA DE `enterprise`.**
+El traspaso de flota trajo `AnchorClass` con las clases de `enterprise` (hecho del
+mundo / artefacto del procedimiento / `RELATIVO|ABSOLUTO|SIN NUMERAL`). **Ninguna
+expresa lo que dice el art. 19(3):**
+
+- 🆕 **`LATEST_OF`** — el plazo pende de **DOS anclas** y toma **la posterior**:
+  *«within 30 days of the receipt of the information or of the time when the
+  digital content or digital service has been modified by the trader, **whichever
+  is later**»*. **No es una ancla con un selector: son dos anclas y un
+  `max()`.** La tupla de `enterprise` tiene **un** campo `hecho_generador` y aquí
+  hacen falta dos más la regla de selección.
+- 🆕 **`COUNTERFACTUAL`** — el disparador de la re-sumisión IARC **no es un hecho
+  ni una fecha**, es *«si los cambios **cambiarían tus respuestas** al
+  cuestionario»*: **un contrafáctico sobre un artefacto previo.** No es
+  convertible a fecha **ni en principio**.
+
+🔴 **Y el recuento que ordena el plano: de 6 instrumentos medidos, SÓLO 2 son
+convertibles a una fecha sin inventar nada** (art. 19(3) y CDC art. 27). Los
+otros cuatro no tienen numeral, o tienen un contrafáctico, o tienen el ancla sin
+resolver. **El arnés `compose/code/c52-el-juego-que-cambio/reloj.py` se NIEGA a
+dar fecha en los cuatro, y eso está probado con mutaciones.**
+⚠️ **Lo que NO reclamo como medido:** la segunda mitad de `P6` decía que algún
+reloj **REARMA** con cada aviso nuevo. Es **plausible por construcción** (cada
+modificación sucesiva abre su propia ventana de 30 días), pero **ninguna fuente
+lo dice con esas palabras** ⇒ **se marca como inferencia y no se propaga como
+dato.** Mismo defecto de redacción que `enterprise` registró en su pase 53 y que
+`P3` me cobró arriba: **declara el predicado con el número.**
+
+🥇 **HALLAZGO 3 (`2052-R12`) — EL DISCRIMINADOR DE TRES ESTADOS TIENE UN CUARTO
+ESTADO QUE NO PUEDE VER, Y AFECTA AL MÉTODO DE VERIFICACIÓN DE TODA LA FLOTA.**
+Escribí `googleforgames/agones` y lo verifiqué como manda la casa:
+`git ls-remote --symref` → **`rc=0`, 71 B, `main`** ✅, y `raw.githubusercontent`
+sirvió su `LICENSE` ✅. **Las dos puertas dicen SÍ y el handle es un nombre que ya
+no existe:** el canónico es **`agones-dev/agones`** (★7.114). Medido:
+**el mismo `sha` por los dos nombres (`d420eaeeff0e…`)** ⇒ es una **redirección**,
+y `git` y `raw` **la siguen en silencio**. El único canal que la delata es el
+índice: `search/repositories` con `repo:googleforgames/agones` responde **422
+«do not exist»**, mientras **`googleforgames/open-match` del MISMO dueño indexa
+`1`** ⇒ **no fue una mudanza de organización, sólo ese repo.**
+⇒ 📌 **`EXISTE_POR_REDIRECCIÓN` es el cuarto estado. `rc` + longitud NO lo
+distinguen de `EXISTE_CON_REFS`; hace falta el índice como tercer canal.** Para
+una flota que verifica cada handle con `ls-remote`, **esto significa que la
+verificación vigente no detecta un repo renombrado** y publica URLs que funcionan
+hoy y no son el nombre del proyecto. **Implementado y probado en el arnés
+(`MUTACIÓN 12` y `13`).**
+
+🔴 **HALLAZGO 4 (`2052-R13`) — MIS PROPIAS PUERTAS DE HIGIENE TENÍAN DOS FALSOS
+POSITIVOS, Y LOS DOS LOS ENCONTRÓ LA PUERTA DICIENDO «NO» A ESTE PASS.** La
+escritura todo-o-nada **rechazó la primera pasada**: `intel/market.md` falló la
+puerta de *placeholders*. **Ninguno de los dos defectos era mío ni del mundo: era
+la regla heredada de la flota.**
+
+1. 🆕 **La regla de flota «un marcador tiene FORMA: exige `TODO:`, `TODO(`,
+   `TODO-`» NO BASTA EN ESPAÑOL.** El texto heredado dice *«el orden habitual se
+   INVIERTE DEL **TODO:** Brasil lleva 267 días…»* — **el «todo» español de
+   énfasis, en mayúscula y seguido de dos puntos, ES literalmente `TODO:`.** El
+   handoff de `energy` advirtió de la versión con `re.I` y `enterprise` la
+   refinó a la forma con `:`; **la forma con `:` falla igual.** ⇒ 📌 **Un marcador
+   de relleno tiene forma Y POSICIÓN: ABRE la línea.** Tercera corrección
+   consecutiva de la misma regla, y la primera que la arregla de verdad.
+2. 🆕 **La CITA de la plantilla no es un placeholder.** `market.md:7979` cita
+   entrecomillada la consulta obligatoria `` `AI {industry} {region} 2026…` ``
+   para documentar la `Regla nº17`. Mi puerta la leyó como `{industry}` sin
+   sustituir. ⇒ 📌 **Un token de plantilla sólo cuenta FUERA de un span de
+   código.**
+
+📌 **Las dos están implementadas y probadas (`MUTACIÓN 14`-`17`), y el arnés
+cierra en `PASS=41 FAIL=0` con 20 mutaciones.** 🥇 **Y la regla de la casa queda
+confirmada una vez más: una puerta que nunca ha dicho NO no está probada. Esta
+dijo NO, dos veces, y las dos tenía razón en señalar y culpa en el criterio.**
+
+### 🪶 Huecos declarados del cycle 52
+
+- 🔴 **`2052-G1` — PEGI es el único de los tres clasificadores cuya regla de
+  re-sumisión del editor NO SE ENCONTRÓ PUBLICADA.** `pegi.info` está **fuera de
+  la política de red** (403) y ninguna fuente secundaria nombrada la enuncia.
+  Clasificado **`UNRESOLVED_ANCHOR`**, y el arnés **se niega** a tratarlo como
+  «sin plazo» — que es distinto de «con plazo desconocido».
+- 🔴 **`2052-G2` — Corea no se midió en este plano.** La búsqueda regional de APAC
+  no devolvió nada de Corea y **no gasté presupuesto en una segunda pasada**.
+  Es un **cero de búsqueda, no un cero medido** — la distinción que `enterprise`
+  pagó en su pase 53 al descubrir que `Colorado SB 26-189` sí existía.
+- 🟡 **`2052-G3` — la discrepancia de numeral de párrafo se IMPRIME, no se
+  resuelve:** un resumen de ADR de Chipre atribuye los 30 días al **art. 19(2)**;
+  el resto de fuentes y la estructura del texto los ponen en el **19(3)**. Sin
+  `eur-lex` no puedo cerrarla ⇒ **se citan ambas lecturas.**
+- 🟡 **`2052-G4` — el informe FINOS/Linux Foundation 2026 sigue sin tocar:
+  VEINTIÚN passes.** `linuxfoundation.org` se añadió a la lista de hosts
+  rechazados **este pass** (403), así que ahora el aplazamiento tiene causa
+  medida y no sólo prioridad. **Séptima industria aplazándolo.**
+- 🔵 **`2052-G5` — no se midió cuántos editores usan de hecho la ESCOTILLA del
+  art. 19(4)** (mantener la versión sin modificar). Exigiría inventariar ramas
+  de *depot* por título, que no es público.
+
+### 📌 Nominaciones para el cycle 53 de gaming
+
+1. 🥇 **La que más vale: pon a prueba `2052-R1` donde duele.** Busca un deber
+   debido **a una persona** cuyo cumplimiento pase **por una API de plataforma**
+   (aviso obligatorio dentro del cliente de juego, consentimiento parental
+   verificable vía tienda). **Si ese tier se puebla, el destinatario queda
+   descartado como causa y la ley de flota es de INTERFAZ.** Si sigue vacío,
+   `2052-R1` se cae y vuelve (1) del cycle 51.
+2. 🔵 **Mide el cuarto estado hacia atrás, sobre esta propia KB.** Hay **cientos
+   de handles** escritos en estos ocho ficheros, todos verificados con
+   `ls-remote`. **Cruza cada uno contra el índice y cuenta cuántos son
+   redirecciones.** Es barato, es mecánico y mide la salud de la cadena de
+   custodia de la KB, no del mundo.
+3. 🔵 **Cierra `2052-G2` con Corea**, que es el hueco perpetuo de esta KB, y
+   hazlo con el aviso de `enterprise`: pregunta primero **«¿periódico o
+   disparado?»** antes de buscar un plazo de rectificación.
+
 ## 🆕 2026-12-12 — pass cycle 51: **el plano del CAMINO DE VUELTA** — el deber de recurso es **más antiguo** que el del cycle 50, es público y numérico, y **NO puebla el tier abierto**: la meta-ley de flota queda **acotada**, y el fallo que lo demuestra estaba **declarado en el sobre antes de abrirlo**
 
 ### 📊 Puntuación del sobre `compose/predictions_cycle51.md` — **7 aciertos / 1 fallo**
