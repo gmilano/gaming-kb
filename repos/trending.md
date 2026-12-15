@@ -1,8 +1,97 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
+## 🆕 2026-12-15 — pass cycle 53: **el plano del permiso de los padres** — ★★★ **LA ESPECIE INVERSA DEL ASTILLAMIENTO: UN CENSO DE 22 REPOS CON LA CABEZA PERFECTA Y UNO DE 2.463 CON EL OBJETO EQUIVOCADO. Y DOS CONTAMINACIONES NUEVAS, UNA DE ELLAS MORFOLÓGICA: `age` ⊂ `agent`**
+
+### 📐 Censos del pass — todos con control inventado en la misma sesión
+
+`gh api search/repositories`, consultas **cortas**, medidas **2026-12-15**.
+🔵 **Nota de entorno de este pass:** las consultas corrieron **sin espaciado** y
+**ninguna devolvió 0 por limitación de tasa** — la convención heredada de
+espaciar 6-7 s **no fue necesaria** en esta sesión. Se deja escrito porque es
+barato y porque el pass anterior la daba por obligatoria.
+
+| Consulta | `total_count` | Cabeza en plano (por ★) |
+| --- | --- | --- |
+| `age verification` | **13.181** | 🔴 **1 de 5** |
+| `age gate` | **10.801** | — (no inspeccionada; declarada sin medir) |
+| `age estimation` | **2.463** | 🟡 **4 de 5 on-topic, OBJETO EQUIVOCADO** (ML de cara) |
+| `age assurance` | **519** | 🔴 **0 de 5** |
+| `child account` | **357** | — (no inspeccionada) |
+| `age verification sdk` | **252** | 🔴 **1 de 5** |
+| `age signals API` | **100** | 🟡 **2 de 5** |
+| `parental consent` | **59** | 🟡 **2 de 5** |
+| `coppa compliance` | **48** | — (no inspeccionada) |
+| 🥇 **`declared age range`** | **22** | 🥇 **5 de 5, y 5 de 5 MIT** |
+
+🥇🥇 **EL HALLAZGO DE CENSO (`2053-R3`, la *ley de la AGUJA*): el censo MÁS PEQUEÑO
+del pass es el ÚNICO con la cabeza limpia, y el segundo MÁS GRANDE tiene la cabeza
+on-topic pero sobre el objeto equivocado.** Ordenar tiers por `total_count` habría
+puesto el tier correcto **112 veces por debajo** del ruido.
+📌 **La regla que sale: cuando el deber se descarga por una API concreta, el
+término de censo correcto es EL NOMBRE PROPIO DE LA API** (`declared age range`,
+22 repos, 5/5) **y no la categoría funcional** (`age verification`, 13.181, 1/5).
+
+### 🔴 Ruido nuevo de este pass — `#153` a `#158`
+
+- **🥇🥇 `ruido #154` — ESPECIE NUEVA Y ES MORFOLÓGICA: `age` ⊂ `agent`.**
+  `godot age verification` = **11** y **0 en plano**: la cabeza entera son agentes
+  de IA (`aigengame/godot-agent` ★60, `tariqrahiman/godot-agent-studio`,
+  `baran-labs/claude-code-multi-agent-workflow`,
+  `amardeeplakshkar/awesome-ai-game-agents`). `unreal age verification` = **3**,
+  **0 en plano**, mismo mecanismo. 🔴 **La subcadena `age` vive dentro de `agent`,
+  y 2026 es el año con más repos de agentes de la historia** ⇒ **cualquier censo
+  de `age` en un ecosistema de software está contaminado por construcción.**
+  Hermana morfológica del `\bTODO\b` español y del `"andate"` ⊃ `"mandate"` que
+  `enterprise` midió en su pase 55.
+- **🥇🥇 `ruido #155` — ESPECIE NUEVA, COLISIÓN DE SENTIDO: `age assurance` = 519 y
+  **0 de 5** en plano, porque gana *quality **assurance***.** Cabeza:
+  `Chloe-MIAOmiao/Sales-Agent` (★61, *sales quality assurance*),
+  `atid-college/q-ace-agentic-framework` (★29, *AI-Driven Quality Assurance*),
+  `encord-team/encord-agents` (★18, *quality assurance*),
+  `rlabs-cl/agentguard-lib` (★11, *Quality-assurance engine*). 🔴 **El término
+  TÉCNICO del regulador europeo (*age assurance*) es inservible como censo**:
+  en software, `assurance` significa QA.
+- **`ruido #153` — `age verification` = 13.181, 1 de 5.** Cabeza:
+  `SWE-agent/mini-swe-agent` (★10.581), `teaql/teaql-agent-kit` (★2.826),
+  `jnMetaCode/agency-orchestrator` (★2.561) —los tres por `#154`— y
+  `zerodytrash/Simple-YouTube-Age-Restriction-Bypass` (★2.470), que es **un
+  ELUSOR del deber**, no un instrumento. **Única pieza del plano:
+  `BryanLunduke/DoesItAgeVerify`** (★1.894, BSD-2-Clause), que audita qué sistemas
+  operativos abiertos verifican edad.
+- **`ruido #157` — `age verification sdk` = 252, 1 de 5.** Gana el reconocimiento
+  facial con prueba de vida (`Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript`
+  ★123). ⇒ **`sdk` no desambigua: arrastra el tier biométrico.**
+- **`ruido #156` — `age signals API` = 100, 2 de 5.** Contaminada por
+  `assalas/pcb-designer-ai-agent` (★162, `#154` otra vez) y por **dos volcados de
+  HTML/JSON** (`bermufine/dcmp` ★79, `amir2510/script` ★20) que son páginas
+  enteras pegadas en un repo.
+- **`ruido #158` — `parental consent` = 59, 2 de 5.** La cabeza por ★ es
+  `Rastaman4e/-1` (★85): **el texto íntegro de los términos de uso de NiceHash
+  pegado en un repo.** 🔴 **Tercera vez en esta KB que la cabeza de un censo
+  jurídico es un VOLCADO DE TÉRMINOS LEGALES, no software.**
+
+### 🥇 Lo que sí es tier, y entró en GitHub en menos de un año
+
+**Las once piezas del plano están en `agents/top.md` con licencia medida en
+bytes.** Lo que corresponde anotar aquí es **la velocidad**: la *Declared Age
+Range API* de Apple y la *Age Signals API* de Google Play se volvieron obligatorias
+con Texas el **4-jun-2026**, y el tier abierto que las envuelve —**11 repos, 10 de
+ellos envoltorios de framework**— tiene *pushes* entre **2025-11-06** y
+**2026-11-23**. ⇒ 📌 **El tier de un deber-por-API no tarda años: aparece en
+meses, y aparece como BINDINGS** (`2053-R2`).
+
+### 🔵 Señales de la industria re-verificadas este pass
+
+| Repo | ★ | Licencia | Nota |
+| --- | --- | --- | --- |
+| [`Unity-Technologies/ml-agents`](https://github.com/Unity-Technologies/ml-agents) | **19.949** | 🔴 **`NOASSERTION`** | Push **2026-12-14**. Sigue siendo el más estrellado del tier de IA de juego **y su insignia sigue sin resolver** |
+| [`Eurekaleo/awesome-ai-for-games`](https://github.com/Eurekaleo/awesome-ai-for-games) | 378 | ✅ **MIT** | Push **2026-12-11**. Lista curada viva |
+| [`lmgame-org/GamingAgent`](https://github.com/lmgame-org/GamingAgent) | **1.017** | ✅ **MIT** | 🔴 **Push 2025-11-16: trece meses sin tocar.** Se cita como **parado**, no como vivo |
+| [`AIGeeksGroup/Code2Games`](https://github.com/AIGeeksGroup/Code2Games) | 92 | 🔴 **SIN LICENCIA** | Genera mundos de juego con agentes de código. **Inusable para encargo de cliente** |
+
 ## 🆕 2026-12-13 — pass cycle 52: **el plano del juego que cambió después de comprarlo** — ★★★ **TRES CONTAMINACIONES NUEVAS DEL CENSO, Y UNA ES LA PEOR CLASE VISTA HASTA AHORA: EL TÉRMINO DEL PLANO ES UN TROZO LITERAL DE LA DEFINICIÓN CANÓNICA DE OTRO PRODUCTO**
 
 ### 📐 Censos del pass — todos con control inventado en la misma sesión

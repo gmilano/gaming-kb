@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -9287,3 +9287,99 @@ entregables** —re-sumisión de clasificación (194), aviso al jugador (195) y
 expediente de autoría (196)—, porque los tres se disparan **del mismo *diff***.
 Es el argumento comercial del plano: **un recorrido, tres obligaciones de tres
 regiones distintas.**
+
+## 🏆 Pass 2026-12-15 (cycle 53) — recetas del **permiso de los padres**: `Receta 197`, `198` y `199`
+
+> Numeración: la serie va por **197**, continuando desde la `Receta 196` del
+> cycle 52. **No reutiliza el rango 87-95**, que sigue colisionado (ver la
+> advertencia de numeración al principio de este fichero).
+
+### 🥇 `Receta 197` — **El binding de señal de edad para Godot y Unreal, que no existe** (el entregable más vendible del pass)
+
+**El hecho que la justifica, medido en este pass:** el deber está **EN VIGOR** en
+Texas (4-jun-2026) y en Brasil (17-mar-2026), y el censo da **Godot = 0 repos**,
+**Unreal = 0 repos**, **Unity = 5, todos entre ★0 y ★9, y el más visible es
+`GPL-3.0`**.
+
+**Qué se construye, concretamente:**
+
+1. **El plugin nativo**, dos caras:
+   - Android → `ageSignals` de **Google Play Age Signals API**.
+   - iOS → **`declaredAgeRange`** de Apple.
+2. **El puente al motor**, que es donde está el trabajo real:
+   - **Godot** → **GDExtension** en C++ (la vía soportada en 4.x). **Cero
+     competencia: es literalmente el primero.**
+   - **Unreal** → *plugin* con módulos `Android`/`IOS` y nodos Blueprint.
+3. **La capa de política**, que es lo que lo hace vendible y no un ejercicio:
+   un único `AgeCategory { under13, 13_15, 16_17, adult, unknown }` —**las cuatro
+   de SB 2420 más el desconocido**— y **`unknown` tratado como menor**, que es lo
+   que el proyecto coreano describe como regla por defecto.
+4. 🔴 **El borrado, que es la parte que todos olvidarán:** Texas obliga a
+   **eliminar** el dato al terminar la verificación. El plugin **no debe exponer
+   un getter persistente**: debe entregar la categoría **una vez**, por *callback*,
+   y **no guardarla**. ⇒ **El diseño correcto es un `oneshot`, no una propiedad.**
+
+**Con qué se ata:** `godotengine/godot` (MIT, ★122.175) +
+`orikwon-dev/unity-ios-declared-age-range` (MIT) **como referencia de la cara iOS**
+—se **lee**, no se bifurca, porque es de Unity— + `heroiclabs/nakama`
+(Apache-2.0) para persistir **la categoría derivada mínima**, no la edad.
+🔴 **Y lo que NO se toca: `dvillaseca/unity-play-age-signals` es `GPL-3.0`.** Sirve
+como documentación de la API; **enlazarlo en un juego cerrado contamina.**
+
+### 🥇 `Receta 198` — **Atar identidad genérica a backend de juego, con la señal de la tienda en medio**
+
+**El hecho que la justifica:** la plataforma de videojuego (`nakama`) **no tiene
+nada** de edad ni consentimiento, y las cuatro plataformas que sí lo tienen son de
+identidad genérica (ver `verticals/solutions.md`).
+
+**El recorrido, pieza a pieza:**
+
+1. **Cliente** (Godot/Unity/Unreal) obtiene la categoría con la `Receta 197`.
+2. **`keycloak/keycloak`** (Apache-2.0, ★38.382) la recibe **como *claim* de
+   token**, no como campo de perfil. Un mapeador la convierte en
+   `age_category`; **la fecha de nacimiento nunca entra.**
+3. **`ory/kratos`** (Apache-2.0) es la alternativa si el encargo no quiere UI:
+   misma función, sólo API.
+4. **`heroiclabs/nakama`** (Apache-2.0, ★13.885) autoriza por ese *claim*: chat,
+   grupos, compras y *loot* se habilitan o no **sin volver a preguntar la edad**.
+5. 🥇 **El valor comercial está en el paso 2, y es contraintuitivo:** el *claim*
+   permite que **el juego nunca almacene un dato de menor**. Cumple el borrado de
+   Texas **por construcción**, no por disciplina operativa.
+
+### 🥇 `Receta 199` — **Probar la edad sin entregar la identidad: el ZKP del regulador europeo, enlazado y no bifurcado**
+
+**El hecho que la justifica:** `eu-digital-identity-wallet` publicó **14 repos**, y
+entre ellos **prueba de conocimiento cero real** sobre documento ICAO. 🔴 **Y la
+licencia está partida: apps `EUPL-1.2` (recíproca), librerías `Apache-2.0`.**
+
+**La composición correcta, y es la que evita el contagio:**
+
+1. **Enlazar** `eu-digital-identity-wallet/av-lib-android-zkp-age-icao`
+   (**Apache-2.0**, ★20) y `av-lib-ios-longfellow-zkp` (**Apache-2.0**) —**las
+   librerías**.
+2. 🔴 **NO bifurcar** `av-app-android-wallet-ui` ni `av-app-ios-wallet-ui`
+   (**`EUPL-1.2`**): se usan **como referencia de integración**, no como base de
+   producto.
+3. **Verificar contra** `av-srv-verifier-endpoint` / `av-srv-trust-validator`
+   (Apache-2.0), autoalojados.
+4. **Leer la especificación** en `av-doc-technical-specification` (★99) —
+   🔵 **`NOASSERTION`: no la declares permisiva en un SBOM.**
+
+**Cuándo elegir esta receta en vez de la `197`:** la señal de la tienda dice
+*«esta cuenta es 13-15»* y **depende de que haya tienda**. El ZKP dice *«mayor de
+18»* **sin identidad y sin tienda** — es la vía para **web, PC y distribución
+propia**, donde **no hay App Store que pregunte**. ⇒ 📌 **Las dos recetas no
+compiten: cubren los dos canales de distribución, y un título multiplataforma
+necesita LAS DOS.**
+🔵 **El estado, dicho para no sobrevender:** la **Recomendación (UE) 2026/1035**
+es **no vinculante** y el despliegue depende de cada Estado miembro. **Esto se
+vende como ventaja técnica y de privacidad, no como obligación legal.**
+
+---
+
+📌 **Y el argumento comercial que une las tres, que es el de este plano: un solo
+`AgeCategory` alimenta los TRES entregables** —el binding del motor (197), la
+autorización por *claim* (198) y la prueba sin identidad (199)—, **porque los tres
+consumen el mismo dato derivado y ninguno necesita la fecha de nacimiento.**
+**Un recorrido, tres obligaciones de tres regiones distintas, y cero datos de
+menor en reposo.**

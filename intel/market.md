@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
@@ -35,6 +35,60 @@ updated: 2026-12-13
 > que pudo listar la raíz de `apache/fineract` y de `formancehq/stack`. **La
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
+
+## 🔴 Lo que cambió — pass cycle 53 (2026-12-15): **el plano del PERMISO DE LOS PADRES cierra la tabla 2×2 que el cycle 52 dejó abierta —la cuarta celda SE PUEBLA— y con ella la ley de flota queda DE INTERFAZ; y la creencia regional que cuatro passes de esta KB daban por establecida PIERDE, estando declarada perdible en el sobre**
+
+El cycle 51 dejó dos explicaciones del tier vacío y no pudo distinguirlas. El
+cycle 52 propuso una tercera —**la interfaz de máquina**— y dejó **una celda sin
+medir**: un deber debido **a una persona** cuyo cumplimiento pasa **por una API**.
+**Este pass la mide y la celda está poblada: once repos.**
+
+⇒ 🥇 **`2052-R1` CONFIRMADO contra su propia prueba de falsación. El destinatario
+del deber queda DESCARTADO como causa del tier: importa sólo en la medida en que
+determina si hay una API que llamar.** La pregunta barata que un encargo debe
+hacerse ya no es *«¿a quién se debe esto?»* sino **«¿hay una API?»**.
+
+**Lo segundo que cambió, y es regional:** esta KB ha escrito en cuatro passes que
+**LATAM llega por vía de consumo genérica, sin instrumento de videojuego**. **Es
+falso en este eje.** El **ECA Digital** brasileño (Lei 15.211/2025) obliga en su
+**art. 12** a que **tiendas de aplicaciones y sistemas operativos** verifiquen la
+edad y entreguen una señal, está **en vigor desde el 17-mar-2026** —**79 días
+antes que Texas**— y la **ANPD abrió en junio de 2026 procesos de fiscalización
+contra App Store, Google Play y Windows**.
+🥇🥇🥇 **Segundo pass consecutivo de la flota en que una creencia heredada sobre
+LATAM se invierte, y el primero de esta KB en que la inversión estaba DECLARADA
+PERDIBLE ANTES DE MEDIR**, acatando la regla `2055-R3` que `enterprise` ganó en su
+pase 55: *una creencia repetida cuatro veces no está medida cuatro veces; está
+medida una vez y copiada tres.* **La regla pagó en su primer uso.**
+
+**Lo tercero, y es de método, con consecuencias para toda la flota:**
+
+- 🥇 **La *ley de la AGUJA* (`2053-R3`).** El censo más pequeño del pass
+  (`declared age range`, **22 repos**) es el único con la cabeza limpia (**5/5 en
+  plano, 5/5 MIT**); el segundo más grande (`age estimation`, **2.463**) tiene la
+  cabeza *on-topic* pero **sobre el objeto equivocado**. **Ordenar tiers por
+  `total_count` habría enterrado el tier correcto 112 veces por debajo del ruido.**
+  Es la **especie inversa del astillamiento**.
+- 🥇 **Las dos creencias de bytes de licencia de esta KB son falsas, y por el mismo
+  defecto: EL CORTE (`2053-R4`).** **MIT sí reproduce** —**957 B /
+  `04911f2a5124`**, 4 de 5— en cuanto se quita **la línea de copyright**; y
+  **Apache reproduce 2 de 3**, porque un Apache **re-ajustado de línea** sigue
+  siendo Apache y **no da el invariante**. ⇒ **Hay que quitar el único campo que
+  la licencia pide rellenar: Apache lo pone en un apéndice, MIT en línea.**
+- 🥇 **El censo de virginidad cuenta NOMBRES, no INSTRUMENTOS (`2053-R6`).**
+  `App Store Accountability` = **2**, pero **`SB 2420` = 27**: el plano se declaró
+  más virgen de lo que estaba **por 13,5×**, porque se censó el nombre de prensa y
+  no la cita estatutaria.
+- 🥇 **Y la cadena de custodia de esta KB, medida hacia dentro (`2053-R5`): 3 de 70
+  handles muestreados son nombres muertos (4,3 %), y uno es `facebook/react`**,
+  cuyo canónico es hoy **`react/react`** (★251.396).
+
+🔴 **Advertencia de procedencia, VIGÉSIMO SEGUNDO PASS CONSECUTIVO:** no se leyó
+**ni un solo** texto normativo primario. `eur-lex.europa.eu`, `law.go.kr`,
+**`le.utah.gov`**, **`capitol.texas.gov`** y **`planalto.gov.br`** devolvieron
+**403 `connect_rejected` por política de red**, nombrados por el proxy. Todo el
+articulado de este pass viene de **fuentes secundarias nombradas** (despachos y
+guías de cumplimiento) y **así se escribe en cada afirmación**.
 
 ## 🔴 Lo que cambió — pass cycle 52 (2026-12-13): **el plano del JUEGO QUE CAMBIÓ DESPUÉS DE COMPRARLO es el primer EXPERIMENTO CONTROLADO de esta KB —un hecho, dos deberes, la misma (in)exención por tamaño en las dos ramas— y resuelve la indecisión del cycle 51 con una variable que no era jurídica: EL TIER ABIERTO SIGUE A LA INTERFAZ DE MÁQUINA**
 
@@ -1826,6 +1880,38 @@ videojuego de esta región es la encuesta **GDC 2026: 36 % de los encuestados us
 IA en su trabajo**, y es una cifra **por PERSONA**, no comparable con los
 porcentajes por empresa de APAC (ver `T303`).
 
+
+### 🔵 Aquí el deber recae sobre LA TIENDA y no sobre el juego — y es la única región que obliga a BORRAR el dato que acaba de recibir — North America (added 2026-12-15, cycle 53)
+
+**El instrumento.** Las *App Store Accountability Acts*: **Texas SB 2420** (en
+vigor **4-jun-2026**, tras levantar el Quinto Circuito la medida cautelar),
+**Utah** (API **6-may-2026**, deber del desarrollador **aplazado a 6-may-2027** por
+**HB 498**), **Luisiana** (1-jul-2026, una fuente la da aplazada) y **Alabama**
+(2027). **Tramitación federal:** una *App Store Accountability Act* presentada por
+el senador **Mike Lee** y el representante **John James** **desplazaría** a las
+estatales; **sigue pendiente**.
+
+- **Quién hace el trabajo:** la **tienda** clasifica al usuario en **cuatro
+  categorías** (<13, 13-15, 16-17, adulto); **el desarrollador debe USAR esa
+  categoría** y confirmar que hay consentimiento parental.
+- 🔴 **La obligación que define la región, y que no tiene ninguna otra: BORRAR.**
+  Texas exige eliminar el dato **al completar la verificación**, y las tres leyes
+  **prohíben usarlo para cualquier otro fin**. ⇒ **Un `user.age` persistente es el
+  incumplimiento más fácil del plano.**
+- **Sanción:** **US$ 10.000** por infracción (Texas).
+- 🥇 **La oportunidad, y es de arquitectura:** el entregable vendible no es
+  «verificar la edad» —eso lo hace Apple— sino **el diseño que consume la
+  categoría SIN PERSISTIRLA**: *callback* de un disparo, *claim* de token, y cero
+  datos de menor en reposo. Ver **`Receta 198`**.
+- 🔵 **Contexto de industria:** la actividad regulatoria de IA en la región se
+  concentra en **protección del jugador**; la **ESA** defiende que las
+  herramientas de seguridad con IA son de **bajo riesgo**. **Roblox** formó una
+  coalición de seguridad infantil con la **Attorney General Alliance**.
+- 🔴 **Huecos:** **Canadá y México siguen sin medir** en este plano ⇒ **«North
+  America» aquí significa Estados Unidos, y lo digo en lugar de dejarlo
+  implícito.** `le.utah.gov` y `capitol.texas.gov` **403 por política de red**
+  (`2053-G2`): todo el articulado viene de despachos nombrados.
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2825,6 +2911,41 @@ concentrada en **Europa Occidental**, mientras **Europa Central y del Este,
 Oriente Medio y África no muestran casi movimiento**. **El campo `region` sigue
 siendo `EMEA` —vocabulario cerrado— y el corte va en la prosa**, como manda la
 regla.
+
+
+### 🥇 La región que no impone el deber a la tienda es la que ha PUBLICADO EL SOFTWARE para cumplirlo — y su licencia está partida justo por donde duele — EMEA (added 2026-12-15, cycle 53)
+
+**El instrumento, y lo que NO es.** El **art. 28 de la DSA** obliga a medidas
+proporcionadas para menores, y las **Directrices de la Comisión de julio de 2025**
+(art. 28(4)) **aplican a toda plataforma accesible a menores**, no sólo a las
+grandes — pero **seguirlas no garantiza automáticamente el cumplimiento**, dicho
+por la propia Comisión. 🔴 **No hay mandato de API de tienda en vigor:** la
+propuesta de **EU KIDS Act** —que haría que las tiendas evaluaran la edad y los
+sistemas operativos compartieran una señal— **está en fase de comisión**, y un
+borrador sólo contempla una **señal de edad de conocimiento cero a nivel de
+cuenta**. **Se escribe como propuesta, no como derecho.**
+
+- 🥇🥇 **Lo que sí existe, y es la sorpresa del pass: la Comisión publicó su
+  verificador de edad EN ABIERTO — 14 repositorios** bajo
+  `eu-digital-identity-wallet/av-*`, declarado **técnicamente listo el
+  15-abr-2026**, con la **Recomendación (UE) 2026/1035** pidiendo disponibilidad
+  antes del **31-dic-2026**. 🔵 **La Recomendación es NO VINCULANTE.**
+- 🥇 **Y trae prueba de conocimiento cero real:**
+  `av-lib-android-zkp-age-icao` (**Apache-2.0**, ★20) y
+  `av-lib-ios-longfellow-zkp` (**Apache-2.0**). **Es la única prueba de edad
+  abierta, permisiva y respaldada por un regulador que esta KB ha medido.**
+- 🔴 **La trampa de licencia, y decide la arquitectura: las dos APPS son
+  `EUPL-1.2` (recíproca, copyleft europeo) y las LIBRERÍAS son `Apache-2.0`.**
+  ⇒ **Enlazar la librería; NO bifurcar la app.** Tercer plano consecutivo de esta
+  KB con la misma salida (cycles 25 y 27). Ver **`Receta 199`**.
+- 🥇 **La oportunidad:** EMEA es la región donde se vende **privacidad como
+  función**, no cumplimiento como coste: el ZKP permite abrir un juego a menores
+  **sin recoger un solo documento**. Y es la vía para **PC y web**, donde **no hay
+  tienda que pregunte**.
+- 🔴 **Huecos:** `eur-lex.europa.eu` **403 por política de red** (vigésimo segundo
+  pass). **Reino Unido sin medir en este plano** pese a tener el *Children's Code*
+  — el censo de la KB lo da en **0** y **no gasté presupuesto** en una segunda
+  pasada: es **cero de búsqueda, no cero medido** (`2053-G6`).
 
 ### APAC
 
@@ -3861,6 +3982,43 @@ GDC. **Tercera aparición de esta familia en la KB y la primera por unidad.**
 (Niko Partners) y los *mini-games* de WeChat/Douyin ya son **~20 % del gasto
 móvil** en China.
 
+
+### 🔴 La única región del mundo con un deber ESPECÍFICO DE VIDEOJUEGO es la única que se plantea DEROGARLO — y su reloj es DISPARADO, no periódico — APAC (added 2026-12-15, cycle 53)
+
+**`2052-G2` queda CERRADO.** El hueco perpetuo de esta KB tiene respuesta, y la
+pregunta que `enterprise` mandó hacer primero —**«¿el deber es PERIÓDICO o
+DISPARADO?»**— la tiene también.
+
+- 🥇 **Corea, *Game Industry Promotion Act*, art. 12-3:** exige confirmación de
+  **nombre real y edad** *«when they join as members»* y **consentimiento del
+  representante legal** (quien ostenta la patria potestad) para menores.
+  **`juvenile` = menor de 18 años** en el texto del estatuto.
+- 🥇 **DISPARADO, no periódico.** El deber se activa **en el ingreso como
+  miembro**, no en un ciclo. ⇒ 📌 **No hay plazo de rectificación porque no hay
+  ciclo siguiente que absorba el error** — que es exactamente la consecuencia que
+  `enterprise` anticipó para los deberes disparados.
+- 🔴 **Y el giro que convierte esto en riesgo de calendario: un proyecto de
+  revisión integral (dip. Cho Seung-rae, en la Asamblea Nacional) EXCLUIRÍA la
+  verificación de identidad y el consentimiento del tutor para los juegos
+  clasificados para todos los públicos.** También suprimiría el sistema de
+  apagado opcional. **No he podido confirmar que se haya aprobado.**
+  ⇒ **Construir hoy contra un deber que puede desaparecer.**
+- 🔵 **Lo ya derogado, para no citarlo mal:** el apagado nocturno obligatorio
+  **está derogado**; el control estatutario vigente es el **Game Time Selection
+  System**, de elección del tutor.
+- 🟡 **Discrepancia que se IMPRIME y no se resuelve (`2053-G3`):** el umbral
+  aparece como **18** en el art. 12-3 y como **19** tras una reforma de 2023, y la
+  guía de Google Play habla de menores de **19**. Sin `law.go.kr` (**403**) no
+  puedo cerrarla. **Pueden ser dos umbrales para dos cosas distintas.**
+- 🔴 **Huecos:** **Japón, China, India y Australia sin medir en este plano.**
+  Australia es la ausencia más llamativa dado su régimen de edad mínima en redes
+  sociales, y **no gasté presupuesto** en medirla: **cero de búsqueda, no cero
+  medido** (`2053-G6`).
+- 🔵 **La oportunidad:** Corea es el único mercado donde **el consentimiento del
+  tutor es un requisito de producto nombrado por ley para videojuego**, y donde
+  por tanto **el expediente de ese consentimiento** —que no tiene tier abierto en
+  ninguna parte del mundo— es un entregable con comprador identificable.
+
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -4859,6 +5017,123 @@ PL.**
   despachos y blogs jurídicos**; **no leí** el texto de Planalto de la
   **Lei 15.211/2025**, ni el **Decreto 12.880/2026**, ni la página oficial de la
   **ANPD** (`2051-G5`). **México y Chile siguen sin medir** (`2051-G7`).
+
+### 🥇 La región sin instrumento específico es la que tiene el plazo MÁS LARGO y el ancla MÁS LIMPIA del plano — y el proyecto que copiaría a la UE está sin aprobar — LATAM (added 2026-12-13, cycle 52)
+
+🔴 **No hay instrumento de videojuego, y tampoco de contenido digital: lo que hay
+es el CDC genérico, y basta.** El Código de Defensa del Consumidor de Brasil
+aplica a esta situación por cuatro vías, todas anteriores a la industria:
+
+| Vía | Qué dice | Qué aporta a este plano |
+| --- | --- | --- |
+| **Art. 51** | Son **nulas** las cláusulas abusivas que permitan **modificación unilateral** en desequilibrio del contrato original | **La cláusula de «podemos cambiar el juego» es NULA de raíz**, sin necesidad de deber de aviso |
+| **Art. 14** | Responsabilidad **objetiva** por vicio del servicio | **Retirar funcionalidad PAGADA es vicio del servicio**, y el cierre sin período de transición ni alternativa genera **deber de indemnizar** |
+| **Art. 35** | El consumidor puede **rescindir** con **restitución** de lo pagado más daños | El equivalente funcional del derecho de resolución del art. 19 de la UE |
+| **Art. 27** | Prescripción de **CINCO AÑOS**, contados **desde el conocimiento del daño** | 🥇 **El plazo más largo del plano, y el único anclado en un HECHO DEL MUNDO puro** |
+
+🥇🥇 **EL CONTRASTE DE ANCLA QUE ORDENA LA TABLA REGIONAL, Y SÓLO SE VE PONIENDO
+LAS CUATRO REGIONES JUNTAS:**
+
+| Región | Instrumento | Numeral | `AnchorClass` | ¿Se puede calcular una fecha? |
+| --- | --- | --- | --- | --- |
+| **EMEA** | Dir. (UE) 2019/770 art. 19(3) | **30 días** | 🆕 **`LATEST_OF`** (hecho + artefacto, el posterior) | **SÍ** |
+| **LATAM** | CDC art. 27 | **5 años** | **`WORLD_FACT`** (conocimiento del daño) | **SÍ** |
+| **North America** | California AB 2426 | ninguno | **`NO_NUMERAL`** (revelación en la venta) | **NO** |
+| Institución | Cuestionario IARC | ninguno | 🆕 **`COUNTERFACTUAL`** | **NO, ni en principio** |
+| Institución | Re-sumisión ESRB | ninguno | **`NO_NUMERAL`** (el proceso se reinicia) | **NO** |
+| Institución | Re-sumisión PEGI | no publicado | **`UNRESOLVED_ANCHOR`** | **NO, y no es lo mismo** |
+
+⇒ 📌 **2 de 6 instrumentos son convertibles a una fecha sin inventar nada**, y el
+arnés `compose/code/c52-el-juego-que-cambio/reloj.py` **se NIEGA en los otros
+cuatro**, con mutaciones que lo comprueban. 🥇 **Y el orden es el inverso del que
+cualquiera supondría: la región SIN instrumento específico (LATAM) tiene el ancla
+más limpia, y las instituciones —que son las que tienen procedimiento, portal y
+formulario— son las que NO tienen reloj.** Eso contradice de frente el hallazgo
+de `enterprise` (allí, 7 de 9 deberes hacia un regulador pendían de un artefacto
+del procedimiento **y eran calculables**): **aquí el deber hacia la institución no
+tiene plazo en absoluto.**
+
+🟡 **El proyecto que cambiaría esto NO está en vigor, y se escribe como proyecto.**
+Un análisis académico (Revista Direito Mackenzie) describe **propuestas** de
+reglas para servicios y contenido digital que incluirían **el deber de notificar
+al usuario en soporte claro y duradero** y **la nulidad expresa de las cláusulas
+de modificación unilateral** salvo que sean más beneficiosas. ⇒ **Es la Directiva
+2019/770 llegando a Brasil por vía legislativa, y hoy es un proyecto, no norma
+aplicable.** ⚠️ **Procedencia: artículos y blogs jurídicos, sin jurisprudencia
+consolidada de tribunales superiores. Marcado 🔴 NO CITABLE en un SOW sin
+verificación.**
+
+🟢 **Adopción y demanda de la región (`T307`):** **PGB Latam 2026** (*Pesquisa
+Game Brasil*, presentada en gamescom latam) con **7.202 jugadores** de
+**Argentina, Chile, Colombia, México y Perú**; **40 % de los brasileños se
+plantea jugar juegos hechos con IA**, con preocupación persistente por
+**despidos y pérdida de creatividad**. **México: Generación Z = 51,8 %** de los
+jugadores (sólo por detrás de Perú) y **>76 M de jugadores activos** (Endeavor),
+concordante con los 72,6 M de Xsolla que esta KB ya tenía ⇒ **dos instrumentos,
+misma magnitud.**
+🔴 **Y el cero que no se mueve: regulación de IA en videojuegos en Brasil,
+Argentina y México = CERO instrumentos, QUINTO pass consecutivo.** Lo que aparece
+al buscar es **apuestas**, no videojuego.
+⚠️ **Higiene de autocita, que esta KB mantiene desde el cycle 46:** la lectura de
+que «la adopción de IA se consolida como factor central» en LATAM sale de
+**Globant**, nuestra propia casa, y **se publica marcada como tal**, nunca como
+dato independiente.
+
+### 🥇🥇🥇 LA REGIÓN QUE ESTA KB LLEVABA CUATRO PASSES LLAMANDO «DELGADA» ES LA IMPLEMENTACIÓN DE REFERENCIA DEL PLANO — y entró en vigor 79 DÍAS ANTES QUE TEXAS — LATAM (added 2026-12-15, cycle 53)
+
+🔴 **Esta subsección deroga lo que cuatro passes de esta KB dieron por
+establecido.** La predicción `P8` del sobre de este cycle decía que LATAM llegaría
+*«por vía de consumo/infancia, sin instrumento específico»*. **Falló, y estaba
+DECLARADA PERDIBLE en el sobre** por la regla `2055-R3` importada de
+`enterprise`.
+
+**El instrumento: Brasil, ECA Digital — Lei 15.211/2025**, en vigor **17-mar-2026**
+(decreto **12.880/2026** al día siguiente).
+
+- 🥇 **Art. 12 — el deber, y es EL MISMO que el de Texas:** las **tiendas de
+  aplicaciones y los sistemas operativos** deben verificar la **edad o el grupo de
+  edad** con medidas **proporcionales, auditables y técnicamente seguras**, y
+  **entregar a las apps una señal de edad**, además de permitir a los padres
+  configurar la supervisión.
+- 🥇 **Art. 9 — prohíbe la AUTODECLARACIÓN** para contenido no apto para menores
+  de 18. **La ley no prescribe un método único de verificación.**
+- 🥇 **Art. 35 — la sanción, y es la mayor del plano:** hasta el **10 % de la
+  facturación del grupo en Brasil**, con tope de **R$ 50 millones por
+  infracción**. Compárese con los **US$ 10.000** de Texas.
+- 🥇🥇 **Y la fiscalización está ABIERTA, que es lo que ninguna otra región tiene:
+  en junio de 2026 la ANPD abrió procesos de seguimiento de la verificación de
+  edad contra la App Store de Apple, Google Play y Windows de Microsoft.** Las
+  fuentes describen una segunda fase desde agosto de 2026 y **acciones de
+  ejecución desde enero de 2027**.
+
+| | **Brasil (ECA Digital)** | Texas (SB 2420) |
+| --- | --- | --- |
+| En vigor | 🥇 **2026-03-17** | 2026-06-04 |
+| Sanción | 🥇 **10 % facturación BR / R$ 50 M** | US$ 10.000 |
+| Fiscalización | 🥇 **procesos abiertos contra las tres tiendas** | litigio y aplicación |
+| Autodeclaración | **prohibida por el art. 9** | — |
+
+⇒ 📌 **LA LEY DE MÉTODO, ahora con dos industrias independientes detrás
+(`enterprise`/pase 55 y este pass): una región no es delgada, es delgada EN UN
+EJE. Vuelve a medirla en cada eje nuevo.** Cuatro passes de «LATAM es delgada» no
+eran cuatro mediciones: eran **una medición y tres copias**.
+
+- 🔵 **El mercado, con cifras duras:** **372,3 M de jugadores** y **US$ 8,3 B** de
+  ingresos (2025); **más de 1.200 estudios**, **más de 1.000 en Brasil**;
+  penetración brasileña **> 70 %**; **México, 72,6 M** de jugadores (**61 %** de la
+  población de 6+). Desplazamiento declarado **de la maquila a la propiedad**.
+- 🥇 **La oportunidad, y es la mejor del pass:** Brasil tiene **el deber más duro,
+  la sanción más alta y la fiscalización ya abierta**, y **el tier abierto de
+  bindings de señal de edad no tiene NADA en portugués ni nada pensado para la
+  distribución brasileña**. Un estudio que entregue aquí necesita la
+  **`Receta 197`** y la necesita **ya**, no en 2027.
+- 🔴 **Huecos, y son de custodia documental:** **todo lo anterior viene de
+  despachos y guías de cumplimiento brasileños nombrados**; **`planalto.gov.br`
+  dio 403 por política de red** y **no leí el art. 12 en primario**
+  (`2053-G2`). **Replicarlo en primario es obligatorio antes de usarlo con un
+  cliente.** **México, Chile, Colombia y Argentina siguen sin medir en este
+  plano** (`2053-G6`), y **no hay ninguna encuesta de adopción de IA por estudio
+  en la región** (`2053-G7`).
 
 ### Global
 
@@ -6138,67 +6413,6 @@ plataforma que esta sección acaba de medir a mano, y llevamos seis industrias
 aplazándola.** `energy` pidió **programar un pass que NO elija plano nuevo**;
 mientras nadie lo haga, esta tabla se seguirá construyendo repo a repo.**
 
-### 🥇 La región sin instrumento específico es la que tiene el plazo MÁS LARGO y el ancla MÁS LIMPIA del plano — y el proyecto que copiaría a la UE está sin aprobar — LATAM (added 2026-12-13, cycle 52)
-
-🔴 **No hay instrumento de videojuego, y tampoco de contenido digital: lo que hay
-es el CDC genérico, y basta.** El Código de Defensa del Consumidor de Brasil
-aplica a esta situación por cuatro vías, todas anteriores a la industria:
-
-| Vía | Qué dice | Qué aporta a este plano |
-| --- | --- | --- |
-| **Art. 51** | Son **nulas** las cláusulas abusivas que permitan **modificación unilateral** en desequilibrio del contrato original | **La cláusula de «podemos cambiar el juego» es NULA de raíz**, sin necesidad de deber de aviso |
-| **Art. 14** | Responsabilidad **objetiva** por vicio del servicio | **Retirar funcionalidad PAGADA es vicio del servicio**, y el cierre sin período de transición ni alternativa genera **deber de indemnizar** |
-| **Art. 35** | El consumidor puede **rescindir** con **restitución** de lo pagado más daños | El equivalente funcional del derecho de resolución del art. 19 de la UE |
-| **Art. 27** | Prescripción de **CINCO AÑOS**, contados **desde el conocimiento del daño** | 🥇 **El plazo más largo del plano, y el único anclado en un HECHO DEL MUNDO puro** |
-
-🥇🥇 **EL CONTRASTE DE ANCLA QUE ORDENA LA TABLA REGIONAL, Y SÓLO SE VE PONIENDO
-LAS CUATRO REGIONES JUNTAS:**
-
-| Región | Instrumento | Numeral | `AnchorClass` | ¿Se puede calcular una fecha? |
-| --- | --- | --- | --- | --- |
-| **EMEA** | Dir. (UE) 2019/770 art. 19(3) | **30 días** | 🆕 **`LATEST_OF`** (hecho + artefacto, el posterior) | **SÍ** |
-| **LATAM** | CDC art. 27 | **5 años** | **`WORLD_FACT`** (conocimiento del daño) | **SÍ** |
-| **North America** | California AB 2426 | ninguno | **`NO_NUMERAL`** (revelación en la venta) | **NO** |
-| Institución | Cuestionario IARC | ninguno | 🆕 **`COUNTERFACTUAL`** | **NO, ni en principio** |
-| Institución | Re-sumisión ESRB | ninguno | **`NO_NUMERAL`** (el proceso se reinicia) | **NO** |
-| Institución | Re-sumisión PEGI | no publicado | **`UNRESOLVED_ANCHOR`** | **NO, y no es lo mismo** |
-
-⇒ 📌 **2 de 6 instrumentos son convertibles a una fecha sin inventar nada**, y el
-arnés `compose/code/c52-el-juego-que-cambio/reloj.py` **se NIEGA en los otros
-cuatro**, con mutaciones que lo comprueban. 🥇 **Y el orden es el inverso del que
-cualquiera supondría: la región SIN instrumento específico (LATAM) tiene el ancla
-más limpia, y las instituciones —que son las que tienen procedimiento, portal y
-formulario— son las que NO tienen reloj.** Eso contradice de frente el hallazgo
-de `enterprise` (allí, 7 de 9 deberes hacia un regulador pendían de un artefacto
-del procedimiento **y eran calculables**): **aquí el deber hacia la institución no
-tiene plazo en absoluto.**
-
-🟡 **El proyecto que cambiaría esto NO está en vigor, y se escribe como proyecto.**
-Un análisis académico (Revista Direito Mackenzie) describe **propuestas** de
-reglas para servicios y contenido digital que incluirían **el deber de notificar
-al usuario en soporte claro y duradero** y **la nulidad expresa de las cláusulas
-de modificación unilateral** salvo que sean más beneficiosas. ⇒ **Es la Directiva
-2019/770 llegando a Brasil por vía legislativa, y hoy es un proyecto, no norma
-aplicable.** ⚠️ **Procedencia: artículos y blogs jurídicos, sin jurisprudencia
-consolidada de tribunales superiores. Marcado 🔴 NO CITABLE en un SOW sin
-verificación.**
-
-🟢 **Adopción y demanda de la región (`T307`):** **PGB Latam 2026** (*Pesquisa
-Game Brasil*, presentada en gamescom latam) con **7.202 jugadores** de
-**Argentina, Chile, Colombia, México y Perú**; **40 % de los brasileños se
-plantea jugar juegos hechos con IA**, con preocupación persistente por
-**despidos y pérdida de creatividad**. **México: Generación Z = 51,8 %** de los
-jugadores (sólo por detrás de Perú) y **>76 M de jugadores activos** (Endeavor),
-concordante con los 72,6 M de Xsolla que esta KB ya tenía ⇒ **dos instrumentos,
-misma magnitud.**
-🔴 **Y el cero que no se mueve: regulación de IA en videojuegos en Brasil,
-Argentina y México = CERO instrumentos, QUINTO pass consecutivo.** Lo que aparece
-al buscar es **apuestas**, no videojuego.
-⚠️ **Higiene de autocita, que esta KB mantiene desde el cycle 46:** la lectura de
-que «la adopción de IA se consolida como factor central» en LATAM sale de
-**Globant**, nuestra propia casa, y **se publica marcada como tal**, nunca como
-dato independiente.
-
 ### 🔴 La asimetría del plano, cuantificada — y el denominador salió CERO, lo que convierte la razón pedida en el sobre en una magnitud que no existe — Global (added 2026-12-13, cycle 52)
 
 **El censo, con control inventado en la misma sesión** (`gh api
@@ -6270,6 +6484,7 @@ el recuento) y de las colisiones de sentido del cycle 46 de esta KB.
 3. 🔵 **Cierra `2052-G2` con Corea**, y hazlo con la pregunta de `enterprise`
    delante: **«¿el deber es PERIÓDICO o DISPARADO?»** Donde es periódico, la
    rectificación no existe porque el ciclo siguiente absorbe el error.
+
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 

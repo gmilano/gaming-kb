@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -2940,3 +2940,44 @@ plataforma»: es el PASO DE CI que decide si el cambio de contenido obliga a
 re-someter, más el expediente que lo demuestra.** Lo caro no es llamar a la API;
 es **saber que hay que llamarla**, y eso es un contrafáctico sobre un
 cuestionario anterior (`2052-R2`), no una fecha en un calendario.
+
+## 🏆 Pass 2026-12-15 (cycle 53) — el tier de **plataforma donde aterriza la señal de edad**: cuatro zonas alojables, y **la de videojuego es la que menos trabajo hace**
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza», y la
+primera donde el trabajo caro NO está en la plataforma**, porque **la verificación
+la hace la tienda**. Lo que queda por alojar es **la decisión y la custodia**: qué
+se hace con la categoría que llega, y cuánto tiempo se guarda (en Texas:
+**nada**).
+
+### Las zonas de aterrizaje, con licencia leída
+
+| Plataforma | ★ | Licencia | Qué resuelve de este plano | Qué NO resuelve |
+| --- | --- | --- | --- | --- |
+| [`keycloak/keycloak`](https://github.com/keycloak/keycloak) | **38.382** | ✅ **Apache-2.0** | 🥇 **La más completa:** *claim* de categoría de edad en el token, mapeadores, y **flujos de autorización por atributo**. Push 2026-12-15 | **No habla con la tienda.** La señal hay que metérsela desde el cliente |
+| [`goauthentik/authentik`](https://github.com/goauthentik/authentik) | 26.677 | 🔵 **`NOASSERTION`** | Motor de **flujos** visual: el consentimiento del tutor como etapa, sin escribir código | Insignia sin SPDX ⇒ **leer bytes antes de un SBOM** |
+| [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core) | 15.341 | 🔵 **`NOASSERTION`** | Autenticación empotrable; la más ligera para un backend de juego pequeño | Misma advertencia de insignia |
+| [`ory/kratos`](https://github.com/ory/kratos) | 14.046 | ✅ **Apache-2.0** | Identidad **sin interfaz, orientada a API**: encaja detrás de un backend de juego sin arrastrar UI | Push **2026-07-29**: el menos vivo de los cuatro |
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.885 | ✅ **Apache-2.0** | **La única de videojuego:** cuentas, amigos, grupos, *storage* — donde ya vive la cuenta del jugador | 🔴 **No tiene NADA de edad ni de consentimiento.** Es un sitio donde ponerlo, no una pieza que lo haga |
+
+🔴 **LA LECTURA QUE IMPORTA PARA UN ENCARGO, Y ES INCÓMODA: la plataforma de
+videojuego (`nakama`) es la que menos aporta a este plano, y las cuatro que sí
+aportan son de identidad genérica.** ⇒ 📌 **El entregable no es «elegir una
+plataforma de juego»: es ATAR una de identidad a una de juego, y poner la señal
+de la tienda en medio.** Es exactamente la `Receta 198`.
+
+### 🔴 Y lo que NO tiene tier abierto, dicho con la razón
+
+- 🔴 **La consola de la tienda no tiene API para esto.** La *Declared Age Range
+  API* y la *Age Signals API* **entregan** la categoría al cliente, pero **la
+  configuración del requisito** (declarar que tu app necesita la señal) se hace
+  **en App Store Connect y en Play Console a mano**. **Misma frontera que el
+  cycle 52 midió para la clasificación por edad: el tier llega hasta donde llega
+  la API y se detiene ahí.**
+- 🔴 **El expediente del consentimiento del tutor: CERO.** No hay ninguna pieza
+  abierta que **conserve la prueba** de que el permiso se pidió, cuándo, a quién y
+  qué se respondió. `Suhaib3100/openparental` (MIT, ★9) hace **controles
+  parentales**, que es otra cosa: controlar, no acreditar. 🥇 **Es el mismo hueco
+  que el cycle 51 encontró para el art. 20 de la DSA y el cycle 52 para el art.
+  19(3): la cola existe; el expediente con valor probatorio, no.** **Tercer plano
+  consecutivo con el mismo agujero en el mismo sitio** ⇒ **ya es un patrón de esta
+  KB, y es el producto que nadie ha construido.**

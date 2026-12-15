@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -7608,3 +7608,63 @@ modo de falso positivo que ninguna cantidad de bytes resuelve.**
 **`GNU Affero General Public License v3.0`** en caja mezclada, así que **un `grep`
 CASE-SENSITIVE de `AFFERO` no la ve.** Acerté por usar `-i`, no por saberlo;
 **probado como `MUTACIÓN 2a/2b`** en `compose/code/c52-el-juego-que-cambio/`.
+
+## 🏆 Pass 2026-12-15 (cycle 53) — el tier del **permiso de los padres**: la señal de edad que entrega la tienda, y **la primera vez que esta KB mide un tier cuya forma la dicta la lista de motores y no la ley**
+
+**Censo de virginidad ANTES de buscar**, sobre **51.637 líneas**:
+`Declared Age Range` **0**, `age signals` **0**, `verifiable parental consent`
+**0**, `age estimation` **0**, `KOSA` **0**, `Children's Code` **0**.
+🔵 **No virgen, declarado como contexto:** `IARC` **39**, `COPPA` **38**,
+`age assurance` **16**, `age verification` **15**, `age gate` **14**.
+🔴 **Y el defecto del propio censo, medido después y publicado como `2053-R6`:
+`App Store Accountability` daba **2** pero `SB 2420` da **27**.** El cycle 13 ya
+tenía el ciclo de vida del dato de edad con la tienda como titular. **La LEY
+estaba medida; la API y su tier abierto, no** — y eso es lo que mide este pass.
+
+### 🥇 El tier de la señal de edad de la tienda — **11 piezas, y diez son envoltorios**
+
+Verificación de la casa en **los dos canales** (`git ls-remote --symref` +
+`search/repositories repo:owner/name`), porque `curl -sI` a github.com **no
+discrimina** (403 para un repo real y para un control inventado por igual, medido
+en el pase 55 de `enterprise`). **Licencias leídas en bytes**, con tier 0
+(comprobar que el texto ES de la licencia que la insignia dice, y sólo después
+medir).
+
+| Pieza | Repo | ★ | Licencia (medida en bytes) | Qué hace en el plano |
+| --- | --- | --- | --- | --- |
+| **React Native (Nitro)** | [`Gautham495/react-native-play-age-range-declaration`](https://github.com/Gautham495/react-native-play-age-range-declaration) | 27 | **MIT** 1.066 B → sin copyright **956 / `7a88fc5ca3ce`** | 🥇 **El más completo del tier: expone LAS DOS APIs** — Google Play Age Signals y Apple Declared Age Range. Push **2026-10-08** |
+| **Flutter** | [`zigapovhe/age_range_signals`](https://github.com/zigapovhe/age_range_signals) | 19 | **MIT** 1.066 B → **957 / `04911f2a5124`** | Plugin Flutter para las dos tiendas. Push **2026-11-23**, el más vivo del tier |
+| **Unity (Play)** | [`dvillaseca/unity-play-age-signals`](https://github.com/dvillaseca/unity-play-age-signals) | 9 | 🔴 **GPL-3.0** | 🔴 **El binding de Unity más estrellado del mundo es COPYLEFT.** No es base para un juego comercial cerrado — ver la advertencia de abajo |
+| **.NET / MAUI** | [`dalexsoto/DeclaredAgeRangeSample`](https://github.com/dalexsoto/DeclaredAgeRangeSample) | 6 | **MIT** | Muestra de Declared Age Range para .NET iOS/macOS y MAUI. De un ingeniero de la propia cadena .NET-iOS |
+| **React Native (legacy)** | [`nagasaicharan/react-native-store-age-signals-native-modules`](https://github.com/nagasaicharan/react-native-store-age-signals-native-modules) | 6 | **MIT** | Mismo trabajo que el anterior para la arquitectura antigua de RN |
+| **Unity (iOS)** | [`orikwon-dev/unity-ios-declared-age-range`](https://github.com/orikwon-dev/unity-ios-declared-age-range) | 4 | **MIT** 1.068 B → **957 / `04911f2a5124`** | ✅ **La única pieza MIT de Unity para el lado de Apple.** Sin descripción en el repo |
+| **Cordova** | [`globules-io/cordova-plugin-age-check`](https://github.com/globules-io/cordova-plugin-age-check) | 3 | **MIT** 1.068 B → **957 / `04911f2a5124`** | Las dos APIs en un plugin Cordova. Push **2026-11-29** |
+| **Unity (Play)** | [`sajadimn/noname-oneup-age-signals`](https://github.com/sajadimn/noname-oneup-age-signals) | 0 | — | *«Google Play Age Signals for Unity games»* — literal, y es el único que nombra *games* |
+| **Unity** | [`DavideNas/AgeSignalsUnityPlugin`](https://github.com/DavideNas/AgeSignalsUnityPlugin) | 0 | — | Plugin de Unity, sin descripción |
+| **Unity (paquete)** | [`BizSim-Game-Studios/com.bizsim.google.play.agesignals`](https://github.com/BizSim-Game-Studios/com.bizsim.google.play.agesignals) | 0 | — | **[BETA]** paquete UPM para Age Signals. De un estudio, no de un particular |
+| **SDK nativo de seguridad infantil** | [`Tuteliq/swift`](https://github.com/Tuteliq/swift) | 18 | **MIT** | El único que no es envoltorio: SDK propio de seguridad infantil para iOS/macOS/tvOS/watchOS |
+
+🔴 **LA ADVERTENCIA QUE DECIDE UNA ARQUITECTURA, Y ES DE LICENCIA:** el binding de
+Unity **más visible** (`dvillaseca/unity-play-age-signals`, ★9) es **GPL-3.0**.
+Un estudio que lo enlace en un juego cerrado **hereda la obligación de liberar el
+trabajo derivado**. **El sustituto permisivo existe y hay que nombrarlo:**
+`orikwon-dev/unity-ios-declared-age-range` (**MIT**) para el lado de Apple, y
+`sajadimn/noname-oneup-age-signals` / `BizSim-Game-Studios/…` para Play — **pero
+los tres están entre ★0 y ★4 y ninguno declara mantenimiento.**
+
+### 🔴 El hueco, y es específico de videojuego — **medido con control, no supuesto**
+
+| Motor | Censo | Repos en plano | Veredicto |
+| --- | --- | --- | --- |
+| **Unity** | `unity age signals` = **8** | **5** | 🟡 existe, pero **todos entre ★0 y ★9** y el más visible es **GPL-3.0** |
+| 🔴 **Godot** | `godot age signals` = **0** / `godot age verification` = **11** | 🔴 **0** | **CERO ABSOLUTO.** Los 11 son repos de *agentes* de IA: `aigengame/godot-agent`, `tariqrahiman/godot-agent-studio`… — **`age` absorbida por `agent`** |
+| 🔴 **Unreal** | `unreal age verification` = **3** | 🔴 **0** | **CERO ABSOLUTO.** Los 3 son `UnrealHybridAgent`, `studio-agent-bridge`, `ue5-editor-agent` |
+
+⇒ 📌 **El deber está EN VIGOR en Texas (4-jun-2026) y en Brasil (17-mar-2026), y
+los dos motores que un estudio elegiría para un móvil —Godot y Unreal— no tienen
+NADA.** Unity tiene cinco piezas de aficionado. **Es el hueco más vendible que
+esta KB ha medido en el plano de un deber ya exigible**, y la razón de la
+`Receta 197`.
+🔴 **Y la contaminación que casi lo oculta es una especie nueva: `age` ⊂ `agent`.**
+Un censo de `<motor> age <lo-que-sea>` devuelve la cosecha de agentes de IA de
+2026. **Sin mirar la cabeza, los 11 de Godot se habrían escrito como tier.**

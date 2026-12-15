@@ -1,8 +1,92 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 53 (2026-12-15): **el plano del permiso de los padres — el primero de esta KB donde el deber se descarga llamando a una API de una tienda, y el primero donde una creencia regional heredada se declara perdible ANTES de medir y efectivamente pierde**
+
+Serie `T` continuada desde `T308`.
+
+### 🥇 `T309` — El deber de verificar la edad **se mudó a la tienda**, y eso convirtió una obligación jurídica en una **llamada de función**
+
+Lo que cambió en 2026 no es que haya que saber la edad: es **quién la averigua**.
+Las *App Store Accountability Acts* y el ECA Digital brasileño ponen la
+verificación **en la tienda y en el sistema operativo**, y entregan al juego una
+**categoría** ya calculada.
+
+| Instrumento | En vigor | Quién verifica | Qué recibe el juego |
+| --- | --- | --- | --- |
+| **Brasil, ECA Digital art. 12** | 🥇 **2026-03-17** | tienda + sistema operativo | señal de edad |
+| **Texas, SB 2420** | 2026-06-04 | la tienda | **4 categorías**: <13, 13-15, 16-17, adulto |
+| **Utah** | API **2026-05-06**; deber del desarrollador **aplazado a 2027-05-06** (HB 498) | la tienda | categoría |
+| **Luisiana** | 2026-07-01 (una fuente la da aplazada) | la tienda | categoría |
+| **Alabama** | 2027 | la tienda | categoría |
+
+📌 **La consecuencia técnica, y es la que vale:** el deber deja de ser un proyecto
+de producto y pasa a ser **una integración**. Por eso el tier abierto apareció en
+meses y **en forma de envoltorios** (`2053-R2`).
+🔴 **Y la consecuencia de riesgo: la señal es un DATO DE MENOR.** Los tres
+instrumentos estadounidenses **prohíben usarla para cualquier fin que no sea
+verificar la edad**, y **Texas obliga a BORRARLA** al terminar la verificación.
+**Guardarla «por si acaso» es el incumplimiento más fácil de cometer de todo el
+plano.**
+
+### 🥇 `T310` — La adopción de IA en estudios tiene tres cifras incompatibles, y el error que se va a cometer con ellas es de **DENOMINADOR**
+
+| Cifra | Fuente | Denominador | Lectura honesta |
+| --- | --- | --- | --- |
+| **~50 %** de estudios usan IA | BCG | no publicado | la más conservadora y la más citada |
+| **94 %** de estudios usan IA «de alguna forma» | Helpshift | 🔴 **≈ 50 altos cargos** | **no es una tasa de estudios: es una encuesta de opinión de directivos** |
+| **7.300** juegos en Steam **declaran** IA generativa en 2026 | recuento sobre Steam | catálogo de Steam | 🥇 **la única con denominador real y verificable** |
+
+🔴 **El error que esta KB no va a cometer: «94 % de los estudios» y «~50 % de los
+estudios» no son dos mediciones del mismo número con ruido. Son dos números
+distintos.** El 94 % mide **directivos que reconocen algún uso**; el ~50 % mide
+**estudios**. ⇒ 📌 **Cita siempre el denominador junto a la cifra, o no cites la
+cifra.** Misma forma que el error de UNIDAD que esta KB registró en `T303`.
+🔵 **Y el dato de contexto que sí es duro:** **más de 10.000 despidos en la
+industria en el primer semestre de 2026**.
+⚠️ **Se mantiene la etiqueta de esta KB sobre el benchmark *State of AI in Gaming
+2026* (UNLV + KPMG, 83 compañías): es de *gambling*, no de videojuego.**
+Re-confirmado este pass en fuente independiente.
+
+### 🥇 `T311` — El verificador de edad de un regulador es **software abierto con prueba de conocimiento cero**, y es la primera vez que esta KB lo ve
+
+La Comisión Europea no publicó una guía: **publicó 14 repositorios**
+(`eu-digital-identity-wallet/av-*`), con **ZKP real** sobre documento ICAO
+(`av-lib-android-zkp-age-icao`, **Apache-2.0**, ★20).
+📌 **Esto resuelve lo que las once piezas de la tienda NO resuelven: probar que
+alguien es mayor SIN entregar su identidad.** La señal de la tienda dice *«esta
+cuenta es 13-15»*; el ZKP dice *«mayor de 18»* **sin decir quién.**
+🔴 **Pero la licencia está partida por donde duele: las APPS son `EUPL-1.2`
+(recíproca) y las LIBRERÍAS `Apache-2.0`.** ⇒ **integrar contra la librería, no
+vendorizar la app** — tercer plano consecutivo con la misma salida.
+🔵 **Y el estado real: la Recomendación (UE) 2026/1035 es NO VINCULANTE.** Pide a
+los Estados miembros tenerlo disponible antes del 31-dic-2026. **No es un mandato,
+y conviene no venderlo como tal.**
+
+### 🔴 `T312` — La única región con instrumento específico de videojuego es la única que se plantea **quitarlo**
+
+Corea: el art. 12-3 de la *Game Industry Promotion Act* exige **nombre real,
+edad y consentimiento del representante legal** al **ingresar como miembro** —
+**disparado, no periódico** (`2052-G2` cerrado). **Y un proyecto de revisión
+integral en la Asamblea Nacional excluiría ese deber para los juegos clasificados
+para todos los públicos.**
+📌 **Para un encargo en APAC esto es riesgo de calendario, no de cumplimiento:**
+construir hoy contra un deber que puede desaparecer en la próxima legislatura.
+🟡 **Umbral 18 vs 19: impreso, no resuelto** (`2053-G3`).
+
+### 🔵 `T313` — LATAM tiene cifras de mercado duras y **cero cifras de adopción de IA**
+
+**372,3 M jugadores** y **US$ 8,3 B** de ingresos (2025); **más de 1.200
+estudios**, **más de 1.000 de ellos en Brasil**; penetración brasileña **> 70 %**;
+**México 72,6 M** de jugadores (**61 %** de la población de 6+). Desplazamiento
+declarado **de la maquila a la propiedad** (publicación, financiación, IP propia).
+🔴 **Y el hueco, buscado explícitamente: no existe una encuesta de herramientas de
+IA por estudio en Brasil ni en México** (`2053-G7`). **Es un hueco de la industria,
+no sólo de esta KB** — y es una oportunidad de investigación para quien quiera ser
+la fuente citada.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 52 (2026-12-13): **el plano del juego que cambió después de comprarlo — el primero de esta KB donde el MISMO HECHO dispara dos deberes con destinatarios distintos y las dos ramas tienen la MISMA (in)exención por tamaño, lo que convierte el plano en un experimento CONTROLADO; y el primero donde la variable que explica el tier abierto no es jurídica sino TÉCNICA**
 
 Serie `T` continuada desde `T302`.

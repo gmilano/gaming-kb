@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3744,3 +3744,72 @@ qué se respondió—. Es el artefacto central del art. 19(3) y **el tier está 
 cero** (ver el censo). Lo más cercano es un *helpdesk* genérico, que es la
 conclusión que el cycle 51 ya dejó escrita para el art. 20 de la DSA: **la cola
 existe; el expediente con valor probatorio, no.**
+
+## 🏆 Pass 2026-12-15 (cycle 53) — fundaciones del **permiso de los padres**: señal de la tienda → prueba de edad → consentimiento del tutor → custodia del dato
+
+**Virgen medido ANTES de abrir el plano**, sobre 51.637 líneas: `Declared Age
+Range` **0**, `age signals` **0**, `verifiable parental consent` **0**,
+`Children's Code` **0**, `KOSA` **0**.
+
+### 🥇 La pieza que este pass no esperaba encontrar: **la Comisión Europea publicó su verificador de edad EN ABIERTO, y son 14 repos**
+
+El *blueprint* de verificación de edad de la UE —anunciado **técnicamente listo
+el 15-abr-2026**, con la **Recomendación (UE) 2026/1035** pidiendo a los Estados
+miembros tenerlo disponible antes del **31-dic-2026**— **no es un documento: es
+código, y está publicado.**
+
+| Repo | ★ | Licencia | Rol |
+| --- | --- | --- | --- |
+| [`eu-digital-identity-wallet/av-app-android-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui) | 310 | 🔴 **EUPL-1.2** | **La app de referencia (Android).** El repo insignia del tier — y **recíproco**, ver la advertencia |
+| [`eu-digital-identity-wallet/av-app-ios-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui) | 20 | 🔴 **EUPL-1.2** | La app de referencia (iOS) |
+| [`eu-digital-identity-wallet/av-lib-android-zkp-age-icao`](https://github.com/eu-digital-identity-wallet/av-lib-android-zkp-age-icao) | 20 | ✅ **Apache-2.0** 11.357 B → **9.984 / `2fe6060f4405`** | 🥇 **Prueba de conocimiento cero de edad sobre documento ICAO, Android.** Permisiva |
+| [`eu-digital-identity-wallet/av-lib-ios-longfellow-zkp`](https://github.com/eu-digital-identity-wallet/av-lib-ios-longfellow-zkp) | 4 | ✅ **Apache-2.0** | Librería Swift de generación/verificación ZKP |
+| [`eu-digital-identity-wallet/av-doc-technical-specification`](https://github.com/eu-digital-identity-wallet/av-doc-technical-specification) | 99 | 🔵 **`NOASSERTION`** | La especificación técnica. **Sin SPDX: no la metas en un SBOM como permisiva** |
+| [`eu-digital-identity-wallet/av-srv-web-issuing-avw-py`](https://github.com/eu-digital-identity-wallet/av-srv-web-issuing-avw-py) | 5 | ✅ **Apache-2.0** 9.452 B → **9.424 / `ce247405d992`** | Backend emisor OID4VCI. 🔴 **Apache auténtico RE-AJUSTADO DE LÍNEA: rompe el invariante sin dejar de ser Apache** (`2053-R4`) |
+| [`eu-digital-identity-wallet/av-web-verifier-ui`](https://github.com/eu-digital-identity-wallet/av-web-verifier-ui) | 15 | ✅ **Apache-2.0** | Frontend del servicio verificador |
+| [`eu-digital-identity-wallet/av-lib-ios-w3c-dc-api`](https://github.com/eu-digital-identity-wallet/av-lib-ios-w3c-dc-api) | 2 | ✅ **Apache-2.0** | W3C Digital Credentials API, iOS |
+| [`eu-digital-identity-wallet/av-srv-trust-validator`](https://github.com/eu-digital-identity-wallet/av-srv-trust-validator) | 0 | ✅ **Apache-2.0** | Validador de confianza |
+| [`eu-digital-identity-wallet/av-srv-verifier-endpoint`](https://github.com/eu-digital-identity-wallet/av-srv-verifier-endpoint) | 0 | ✅ **Apache-2.0** | Endpoint verificador |
+| [`eu-digital-identity-wallet/av-verifier-frontend-cinema`](https://github.com/eu-digital-identity-wallet/av-verifier-frontend-cinema) | 1 | ✅ **Apache-2.0** | Demo de verificador sectorial (cine). **No hay demo de videojuego** |
+
+🔴🔴 **LA ADVERTENCIA DE LICENCIA, Y ESTÁ PARTIDA JUSTO POR DONDE DUELE: las dos
+APPS son `EUPL-1.2` (recíproca, copyleft europeo) y las LIBRERÍAS son
+`Apache-2.0`.** Un estudio puede **enlazar las librerías ZKP** sin contagio;
+**bifurcar la app de referencia dispara la reciprocidad de la EUPL.**
+⇒ 📌 **La salida es la de siempre en esta KB, y van tres planos seguidos:
+integrar contra la librería, NO vendorizar la aplicación.** Mismo patrón que
+`NVIDIA-RTX/Streamline` (cycle 27) y que los *Kit-less Newton workflows*
+(cycle 25).
+🔵 **Lo que esto vale de verdad:** es **la única prueba de edad con ZKP, abierta y
+permisiva, respaldada por un regulador**, del mundo. Resuelve el problema que las
+once piezas del tier de la tienda **no** resuelven: **probar la edad sin entregar
+la identidad.**
+
+### 🔵 Dónde ATERRIZA la señal: el tier de identidad, que ya estaba en esta KB y ahora tiene función nueva
+
+La señal de edad **no se guarda en el juego**: entra, decide y —en Texas— **se
+borra**. El sitio donde se decide es el proveedor de identidad.
+
+| Repo | ★ | Licencia | Por qué está aquí |
+| --- | --- | --- | --- |
+| [`keycloak/keycloak`](https://github.com/keycloak/keycloak) | 38.382 | ✅ **Apache-2.0** | El IdP permisivo de referencia. Push **2026-12-15**. Donde vive el *claim* de categoría de edad |
+| [`goauthentik/authentik`](https://github.com/goauthentik/authentik) | 26.677 | 🔵 **`NOASSERTION`** | IdP con motor de flujos. **Insignia sin SPDX: léela antes de un SBOM** |
+| [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core) | 15.341 | 🔵 **`NOASSERTION`** | Autenticación empotrable. Misma advertencia de insignia |
+| [`ory/kratos`](https://github.com/ory/kratos) | 14.046 | ✅ **Apache-2.0** | Identidad sin interfaz, orientada a API. La más fácil de poner detrás de un backend de juego |
+
+### 🔵 Y el backend de juego sobre el que se monta, re-verificado este pass
+
+| Repo | ★ | Licencia | Nota de este pass |
+| --- | --- | --- | --- |
+| [`godotengine/godot`](https://github.com/godotengine/godot) | 122.175 | ✅ **MIT** | 🔴 **Y con CERO piezas de señal de edad** (ver `agents/top.md`) |
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.885 | ✅ **Apache-2.0** | Backend de juego con cuentas: el sitio natural del *claim* de edad |
+| [`agones-dev/agones`](https://github.com/agones-dev/agones) | 7.113 | ✅ **Apache-2.0** | 🔴 **Nombre canónico.** `googleforgames/agones` es **redirección** (`2052-R12`, re-confirmado este pass) |
+| [`googleforgames/open-match`](https://github.com/googleforgames/open-match) | 3.429 | ✅ **Apache-2.0** | Emparejamiento. **El mismo dueño SÍ indexa aquí** — la mudanza fue sólo de `agones` |
+
+🔴 **Y la corrección de custodia de este pass, que afecta a lo que esta página
+cita:** `locaal-ai/obs-backgroundremoval` —citado en esta KB— **es un nombre
+muerto**; el canónico es
+[`royshil/obs-backgroundremoval`](https://github.com/royshil/obs-backgroundremoval)
+(**★4.752**, push 2026-12-15). Y la cita más famosa de toda la KB,
+**`facebook/react`, también lo es: el canónico es `react/react` (★251.396)**.
+Ver `2053-R5`.
