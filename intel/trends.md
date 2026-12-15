@@ -3,6 +3,111 @@ industry: gaming
 region: Global
 updated: 2026-12-15
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 54 (2026-12-15): **el plano de LA PUERTA DE SALIDA — el primero de esta KB en que el reloj del deber lo arranca EL TITULAR DEL DERECHO, el primero en que las DOS MITADES DE UNA MISMA API se pueblan 791 a 1, y el primero en que la cabeza de un censo resulta MANUFACTURADA**
+
+Serie `T` continuada desde `T313`.
+
+### 🥇🥇🥇 `T314` — Dentro de una misma API, el tier abierto sigue **al DESEO, no al DEBER**, y la razón es **791 : 1**
+
+Lo medido: `sign in with apple` (**791** repos, **9 frameworks distintos en el
+top 10**) frente a `sign in with apple revoke` (**1**) y `apple revoke token`
+(**3**). **Mismo proveedor, mismo nombre propio, misma documentación.** La
+diferencia no es técnica: iniciar sesión es **una función que el estudio quiere**;
+revocar el token al borrar la cuenta es **un deber que le imponen** —obligatorio
+por la guía 5.1.1(v) de Apple y, según su technote TN3194, **la única vía para
+invalidar tokens programáticamente**.
+⇒ 📌 **Corrige `2053-R2`:** contar los motores estima un tier, pero **estima el
+de la mitad deseada**. Apuntado al deber yerra por **dos órdenes de magnitud**.
+🔵 **Para un encargo:** pregunta **«¿esta llamada le da al estudio algo que
+quiere, o sólo le quita una multa?»** Si es lo segundo, **no hay tier: hay
+presupuesto de construcción.**
+
+### 🥇🥇🥇 `T315` — La **ley de la AGUJA** tiene reverso: un censo minúsculo es el **más capturable**, y hay **una instancia por industria**
+
+`account-erasure in:name` = **23 repos**: **23/23 con 0 estrellas, 23/23 MIT,
+23/23 ≤ 25 KB, 23/23 creados en una ventana de 3 meses, 21/23 con handle de
+sufijo numérico**, y el nombre instancia **una plantilla por vertical** (game,
+legal, fintech, patient, edtech, ecommerce, media, creator, logistics,
+nonprofit, property, technician, fieldservice, marketplace). **Los README de 7
+dueños distintos citan el mismo proveedor comercial: `api.infrai.cc`.**
+🔴 **No es ruido ni un benchmark: es siembra de proveedor dirigida a nichos de
+cumplimiento estrechos — los que una KB por industria censa. 9 de las 12
+industrias de esta flota ya tienen la suya.**
+🔧 **El discriminador no es ninguna métrica obvia:** es el **tallo de nombre
+cruzado por ≥ 3 verticales**. El delta creación→empuje es débil (11 s y 111 s,
+pero un miembro da 8,5 días).
+
+### 🥇🥇 `T316` — Nueva clase de plazo: **`WORLD_EVENT`**, la primera cuyo reloj lo arranca **el titular del derecho**
+
+| Instrumento | Plazo | Qué arranca el reloj |
+| --- | --- | --- |
+| RGPD art. 12(3) | **un mes** (+2 prorrogables) | 🥇 **la recepción de la solicitud del interesado** |
+| CCPA / CPRA | **45 días** (+45, avisando dentro de los primeros 45) | 🥇 **la solicitud verificable del consumidor** |
+| LGPD art. 18 | **sin numeral para la eliminación** | la solicitud, pero sin plazo cifrado |
+| PIPA (Corea) | 🔴 **no confirmado** (`2054-G3`) | — |
+
+🔴 **Es la inversión de lo que midió el cycle 53**, que halló *3 de 3 SIN
+NUMERAL* y tuvo que crear `EVENT_COMPLETION` (el reloj arranca cuando termina un
+proceso **que corre el propio obligado**). **Aquí el reloj lo arranca alguien que
+el obligado no controla y que puede actuar cuando quiera.**
+🔵 **Consecuencia operativa que cambia una arquitectura:** un deber
+`EVENT_COMPLETION` se planifica; un deber `WORLD_EVENT` **hay que poder servirlo
+en cualquier momento**, así que exige **capacidad en reposo**, no un proceso por
+lotes. Es la diferencia entre un *script* trimestral y un endpoint.
+
+### 🥇🥇 `T317` — La plataforma **EMPUJA** este deber hacia abajo, y es lo contrario de lo que hizo con la edad
+
+El cycle 53 midió un deber que la tienda **ABSORBE**: la señal de edad sólo puede
+venir de la tienda, así que no había nada que implementar, sólo que enlazar ⇒
+once repos, diez envoltorios. **Aquí pasa al revés, y está escrito en la propia
+documentación del proveedor:** Unity Relay declara que el servicio *«has no
+native functionality to support data deletion requests. You, the developer, are
+responsible for actioning them»* (`intel/market.md:6831`).
+🔵 **Indicio, no medida (`2054-G2`):** los `README` de `heroiclabs/nakama`
+(13.092 B) y `agones-dev/agones` (4.546 B) tienen **0 apariciones** de
+`delet|erasure|gdpr|privacy`. Un `grep` de README no es la doc del servicio.
+⇒ 📌 **El eje ABSORBER/EMPUJAR predice si hay tier que reutilizar o coste que
+presupuestar, y se lee gratis en la doc del proveedor antes de firmar.**
+
+### 🥇 `T318` — Identidad de licencia: **el recuento de bytes es robusto donde el hash es frágil**
+
+Sobre 6 `LICENSE` MIT verificados, el corte *«sin copyright y sin título»* da
+**1.022 B en 6 de 6** y `sha256₁₂ 21a2121221d2` en **5 de 6**. El disidente
+—`lupidan/apple-signin-unity`— es **el mismo texto reajustado de línea**: los
+mismos 1.022 B, otro hash, porque reajustar cambia saltos por espacios uno a uno.
+🔴 **Un verificador de SBOM que compare por hash marcará desconocida una licencia
+perfectamente permisiva sólo por el ancho de línea.** Extiende la nota de
+`2053-R4` y la vuelve regla.
+🔴 **Y el invariante heredado del cycle 53 (`957 B`/`04911f2a5124`) NO se
+reprodujo bajo ninguno de 5 cortes:** no se declara falso, se declara
+**incomprobable, porque su corte no se publicó** (`2054-G1`).
+
+### 🔴 `T319` — Desde este entorno, **la EXISTENCIA de un repo es demostrable y la NO-EXISTENCIA no lo es**
+
+Control negativo ejecutado: `gmilano/control-negativo-no-existe-xyz987` →
+`rc=128`, pero el motivo impreso es *«could not read Username»* ⇒ **`rc=128`
+significa «no legible públicamente», que confunde «no existe» con «es privado».**
+Y un tercer estado medido: `GenieEngine/GenieEngine` y `GamePhanes/GamePhanes`
+dan **`rc=0` con SHA real** y **`Validation Failed` en el índice** ⇒ **existen y
+no están indexados.**
+⇒ 📌 **Esta KB no puede certificar un 404: sólo un PRESENTE.** Acota la regla
+*«`rc=0` + `NO_RESULT` = mudado»* del pase 55 de `enterprise` a **tres** estados.
+🔵 Pagó en el acto: la búsqueda web nombró `tuannx/OpenGame` (`rc=128`); el real
+es `leigest519/OpenGame`, Apache-2.0, **3.680 ★**.
+
+### 🔵 `T320` — Adopción de IA en estudios: el número alto es de encuesta y el número bajo es de gobernanza
+
+**No convergen, y la divergencia es el dato.** Statista sitúa en **40 %** los
+profesionales que usan IA en su flujo; una encuesta de proveedor a 50+ líderes
+reclama **94 %**; otra a 101 líderes de Europa y NA, **97 %** (86 % en
+ingeniería), **con más de la mitad puntuando su integración ≤ 3 sobre 10**.
+🔴 **Y el contraste que importa para vender: el índice de madurez de IA del
+informe UNLV/KPMG sale en 45/100 y la GOBERNANZA en 30/100, con la mayoría de las
+organizaciones sin supervisión dedicada.** ⇒ **El cuello de botella declarado por
+la industria no es el modelo: es el gobierno del modelo**, que es exactamente
+donde cae el deber de este plano.
+⚠️ Fuentes secundarias y muestras autoseleccionadas; se escriben como tales.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 53 (2026-12-15): **el plano del permiso de los padres — el primero de esta KB donde el deber se descarga llamando a una API de una tienda, y el primero donde una creencia regional heredada se declara perdible ANTES de medir y efectivamente pierde**
 
 Serie `T` continuada desde `T308`.

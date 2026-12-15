@@ -7668,3 +7668,89 @@ esta KB ha medido en el plano de un deber ya exigible**, y la razón de la
 🔴 **Y la contaminación que casi lo oculta es una especie nueva: `age` ⊂ `agent`.**
 Un censo de `<motor> age <lo-que-sea>` devuelve la cosecha de agentes de IA de
 2026. **Sin mirar la cabeza, los 11 de Godot se habrían escrito como tier.**
+
+## 🔴 Lo más importante del pass 2026-12-15 (cycle 54): **el plano de LA PUERTA DE SALIDA** —el deber de borrar la cuenta del jugador— y la **32ª lección: la cabeza de un censo puede estar MANUFACTURADA, y el censo estrecho es el más fácil de manufacturar**
+
+**El plano.** El cycle 53 cubrió *la entrada* (la señal de edad que la tienda
+entrega al juego). El cycle 20 cubrió *el camino del dinero*. **Nunca se cubrió
+la SALIDA: qué pasa con la cuenta, el progreso, el `save` y el saldo de moneda
+virtual cuando el jugador se va.** Censo de virginidad **antes** de buscar, sobre
+**52.598 líneas** y con frontera de palabra: `account deletion` **0**,
+`delete account` **0**, `right to erasure` **0**, `erasure` **0**,
+`right to be forgotten` **0**, `deletion request` **0**, `account closure` **0**,
+`sign in with apple` **0**, `revocation` **0**, `data retention` **0**,
+`end of service` **0**, `CCPA` **0**.
+🔵 **Lo que NO era virgen se declara:** `GDPR` **27**, `LGPD` **13**,
+`save data` **4**, `CPRA` **4**, `data export` **3**, `data deletion` **2**,
+`revoke` **1**, `data portability` **1**, `cloud save` **1**.
+🔴 **Y el solape exacto, dicho en el sobre antes de medir:** las 2 apariciones de
+`data deletion` son **la misma cita de Unity Relay** repetida en dos ficheros, y
+es **el ancla del plano, no un hallazgo suyo.**
+
+### 🥇🥇🥇 La 32ª lección — **23 de 23 repos de la cabeza eran siembra de un proveedor, con una instancia POR INDUSTRIA**
+
+El cycle 53 dejó la **ley de la AGUJA** (`2053-R3`): cuando el plano es un deber
+que se descarga por una API, **censa por el nombre propio**, porque da *recuento
+minúsculo y cabeza perfecta*. **Este pass descubre que esa precisión es
+exactamente lo que la vuelve capturable.** Censo `account-erasure in:name`: **23
+repos, 23/23 con 0 estrellas, 23/23 MIT, 23/23 ≤ 25 KB, 23/23 creados en 3 meses,
+21/23 con handle de sufijo numérico**, y el nombre instancia **una plantilla por
+vertical de industria**. Los `README` de **7 dueños distintos** citan el **mismo
+proveedor comercial**, `api.infrai.cc`. **9 de las 12 industrias de esta flota
+tienen ya su instancia.**
+⇒ 📌 **Censo estrecho ⇒ detector de siembra OBLIGATORIO antes de creer la
+cabeza.** Herramienta: `compose/code/c54-el-censo-sembrado/` (30 aserciones).
+**Las dos reglas conviven:** `2053-R3` dice cómo **encontrar** el tier;
+`2054-R2`, qué hacer **antes de creérselo**.
+
+### 🥇🥇 Y el hallazgo que ordena el pass: **791 : 1 DENTRO DE LA MISMA API**
+
+| Mitad de `Sign in with Apple` | Para el estudio | Repos |
+| --- | --- | --- |
+| Iniciar sesión | **función que quiere** | **791**, 9 frameworks en el top 10 |
+| Revocar el token al borrar la cuenta | **deber que le imponen** | 🔴 **1** (y 3 por el otro término) |
+
+Obligatorio por la guía **5.1.1(v)** de Apple; su technote **TN3194** dice que el
+endpoint `/auth/revoke` es **la única vía programática** de invalidar los tokens.
+**Deber máximo, API única, tres repos.** ⇒ **El tier sigue al DESEO, no al
+DEBER** (`2054-R1`), y eso corrige `2053-R2`: contar motores estima la mitad
+deseada y yerra la otra por **dos órdenes de magnitud**.
+
+### 🧰 Los agentes y bibliotecas del plano — **verificados en los dos canales el 2026-12-15**
+
+🔴 **Verificación por `git ls-remote` + `search/repositories repo:owner/name`.
+NO por `curl -sI`, que devuelve 403 para un repo real Y para un control negativo
+inventado** (`2054-R4`).
+
+| Agente / biblioteca | Repo | Licencia | ★ | Qué aporta al plano |
+| --- | --- | --- | --- | --- |
+| **Fides** | [`ethyca/fides`](https://github.com/ethyca/fides) | **Apache-2.0** | 484 | 🥇 **La pieza central construible**: orquesta la solicitud de supresión sobre varios almacenes, con *privacy as code* |
+| **RTBF agent skill** | [`philterd/opensearch-agent-skill-right-to-be-forgotten`](https://github.com/philterd/opensearch-agent-skill-right-to-be-forgotten) | **Apache-2.0** | 2 | 🥇 El único hallazgo **agéntico** del plano, y ataca **las referencias indirectas**, que es la parte difícil |
+| **DSRHub** | [`open-privacy/dsrhub`](https://github.com/open-privacy/dsrhub) | **Apache-2.0** | 19 | Plataforma abierta de *Data Subject Requests* (cola, estado, trazas) |
+| **Subject Rights API** | [`WithSecureOpenSource/gdpr-subject-rights-api`](https://github.com/WithSecureOpenSource/gdpr-subject-rights-api) | **Apache-2.0** | 9 | La **forma del contrato**: OpenAPI para cumplir derechos del titular |
+| **DDRF (IAB Tech Lab)** | [`InteractiveAdvertisingBureau/Data-Subject-Rights`](https://github.com/InteractiveAdvertisingBureau/Data-Subject-Rights) | 🔴 **sin fichero de licencia** | 3 | El **protocolo de propagación** de la solicitud a terceros — crítico si el juego tiene SDK de anuncios |
+| **Apple revoke (Firebase)** | [`jooyoungho/apple-token-revoke-in-firebase`](https://github.com/jooyoungho/apple-token-revoke-in-firebase) | 🔴 **sin fichero de licencia** | 80 | El patrón de revocación más citado. 🔴 **Sin tocar desde 2022** |
+| **Apple revoke (muestra)** | [`LoginRadius/apple-revoke-access-token`](https://github.com/LoginRadius/apple-revoke-access-token) | **MIT** | 0 | Muestra mínima y **licenciada** del endpoint `/auth/revoke` |
+| **DPDP erasure engine** | [`devxdh/dpdp-erasure-engine`](https://github.com/devxdh/dpdp-erasure-engine) | 🔴 `NOASSERTION` | 2 | Único artefacto **APAC** del plano (DPDP de India) |
+
+🔴 **El dato que decide el presupuesto: de las 8 filas, sólo 4 son Apache-2.0 y 1
+MIT. Tres no tienen licencia utilizable.** El tier-deber no es sólo pequeño:
+**la mitad no es construible**, y por eso la `Receta 200` parte de Fides y no de
+un envoltorio de la API de Apple.
+
+### 🎮 Agentes de IA para desarrollo de juego — trending verificado
+
+| Agente | Repo | Licencia | ★ | Qué es |
+| --- | --- | --- | --- | --- |
+| **OpenGame** | [`leigest519/OpenGame`](https://github.com/leigest519/OpenGame) | **Apache-2.0** | **3.680** | *Open Agentic Coding for Games* — el mayor del tier y **construible** |
+| **GodotMaker** | [`RandallLiuXin/GodotMaker`](https://github.com/RandallLiuXin/GodotMaker) | 🔴 `NOASSERTION` | 565 | Pipeline autónomo texto→juego para Godot |
+| **awesome-ai-for-games** | [`Eurekaleo/awesome-ai-for-games`](https://github.com/Eurekaleo/awesome-ai-for-games) | **MIT** | 378 | Colección curada de investigación — punto de partida de vigilancia |
+| **Code2Games** | [`AIGeeksGroup/Code2Games`](https://github.com/AIGeeksGroup/Code2Games) | 🔴 **sin fichero de licencia** | 92 | Agentes de código para generación de mundos |
+| **EVEngine** | [`EVEngine/EVEngine`](https://github.com/EVEngine/EVEngine) | 🔴 `NOASSERTION` | 67 | Motor dirigido por script **que una IA conduce**, con servidor MCP |
+| **Anvil** | [`7etsuo/anvil`](https://github.com/7etsuo/anvil) | 🔴 **sin fichero de licencia** | 34 | Motor multigénero *agent-native* |
+| **WebGameTemplateForAgents** | [`ludenio/WebGameTemplateForAgents`](https://github.com/ludenio/WebGameTemplateForAgents) | **MIT** | 20 | Plantilla de juego de navegador para agentes de código |
+
+🔵 **Patrón del tier de agentes, medido: 7 repos verificados y sólo 3 con licencia
+MIT/Apache-2.0.** Los cuatro más vistosos no son construibles tal cual. **Para un
+encargo de Globant, el tier útil son `leigest519/OpenGame` (Apache-2.0),
+`Eurekaleo/awesome-ai-for-games` y `ludenio/WebGameTemplateForAgents` (MIT).**

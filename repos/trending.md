@@ -3,6 +3,132 @@ industry: gaming
 region: Global
 updated: 2026-12-15
 ---
+## 🆕 2026-12-15 — pass cycle 54: **el plano de la puerta de salida** — ★★★ **EL CENSO ESTRECHO ES EL CAPTURABLE: 23/23 DE LA AGUJA SON SIEMBRA DE PROVEEDOR CON UNA INSTANCIA POR INDUSTRIA. Y LA NO-EXISTENCIA DE UN REPO NO ES DEMOSTRABLE DESDE ESTE ENTORNO**
+
+### 📐 Censos del pass — todos con control inventado en la misma sesión
+
+`gh api search/repositories`, consultas **cortas**, medidas **2026-12-15**.
+🔵 **Nota de entorno:** las consultas corrieron **sin espaciado** y **ninguna
+devolvió 0 por limitación de tasa**.
+
+| Censo | `total_count` | Cabeza en plano | Lectura |
+| --- | --- | --- | --- |
+| `account deletion` | **4.124** | 🔴 **0 de 5** | Astillamiento clásico, 6ª reproducción. Casó un app de **contabilidad** por *«additions, deletions»* |
+| `gdpr deletion` | **246** | 2 de 5 | Herramientas de consumidor (opt-out de data brokers), no de operador |
+| `data subject request` | **186** | 🥇 **4 de 5** | El tier **real** del plano: orquestación de DSAR |
+| `right to erasure` | **58** | 3 de 5 | Incluye **`karbis/right-to-erasure-remover`**, y es de **Roblox** |
+| `gdpr erasure service` | **24** | «5 de 5» | 🔴 **FALSO POSITIVO: la cabeza es la familia SEMBRADA** |
+| `player data deletion` | **23** | «2 de 5» | 🔴 **Idem: el mejor en plano es sembrado** |
+| `account-erasure in:name` | **23** | «23 de 23» | 🔴🔴 **23/23 SEMBRADOS** — ver abajo |
+| `sign in with apple` | **791** | 🥇 **9 frameworks en el top 10** | La mitad-**función** de la API |
+| `apple revoke token` | 🔴 **3** | 2 | La mitad-**deber** de la MISMA API |
+| `sign in with apple revoke` | 🔴 **1** | 0 | Idem, término más estrecho |
+
+🥇 **La razón que ordena el pass: 791 : 1 dentro del mismo nombre propio de API.**
+La mitad que el estudio **desea** (iniciar sesión) tiene 791 repos y nueve
+frameworks; la mitad que le **imponen** (revocar el token al borrar la cuenta,
+obligatoria por la guía 5.1.1(v) y única vía programática según TN3194) tiene
+**uno**. Ver `2054-R1` en `agents/trending.md`.
+
+### 🔴🔴🔴 La familia sembrada, repo a repo — **23 de 23, y 9 de las 12 industrias de esta flota**
+
+Censo `account-erasure in:name`. **Ninguno entra en las tablas de esta KB.** Se
+publican para que el próximo pass los reconozca, no para usarlos.
+
+| Repo | ★ | Licencia | KB | Vertical en el nombre |
+| --- | --- | --- | --- | --- |
+| [`EthanBrooks6593/game-account-erasure`](https://github.com/EthanBrooks6593/game-account-erasure) | 0 | MIT | 9 | 🎮 **game** |
+| [`SladeBarrett3897/game-account-erasure-java`](https://github.com/SladeBarrett3897/game-account-erasure-java) | 0 | MIT | 12 | 🎮 **game** |
+| [`EthanBrooks6593/edtech-account-erasure`](https://github.com/EthanBrooks6593/edtech-account-erasure) | 0 | MIT | 16 | education |
+| [`YancySterling6529/edtech-learner-erasure-java`](https://github.com/YancySterling6529/edtech-learner-erasure-java) | 0 | MIT | 11 | education |
+| [`EmilWinter9086/legal-account-erasure`](https://github.com/EmilWinter9086/legal-account-erasure) | 0 | MIT | 14 | legal |
+| [`NovaTech72611/legal-account-erasure-rust`](https://github.com/NovaTech72611/legal-account-erasure-rust) | 0 | MIT | 17 | legal |
+| [`ZaneSterling2064/fintech-account-erasure`](https://github.com/ZaneSterling2064/fintech-account-erasure) | 0 | MIT | 14 | financial |
+| [`BrockFletcher8721/patient-account-erasure-java`](https://github.com/BrockFletcher8721/patient-account-erasure-java) | 0 | MIT | 13 | healthcare |
+| [`NilsBerg9082/media-account-erasure`](https://github.com/NilsBerg9082/media-account-erasure) | 0 | MIT | 7 | media |
+| [`alexchen-20/media-creator-account-erasure`](https://github.com/alexchen-20/media-creator-account-erasure) | 0 | MIT | 19 | media |
+| [`OwenSullivan6849/ecommerce-account-erasure`](https://github.com/OwenSullivan6849/ecommerce-account-erasure) | 0 | MIT | 13 | retail |
+| [`Lyle-0011/marketplace-account-erasure-rust`](https://github.com/Lyle-0011/marketplace-account-erasure-rust) | 0 | MIT | 19 | retail |
+| [`FinnianFox6458/logistics-account-erasure`](https://github.com/FinnianFox6458/logistics-account-erasure) | 0 | MIT | 16 | enterprise |
+| [`Vtcqms248016/nonprofit-account-erasure`](https://github.com/Vtcqms248016/nonprofit-account-erasure) | 0 | MIT | 16 | enterprise |
+| [`SullivanReed9648/property-account-erasure`](https://github.com/SullivanReed9648/property-account-erasure) | 0 | MIT | 12 | enterprise |
+| [`Lyle-00112/technician-account-erasure`](https://github.com/Lyle-00112/technician-account-erasure) | 0 | MIT | 7 | technology |
+| [`ZeligHolloway9071/fieldservice-account-erasure-account-delete-fieldservice-rus`](https://github.com/ZeligHolloway9071/fieldservice-account-erasure-account-delete-fieldservice-rus) | 0 | MIT | 17 | technology |
+
+*(6 filas más del mismo censo —`HoldenFox6951/property-tenant-account-erasure`,
+`moonlightisu/creator-account-erasure-rust`,
+`AshHarbor52918473/creator-account-erasure-java`,
+`LarsHolm2739/creator-account-erasure-account-delet…`,
+`OttmarJohansson6924/media-account-erasure-account-…`,
+`Lyle-0011/gdpr-ecommerce-account-erasure-rust`,
+`VortexM81/logistics-account-erasure-account-delete…`— comparten las mismas seis
+propiedades. **23 filas medidas, 23 sembradas, 0 limpias.**)*
+
+🥇 **La prueba que cierra el caso, y no es estadística:** los `README` de **7
+dueños distintos** citan el **mismo proveedor comercial** —
+`https://api.infrai.cc` vía `INFRAI_API_KEY` — leídos con
+`raw.githubusercontent.com`, **HTTP 200 en 7/7**. Y `EthanBrooks6593` publica a
+la vez el de **gaming** y el de **educación**: mismo servicio en Rust, mismo
+índice de marcador (`player-42` / `learner-42`), misma lógica de `Retry-After`,
+sólo cambian los sustantivos de la industria.
+🥇 **Y una firma de generación que se ve a simple vista en los nombres largos:
+el generador TRUNCA.** `ZeligHolloway9071/fieldservice-account-erasure-account-delete-fieldservice-rus`
+termina en **`-rus`**, no en `-rust`, y
+`VortexM81/logistics-account-erasure-account-delete-logistics-rust-a` termina en
+**`-a`**. **Ambos verificados `rc=0`: son los nombres reales.** Un humano que
+nombra su repo no lo corta a mitad de la palabra `rust`; un generador con límite
+de longitud, sí.
+🔧 **Discriminador decisivo, y no es ninguna de las métricas obvias:** el
+**tallo de nombre cruzado por ≥ 3 verticales**. El delta creación→empuje es
+**débil** (capturó 11 s y 111 s, pero un miembro de la familia da 733.779 s = 8,5
+días). Herramienta: `compose/code/c54-el-censo-sembrado/`.
+
+### 🥇 Repos REALES del plano — verificados en los DOS canales el 2026-12-15
+
+🔴 **Verificación: `git ls-remote` + `search/repositories repo:owner/name`. NO
+`curl -sI`, que devuelve 403 para un repo real Y para un control negativo
+inventado** (`2054-R4`).
+
+| Repo | Licencia | ★ | Último empuje | Qué hace |
+| --- | --- | --- | --- | --- |
+| [`ethyca/fides`](https://github.com/ethyca/fides) | **Apache-2.0** | 484 | 2026-08-06 | 🥇 Framework de ingeniería de privacidad: orquesta DSAR/supresión sobre varios almacenes |
+| [`open-privacy/dsrhub`](https://github.com/open-privacy/dsrhub) | **Apache-2.0** | 19 | 2023-05-05 | Plataforma abierta de *Data Subject Requests* |
+| [`WithSecureOpenSource/gdpr-subject-rights-api`](https://github.com/WithSecureOpenSource/gdpr-subject-rights-api) | **Apache-2.0** | 9 | 2018-07-06 | Especificación OpenAPI para cumplir derechos del titular |
+| [`InteractiveAdvertisingBureau/Data-Subject-Rights`](https://github.com/InteractiveAdvertisingBureau/Data-Subject-Rights) | 🔴 **sin fichero de licencia** | 3 | 2026-08-11 | Especificación del *Data Deletion Request Framework* del IAB Tech Lab |
+| [`philterd/opensearch-agent-skill-right-to-be-forgotten`](https://github.com/philterd/opensearch-agent-skill-right-to-be-forgotten) | **Apache-2.0** | 2 | 2026-11-30 | *Skill* de agente para borrado RTBF **incluyendo referencias indirectas** |
+| [`devxdh/dpdp-erasure-engine`](https://github.com/devxdh/dpdp-erasure-engine) | 🔴 `NOASSERTION` | 2 | 2026-12-04 | Motor de borrado alineado con la **DPDP de India** — el único hallazgo APAC del plano |
+| [`jooyoungho/apple-token-revoke-in-firebase`](https://github.com/jooyoungho/apple-token-revoke-in-firebase) | 🔴 **sin fichero de licencia** | 80 | 2022-07-26 | El flujo de revocación sobre Firebase. **El más citado del tier-deber y lleva 4 años sin tocar** |
+| [`LoginRadius/apple-revoke-access-token`](https://github.com/LoginRadius/apple-revoke-access-token) | **MIT** | 0 | 2023-04-07 | Muestra del endpoint `/auth/revoke` |
+| [`lbennett-stacki/forgettable`](https://github.com/lbennett-stacki/forgettable) | 🔴 **sin fichero de licencia** | 0 | 2024-06-25 | *Right to Erasure as a Service* |
+| [`dmanolescu/moodle-local_gdpr_deleteuserdata`](https://github.com/dmanolescu/moodle-local_gdpr_deleteuserdata) | 🔴 **sin fichero de licencia** | 2 | 2018-07-12 | Servicio web de borrado sobre la Privacy API de Moodle |
+
+🔴 **Dato del tier, y es el que decide un presupuesto: de los 10 repos reales,
+4 no tienen fichero de licencia y 1 es `NOASSERTION`. Sólo 4 son Apache-2.0 y 1
+MIT.** El tier-deber no sólo es pequeño: **la mitad no es construible.**
+
+### 🆕 Trending de gaming + agentes — verificado el 2026-12-15
+
+| Repo | Licencia | ★ | Último empuje | Qué es |
+| --- | --- | --- | --- | --- |
+| [`leigest519/OpenGame`](https://github.com/leigest519/OpenGame) | **Apache-2.0** | **3.680** | 2026-09-03 | *Open Agentic Coding for Games* |
+| [`RandallLiuXin/GodotMaker`](https://github.com/RandallLiuXin/GodotMaker) | 🔴 `NOASSERTION` | 565 | 2026-10-23 | Pipeline autónomo texto→juego para Godot |
+| [`Eurekaleo/awesome-ai-for-games`](https://github.com/Eurekaleo/awesome-ai-for-games) | **MIT** | 378 | 2026-12-11 | Colección curada y buscable de investigación en IA para juegos |
+| [`AIGeeksGroup/Code2Games`](https://github.com/AIGeeksGroup/Code2Games) | 🔴 **sin fichero de licencia** | 92 | 2026-10-17 | Agentes de código para generación de mundos |
+| [`EVEngine/EVEngine`](https://github.com/EVEngine/EVEngine) | 🔴 `NOASSERTION` | 67 | 2026-12-15 | Motor ligero dirigido por script **que una IA puede conducir**, con servidor MCP |
+| [`7etsuo/anvil`](https://github.com/7etsuo/anvil) | 🔴 **sin fichero de licencia** | 34 | 2026-07-16 | Motor multigénero *agent-native* |
+| [`ludenio/WebGameTemplateForAgents`](https://github.com/ludenio/WebGameTemplateForAgents) | **MIT** | 20 | 2026-09-20 | Plantilla de juego de navegador para agentes de código |
+
+🔴 **Y el aviso de procedencia: la búsqueda web nombró `tuannx/OpenGame` como el
+repo del proyecto de ~1.684 ★. `ls-remote` da `rc=128`: este entorno no puede
+leerlo.** El que sí existe y está indexado es `leigest519/OpenGame`, con 3.680 ★.
+**Una fuente secundaria nombró un repo que no se puede verificar; se descarta.**
+🔴 **`GenieEngine/GenieEngine` y `GamePhanes/GamePhanes` existen por transporte
+(`rc=0`, SHA real) y NO por índice (`Validation Failed`) ⇒ sin ★ ni licencia
+verificables ⇒ NO entran en la tabla** (`2054-G5`).
+🔵 **Lectura del tier de agentes de juego: de 7 repos verificados, sólo 3 son
+MIT/Apache-2.0.** Cuatro de los más nuevos y vistosos **no son construibles tal
+cual**: 2 `NOASSERTION` y 2 sin fichero de licencia.
+
 ## 🆕 2026-12-15 — pass cycle 53: **el plano del permiso de los padres** — ★★★ **LA ESPECIE INVERSA DEL ASTILLAMIENTO: UN CENSO DE 22 REPOS CON LA CABEZA PERFECTA Y UNO DE 2.463 CON EL OBJETO EQUIVOCADO. Y DOS CONTAMINACIONES NUEVAS, UNA DE ELLAS MORFOLÓGICA: `age` ⊂ `agent`**
 
 ### 📐 Censos del pass — todos con control inventado en la misma sesión

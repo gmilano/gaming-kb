@@ -3813,3 +3813,46 @@ muerto**; el canónico es
 (**★4.752**, push 2026-12-15). Y la cita más famosa de toda la KB,
 **`facebook/react`, también lo es: el canónico es `react/react` (★251.396)**.
 Ver `2053-R5`.
+
+## 🏆 Pass 2026-12-15 (cycle 54) — fundaciones del **plano de la puerta de salida**: identidad federada → revocación del token → orquestación de la solicitud → backend de juego → propagación a terceros
+
+**Virgen medido ANTES de abrir el plano**, sobre 52.598 líneas y con frontera de
+palabra: `account deletion` **0**, `right to erasure` **0**, `erasure` **0**,
+`deletion request` **0**, `sign in with apple` **0**, `revocation` **0**,
+`data retention` **0**, `CCPA` **0**, `account closure` **0**.
+🔵 **Lo que NO era virgen se declara:** `GDPR` 27, `LGPD` 13, `save data` 4,
+`CPRA` 4, `data deletion` 2 (**la misma cita de Unity Relay, dos veces**).
+
+🔴 **Las cinco capas no se cubren con la misma calidad, y la asimetría es el
+hallazgo:** las capas 1 y 4 están resueltas por proyectos grandes y permisivos;
+**la capa 2 —el deber— tiene tres repos y el mejor lleva cuatro años sin tocar.**
+
+| # | Capa | Repo | Licencia | ★ | Último empuje | Por qué es la fundación |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Identidad federada** (el token que hay que revocar) | [`lupidan/apple-signin-unity`](https://github.com/lupidan/apple-signin-unity) | **MIT** | 751 | 2026-09-13 | El puente de *Sign in with Apple* para Unity: **es quien crea el token cuya revocación obliga la guía 5.1.1(v)** |
+| 1b | Identidad, lado servidor | [`Timothylock/go-signin-with-apple`](https://github.com/Timothylock/go-signin-with-apple) | **MIT** | 251 | 2026-12-07 | Validación de tokens en Go, **vivo**. El `client_secret` es un JWT firmado ⇒ **esto no puede vivir en el cliente** |
+| 2 | 🔴 **Revocación** (el deber) | [`jooyoungho/apple-token-revoke-in-firebase`](https://github.com/jooyoungho/apple-token-revoke-in-firebase) | 🔴 **sin fichero de licencia** | 80 | **2022-07-26** | El patrón más citado de `/auth/revoke`. 🔴 **Es el repo más importante del plano y NO es construible: sin licencia y congelado** |
+| 2b | Revocación, muestra licenciada | [`LoginRadius/apple-revoke-access-token`](https://github.com/LoginRadius/apple-revoke-access-token) | **MIT** | 0 | 2023-04-07 | **La única pieza MIT del tier-deber.** 0 estrellas, pero verificada y con licencia: es de donde se copia |
+| 3 | **Orquestación de la solicitud** | [`ethyca/fides`](https://github.com/ethyca/fides) | **Apache-2.0** | 484 | 2026-08-06 | 🥇 Ejecuta la supresión **a través de varios almacenes** con política declarativa. La pieza que convierte el deber en un *pipeline* |
+| 3b | Contrato de la solicitud | [`WithSecureOpenSource/gdpr-subject-rights-api`](https://github.com/WithSecureOpenSource/gdpr-subject-rights-api) | **Apache-2.0** | 9 | 2018-07-06 | OpenAPI del derecho del titular: **la forma del endpoint que el plazo `WORLD_EVENT` obliga a tener siempre en pie** |
+| 4 | **Backend de juego** (dónde vive el dato) | [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | **Apache-2.0** | **13.885** | 2026-12-14 | Cuentas, `storage`, libro mayor de moneda virtual y **el registro de proveedores IAP** del cycle 20. 🔴 **Su README no menciona borrado** (`2054-G2`) |
+| 4b | Flota de servidores | [`agones-dev/agones`](https://github.com/agones-dev/agones) | **Apache-2.0** | 7.113 | 2026-12-14 | Dónde corre la sesión que hay que cerrar. 🔴 README sin mención de borrado |
+| 5 | **Propagación a terceros** | [`InteractiveAdvertisingBureau/Data-Subject-Rights`](https://github.com/InteractiveAdvertisingBureau/Data-Subject-Rights) | 🔴 **sin fichero de licencia** | 3 | 2026-08-11 | El *Data Deletion Request Framework*: **cómo se le pasa la solicitud al SDK de anuncios**. Especificación, no código |
+| 5b | Referencias indirectas | [`philterd/opensearch-agent-skill-right-to-be-forgotten`](https://github.com/philterd/opensearch-agent-skill-right-to-be-forgotten) | **Apache-2.0** | 2 | 2026-11-30 | 🥇 Ataca **el dato que no está en la fila del usuario**: chat, informes de moderación, menciones. Lo más difícil del plano |
+
+🥇 **Lo que la tabla dice y ninguna fila dice sola:** las fundaciones de este
+plano **no son de videojuegos**. Nakama y Agones aportan **dónde está el dato**;
+todo lo que aporta **qué hacer con él** viene de privacidad general (Fides,
+WithSecure, IAB, philterd). ⇒ **Quinto plano consecutivo en que el tier abierto
+del deber es de fuera de la industria**, y el primero en que **la capa del deber
+propiamente dicha (la 2) es la peor servida de las cinco**.
+🔴 **El agujero vendible, medido:** nadie ha publicado una pieza que, dada una
+cuenta de jugador, **cierre las sesiones, revoque el token de la tienda, borre el
+`save`, liquide el saldo de moneda virtual y deje expediente probatorio**. Fides
+hace el barrido, `LoginRadius` enseña la revocación, Nakama tiene el libro mayor
+— **y nadie los ha unido.** Es la razón de la `Receta 200`.
+🔴 **Y la advertencia de procedencia que este pass obliga a escribir:** el censo
+estrecho de este plano devolvió **23 repos perfectamente en plano y los 23 eran
+siembra de proveedor** (`2054-R2`). **Ninguna fila de esta tabla sale de ese
+censo**; las diez salieron de censos anchos (`data subject request` 186,
+`right to erasure` 58) y pasaron el detector con estado **LIMPIO**.

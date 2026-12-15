@@ -36,6 +36,53 @@ updated: 2026-12-15
 > asimetría de canal se confirma por tercera vez, con un código distinto: no
 > declarar un host política-muerto sin probar los dos canales.**
 
+## 🔴 Lo que cambió — pass cycle 54 (2026-12-15): **el plano de LA PUERTA DE SALIDA invierte el hallazgo estrella del cycle 53 —la cabeza de un censo estrecho puede estar MANUFACTURADA— y descubre que las DOS MITADES DE UNA MISMA API se pueblan 791 a 1 según sean FUNCIÓN o DEBER**
+
+El cycle 53 midió un deber que la tienda **absorbe** (la señal de edad) y dejó la
+ley de flota **de interfaz**: *¿hay una API? entonces hay tier*. **Este pass mide
+un deber que la plataforma EMPUJA hacia abajo —borrar la cuenta del jugador— y
+encuentra dos cosas que ninguna regla anterior predecía.**
+
+**1. El tier sigue al DESEO, no al DEBER, dentro de la MISMA API** (`2054-R1`).
+`sign in with apple` = **791 repos** con **9 frameworks distintos en el top 10**;
+`sign in with apple revoke` = **1**; `apple revoke token` = **3**. Mismo
+proveedor, mismo nombre propio, misma documentación. Lo que cambia es que iniciar
+sesión es **una función que el estudio quiere** y revocar el token al borrar la
+cuenta es **un deber que le imponen** —obligatorio por la guía **5.1.1(v)** de
+Apple y, según su technote **TN3194**, la **única** vía programática. ⇒ **Contar
+motores estima la mitad deseada y yerra la otra por dos órdenes de magnitud.**
+
+**2. El censo estrecho que el cycle 53 declaró de confianza es el más
+capturable** (`2054-R2`). `account-erasure in:name` = **23 repos**, **23/23 con 0
+estrellas, 23/23 MIT, 23/23 ≤ 25 KB, 23/23 creados en 3 meses**, y el nombre
+instancia **una plantilla por vertical de industria**. Los `README` de **7 dueños
+distintos** citan el mismo proveedor comercial, **`api.infrai.cc`**. 🔴 **9 de las
+12 industrias de esta flota ya tienen su instancia sembrada.**
+
+🔵 **Y el plano se eligió en el sobre por una tercera reproducción de `2053-R6`:**
+el candidato inicial (DMA / compra externa) leía **virgen por nombre propio de
+API** —`ExternalPurchase` 0, `StoreKit` 0, `BillingClient` 0— y resultó ser **el
+plano del cycle 20 con otro vocabulario**. ⇒ **`2053-R6` manda al ELEGIR plano;
+`2053-R3` manda al DIMENSIONAR un tier ya elegido.**
+
+### 📋 El deber, por región — y el reloj lo arranca el JUGADOR
+
+| Región | Instrumento | Plazo | Clase de disparo |
+| --- | --- | --- | --- |
+| **EMEA** | RGPD art. 17 + art. 12(3) | **un mes** (+2 prorrogables, avisando) | 🥇 `WORLD_EVENT` |
+| **North America** | CCPA / CPRA | **45 días** (+45, avisando dentro de los primeros 45) | 🥇 `WORLD_EVENT` |
+| **LATAM** | LGPD art. 18 (Brasil) | 🔴 **sin numeral para la eliminación** (los 15 días son del art. 19, de respuesta) | `WORLD_EVENT` sin cifra |
+| **APAC** | PIPA (Corea), DPDP (India) | 🔴 **no confirmado** (`2054-G3`) | — |
+
+🥇 **`WORLD_EVENT` es una clase nueva en esta KB y es la primera cuyo reloj lo
+arranca el TITULAR DEL DERECHO**, no el obligado. El cycle 53 tuvo que crear
+`EVENT_COMPLETION` (el reloj arranca al terminar un proceso que corre el propio
+obligado). ⇒ 📌 **Un deber `EVENT_COMPLETION` se planifica; uno `WORLD_EVENT` hay
+que poder servirlo en cualquier momento** ⇒ exige **capacidad en reposo**, no un
+proceso por lotes. Es la diferencia entre un script trimestral y un endpoint, y
+se decide en la arquitectura.
+
+
 ## 🔴 Lo que cambió — pass cycle 53 (2026-12-15): **el plano del PERMISO DE LOS PADRES cierra la tabla 2×2 que el cycle 52 dejó abierta —la cuarta celda SE PUEBLA— y con ella la ley de flota queda DE INTERFAZ; y la creencia regional que cuatro passes de esta KB daban por establecida PIERDE, estando declarada perdible en el sobre**
 
 El cycle 51 dejó dos explicaciones del tier vacío y no pudo distinguirlas. El
@@ -1912,6 +1959,40 @@ estatales; **sigue pendiente**.
   implícito.** `le.utah.gov` y `capitol.texas.gov` **403 por política de red**
   (`2053-G2`): todo el articulado viene de despachos nombrados.
 
+
+#### 🆕 cycle 54 (2026-12-15) — North America: **el deber de borrar NO pasa por la tienda, y la gobernanza es el cuello de botella que la propia industria declara**
+
+**El contraste con el cycle 53 es exacto y es la oportunidad.** Para la **edad**,
+North America puso el deber **sobre la tienda** (App Store Accountability Acts de
+Utah y Texas) y por eso había API que enlazar. Para el **borrado**, no hay figura
+equivalente: **CPRA obliga al negocio, no a la plataforma**, con **45 días desde
+la solicitud verificable** (+45 prorrogables avisando dentro de los primeros 45);
+varias fuentes añaden acuse en 10 días. ⇒ **El estudio no puede descargar este
+deber en Apple ni en Google: lo cumple él.**
+
+🔴 **El dato que vende, y lo publica la propia industria:** el informe
+**UNLV/KPMG «State of AI in Gaming 2026»** sitúa el índice de madurez de IA en
+**45/100** y la **GOBERNANZA en 30/100**, *«con la mayoría de las organizaciones
+sin supervisión dedicada de IA»*. Más del **80 %** de las compañías usan IA
+generativa para contenido e *insights*, pero **la adopción agéntica sigue
+limitada por cumplimiento y seguridad del jugador**. ⇒ **El freno declarado no es
+el modelo: es el gobierno del modelo**, que es exactamente donde cae este plano.
+
+- **Regulación concentrada en player protection:** la actividad regulatoria de NA
+  y Europa occidental se enfoca en **usar IA para protección del jugador**, y los
+  reguladores muestran **escepticismo hacia la autorregulación** del sector.
+- **Señal de alineamiento voluntario:** **Roblox** se asoció con la *Attorney
+  General Alliance* en una coalición de **seguridad infantil** — compromiso
+  proactivo con reguladores, que es el patrón que un estudio puede copiar.
+- **Mercados de predicción como riesgo adyacente:** **44 estados** han pedido
+  regulación estatal con volumen por encima de **24.000 M USD/mes**, y hay
+  litigios que alegan que el **diseño guiado por IA** contribuyó al daño por
+  juego. Afecta a cualquier estudio con mecánica de azar.
+- ⚠️ **Hueco de este pass:** no encontré legislación **específica de videojuego**
+  (no de *gambling*) sobre borrado de cuenta en NA. La cobertura de estudios de
+  videojuego en las fuentes de NA es **delgada** y se dice así.
+
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -2946,6 +3027,36 @@ cuenta**. **Se escribe como propuesta, no como derecho.**
   pass). **Reino Unido sin medir en este plano** pese a tener el *Children's Code*
   — el censo de la KB lo da en **0** y **no gasté presupuesto** en una segunda
   pasada: es **cero de búsqueda, no cero medido** (`2053-G6`).
+
+
+#### 🆕 cycle 54 (2026-12-15) — EMEA: **el plazo más corto de las cuatro regiones y el único con numeral en el propio reglamento**
+
+**EMEA es la región de referencia de este plano, y por una vez sin matices:** el
+RGPD da el derecho de supresión (art. 17) y el **art. 12(3)** fija **un mes desde
+la recepción de la solicitud**, prorrogable **dos meses más** para solicitudes
+complejas o numerosas **avisando dentro del primer mes y explicando el motivo**.
+🔴 **Corrección de fuente que este pass deja escrita:** varias fuentes secundarias
+dicen *«30 días»*. **No es lo mismo:** el art. 12(3) dice **un mes de calendario**.
+Se escribe «un mes», no «30 días».
+
+- **AI Act art. 50 — la fecha operativa:** las obligaciones de transparencia
+  aplican desde el **2 de agosto de 2026**; las **directrices finales de la
+  Comisión sobre el art. 50 se aprobaron el 20 de julio de 2026** (guía publicada
+  el 21 de julio), con versiones lingüísticas pendientes de adopción formal.
+- **Alcance real sobre juegos, en lectura jurídica:** el efecto directo del AI Act
+  sobre videojuegos es **limitado**, porque la mayoría de aplicaciones sectoriales
+  —*pathfinding*, balanceo, entrenamiento de NPC— quedan **de riesgo mínimo**. 🔵
+  **Eso REFUERZA la tesis de este plano:** lo que muerde a un estudio europeo no
+  es el AI Act, **es el derecho de consumo y de datos**, que no tiene exención.
+- **Lo que viene:** la **Digital Fairness Act** está prevista para el **Q4 de
+  2026** y apunta a **diseño adictivo y mecánicas aleatorizadas**.
+- **Adopción y descontento, a la vez:** una encuesta a **101 líderes** de Europa y
+  NA reporta **97 %** usando IA en alguna fase (**86 %** en ingeniería) y **más de
+  la mitad puntuando su integración ≤ 3 sobre 10**; los estudios europeos declaran
+  adopción **más profunda** que los de NA. La **EGDF** pide IA que **asista** y no
+  sustituya el control creativo, pago de plataforma más justo y soberanía digital.
+  ⚠️ Encuestas de proveedor y muestras autoseleccionadas: se citan como tales.
+
 
 ### APAC
 
@@ -4018,6 +4129,49 @@ DISPARADO?»**— la tiene también.
   tutor es un requisito de producto nombrado por ley para videojuego**, y donde
   por tanto **el expediente de ese consentimiento** —que no tiene tier abierto en
   ninguna parte del mundo— es un entregable con comprador identificable.
+
+
+#### 🆕 cycle 54 (2026-12-15) — APAC: **la región con la ley de IA más dura y, en el eje del borrado, la que NO pude medir — y lo escribo como hueco, no como ausencia**
+
+🔴 **`2054-G3`, declarado sin rodeos: no pude confirmar el plazo de supresión de
+la PIPA coreana.** `law.go.kr` devolvió **`connect_rejected`, HTTP 403** (23º
+pass sin host normativo primario) y la búsqueda secundaria **no trajo numeral**.
+Lo único establecido: el **art. 21** cubre la destrucción, la «destrucción» entra
+en la definición de tratamiento, y el titular puede **pedir supresión y suspensión
+del tratamiento**. **Hueco medido, no vacío declarado.**
+🔵 **Lo que sí se encontró y es utilizable como indicio del comportamiento real:**
+políticas de empresa que fijan **retención posterior** a la solicitud (90 días
+desde el fin de la suscripción en un caso; **3 meses desde el cese del servicio de
+juego** para datos recogidos automáticamente en otro), y una **orden del PIPC de
+2024 contra AliExpress** que incluyó **rehacer el flujo de borrado de cuenta** —
+es decir, **el regulador coreano ya ha intervenido sobre el flujo de salida**, que
+es exactamente el objeto de este plano.
+
+- **AI Framework Act de Corea, en vigor:** la fuente de este pass da
+  **26 de enero de 2026**. 🔴 **CONFLICTO DE FUENTE QUE SE DECLARA
+  (`2054-G6`):** el pase 55 de `enterprise` registró **22 de enero de 2026** para
+  el mismo instrumento. **Las dos son secundarias y no se pueden conciliar sin el
+  texto oficial, que este entorno no alcanza.** No se elige una: se escriben las
+  dos y se marca para cierre.
+- **Alcance extraterritorial y representante nacional:** el **art. 4** alcanza
+  conductas fuera de Corea que afecten al mercado o a usuarios coreanos, y los
+  operadores extranjeros por encima de cierto tamaño **deben designar
+  representante nacional** — lo que alcanzaría a **Steam, Epic** y a compañías de
+  juego extranjeras, con **etiquetado de contenido generativo** incluido.
+- **Adopción:** **41,7 %** de las compañías de juego coreanas ya usaban IA
+  generativa en varias áreas, con inversión interna fuerte (giro *AI-first* y
+  construcción de clúster de GPU en Krafton).
+- **China:** lideró el sector global con **24,2 %** de cuota en 2024 y su mercado
+  doméstico marcó récord en 2025. **Juegos generados con IA afrontan obstáculos
+  regulatorios** en Corea según la prensa del sector.
+- 🥇 **El único artefacto abierto APAC del plano:**
+  [`devxdh/dpdp-erasure-engine`](https://github.com/devxdh/dpdp-erasure-engine)
+  (🔴 `NOASSERTION`, ★2, push 2026-12-04), motor de borrado alineado con la
+  **DPDP de India**. **Un solo repo, sin licencia utilizable: el tier APAC de este
+  plano es, a efectos prácticos, inexistente.**
+- ⚠️ **Japón: ninguna figura encontrada** en este eje, igual que en el pase 55 de
+  `enterprise`. Se declara.
+
 
 ### LATAM
 
@@ -5134,6 +5288,52 @@ eran cuatro mediciones: eran **una medición y tres copias**.
   cliente.** **México, Chile, Colombia y Argentina siguen sin medir en este
   plano** (`2053-G6`), y **no hay ninguna encuesta de adopción de IA por estudio
   en la región** (`2053-G7`).
+
+
+#### 🆕 cycle 54 (2026-12-15) — LATAM: **el derecho existe y el plazo NO, y la búsqueda de regulación de IA para juegos volvió VACÍA — las dos cosas son información**
+
+**El resultado regional del pass, y corrige una creencia de esta KB en la
+dirección contraria a la del pase 55 de `enterprise`.** Aquel pass descubrió que
+**Brasil tenía la regla de sucesión que la UE no tiene** e invirtió cuatro passes
+de «LATAM es delgada». 🔵 **En ESTE eje, LATAM vuelve a ser la región sin cifra:**
+la **LGPD art. 18** permite pedir la eliminación **«a qualquer momento»**, con las
+excepciones del art. 16, **pero no fija plazo numérico para la eliminación**.
+🔴 **Y la corrección de fuente que importa: el plazo de 15 días que circula en
+guías comerciales es del art. 19 (respuesta a solicitud de confirmación/acceso),
+NO de la eliminación.** Atribuirlo al borrado es un error de lectura que esta KB
+no va a propagar.
+📌 **La lección de `2055-R3` se confirma desde el otro lado: una región no es
+delgada, es delgada EN UN EJE.** En sucesión de encargado, Brasil es la
+referencia; en plazo de supresión, no tiene cifra.
+
+- 🔴 **HUECO DECLARADO EXPLÍCITAMENTE (`2054-G7`):** la búsqueda
+  `AI gaming LATAM Brasil México Argentina 2026 adopción regulación` **no devolvió
+  NINGUNA fuente sobre tasas de adopción de IA en estudios LATAM ni sobre reglas
+  específicas de IA (copyright, datos, consumo) para videojuegos** en Brasil,
+  México o Argentina. **Lo que devolvió fue regulación de APUESTAS, que no es
+  regla para estudios de videojuego y no se va a presentar como tal.** El silencio
+  se escribe; no se rellena.
+- **Marco legal de juegos electrónicos de Brasil, en vigor:** el **Decreto
+  13.138/2026** implementa la **Ley 14.852/2024** (marco de la industria de juegos
+  electrónicos), con apoyo a desarrollo, innovación, formación profesional e
+  internacionalización; **la IA aparece listada entre las oportunidades** para
+  empresas extranjeras en desarrollo de juegos. **Es el instrumento de política
+  industrial, no de cumplimiento** — y es por donde entra un encargo.
+- **Tamaño y base instalada:** LATAM **372,3 M jugadores** y **8.300 M USD** en
+  2025. **Brasil es el mercado mayor y más maduro**, con penetración **> 70 %** y
+  **más de 1.000 desarrolladores activos**; ingresos 2024 Brasil **2.470 M USD** y
+  México **1.710 M USD**. El gobierno brasileño abrió además una **aceleradora con
+  capital semilla** para estudios.
+- **México y Argentina:** México descrito como *«la siguiente gran historia de
+  crecimiento»* y tercer mercado de iGaming de Norteamérica; Argentina con
+  **escena indie en crecimiento**.
+- 🟢 **Y la consecuencia operativa del hueco, que es lo que un encargo puede
+  usar:** sin plazo numérico en la LGPD y sin regla de IA específica para juegos,
+  **un estudio LATAM que publique en App Store/Play queda gobernado en la práctica
+  por la política de plataforma (5.1.1(v) y la política de Play) y por el plazo
+  MÁS CORTO de los mercados donde vende** — normalmente **el mes del RGPD**. ⇒
+  **Se diseña contra EMEA y se cumple en todas partes.**
+
 
 ### Global
 
@@ -12430,3 +12630,28 @@ techpost.bsa.org (APAC); note.com/commodvs (Krafton, Capcom, Nintendo);
 geekzilla.tech (PGB Latam 2026), mediotiempo, infobae, academiadeia
 (LATAM regulación y adopción); Globant/Google Cloud Games Report 2025.
 Repos citados verificados con `git ls-remote` + lectura de licencia en HEAD.*
+
+
+### 📌 Nominaciones para el cycle 55 de gaming
+
+1. 🥇 **La que más vale: apunta el detector de siembra HACIA DENTRO.** `2054-R2`
+   demuestra que un censo estrecho es capturable, y esta KB lleva **once cycles**
+   construyendo tiers con censos estrechos. **Mide qué fracción de las filas ya
+   publicadas en `agents/top.md` y `repos/foundations.md` sale SEMBRADO o
+   SOSPECHOSO.** La herramienta existe y pasa 30 aserciones. **Es la única forma
+   de saber si el archivo ya está contaminado, y el resultado cambia la confianza
+   de todo lo demás.**
+2. 🔵 **Cierra `2054-G1` publicando el corte, no re-midiendo.** El invariante MIT
+   del cycle 53 (`957 B`/`04911f2a5124`) no reprodujo bajo 5 cortes. **Ve al cycle
+   53 y reconstruye con qué corte salió.** Si no es reconstruible, **retírala del
+   archivo**: una constante incomprobable es peor que ninguna, porque se cita.
+3. 🔵 **Falsa `2054-R1` buscándole un contraejemplo.** Encuentra una API cuya
+   **mitad-deber** SÍ esté poblada. Si existe, el deseo no es la variable y la ley
+   del pass se cae. ⚠️ **Y respeta `2054-R5` al elegir:** el candidato obvio
+   —verificación de recibos de compra— **es plano del cycle 20**. Elige otro o
+   declara el solape **en el sobre, antes de buscar**.
+4. 🔵 **Cierra `2054-G6`: el conflicto de fecha de la AI Framework Act coreana**
+   (26-ene-2026 en este pass contra 22-ene-2026 en el pase 55 de `enterprise`).
+   Dos fuentes secundarias irreconciliables sobre un instrumento que esta flota
+   cita en dos industrias. **Hace falta una fuente que no sea ninguna de las dos.**
+

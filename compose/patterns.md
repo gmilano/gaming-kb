@@ -9383,3 +9383,119 @@ autorización por *claim* (198) y la prueba sin identidad (199)—, **porque los
 consumen el mismo dato derivado y ninguno necesita la fecha de nacimiento.**
 **Un recorrido, tres obligaciones de tres regiones distintas, y cero datos de
 menor en reposo.**
+
+## 🧩 Recetas del cycle 54 (2026-12-15) — **la puerta de salida**: borrar al jugador sin romper el mundo
+
+Serie continuada desde la `Receta 199`. **Las tres recetas usan sólo piezas
+verificadas en los dos canales en este pass, y ninguna sale del censo estrecho
+que resultó sembrado** (`2054-R2`).
+
+### 🥇 `Receta 200` — **El barrido de salida del jugador**: cerrar sesión, revocar el token de la tienda, borrar el `save` y dejar expediente
+
+**Cuándo:** el estudio publica en App Store y/o Google Play con cuenta propia, y
+tiene que ofrecer borrado **dentro de la app** (guía **5.1.1(v)** de Apple;
+política de borrado de cuenta de Google Play, que además exige **una URL web**).
+Aplica a EMEA (RGPD art. 17), North America (CPRA) y LATAM (LGPD art. 18).
+
+**El problema real, y no es el borrado:** el deber es de clase **`WORLD_EVENT`**
+(`T316`) —el reloj lo arranca **el jugador**, cuando quiera— así que **no se puede
+servir por lotes**. Hace falta capacidad en reposo.
+
+```
+  [app: boton "borrar mi cuenta"]  <- obligatorio 5.1.1(v) / Play
+            |
+            v
+  [Nakama]  cuenta, storage, grupos, chat, libro mayor de moneda virtual
+            |   (Apache-2.0, ★13.885, push 2026-12-14)
+            v
+  [Fides]   orquesta el barrido declarativo por almacen
+            |   (ethyca/fides, Apache-2.0, ★484)
+            +--> [Keycloak u Ory Kratos]  cierra TODA sesion viva
+            |      (Apache-2.0, ★38.383 / ★14.046)
+            +--> [/auth/revoke de Apple]  revoca el token de identidad
+            |      patron: LoginRadius/apple-revoke-access-token (MIT)
+            |      <<< client_secret = JWT firmado ==> SOLO desde servidor
+            +--> [DDRF del IAB]  propaga la solicitud al SDK de anuncios
+            |      (InteractiveAdvertisingBureau/Data-Subject-Rights)
+            +--> [skill RTBF]  barre las referencias INDIRECTAS
+                   (philterd/opensearch-agent-skill-right-to-be-forgotten,
+                    Apache-2.0: chat, reportes de moderacion, menciones)
+            |
+            v
+  [expediente]  que se borro, cuando, bajo que base legal, y que se CONSERVO
+```
+
+🔴 **El orden importa y es la parte que se hace mal:** **primero se revoca el
+acceso y después se borra el dato.** Si se borra primero, una sesión viva puede
+re-crear filas durante el barrido. Es exactamente el orden que los repos
+sembrados describen («revoke sessions → revoke credential → delete local data»)
+— **la plantilla acertó el orden; lo que no se puede reutilizar es su
+implementación**, porque llama a `api.infrai.cc`.
+🔴 **Lo que NO se borra, y hay que decirlo en el expediente:** registros de
+fraude, antitrampa y obligaciones fiscales del libro mayor. La política de Play
+**obliga a declarar** esa retención. **Un borrado que borra el rastro antifraude
+crea un problema peor que el que resuelve.**
+🔵 **El `save` compartido es el caso difícil:** en un clan o un mundo persistente,
+el `save` del jugador **contiene y está contenido en** datos de otros. **Patrón
+de Discourse: anonimizar, no borrar** — se desliga la persona y el mundo sigue en
+pie. Es decisión de diseño, no de cumplimiento, y hay que tomarla **antes** de
+lanzar.
+
+### 🥇 `Receta 201` — **El contrato de borrado por subsistema** (el patrón Moodle aplicado a un juego)
+
+**Cuándo:** el juego ya tiene más de cinco subsistemas con dato de jugador y el
+estudio descubre que no sabe enumerarlos. **Es el estado normal, no la excepción.**
+
+**La idea, robada de un LMS:** la *Privacy API* de Moodle obliga a **cada plugin**
+a declarar qué dato de usuario guarda y cómo se borra. Un juego tiene el mismo
+problema con inventario, clanes, chat, moderación, telemetría, anuncios, soporte
+y UGC.
+
+```
+  cada subsistema implementa DOS funciones y nada mas:
+      describir(user_id) -> [categorias de dato que tengo]
+      borrar(user_id)    -> {borradas: N, anonimizadas: M, retenidas: [motivo]}
+
+  [registro de subsistemas]  <- el test de CI falla si un subsistema no esta
+            |
+            v
+  [Fides] recorre el registro, no una lista escrita a mano
+```
+
+🥇 **Por qué esto y no un script:** un script de barrido **envejece en silencio**
+—se añade un subsistema y nadie lo toca—, mientras que un **registro con test de
+CI** convierte el olvido en **build roja**. Es la diferencia entre cumplir hoy y
+seguir cumpliendo en la versión 2.4.
+🔵 **Coste honesto:** la primera implementación es cara (hay que recorrer todos
+los subsistemas) y **las siguientes son casi gratis**. En un *live service* con
+parches cada dos semanas, se amortiza en el primer año.
+
+### 🔵 `Receta 202` — **El detector de siembra antes de adoptar una dependencia de nicho**
+
+**Cuándo:** el arquitecto busca *«<industria> account erasure»* (o cualquier
+nicho de cumplimiento estrecho) y encuentra un repo que **encaja
+sospechosamente bien**.
+
+```
+  python3 -I compose/code/c54-el-censo-sembrado/detector_sembrado.py \
+      --censo account-erasure
+  # 2026-12-15: 23 repos -> 18 SEMBRADO, 5 SOSPECHOSO, 0 LIMPIO
+```
+
+**Qué mira, por orden de fuerza medida:**
+
+| Señal | Fuerza | Nota |
+| --- | --- | --- |
+| **Tallo de nombre cruzado por ≥ 3 verticales** | 🥇 **decisiva** | `game-`/`edtech-`/`legal-…-account-erasure` no ocurre por azar |
+| **Proveedor común entre ≥ 3 dueños distintos** | 🥇 **confirmatoria** | Cierra el caso: 7/7 citaban `api.infrai.cc` |
+| Handle con sufijo numérico | fuerte | 21/23 |
+| ★0 + tamaño ≤ 25 KB + MIT | necesaria, **no suficiente** | Un repo real, nuevo y pequeño también los cumple |
+| Delta creación→empuje < 600 s | 🔴 **débil** | Capturó 11 s y 111 s, pero un miembro da **8,5 días** |
+
+🔴 **La regla de salida, y es lo que lo hace usable: ningún indicio individual
+condena.** Exige tallo cruzado **o** proveedor común; lo demás sólo puntúa. Dos
+aserciones del arnés comprueban que **un repo aislado nunca sale SEMBRADO** —
+porque un detector que condene de más **destruye el tier real que se busca**.
+🔵 **Lo que vale para un encargo:** una dependencia de nicho adoptada por
+descubrimiento es **una dependencia elegida por el buscador, no por el estudio**.
+Dos minutos de detector antes de un `go.mod` es el mejor retorno de este pass.

@@ -2981,3 +2981,53 @@ de la tienda en medio.** Es exactamente la `Receta 198`.
   19(3): la cola existe; el expediente con valor probatorio, no.** **Tercer plano
   consecutivo con el mismo agujero en el mismo sitio** ⇒ **ya es un patrón de esta
   KB, y es el producto que nadie ha construido.**
+
+## 🏆 Pass 2026-12-15 (cycle 54) — el tier de **plataforma que sabe borrar a una persona**: cinco zonas de aterrizaje alojables, y **la mejor es de educación**
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza», y la
+primera en que el mejor ejemplar NO es el más grande ni el de la industria, sino
+el que tiene el borrado como SUBSISTEMA DE PRIMERA CLASE.**
+
+| Plataforma | Repo | Licencia | ★ | Qué aporta al deber de borrar | Apto para Globant |
+| --- | --- | --- | --- | --- | --- |
+| **Moodle** | [`moodle/moodle`](https://github.com/moodle/moodle) | 🔴 **GPL-3.0** | 7.718 | 🥇 **La referencia del tier: una *Privacy API* de plataforma** con proveedores por subsistema, de modo que cada plugin declara qué dato tiene de un usuario y cómo borrarlo | 🔴 **No para empotrar** (GPL-3.0); **sí como modelo de diseño** |
+| **Nakama** | [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 🥇 **Apache-2.0** | 13.885 | Cuentas, `storage`, grupos, chat y libro mayor de moneda virtual: **es DONDE vive el dato del jugador**. 🔴 Su README no menciona borrado ni privacidad | 🥇 **Sí, es la base del encargo de gaming** |
+| **Keycloak** | [`keycloak/keycloak`](https://github.com/keycloak/keycloak) | 🥇 **Apache-2.0** | 38.383 | La identidad y **la revocación de sesión y de token refresh** como operación de administración, no como script | 🥇 **Sí**, y resuelve la capa 2 que el tier-deber abierto no cubre |
+| **Ory Kratos** | [`ory/kratos`](https://github.com/ory/kratos) | 🥇 **Apache-2.0** | 14.046 | Identidad sin servidor de sesión propio: borrado de identidad por API con esquema declarativo | 🥇 **Sí**, alternativa más ligera a Keycloak |
+| **Discourse** | [`discourse/discourse`](https://github.com/discourse/discourse) | 🔴 **GPL-2.0** | 48.197 | **Anonimización en lugar de borrado**: conserva el hilo y desliga a la persona — el patrón que un juego con chat necesita | 🔴 No empotrable; **sí como patrón** |
+| **Mastodon** | [`mastodon/mastodon`](https://github.com/mastodon/mastodon) | 🔴 **AGPL-3.0** | 50.671 | Borrado **propagado a servidores de terceros** (el problema del cycle 54 en la capa 5) | 🔴 AGPL: no para producto cerrado |
+| **Odoo** | [`odoo/odoo`](https://github.com/odoo/odoo) | 🔴 `NOASSERTION` | 56.507 | ERP de referencia del archivo; aquí sólo como **almacén secundario** al que la solicitud debe llegar | 🔴 Licencia no resuelta por el índice |
+
+🥇 **El hallazgo del tier, y es reutilizable en los doce sectores de esta flota:
+la plataforma que mejor resuelve «borrar a una persona» es un LMS, no un backend
+de juego, y lo resuelve con una decisión de ARQUITECTURA, no de cumplimiento** —
+la *Privacy API* de Moodle obliga a **cada plugin** a declarar qué dato de usuario
+guarda y cómo se borra. ⇒ 📌 **El deber no se cumple con un script de barrido al
+final: se cumple con un CONTRATO que cada subsistema implementa.** Un juego con
+veinte sistemas (inventario, clanes, chat, moderación, telemetría, anuncios)
+**tiene exactamente el mismo problema que un LMS con veinte plugins.**
+🔴 **Y la trampa de licencia: las tres plataformas con mejor diseño de borrado
+—Moodle, Discourse, Mastodon— son GPL/AGPL.** Se estudian, **no se empotran**.
+Lo empotrable es **Nakama + Keycloak/Kratos**, los tres Apache-2.0, y **ninguno
+trae el contrato de borrado por subsistema: hay que escribirlo.** Ése es el
+producto.
+
+### 🔴 `2054-R7` — UNA MUDANZA PUEDE CAMBIAR LA LICENCIA, Y ESO ROMPE UNA CITA SIN ROMPER LA URL
+
+Medido al verificar este tier, y no se buscaba:
+
+| Dirección | Licencia | ★ | Último empuje |
+| --- | --- | --- | --- |
+| `matrix-org/synapse` | **Apache-2.0** | 12.085 | 🔴 **2024-04-26** (congelado) |
+| `element-hq/synapse` | 🔴 **AGPL-3.0** | 4.880 | 2026-12-15 (vivo) |
+
+🔴 **Las dos direcciones responden `rc=0` y las dos están indexadas: ninguna de
+las dos puertas de verificación de esta KB delata nada. Pero el proyecto se mudó
+Y CAMBIÓ EL GRANT de Apache-2.0 a AGPL-3.0.** Una KB que citara
+`matrix-org/synapse` como Apache-2.0 **seguiría siendo literalmente correcta y
+operativamente falsa**: ese código ya no recibe parches.
+⇒ 📌 **Extiende la regla de mudanzas del pase 55 de `enterprise`: una mudanza no
+sólo cambia el NOMBRE, puede cambiar la LICENCIA. Verificar que un repo existe no
+dice que siga siendo el repo que se citó.** 🔧 **Añade `pushed_at` a toda fila de
+tabla: un empuje de hace dos años es la señal, y es gratis.** Las 10 filas de
+`repos/foundations.md` de este pass lo llevan.

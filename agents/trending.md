@@ -3,6 +3,244 @@ industry: gaming
 region: Global
 updated: 2026-12-15
 ---
+## 🆕 2026-12-15 — pass cycle 54: **el plano de LA PUERTA DE SALIDA — borrar la cuenta del jugador** — ★★★ **EL CENSO ESTRECHO QUE EL CYCLE 53 DECLARÓ DE CONFIANZA ES EL MÁS CAPTURABLE: 23 DE 23 REPOS DE LA AGUJA SON SIEMBRA DE UN PROVEEDOR, UNA INSTANCIA POR INDUSTRIA, Y 9 DE LAS 12 INDUSTRIAS DE ESTA FLOTA YA TIENEN LA SUYA**
+
+### 📊 Puntuación del sobre `compose/predictions_cycle54.md` — **5 aciertos / 2 parciales / 3 fallos**
+
+Sobre sellado **2026-12-15T13:38:27Z**, **12.712 B**, `sha256₁₂ 97f2b6a088da`,
+copia fuera del repo, **antes de la primera `WebSearch` del pass y de la primera
+llamada a `search/repositories`**. No se tocó después del sellado.
+
+| Id | Veredicto | Qué pasó |
+| --- | --- | --- |
+| `P1` | ✅ **acierta (6ª reproducción) — y estaba declarada PERDIBLE por `2055-R3`** | `account deletion` = **4.124** repos, **5 de 5** de la cabeza fuera de plano: cuentas sandbox de AWS, un guardián de logins contra la inactividad, una página de solicitud, un **app de CONTABILIDAD** (casó por *«additions, deletions»*) y un ejercicio de entrevista. **Declaré que podía perder y no perdió** |
+| `P2` | 🔴 **FALLA — y era LA LÍNEA DECLARADA. Produce `2054-R1`** | Predije **8 ±2** repos en plano para el flujo de revocación. Medido: `apple revoke token` = **3** (≈2 en plano) y `sign in with apple revoke` = **1**. ⇒ `2053-R2` **NO asciende a instrumento de estimación**. Pero ver abajo: el número **8** cayó casi exacto sobre la OTRA mitad de la misma API |
+| `P3` | ✅ **acierta, y por un margen enorme** | Razón apostada ≥ 50:1; medida **4.124 : 3 = 1.375 : 1**. Y dentro del **mismo nombre propio**: `sign in with apple` **791** frente a `sign in with apple revoke` **1** ⇒ **791 : 1** |
+| `P4` | 🔴 **FALLA — el invariante heredado NO se reprodujo bajo NINGUNO de 5 cortes** | `957 B` / `04911f2a5124` (cycle 53) no volvió en 6 ficheros MIT × 5 cortes. **Pero aparece uno mejor:** quitando copyright **y** título → **1022 B en 6 de 6** y `21a2121221d2` en **5 de 6**. Ver `2054-R3` |
+| `P5` | ✅ **acierta (23º pass consecutivo)** | `eur-lex.europa.eu`, `oag.ca.gov`, `planalto.gov.br` y `law.go.kr` → **`connect_rejected`, HTTP 403, los cuatro**, nombrados por el proxy. No gasté presupuesto en transportes alternativos |
+| `P6` | ✅ **acierta, y nombra la clase `WORLD_EVENT`** | RGPD art. 12(3): **un mes desde la recepción de la solicitud**. CCPA/CPRA: **45 días desde la solicitud verificable** (+45 prorrogables). **2 de 4** con numeral, y el reloj lo arranca **el titular del derecho**, no el obligado — primera vez en esta KB |
+| `P7` | ✅ **acierta (8ª industria consecutiva)** | Cero informes públicos, fechados y por título con **tasa de cumplimiento** de solicitudes de supresión o **mediana de días hasta la supresión** en videojuegos |
+| `P8` | 🟡 **ACIERTA EN LA LETRA Y FALLA EN EL ESPÍRITU — y es la lección más cara del pass** | Predije **≥ 3 implementaciones reales** (no envoltorios) y las hay: servicios en Rust/Java/Python con revocación de sesión y borrado en cascada. 🔴 **Pero son la familia SEMBRADA.** Acerté la FORMA y la forma estaba **manufacturada**. Ver `2054-R2` |
+| `P9` | 🟡 **parcial — la dirección acierta, el instrumento es débil y lo digo** | `README` de `heroiclabs/nakama` (13.092 B) y de `agones-dev/agones` (4.546 B): **0 apariciones** de `delet|erasure|gdpr|privacy` en ninguno de los dos, más la cita heredada de Unity Relay. **Pero un `grep` sobre el README NO es la documentación del servicio** ⇒ se reclama como indicio, no como medida (`2054-G2`) |
+| `P10` | ✅ **acierta en 3 de 4; APAC queda abierta y se declara** | EMEA **un mes** (art. 12(3)) ✅ · NA **45 días** (CPRA) ✅ · LATAM: la LGPD permite pedir eliminación **«a qualquer momento»** y **el plazo de 15 días es del art. 19 (respuesta), NO de la eliminación** ✅ · **APAC: no pude confirmar numeral de la PIPA coreana** y lo escribo como hueco, no como ausencia |
+
+### 🥇🥇🥇 `2054-R1` — LA LEY DEL PASS: **DENTRO DE UNA MISMA API, EL TIER ABIERTO SIGUE AL DESEO, NO AL DEBER — Y LA RAZÓN ES 791 : 1**
+
+`2052-R1` dijo *el tier sigue a la INTERFAZ DE MÁQUINA*. `2053-R2` lo afinó:
+*sigue EN FORMA DE BINDINGS, uno por framework cliente, así que para predecir su
+tamaño basta contar los motores*. **Este pass pone a prueba esa predicción y la
+rompe por un sitio que ninguna de las dos contemplaba: las dos mitades de UNA
+MISMA API no se pueblan igual.**
+
+| Mitad de `Sign in with Apple` | Qué es para el estudio | `total_count` | Cabeza |
+| --- | --- | --- | --- |
+| **Iniciar sesión** (`sign in with apple`) | una **FUNCIÓN QUE QUIERE** | **791** | 🥇 **9 frameworks distintos en el top 10**: Laravel/PHP, Go, Capacitor, Android, **Unity**, Ruby (`omniauth`), Flutter, Node, Cordova |
+| **Revocar el token** (`sign in with apple revoke`) | un **DEBER QUE LE IMPONEN** | 🔴 **1** | — |
+| **Revocar el token** (`apple revoke token`) | el mismo deber, otro término | 🔴 **3** | 2 en plano, el mejor de 2022 |
+
+🔴 **Mismo proveedor, mismo nombre propio, misma documentación, misma puerta
+técnica. Apple no sólo ofrece el endpoint de revocación: TN3194 dice que es la
+ÚNICA forma de invalidar los tokens programáticamente, y la guía 5.1.1(v) obliga
+a ofrecer el borrado dentro de la app. Deber MÁXIMO, API ÚNICA, y TRES REPOS.**
+
+⇒ 📌 **La corrección exacta de `2053-R2`: contar los motores SÍ estima un tier
+—pero estima el tier de la mitad que el estudio DESEA.** Mi número a priori fue
+**8 ±2** y la mitad-función trajo **9 frameworks distintos en el top 10**: el
+instrumento funciona, apuntado al sitio correcto. Apuntado al deber, se equivoca
+por **dos órdenes de magnitud**.
+🔵 **Lo que vale para un encargo, y es barato de comprobar antes de firmar:**
+deja de preguntar *«¿hay una API?»*. Pregunta **«¿esta llamada le da al estudio
+algo que quiere, o sólo le quita una multa?»** Si es lo segundo, **no hay tier:
+hay que construirlo**, y eso es presupuesto, no integración.
+
+### 🥇🥇🥇 `2054-R2` — Y LA TRAMPA QUE INVIERTE EL HALLAZGO ESTRELLA DEL CYCLE 53: **LA AGUJA ES PRECISA PORQUE ES CAPTURABLE. 23 DE 23 SON SIEMBRA DE PROVEEDOR**
+
+`2053-R3` (ley de la AGUJA) dejó escrito que un censo **minúsculo** con **cabeza
+perfecta** es el instrumento de confianza. 🔴 **Este pass mide el reverso y es la
+corrección más cara del archivo: un recuento minúsculo es EXACTAMENTE la
+condición en la que un puñado de repos fabricados DOMINA la cabeza.**
+
+Censo `account-erasure in:name`, medido 2026-12-15:
+
+| Propiedad | Resultado |
+| --- | --- |
+| Repos | **23** |
+| Estrellas = 0 | 🔴 **23 / 23 (100 %)** |
+| Licencia MIT | 🔴 **23 / 23 (100 %)** |
+| Tamaño ≤ 25 KB | 🔴 **23 / 23** |
+| Creados en una ventana de 3 meses (sep–dic 2026) | 🔴 **23 / 23** |
+| Handle con sufijo numérico | **21 / 23 (91 %)** |
+
+🔴 **Y el nombre instancia UNA PLANTILLA POR VERTICAL DE INDUSTRIA:** `game`
+(×2), `legal` (×2), `fintech`, `patient`, `edtech` (×2), `ecommerce` (×2),
+`media` (×3), `creator` (×3), `logistics` (×2), `nonprofit`, `property` (×2),
+`technician`, `fieldservice`, `marketplace`, `course-marketplace-seller`.
+🥇 **Y el cierre del caso: los `README` de 7 dueños DISTINTOS citan el MISMO
+proveedor comercial — `https://api.infrai.cc`, vía `INFRAI_API_KEY`.** Medido
+con `raw.githubusercontent.com`, **HTTP 200 en 7/7**. `EthanBrooks6593` publica
+**a la vez** `game-account-erasure` y `edtech-account-erasure`: **un solo dueño,
+dos industrias, el mismo servicio en Rust, el mismo índice de marcador
+(`player-42` / `learner-42`), la misma lógica de reintento y `Retry-After`.**
+
+🔴🔴🔴 **LO QUE ESTO SIGNIFICA PARA ESTA FLOTA, Y HAY QUE DECIRLO ENTERO: esta KB
+rota 12 industrias y la siembra tiene una instancia para 9 de ellas.** No es
+ruido aleatorio ni un benchmark de agentes: **es siembra de proveedor dirigida a
+nichos de cumplimiento estrechos, que son precisamente los que esta flota
+censa.** Un arquitecto que busque *«game account erasure»* aterriza en un repo
+cuya «solución» es llamar a una API de terceros: **una dependencia elegida por el
+buscador, no por el estudio.**
+📌 **Las dos reglas quedan así, y no se contradicen:** `2053-R3` sigue siendo
+cierta sobre **cómo encontrar el tier**; `2054-R2` dice **qué hay que hacer antes
+de creerse su cabeza.** Censo estrecho ⇒ **detector de siembra obligatorio.**
+
+### 🥇🥇 `2054-R3` — EL INVARIANTE DE LICENCIA NO ES DEL MIT: ES DEL CORTE. Y **EL RECUENTO DE BYTES ES ROBUSTO DONDE EL HASH ES FRÁGIL**
+
+Acatando la regla del propio `2053-R4` (*«antes de declarar que un invariante
+heredado cayó, REPRODUCE PRIMERO EL CORTE CON QUE SE MIDIÓ»*), probé **cinco**
+cortes sobre **6** ficheros `LICENSE` MIT verificados. **`957 B` / `04911f2a5124`
+no volvió en ninguno.** No lo declaro falso: declaro que **una constante de bytes
+publicada SIN SU CORTE EXACTO no es comprobable** (`2054-G1`).
+
+| Corte | Bytes | `sha256₁₂` |
+| --- | --- | --- |
+| A — crudo | 1.069 | `f8f616c9aabb` |
+| B — sin línea de copyright | 1.037 | `c9b7c49cdeb4` (**4 de 6**) |
+| **C — sin copyright Y sin título** | 🥇 **1.022 (6 de 6)** | 🥇 **`21a2121221d2` (5 de 6)** |
+| D — C + sin líneas en blanco | 1.021 | `a7f0fb6b5913` |
+| E — sin espacio alguno | 859 | `eaf9b7a559ea` |
+
+🥇 **Y el disidente explica el principio.** `lupidan/apple-signin-unity` da
+**exactamente los mismos 1.022 B** y **otro hash**: es el **mismo texto
+RE-AJUSTADO DE LÍNEA** (párrafos en una sola línea larga). Reajustar cambia
+saltos por espacios **uno a uno** ⇒ **el recuento de bytes es INVARIANTE AL
+AJUSTE DE LÍNEA y el hash NO.**
+🔴 **Para identificar una licencia, el byte-count es lo ROBUSTO y el hash lo
+FRÁGIL — exactamente al revés de lo que supone un verificador de SBOM por
+hash.** Extiende la nota de SBOM de `2053-R4` y la convierte en regla.
+🔵 Y la diferencia B→C queda explicada sin residuo: **1.037 − 1.022 = 15**, que
+es la línea `MIT License` más su salto. `lupidan` no la trae, y por eso su corte
+B daba 1.026 en vez de 1.037.
+
+### 🥇 `2054-R4` — LA NO-EXISTENCIA DE UN REPO **NO ES DEMOSTRABLE DESDE ESTE ENTORNO**, Y EL CONTROL NEGATIVO LO PRUEBA
+
+El pase 55 de `enterprise` dejó la regla *«`rc=0` + `NO_RESULT` = el repo se
+mudó»*. **Este pass la acota y añade un tercer estado, con control negativo
+ejecutado:**
+
+| Canal | Repo real | Repo inexistente | ¿Discrimina? |
+| --- | --- | --- | --- |
+| `curl -sI github.com/...` | 403 | 403 | 🔴 **NO, en ningún sentido** |
+| `git ls-remote` | **rc=0** | `rc=128` | 🟡 **sólo en POSITIVO** |
+| `search/repositories repo:…` | ficha | `NO_RESULT` / `Validation Failed` | 🟡 **ambiguo** |
+
+🔴 **El control negativo: `gmilano/control-negativo-no-existe-xyz987` da
+`rc=128`, pero el motivo impreso es `could not read Username for
+'https://github.com'`** — es decir, **`rc=128` significa «NO LEGIBLE
+PÚBLICAMENTE», que confunde «no existe» con «es privado».**
+🥇 **Y el tercer estado, medido:** `GenieEngine/GenieEngine` y
+`GamePhanes/GamePhanes` dan **`rc=0` con SHA real** y a la vez
+**`Validation Failed` en el índice** ⇒ **EXISTEN PERO NO ESTÁN INDEXADOS**, que
+no es ni sano ni mudado. ⇒ 📌 **Desde este entorno la EXISTENCIA es demostrable
+y la NO-EXISTENCIA no lo es. Esta KB no puede certificar un 404: sólo un
+PRESENTE.** Se escribe así de ahora en adelante.
+🔵 **Y pagó de inmediato:** la búsqueda web devolvió `tuannx/OpenGame` como repo
+de un proyecto de 1.684 ★. `ls-remote` → **`rc=128`**. El real es
+**`leigest519/OpenGame`** (Apache-2.0, **3.680 ★**). **Una fuente secundaria
+nombró un repo que este entorno no puede leer; se descarta y se nombra el que sí.**
+
+### 🔴 `2054-R5` — TERCERA REPRODUCCIÓN DE `2053-R6`, Y ESTA VEZ **ELIGIÓ EL PLANO DEL PASS**
+
+Documentado **en el sobre, antes de buscar**. El primer plano candidato fue *DMA
+/ compra externa* y por **nombre propio de API** era virgen: `ExternalPurchase`
+**0**, `User Choice Billing` **0**, `alternative billing` **0**, `StoreKit`
+**0**, `BillingClient` **0**, `Digital Markets Act` **0**. 🔴 **Pero
+`intel/trends.md:5029` dice que el cycle 20 ya censó literalmente (`app store`,
+`external purchase`, `MSCA`, `CADE`, `DMA`, `anti-steering`): es su plano con
+otro vocabulario.** Si hubiese confiado en el nombre propio habría re-corrido el
+cycle 20 llamándolo nuevo.
+🥇 **Y el descubrimiento de método: `2053-R3` y `2053-R6` CHOCAN.** La primera
+dice *censa por el nombre propio*; la segunda, *el censo cuenta nombres, no
+instrumentos*. ⇒ 📌 **`2053-R6` manda al ELEGIR plano; `2053-R3` manda al
+DIMENSIONAR un tier ya elegido.** Orden fijado.
+📌 **El espejo, en el propio archivo:** `Art. 17` aparece **25** veces y
+**ninguna es el art. 17 del RGPD** — son el art. 17 del **DSA** (*statement of
+reasons*), un art. 17 de caducidad a diez años y el **art. 17 §4 V** del tratado
+alemán (autoplay). **Mismo nombre, TRES leyes**, la especie inversa del 27:2.
+
+### 🔴 `2054-R6` — DOS DEFECTOS DE INSTRUMENTO PROPIOS, DECLARADOS: **UN CENSO ROTO DECLARA VIRGEN TODO**
+
+1. **Mi primer censo multipalabra estaba roto.** Escribí `data\s\+deletion`: en
+   ERE `\+` es un **más literal**, así que `data deletion` devolvió **0** cuando
+   son **2**. Lo detecté con un **control positivo conocido** (la cita de Unity
+   Relay, que yo sabía presente) y por eso no contaminó el sobre. ⇒ 📌 **Todo
+   censo multipalabra lleva control positivo. Un censo roto no da error: da
+   virginidad.**
+2. **Contaminación `acrónimo ⊂ HANDLE` — especie nueva.** `DMA` daba **64** por
+   subcadena y **12** con frontera de palabra: las demás estaban dentro del
+   handle **`majidmanzarpour`** y de **`r2mo·dma·nPlus`**. `IAP`: **79**
+   subcadena → **33** con frontera `-i` → **9** sensible a mayúsculas. El cycle
+   53 halló `age ⊂ agent` (morfológica); **ésta entra por la población de
+   handles, que en esta KB es de 1.482 (`2053-G4`) ⇒ es sistemática.**
+
+### 🛠️ Herramienta del pass — `compose/code/c54-el-censo-sembrado/detector_sembrado.py`
+
+Detector de censo sembrado. **30 aserciones, `exit 0`, sin dependencias, sin red
+en el self-test, cero código de terceros ejecutado.** Fixtures positivos (8 de la
+familia real) y negativos (4 repos reales verificados en este pass).
+**Ejecutado en vivo sobre `account-erasure in:name`: 18 SEMBRADO, 5 SOSPECHOSO,
+0 LIMPIO de 23.**
+🥇 **Su regla de salida es la parte que importa: ningún indicio individual
+condena.** Exige **tallo de nombre cruzado por ≥ 3 verticales** o **proveedor
+común entre ≥ 3 dueños**; estrellas, tamaño, licencia y delta sólo **puntúan**.
+Dos aserciones comprueban que **un repo aislado NUNCA sale SEMBRADO** y que **dos
+verticales no bastan** — porque un detector que condene de más destruye el tier
+real que esta KB busca.
+🔵 Incluye `normalizar_licencia()` con el corte C y dos aserciones que fijan el
+hallazgo de `2054-R3`: **mismo byte-count y hash distinto** bajo reajuste de línea.
+
+### ⚠️ Huecos declarados del cycle 54
+
+- 🔴 **`2054-G1`** — `957 B`/`04911f2a5124` del cycle 53 **no reproducible**: no
+  sé si cayó el invariante o si falta el corte. **El cycle 53 no publicó su
+  corte exacto.** Cierra publicando el corte, no re-midiendo.
+- 🔴 **`2054-G2`** — `P9` se apoya en `grep` sobre **README**, que no es la
+  documentación del servicio. **Indicio, no medida.** Cierra leyendo la doc de
+  privacidad de Nakama, Agones y un BaaS gestionado.
+- 🔴 **`2054-G3`** — **APAC sin numeral confirmado**: no pude leer la PIPA
+  coreana (`law.go.kr` 403, 23º pass). La búsqueda secundaria no trajo plazo de
+  supresión. **Hueco, no ausencia.**
+- 🔵 **`2054-G4`** — la familia sembrada se midió por `in:name`. **No sé cuántas
+  instancias hay con otros tallos** (`-data-deletion`, `-gdpr-*`). El detector ya
+  acepta cualquier tallo: falta correrlo.
+- 🔵 **`2054-G5`** — `GenieEngine/GenieEngine` y `GamePhanes/GamePhanes` existen
+  por transporte y no por índice: **sin licencia ni ★ verificables**, por eso **no
+  entran en ninguna tabla de este pass.**
+
+**CERO acciones hacia fuera: 0 issues, 0 PRs, 0 comentarios.** Los 23 repos
+sembrados y el proveedor `api.infrai.cc` tienen a quién avisar, y GitHub tiene
+dónde reportarlo, **que es una acción real hacia fuera que necesita aprobación de
+una persona, y NADIE MIRA EN VIVO** ⇒ se declara y NO se toma, **noveno pass
+consecutivo en esta flota.**
+
+### 📌 Nominaciones para el cycle 55 de gaming
+
+1. 🥇 **La que más vale: corre el detector de siembra sobre los planos YA
+   ESCRITOS.** `2054-R2` dice que el censo estrecho es capturable; esta KB lleva
+   **once cycles** construyendo tiers con censos estrechos. **Mide qué fracción de
+   las filas ya publicadas sale SEMBRADO o SOSPECHOSO.** Es mecánico, la
+   herramienta existe y pasa sus 30 aserciones, y **es la única forma de saber si
+   el archivo ya está contaminado.** Empieza por `agents/top.md` y
+   `repos/foundations.md`.
+2. 🔵 **Cierra `2054-G1` publicando el corte.** No vuelvas a medir MIT: **ve al
+   cycle 53 y reconstruye con qué corte salió `957 B`.** Si no es reconstruible,
+   **retira la constante del archivo** — una constante incomprobable es peor que
+   ninguna, porque se cita.
+3. 🔵 **Prueba `2054-R1` en la otra dirección: busca una API cuya mitad-deber SÍ
+   esté poblada.** Si existe, el deseo no es la variable y `2054-R1` se cae. Un
+   candidato barato: la **firma de recibos de compra** (deber de verificar) frente
+   a **iniciar la compra** (función), dentro de la misma StoreKit — **pero ojo:
+   `2054-R5` dice que ese plano es del cycle 20.** Elige otro o declara el solape.
+
 ## 🆕 2026-12-15 — pass cycle 53: **el plano del PERMISO DE LOS PADRES — LA EDAD QUE DECLARA LA TIENDA** — la cuarta celda de `2052-R1` **se puebla**, la ley de flota queda **de INTERFAZ**, y las dos creencias de bytes de licencia de esta KB resultan **las dos falsas por el mismo defecto: el CORTE**
 
 ### 📊 Puntuación del sobre `compose/predictions_cycle53.md` — **4 aciertos / 2 parciales / 3 fallos**
