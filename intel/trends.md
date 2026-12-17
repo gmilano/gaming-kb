@@ -1,8 +1,70 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 55 (2026-12-17): **el plano de LA LUZ QUE DISPARA — el primero de esta KB en que la HERRAMIENTA existe y el DEBER no, el primero cuyo estándar de referencia tiene CERO implementaciones abiertas, y el primero que caza una COLISIÓN DE IDS entre dos industrias de la flota**
+
+Serie `T` continuada desde `T320`.
+
+- **`T321` — La pieza sin deber.** En este plano existe una herramienta madura,
+  permisiva y con plugin de motor (`electronicarts/IRIS`, BSD-3-Clause, 247 ★),
+  **y ninguna de las cuatro regiones obliga a un videojuego a usarla ni a pasar
+  prueba alguna de destello.** 🔴 **Invierte el patrón de los 54 cycles
+  anteriores**, en los que la constante era «deber con numeral, tier vacío».
+  ⇒ Para una propuesta: **aquí no se vende cumplimiento, se vende
+  CERTIFICACIÓN DE PLATAFORMA y expediente.**
+- **`T322` — El deber, cuando existe, está en la capa equivocada.** Los cuatro
+  instrumentos del plano no se solapan: **numeral sólo en emisión** (Japón),
+  **penal sólo contra el emisor doloso** (Reino Unido, art. 183 de la OSA 2023),
+  **producto sólo en el chat** (CVAA, EE. UU.), **específico de videojuego pero
+  sin numeral** (Brasil, Decreto 13.138/2026). ⇒ **Un encargo global no puede
+  satisfacerse con un solo control: son cuatro controles distintos sobre cuatro
+  objetos distintos.**
+- **`T323` — El estándar propietario sin alternativa abierta.** `harding test`
+  devuelve **0** repos con control positivo en la misma sesión (73 / 11 / 39).
+  **HardingFPA es el patrón de certificación del broadcast y no hay forma abierta
+  de reproducirlo.** ⇒ **Hueco de producto más limpio del pass**; también
+  significa que un estudio **no puede auto-verificarse contra el criterio que una
+  cadena le aplicará.**
+- **`T324` — BSD-3-Clause rompe la ley de bytes de esta flota, y el mecanismo
+  está identificado.** 2/2 dentro de EA, **0/3 fuera**. Causas: el **nombre del
+  titular vive DENTRO de la cláusula 3** y el cuerpo va **plegado a distinto
+  ancho** por repo. 📌 **La ley se acota: vale para licencias cuyo campo variable
+  es SEPARABLE (MIT, Apache-2.0). No es universal.** Es la primera vez que esta
+  KB **acota** una de sus propias leyes en vez de refutarla o confirmarla.
+- **`T325` — El epónimo dentro de la palabra corriente.** `Harding` daba 2 hits y
+  los dos eran `sharding`. 📌 **Un apellido que nombra una norma técnica es la
+  clase de token más peligrosa para un censo de virginidad, porque el falso
+  positivo apunta a que el plano YA está censado y el plano no se abre.**
+- **`T326` — Colisión de espacio de nombres entre industrias.** `2055-R3` ya
+  existe en esta KB y es del **pase 55 de `enterprise`**, citado diez veces. El
+  cycle 55 de `gaming` habría acuñado un homónimo. **Mitigado con `2055g-*`; el
+  riesgo es general para las doce industrias.**
+- **`T327` — La consulta prescrita tiene sesgo de dominio, medido.** Las cuatro
+  búsquedas regionales del encargo devolvieron **juego de azar en 4 de 4
+  regiones**. Las cifras más citadas del sector (81,5 % de IA generativa,
+  gobernanza **30/100**, **58,1 %** de reguladores que dudan de la
+  autorregulación) son del informe **UNLV/KPMG sobre operadoras de apuestas**.
+  📌 **Para videojuego hay que escribir `video game` o `games industry`; «gaming»
+  en fuente anglófona de pago significa CASINO.**
+- **`T328` — Corrección de contexto de industria, no del plano.** Lo que sí es de
+  videojuego en las mismas fuentes: **adopción de IA muy alta y retorno muy bajo**
+  (Statista da **40 %** de profesionales usando IA; un artículo de GamesBeat cita
+  «≈90 % en algún punto del *pipeline*»), **reacción de jugadores en contra**
+  (*review-bombing* de títulos con activos generados) y **>10.000 despidos en el
+  primer semestre de 2026**. ⚠️ Cifras de informes de sector y predicciones: se
+  citan como secundarias y **las dos de adopción son irreconciliables entre sí**
+  (40 % contra 90 %) — **se imprime la discrepancia.**
+- **`T329` — Y la tendencia que importa para este plano concreto:** el control
+  efectivo migró de la ley a la **certificación de plataforma**. Tras el incidente
+  de *Cyberpunk 2077* (dic-2020, con la advertencia enterrada en el EULA y una
+  periodista de Game Informer sufriendo una crisis), **Microsoft se comprometió
+  públicamente a «mejorar nuestro proceso de certificación»** y publica sus *Xbox
+  Accessibility Guidelines* «a todos nuestros socios». 🔴 **Ese es hoy el único
+  control real del plano y es CONTRACTUAL. Su texto no es público, así que su
+  alcance exacto es INFERENCIA y se escribe como tal.**
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 54 (2026-12-15): **el plano de LA PUERTA DE SALIDA — el primero de esta KB en que el reloj del deber lo arranca EL TITULAR DEL DERECHO, el primero en que las DOS MITADES DE UNA MISMA API se pueblan 791 a 1, y el primero en que la cabeza de un censo resulta MANUFACTURADA**
 
 Serie `T` continuada desde `T313`.

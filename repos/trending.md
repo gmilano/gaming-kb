@@ -1,8 +1,74 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
+## 🆕 2026-12-17 — pass cycle 55: **el plano de la luz que dispara** — ★★★ **EL ESTÁNDAR QUE USA EL BROADCAST NO TIENE NI UNA IMPLEMENTACIÓN ABIERTA (`harding test` = 0, CON CONTROL POSITIVO), Y LA MEJOR PIEZA DEL PLANO LA PUBLICA ELECTRONIC ARTS BAJO BSD-3-CLAUSE**
+
+### 📐 Censos del pass — todos con control positivo en la misma sesión
+
+| Consulta (`search/repositories`) | `total_count` | Cabeza por ★ | Lectura |
+| --- | --- | --- | --- |
+| `photosensitive epilepsy` | **73** | `LeoLezury/Hydrogen` (56 ★, AGPL-3.0) | 🔴 **cabeza CONTAMINADA: es malware GDI, no herramienta**; menciona fotosensibilidad como efecto de su *payload* |
+| `photosensitivity analysis` | **11** | [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) (247 ★) | 🥇 **cabeza EXACTA.** La consulta estrecha acierta donde la ancha contamina |
+| `seizure flash video` | **11** | `nickliu02/Epilepsy-Extension` (9 ★, sin licencia) | Cabeza en plano pero sin licencia |
+| `epilepsy flashing` | **39** | `nickliu02/Epilepsy-Extension` (9 ★) | Mitad extensiones de navegador de un solo autor |
+| `WCAG flash detection` | **1** | `mateopinto56-go/media-qa` (MIT) | 🔵 La consulta por NORMA devuelve casi nada: **nadie nombra la norma en la descripción** |
+| **`harding test flash`** | **🔴 0** | — | **CERO. El estándar del broadcast no tiene implementación abierta** (`2055g-R3`) |
+
+🥇 **Y el cero es legible SÓLO junto a los controles positivos de la misma tabla:**
+73 y 11 y 39 demuestran que el canal responde; el 0 de `harding test` es del
+mundo. ⚠️ **Es la lección de `healthcare` c44 acatada: cuatro ceros sin control
+positivo son indistinguibles de un instrumento roto.**
+
+### 🔵 La ley de la aguja, séptima reproducción — y esta vez con la cabeza INVERTIDA
+
+`2053-R3` dice que la categoría funcional da recuento enorme y cabeza inútil, y el
+nombre propio recuento minúsculo y cabeza exacta. **Aquí se reproduce pero al
+revés de lo esperado:** la consulta **ancha** (`photosensitive epilepsy`, 73)
+trae en cabeza **malware**, y la **estrecha** (`photosensitivity analysis`, 11)
+trae en cabeza **la pieza de referencia del plano**. 📌 **Razón 73 : 11 = 6,6 : 1,
+MUY por debajo del 50 : 1 que la ley predice.** ⇒ **El plano es ESTRECHO EN
+TOTAL: no hay categoría funcional masiva porque casi nadie trabaja en esto.**
+
+### 🆕 Repos nuevos o re-medidos este pass
+
+- [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) — **BSD-3-Clause**,
+  247 ★, empuje **2026-12-02**. Destello general, **destello rojo** y patrones.
+- [`electronicarts/IRIS-Unreal-Plugin`](https://github.com/electronicarts/IRIS-Unreal-Plugin) —
+  **BSD-3-Clause**, 91 ★, empuje 2024-11-22. **Unreal Engine 5.**
+- [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection) —
+  **MIT** (1.088 B → 1.023/`f9c4c77baa38`), 5 ★, empuje **2026-12-15, dos días
+  antes de este pass**. Port a Python del IRIS de EA.
+- [`martinfrancois/seizurecheck`](https://github.com/martinfrancois/seizurecheck) —
+  **Apache-2.0** (11.357 B → 9.984/`2fe6060f4405`), **0 ★**, empuje **2026-12-13**.
+  🔴 **Cero estrellas y es de lo mejor del plano: tercera industria seguida en que
+  el suelo de ★ sería un FILTRO DE MUERTE.** Su `docs/research/` es la mejor
+  lectura comparada de PEAT contra IRIS que hay publicada.
+- [`zz-plant/flash-guard`](https://github.com/zz-plant/flash-guard) — **Unlicense**
+  (1.211 B / `6b0382b16279`), 0 ★, empuje 2026-12-08.
+- [`Pi-0r-Tau/EPI-LENS`](https://github.com/Pi-0r-Tau/EPI-LENS) — **MIT**, 1 ★,
+  empuje 2026-06-19. Navegador, extremo a extremo.
+- [`traceRERC/pseGuidelines`](https://github.com/traceRERC/pseGuidelines) —
+  🔴 **sin fichero de licencia**, 1 ★. Del **Trace Center**, autores de PEAT.
+- [`rakeeb-hossain/PEAT_V2`](https://github.com/rakeeb-hossain/PEAT_V2) —
+  🔴 **sin fichero**, 7 ★, **sin empuje desde 2020-04-27**.
+- [`alexdelifer/noflashy`](https://github.com/alexdelifer/noflashy) — 🔴 **sin
+  fichero**, 1 ★, empuje 2026-11-19. Linux/Wayland, lado del espectador.
+- [`rajathtirumangalam/flashlint`](https://github.com/rajathtirumangalam/flashlint) —
+  🟠 **GPL-3.0** (35.149 B), 0 ★, empuje 2026-11-04. **Copyleft: fuera de un
+  entregable cerrado.**
+
+### ⚠️ Racimo de diciembre, declarado SIN MEDIR
+
+**7 de los 18 repos del plano fueron empujados en los últimos 16 días.** El
+cycle 54 construyó `compose/code/c54-el-censo-sembrado/detector_sembrado.py`
+precisamente para esto. 🔴 **No se ejecutó sobre este racimo. Se declara como
+observación pendiente, no como hallazgo**, y es la primera deuda del sobre del
+cycle 56. 📌 **Un racimo temporal no es siembra: `IRIS` lleva años y empuja
+seguido, y un port en Python dos días antes del pass es tan compatible con
+«alguien leyó la noticia» como con siembra. Sin detector, no hay veredicto.**
+
 ## 🆕 2026-12-15 — pass cycle 54: **el plano de la puerta de salida** — ★★★ **EL CENSO ESTRECHO ES EL CAPTURABLE: 23/23 DE LA AGUJA SON SIEMBRA DE PROVEEDOR CON UNA INSTANCIA POR INDUSTRIA. Y LA NO-EXISTENCIA DE UN REPO NO ES DEMOSTRABLE DESDE ESTE ENTORNO**
 
 ### 📐 Censos del pass — todos con control inventado en la misma sesión

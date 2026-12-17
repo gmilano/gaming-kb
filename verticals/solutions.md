@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**
@@ -3031,3 +3031,31 @@ sólo cambia el NOMBRE, puede cambiar la LICENCIA. Verificar que un repo existe 
 dice que siga siendo el repo que se citó.** 🔧 **Añade `pushed_at` a toda fila de
 tabla: un empuje de hace dos años es la señal, y es gratis.** Las 10 filas de
 `repos/foundations.md` de este pass lo llevan.
+
+## 🆕 cycle 55 (2026-12-17) — plataformas del plano de **LA LUZ QUE DISPARA**
+
+**El plano no tiene plataforma vertical, y la ausencia es el dato.** No existe —
+medido este pass— ningún sistema tipo Odoo/Moodle/OpenMRS para seguridad
+fotosensible: ni un registro de certificación, ni un gestor de expedientes de
+prueba, ni un portal de declaración. Lo que hay son **analizadores sueltos** y
+**un estándar propietario**.
+
+| Pieza | Naturaleza | Licencia | Qué cubre y qué deja fuera |
+| --- | --- | --- | --- |
+| **HardingFPA** (Cambridge Research Systems) | 🔴 **propietario, sin repo** | cerrada | **El estándar de facto del broadcast.** Es lo que una cadena usa para certificar. 🔴 **`harding test` en el índice de GitHub devuelve `total_count` = 0: CERO implementaciones abiertas** (`2055g-R3`) |
+| **PEAT** (Trace Center, Univ. of Maryland) | herramienta de escritorio, gratuita | 🔴 el núcleo **no tiene repo oficial**; los espejos no traen fichero de licencia | Destello general, destello rojo y aviso de destello extendido. **Sin análisis de patrón.** El propio Trace la describe como envejecida; el espejo [`rakeeb-hossain/PEAT_V2`](https://github.com/rakeeb-hossain/PEAT_V2) lleva **sin empuje desde 2020-04-27** |
+| [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) + [`IRIS-Unreal-Plugin`](https://github.com/electronicarts/IRIS-Unreal-Plugin) | analizador + plugin de motor | **BSD-3-Clause** | **Lo más parecido a una plataforma que existe**, y lo publica un estudio. Cubre vídeo y captura; **no cubre** el fotograma en vivo ni lleva expediente |
+| **Xbox Accessibility Guidelines** | 🔴 **ordenación privada, no norma** | documento, no código | Microsoft las publica y declara compartirlas «con todos nuestros socios». Tras el incidente de *Cyberpunk 2077* (dic-2020) se comprometió a **«mejorar nuestro proceso de certificación»**. 🔵 **Es el único control de verdad del plano, y es CONTRACTUAL, no legal** |
+
+🥇 **La lectura para un encargo, en una frase:** en este plano **la certificación
+la hace la plataforma, no el regulador**, así que el entregable que un cliente
+compra no es «cumplir la ley» —no la hay (`2055g-R2`)— sino **pasar la
+certificación de Xbox/PlayStation/Nintendo y poder demostrarlo**. ⇒ Lo que falta
+y se puede vender es **el expediente**: qué build se analizó, con qué umbral, con
+qué resultado y en qué fecha. Es exactamente la forma de la `Receta 204`.
+
+⚠️ **Lo que este pass NO midió y por tanto no afirma:** no se leyó el texto de los
+requisitos de certificación de ninguna de las tres plataformas de consola —no son
+públicos sin acuerdo de confidencialidad— así que **«la certificación exige
+prueba de destello» es INFERENCIA desde la declaración pública de Microsoft, no
+medición.** Se escribe como inferencia.

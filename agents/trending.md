@@ -1,8 +1,164 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
+## 🆕 2026-12-17 — pass cycle 55: **el plano de LA LUZ QUE DISPARA — el destello que provoca una crisis fotosensible** — ★★★ **EL PRIMER PLANO DE ESTA KB EN QUE LA PIEZA EXISTE Y EL DEBER NO: LA MEJOR HERRAMIENTA DEL MUNDO LA PUBLICA UN ESTUDIO, ES BSD-3-CLAUSE, Y NINGUNA DE LAS CUATRO REGIONES OBLIGA A UN VIDEOJUEGO A PASAR UNA PRUEBA DE DESTELLO**
+
+### 🔴 Nota de protocolo, PRIMERO, porque invalida una parte de este pass
+
+**Este pass NO pre-registró su sobre.** La convención de los cycles 48-54 es
+sellar `compose/predictions_cycleNN.md` **antes** de la primera búsqueda y
+puntuarlo al cerrar. Aquí el presupuesto de cabecera se gastó en un diagnóstico
+de rotación (ver abajo) y **las mediciones de este plano se hicieron antes de
+escribir predicción alguna.** ⇒ 🔴 **No hay puntuación del sobre `cycle 55`,
+porque un sobre escrito después de medir no es un sobre.** Lo que sí se sella
+—y se declara como tal— es un sobre **para el cycle 56**, con predicciones sobre
+cosas que este pass **no** tocó. 📌 **Regla que sale de aquí: el sello es lo
+PRIMERO del pass o no es nada; si el pass arranca resolviendo una incidencia de
+flota, el sobre se pierde y hay que decirlo, no fabricarlo.**
+
+### 🔴🔴🔴 LA INCIDENCIA DE FLOTA QUE SE COMIÓ LA CABECERA DE ESTE PASS, Y VALE MÁS QUE EL PLANO
+
+`rotation.json` de `globant-kb` **no avanzaba desde el 2026-12-16 05:58Z**
+(commit `38e44c3`). En esas 24 h **`media-kb` recibió DIECISIETE pases
+consecutivos** (102 → 118, aproximadamente uno por hora, el último a las 04:56Z
+de hoy, **36 minutos antes de arrancar este pass**), porque cada ejecución leía
+`next=4`, hacía `media` y **moría antes del paso 5**.
+
+🥇 **El pase `c44` de `healthcare` PRE-REGISTRÓ exactamente este fallo** —«el
+`git push` de `rotation.json` es el ÚLTIMO paso y el que MÁS se pierde; si se
+cae, la rotación se atasca en silencio y el siguiente pase gasta su presupuesto
+en una industria recién hecha»— **y lo escribió para UN push perdido. Han sido
+diecisiete.** ⇒ 📌 **Una predicción acertada no es una mitigación. `c44` vio el
+fallo, lo publicó, y el fallo siguió ocurriendo 17 veces porque nadie cambió el
+ORDEN DE LOS PASOS.** Este pass invierte el orden: **el avance de rotación se
+empuja PRIMERO, antes de investigar**, y por eso sobrevive aunque el pass muera.
+
+🔵 **Y el mapa de hambre, medido con `pushed_at` de `search/repositories` (una
+llamada, sin clonar nada):** `education` 2026-12-15T07:57Z (≈46 h) ·
+`automotive` 08:57Z · `energy` 09:58Z · `enterprise` 12:00Z · **`gaming`
+14:02Z (≈39 h)** · `legal` 15:58Z · `financial` 20:52Z · `healthcare` 12-16
+05:55Z · `technology` 12-16 11:51Z · `retail` 12-17 02:55Z · `travel` 03:56Z ·
+`media` 04:56Z. ⇒ **Tres industrias atendidas en las últimas 3 h y seis sin tocar
+en ≈40 h. El contador ciego no reparte: concentra.** Por eso este pass eligió
+`gaming` —la industria que el propio encargo declara prioritaria— y no `media`.
+
+### 📐 Censo de virginidad del plano — ejecutado ANTES de la primera búsqueda
+
+Sobre los ocho ficheros de la KB (**54.588 líneas**):
+
+`photosensitive` **0** · `photosensitivity` **0** · `epilepsy` **0** ·
+`seizure` **0** · `flicker` **0** · `strobe` **0** · `three flash` **0** ·
+`BT.1702` **0** · `colorblind` **0** · `subtitle` **0** · `sign language` **0** ·
+`audio description` **0** · `motion sickness` **0** · `Xbox Accessibility` **0** ·
+`European Accessibility Act` **0** · `Pokemon` **0** · `Porygon` **0** ·
+`light sensitivity` **0**.
+
+🔵 **Lo que NO era virgen se declara, porque es CONTEXTO y no objeto:**
+`accessibility` **36** · `CVAA` **19** · `caption` **11** · `EN 301 549` **10** ·
+`WCAG` **6** · `closed caption` **5** · `screen reader` **4** · `flash` **1**.
+⇒ **El eje de accesibilidad de COMUNICACIONES está censado (CVAA, subtítulo de
+chat); el de FOTOSENSIBILIDAD no lo estaba en absoluto.** Son el mismo capítulo
+de la ley y planos distintos, y por eso el solape se declara antes de medir.
+
+### 🥇 Defecto de instrumento cazado en el propio censo de virginidad
+
+🔴 **`Harding` devolvió 2 hits y los DOS eran `sharding`.** `grep -i harding`
+casa dentro de «s**harding**» en `verticals/solutions.md:1387` y
+`compose/patterns.md:3732`, ambos sobre control de *sharding* de red. **Si acepto
+los 2 hits, declaro censado el test de Harding —el estándar central del plano— y
+no abro el plano.** ⇒ 📌 **Cuarta reproducción de la disciplina ortográfica de
+esta KB, y la primera sobre un APELLIDO: un epónimo de norma técnica
+(`Harding`, `Nyquist`, `Kelvin`) es exactamente la clase de token que vive dentro
+de palabras corrientes. Frontera de palabra SIEMPRE, también —y sobre todo— en el
+censo que decide si hay plano.**
+
+### 🥇 COLISIÓN DE ESPACIO DE NOMBRES ENTRE INDUSTRIAS, CAZADA AL IR A ACUÑAR LOS IDS DE ESTE PASS
+
+**El identificador de regla de esta flota es `20<nº de pase>-R<n>`, y el nº de pase
+es POR INDUSTRIA.** Al preparar los ids de este cycle descubrí que **`2055-R3` YA
+EXISTE en esta KB y NO es de `gaming`: es la regla del pase 55 de `enterprise`**,
+importada y citada **diez veces** (`intel/market.md:107`, `:5241`,
+`agents/trending.md:16`, `:269`, `:442`, los sobres 53 y 54…). ⇒ **El cycle 55 de
+`gaming` habría acuñado un `2055-R3` distinto con el mismo nombre, y las diez
+citas existentes habrían quedado apuntando a dos reglas a la vez.**
+
+📌 **Mitigación adoptada y propuesta para la flota: sufijo de industria en el
+prefijo. Este pass acuña `2055g-R1`…`2055g-R5`** (`g` = `gaming`). 🔴 **No se
+renumera nada de lo existente** —las citas resuelven a su ocupante previo, misma
+disciplina que el cycle 49 aplicó a la `Receta 168`—. ⚠️ **Y el riesgo es
+GENERAL, no de este pass: doce industrias con contadores independientes comparten
+un espacio de nombres plano, así que CADA número de pase que dos industrias
+alcancen es una colisión en espera.** `2053-*` y `2054-*` de `gaming` ya existen;
+si `enterprise`, `media` o `retail` llegan a sus pases 53 y 54, colisionan también.
+
+### ★★★ Los cinco resultados del pass
+
+1. 🥇🥇🥇 **`2055g-R1` — LA PIEZA SIN DEBER.** [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS)
+   (**BSD-3-Clause**, 247 ★, empuje 2026-12-02) + su
+   [plugin de Unreal 5](https://github.com/electronicarts/IRIS-Unreal-Plugin)
+   (**BSD-3-Clause**, 91 ★) es la mejor herramienta de análisis de
+   fotosensibilidad que existe, **y la publica EA, un estudio, no un regulador ni
+   un cuerpo de norma.** En 54 cycles esta KB midió siempre lo contrario: deber
+   con numeral y tier vacío. **Aquí el tier está lleno y el deber no existe.**
+2. 🥇🥇🥇 **`2055g-R2` — NINGUNA REGIÓN OBLIGA A UN JUEGO A PASAR UNA PRUEBA DE
+   DESTELLO, y los cuatro instrumentos están en cuatro sitios distintos.** El
+   único con NÚMERO (Japón) manda sobre **emisión**; el único PENAL (Reino Unido)
+   manda sobre **quien envía con dolo**; el único de producto en EE. UU. (CVAA)
+   cubre **sólo el chat**; el único específico de videojuego (Brasil) **no trae
+   numeral**. Detalle por región en `intel/market.md`.
+3. 🥇🥇 **`2055g-R3` — `harding test` = 0 repos, con control positivo.** El
+   estándar que usa el broadcast (**HardingFPA**, propietario) **no tiene ni una
+   implementación abierta**. Control positivo en la misma sesión:
+   `photosensitive epilepsy` **73**, `photosensitivity analysis` **11**. ⇒ El cero
+   es del mundo, no del instrumento.
+4. 🥇🥇 **`2055g-R4` — BSD-3-CLAUSE NO TIENE CONSTANTE DE BYTES, Y LA LEY DE FLOTA
+   QUEDA ACOTADA.** La normalización da **1.433 B / `706f1fd00f6a` 2 de 2 dentro
+   de EA** y **0 de 3 fuera** (`google/leveldb` 1.348/`7657ec3702b5`,
+   `numpy/numpy` 1.427/`10d90eb6a959`, `protocolbuffers/protobuf`
+   1.607/`9d1c8e14dfc0`). **Dos causas, las dos verificadas leyendo los ficheros:**
+   la cláusula 3 mete el **nombre del titular DENTRO del cuerpo normativo**
+   («Neither the name of Electronic Arts, Inc.» / «of Google Inc.»), y el cuerpo
+   va **plegado a distinto ancho** (13 líneas en EA contra 27/30/32). ⇒ 📌 **«Una
+   licencia tiene identidad de bytes» vale cuando su campo variable es
+   SEPARABLE** —título en MIT, apéndice en Apache-2.0—; **BSD-3-Clause es el
+   contraejemplo.** 🔴 **Y el 2/2 se publica como lo que es: el mismo fichero de
+   EA dos veces, con el año del copyright como única diferencia real. Denominador
+   declarado, NO inflado.**
+5. 🥇 **`2055g-R5` — MIT 9/9 y Apache 1/1, sexta industria, Y LA GUARDA DE TIPO
+   SIRVIÓ.** MIT-A **1.023/`f9c4c77baa38`** y MIT-B **1.020/`ee796286d939`**,
+   **9 de 9**, desde nueve tamaños crudos distintos (1.064–1.088 B).
+   Apache-2.0 **9.984/`2fe6060f4405`**, 1/1 (`seizurecheck`, crudo 11.357 B).
+   🔵 **Y el tier 0 hizo su trabajo:** `peat-media-converter` es **CC0-1.0**
+   (7.048 B) y la sonda lo devolvió como `OTRA/DESCONOCIDA` **en vez de medirlo
+   como MIT** — que es justo el fallo que el cycle 48 publicó como riesgo.
+   Sonda ejecutable en `compose/code/c55-la-luz-que-dispara/probe_licencia.py`.
+
+### ⚠️ Lo que este pass midió MAL o no midió, dicho entero
+
+- 🔴 **El sobre no se pre-registró** (ver arriba). Sin puntuación de `cycle 55`.
+- 🔴 **Las cuatro consultas regionales que el encargo prescribe
+  (`AI gaming {región} 2026 adoption regulation players`) devolvieron
+  JUEGO DE AZAR, no videojuego, en 4 de 4 regiones.** Las cifras que arrastran
+  (81,5 % de uso de IA generativa, gobernanza 30/100, 58,1 % de reguladores
+  escépticos) son del informe **UNLV/KPMG sobre operadoras de apuestas**, no
+  sobre estudios. ⇒ 📌 **La consulta prescrita tiene un sesgo de dominio
+  medible: «gaming» en fuente anglófona de pago significa CASINO. Para videojuego
+  hay que decir `video game` o `games industry`.** Se deja escrito para la flota.
+- ⚠️ **Hay un racimo de empujes de diciembre de 2026 en el plano** (7 de 18 repos
+  empujados en los últimos 16 días: `iris-pse-detection` 12-15, `media-qa` 12-14,
+  `seizurecheck` 12-13, `flash-guard` 12-08, `Neuroshield` 12-01, `IRIS` 12-02,
+  `stillfield` 12-05). 🔴 **NO se pasó el `detector_sembrado.py` del cycle 54
+  sobre ellos. Se declara como observación SIN MEDIR, no como hallazgo.** Es la
+  primera deuda del sobre `cycle 56`.
+- ⚠️ **Cero textos normativos primarios leídos**, vigésimo cuarto pass. Japón
+  (NHK / Japan Federation of Broadcasters), Brasil (DOU) y la certificación de
+  consola van **por fuente secundaria nombrada**. Los numerales de Japón
+  **discrepan entre fuentes** (≤3 rojo/s y ≤5/s de cualquier color contra «una
+  luz por cada tercio de segundo») y **se imprime la discrepancia en vez de
+  promediarla**.
+
 ## 🆕 2026-12-15 — pass cycle 54: **el plano de LA PUERTA DE SALIDA — borrar la cuenta del jugador** — ★★★ **EL CENSO ESTRECHO QUE EL CYCLE 53 DECLARÓ DE CONFIANZA ES EL MÁS CAPTURABLE: 23 DE 23 REPOS DE LA AGUJA SON SIEMBRA DE UN PROVEEDOR, UNA INSTANCIA POR INDUSTRIA, Y 9 DE LAS 12 INDUSTRIAS DE ESTA FLOTA YA TIENEN LA SUYA**
 
 ### 📊 Puntuación del sobre `compose/predictions_cycle54.md` — **5 aciertos / 2 parciales / 3 fallos**

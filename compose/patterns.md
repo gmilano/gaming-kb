@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -9499,3 +9499,125 @@ porque un detector que condene de más **destruye el tier real que se busca**.
 🔵 **Lo que vale para un encargo:** una dependencia de nicho adoptada por
 descubrimiento es **una dependencia elegida por el buscador, no por el estudio**.
 Dos minutos de detector antes de un `go.mod` es el mejor retorno de este pass.
+
+## 🏆 Pass 2026-12-17 (cycle 55) — recetas de **la luz que dispara**: `Receta 203`, `204` y `205`
+
+> Numeración: la serie va por **203**, continuando desde la `Receta 202` del
+> cycle 54. **Las tres recetas usan sólo piezas verificadas PRESENTES y con
+> licencia leída POR BYTES en este pass.** 🔴 **Y las tres arrancan del mismo
+> hecho incómodo: en este plano NO HAY DEBER LEGAL que obligue a nada
+> (`2055g-R2`), así que lo que se vende no es cumplimiento sino
+> CERTIFICACIÓN DE PLATAFORMA y EXPEDIENTE.**
+
+### 🥇 `Receta 203` — **El analizador de destello dentro del bucle de render: el hueco más grande del plano** (Global)
+
+**Para quién.** Estudio con *live service*, HDR o efectos combinables por el
+jugador, donde **«el vídeo final» no existe** porque la imagen nace de la
+combinación de efectos, iluminación y acción.
+
+**Por qué no se puede comprar hecho.** 🔴 **Las 18 piezas del censo analizan
+vídeo o captura YA GRABADA.** Ninguna mira el fotograma que el motor **está a
+punto de presentar**. ⇒ **El plano entero mide el ENSAYO, no la FUNCIÓN**, y un
+juego configurable no tiene ensayo representativo: basta que el jugador suba el
+*bloom* y encienda dos efectos para salir de lo medido.
+
+**Montaje — tres piezas, las tres permisivas, las tres verificadas este pass:**
+
+1. **La aritmética, sin reescribirla:** toma la fórmula de destello general y de
+   **destello rojo** de [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS)
+   (**BSD-3-Clause**, 1.513 B). 🔵 **BSD-3-Clause permite el uso cerrado**, y basta
+   con reproducir el aviso y **no usar el nombre de EA para promocionar** — lee la
+   cláusula 3, que es justo la que mete el nombre del titular en el cuerpo
+   (`2055g-R4`).
+2. **El puente al motor, ya resuelto para Unreal:**
+   [`electronicarts/IRIS-Unreal-Plugin`](https://github.com/electronicarts/IRIS-Unreal-Plugin)
+   (**BSD-3-Clause**, 91 ★) **demuestra el patrón de integración**. Para **Unity y
+   Godot no existe** y **es lo que hay que escribir**: un *post-process* que
+   muestree el *back buffer* a baja resolución y mantenga una ventana deslizante
+   de luminancia relativa por fotograma.
+3. **El predicado, para no inventarlo:**
+   [`zz-plant/flash-guard`](https://github.com/zz-plant/flash-guard) (**Unlicense**,
+   1.211 B) separa **destello general** y **destello rojo** como dos predicados
+   distintos, que es como lo pide la norma, y
+   [`martinfrancois/seizurecheck`](https://github.com/martinfrancois/seizurecheck)
+   (**Apache-2.0**, 9.984/`2fe6060f4405`) da la forma **PASA/FALLA**.
+
+🔴 **La parte difícil, dicha para que nadie la cotice barata:** muestrear el
+*back buffer* cuesta *frame time*, y el presupuesto de un juego a 60 fps es de
+16,6 ms. ⇒ **El entregable realista no es analizar en vivo todo el tiempo, sino
+(a) analizar en vivo en QA con el juego instrumentado y (b) enviar un
+LIMITADOR en producción** que recorte la amplitud cuando la ventana deslizante se
+acerque al umbral. 📌 **El limitador es producto; el analizador en vivo es
+herramienta interna. No se venden igual.**
+
+### 🥇 `Receta 204` — **El expediente de prueba de fotosensibilidad, que es lo único vendible mientras no haya deber** (Global, con numeral sólo si el cliente es japonés)
+
+**El hecho de partida.** El control real del plano **no es una ley, es la
+certificación de Xbox/PlayStation/Nintendo** —ordenación privada, texto no
+público (`2055g-R2`)—. Un estudio **no puede demostrar que cumple una ley que no
+existe**, pero **sí puede llegar a la certificación con el trabajo hecho y
+documentado**. **Eso es el entregable.**
+
+**Qué contiene el expediente, por versión publicada:**
+
+1. **El criterio ELEGIDO Y DECLARADO**, porque no hay uno impuesto. Sólo existen
+   dos citables: **WCAG 2.3.1** (≤ 3 destellos en cualquier segundo, con la
+   excepción del área menor que el 25 % de 10 grados de campo visual) y el
+   **japonés de broadcast** (**≤ 3 destellos rojos/s, ≤ 5/s de cualquier color,
+   ningún destello > 2 s**). ⚠️ **Las fuentes del japonés discrepan entre 5/s y
+   3/s: se cita la discrepancia, no un promedio** (`2055g-R2`).
+2. **El corpus analizado y por qué es representativo:** lista de secuencias, con
+   **los ajustes gráficos usados** (HDR sí/no, *bloom*, escala de resolución).
+   🔴 **Sin los ajustes, el análisis no es reproducible y el expediente no vale.**
+3. **La herramienta y su versión exacta**, con el *commit*:
+   [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) o su port
+   [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection)
+   (**MIT**, 1.023/`f9c4c77baa38`) si el CI no compila C++.
+4. **El veredicto por secuencia** en formato PASA/FALLA
+   (`martinfrancois/seizurecheck`, **Apache-2.0**) **y la mitigación aplicada a
+   cada FALLA**: reducción de amplitud, interruptor de efectos, o aviso.
+5. **El aviso, y dónde está.** 🔴 **La lección de *Cyberpunk 2077*: una
+   advertencia en el EULA no cuenta.** Tiene que estar **en el primer arranque y
+   en el menú de accesibilidad**, y el expediente debe incluir **la captura que lo
+   demuestra**.
+
+**Entregable.** Un `photosensitivity-dossier/` por versión: criterio declarado +
+corpus + versión de herramienta + veredictos + mitigaciones + captura del aviso.
+🥇 **Mismo patrón que el `release-dossier/` de la `Receta 115`, y por la misma
+razón: lo que se compra es poder DEMOSTRARLO después.**
+
+### 🔵 `Receta 205` — **El *gate* de CI de destello, montado hoy con piezas permisivas** (Global)
+
+**Dos horas de montaje, coste cero de licencia.** Para un estudio que todavía no
+tiene nada:
+
+1. **Captura** las secuencias candidatas (cinemáticas, pantallas de carga,
+   habilidades con destello) a vídeo, con los ajustes gráficos de la
+   `Receta 204.2`.
+2. **Analiza** en el CI con
+   [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection)
+   (**MIT**) — dependencia Python trivial — o con
+   [`mateopinto56-go/media-qa`](https://github.com/mateopinto56-go/media-qa)
+   (**MIT**, 1.068 B) si además quieres **cobertura de subtítulo (WCAG 1.2.2)** en
+   la misma pasada.
+3. **Convierte a veredicto** con
+   [`martinfrancois/seizurecheck`](https://github.com/martinfrancois/seizurecheck)
+   (**Apache-2.0**) y **rompe el build** cuando FALLE.
+4. **Comprueba el lado del jugador** con
+   [`Pi-0r-Tau/EPI-LENS`](https://github.com/Pi-0r-Tau/EPI-LENS) (**MIT**) si el
+   título tiene *build* de navegador o portal web.
+
+🔴 **Lo que NO hay que usar y por qué:**
+[`rajathtirumangalam/flashlint`](https://github.com/rajathtirumangalam/flashlint)
+es **GPL-3.0** (35.149 B) ⇒ **fuera de un entregable cerrado**;
+[`rakeeb-hossain/PEAT_V2`](https://github.com/rakeeb-hossain/PEAT_V2) y
+[`traceRERC/pseGuidelines`](https://github.com/traceRERC/pseGuidelines) **no
+tienen fichero de licencia** ⇒ **se citan, no se incorporan**; y
+[`dylanhthomas/peat-media-converter`](https://github.com/dylanhthomas/peat-media-converter)
+es **CC0-1.0**, utilísimo para preparar medios, pero **no es un analizador**.
+⚠️ **Y la advertencia que cierra el pass: `harding test` devuelve CERO repos
+(`2055g-R3`), así que este *gate* NO reproduce el criterio HardingFPA que una
+cadena de televisión aplicaría. Si el título lleva emisión o anuncio en TV, el
+*gate* abierto NO es suficiente y hay que pagar la certificación propietaria.
+Decírselo al cliente por adelantado es más barato que descubrirlo en el *flight
+check* de la campaña.**

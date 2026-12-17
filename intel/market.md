@@ -1,8 +1,46 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
+## 🔴 Lo que cambió — pass cycle 55 (2026-12-17): **el plano de LA LUZ QUE DISPARA es el primero en que la HERRAMIENTA existe y el DEBER no — y los cuatro instrumentos regionales mandan sobre cuatro OBJETOS distintos, ninguno de los cuales es el juego**
+
+Los 54 cycles anteriores midieron planos con la misma forma: **un deber con
+numeral y un tier abierto vacío o envuelto.** Este plano trae **lo contrario**.
+
+La herramienta de referencia existe, es **permisiva**, está **mantenida** y trae
+**plugin de motor**: [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS)
+(**BSD-3-Clause**, 247 ★, empuje 2026-12-02) y su
+[plugin de Unreal 5](https://github.com/electronicarts/IRIS-Unreal-Plugin) (91 ★).
+**La publica un ESTUDIO DE VIDEOJUEGO, no un regulador ni un cuerpo de norma.**
+
+Y el deber **no existe**. Medido instrumento por instrumento, **ninguna de las
+cuatro regiones obliga a un videojuego a pasar una prueba de destello**
+(`2055g-R2`). Lo que hay es esto, y lo que importa es que **cada uno manda sobre
+un objeto distinto**:
+
+| Región | Instrumento | ¿Numeral de destello? | **¿Sobre qué manda?** |
+| --- | --- | --- | --- |
+| **APAC** (Japón) | Guías de NHK + Japan Federation of Broadcasters + TV Tokyo (abril de 1998, tras el *Pokémon Shock* del 16-dic-1997) | 🥇 **SÍ, y es el único del mundo** | 🔴 **la EMISIÓN**, no el juego |
+| **EMEA** (Reino Unido) | **Art. 183 de la Online Safety Act 2023** («Zach's Law»), en vigor 31-ene-2024 | ❌ no | 🔴 **la PERSONA que envía con dolo** — es **DERECHO PENAL**, hasta **5 años** |
+| **North America** (EE. UU.) | **CVAA** / FCC; exención para videojuego expirada el **31-dic-2018** | ❌ no | 🔴 **sólo el CHAT** (*advanced communications services*) y su interfaz |
+| **LATAM** (Brasil) | **Decreto 13.138/2026** (DOU 14-oct-2026), que reglamenta la **Lei 14.852/2024** | ❌ no | 🥇 **el VIDEOJUEGO** — el único específico de la industria, pero **sin numeral** |
+
+🥇🥇🥇 **La lectura, y es la que vale para cotizar:** el numeral está en una región
+y gobierna otra capa; el único instrumento que nombra al videojuego está en LATAM
+y no trae número; el único penal castiga al troll y no al estudio; y el único de
+producto de EE. UU. excluye explícitamente lo que se dibuja en pantalla. ⇒ **El
+control efectivo del plano NO es legal: es la CERTIFICACIÓN DE PLATAFORMA**
+(Xbox, PlayStation, Nintendo), que es ordenación privada y cuyo texto **no es
+público**. Por eso el entregable vendible aquí es **el expediente de prueba**, no
+el certificado de cumplimiento.
+
+🔵 **Y una inversión regional que conviene decir en voz alta:** esta KB lleva
+54 cycles colocando a LATAM al final de cada eje. **En este plano LATAM tiene el
+único instrumento que nombra al videojuego** y APAC tiene el único número — y el
+número **es de 1998**. **North America, que suele llevar el eje regulatorio, aquí
+aporta una norma que excluye el objeto.**
+
 
 > ## ⚠️ ADVERTENCIA DE PROCEDENCIA — pass cycle 33 (2026-12-01), **SEXTO PASS CONSECUTIVO CON EL MISMO DEFECTO DE RED**
 >
@@ -1993,6 +2031,42 @@ el modelo: es el gobierno del modelo**, que es exactamente donde cae este plano.
   videojuego en las fuentes de NA es **delgada** y se dice así.
 
 
+### 🔵 La luz que dispara — North America (added 2026-12-17, cycle 55)
+
+**El instrumento existe, está en vigor, y excluye exactamente el objeto del
+plano.** La **CVAA** (21st Century Communications and Video Accessibility Act,
+FCC) cubre los *advanced communications services* de un videojuego —**el chat de
+voz y texto y los menús que sirven para operarlo**—. La **exención de la FCC para
+videojuego expiró el 31-dic-2018** y **los juegos publicados desde el 1-ene-2019,
+y las mejoras sustanciales desde esa fecha, deben cumplir**. ⚠️ Una fuente de
+2026 (`disabilityworld.org`) data la expiración en **8-ene-2014**; las fuentes de
+despacho coinciden en **31-dic-2018** y se publica la discrepancia sin promediarla.
+
+🔴 **Lo que la CVAA NO cubre: lo que se DIBUJA.** El destello, el parpadeo y el
+patrón espacial no son comunicación: son presentación. ⇒ **Un juego puede cumplir
+la CVAA al cien por cien y disparar una crisis fotosensible en su primera
+secuencia.** Es literalmente lo que pasó con *Cyberpunk 2077* (dic-2020): la
+advertencia existía **enterrada en el EULA**, una periodista de Game Informer
+sufrió una crisis jugando, y CD Projekt añadió un aviso **dentro del juego**
+después del lanzamiento.
+
+🥇 **El control real de la región es PRIVADO.** Tras aquel incidente **Microsoft
+se comprometió a «mejorar nuestro proceso de certificación»** y declara compartir
+sus **Xbox Accessibility Guidelines** «con todos nuestros socios de juego».
+⚠️ **El texto de los requisitos de certificación de consola no es público**, así
+que *«la certificación exige prueba de destello»* es **inferencia desde una
+declaración pública, no medición**, y así se escribe.
+
+- ⚠️ **Hueco de este pass, declarado:** **no se encontró ninguna norma federal o
+  estatal estadounidense que fije un umbral de destello para videojuego.** La
+  guía de **Section 508** de la era WCAG 2.0 habla de evitar parpadeo entre
+  **2 Hz y 55 Hz** pero aplica a **páginas web federales**, no a juegos de
+  consumo. **WCAG 2.3.1** (tres destellos o por debajo del umbral, nivel A) es la
+  referencia técnica universal del plano, pero **es una norma voluntaria** salvo
+  donde una ley la incorpora.
+- 🔴 **Canadá: AUSENTE otra vez.** Ni un instrumento, ni un repo, ni una cifra en
+  este eje. **Hueco declarado**, como en `healthcare` c44.
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -3057,6 +3131,51 @@ Se escribe «un mes», no «30 días».
   sustituya el control creativo, pago de plataforma más justo y soberanía digital.
   ⚠️ Encuestas de proveedor y muestras autoseleccionadas: se citan como tales.
 
+
+### 🔵 La luz que dispara — EMEA (added 2026-12-17, cycle 55)
+
+**La única región del mundo que ha convertido el destello en DELITO, y aun así no
+obliga a probar un juego.** El **art. 183 de la Online Safety Act 2023** del
+Reino Unido —conocido como **«Zach's Law»**, por el niño con epilepsia que hizo
+campaña tras recibir imágenes parpadeantes— crea dos figuras: **enviar** una
+comunicación con imágenes parpadeantes **con intención de causar daño**, y
+**mostrar** imágenes parpadeantes a alguien **sabiendo o sospechando que tiene
+epilepsia**. Define *flashing images* como imágenes que **comportan riesgo de
+provocar una crisis a quien tenga epilepsia fotosensible**. Es **delito de doble
+vía**, con pena máxima en Crown Court de **hasta 5 años** de prisión y/o multa.
+**Parte 10 de la ley en vigor desde el 31-ene-2024**; aplica en **Inglaterra,
+Gales e Irlanda del Norte** (🔴 **Escocia fuera: hueco declarado**).
+
+🥇 **Y aquí está la asimetría que define el plano:** el instrumento **más duro del
+mundo** —derecho penal, cinco años— **manda sobre una PERSONA con dolo, no sobre
+un PRODUCTO.** Un estudio que publique un juego con una secuencia peligrosa **no
+comete el delito del art. 183**: le falta el elemento intencional. ⇒ **La región
+que más fuerte castiga el destello es también una de las que menos obliga a
+medirlo.**
+
+**El eje de producto va por otro lado y su alcance está en disputa.** La
+**European Accessibility Act** se aplica desde junio de 2025 vía transposición de
+los 27 Estados miembros, con **EN 301 549** como norma armonizada de referencia.
+⚠️ **Las fuentes DISCREPAN sobre si cubre videojuegos y la discrepancia se
+imprime:** DEQUE sostiene que EN 301 549 aplica a los juegos en línea «igual que
+a web y móvil»; el **IGDA Game Accessibility SIG** sostiene lo contrario —que los
+juegos en general no están cubiertos y que para consola/PC el requisito se reduce
+a **ofrecer chat de texto si hay chat de voz**—. **PlayerResearch** sitúa el
+disparador en tener chat o comercio electrónico dentro del juego. ⇒ 📌 **Incluso
+en la lectura más amplia, EN 301 549 entra por el CHAT y el COMERCIO, es decir,
+por la misma puerta que la CVAA: la comunicación. El destello vuelve a quedar
+fuera.**
+
+- 🔵 **Dato de versión que importa para un SOW de 2026:** la versión citada hoy es
+  **EN 301 549 V3.2.1** (sobre WCAG 2.1 AA); **V4.1.1** (sobre WCAG 2.2) se
+  publicó en **septiembre de 2026** con fecha de adopción **24-ago-2026** y
+  **está a la espera de cita en el Diario Oficial**, que es lo que da la
+  presunción de conformidad. ⚠️ **No se pudo confirmar si ya fue citada: se
+  declara sin confirmar.**
+- ⚠️ **Procedencia:** nada de esto se leyó en fuente primaria. `legislation.gov.uk`
+  aparece en resultados pero **no se abrió el texto del art. 183**; se cita por
+  guía de la **CPS** y notas de despacho. **Contrastar antes de meterlo en un
+  contrato.**
 
 ### APAC
 
@@ -4172,6 +4291,52 @@ es exactamente el objeto de este plano.
 - ⚠️ **Japón: ninguna figura encontrada** en este eje, igual que en el pase 55 de
   `enterprise`. Se declara.
 
+
+### 🥇 La luz que dispara — APAC (added 2026-12-17, cycle 55)
+
+**La única región del mundo con NÚMERO, y el número es de 1998.** El
+**16-dic-1997** el episodio *Dennō Senshi Porygon* de Pokémon se emitió una sola
+vez en Japón y **mandó a cientos de niños al hospital con crisis fotosensibles**
+—el «**Pokémon Shock**»—. Una escena corría a unos **10 Hz**, es decir **unos
+diez destellos por segundo**. En abril de 1998, tras los informes provisionales
+del grupo de investigación clínica sobre crisis fotosensibles del Ministerio de
+Salud y del comité de revisión sobre radiodifusión, **NHK, la Japan Federation of
+Broadcasters y TV Tokyo emitieron cada uno sus «guías de técnicas de producción
+de vídeo para animación»**.
+
+**Los umbrales, y la discrepancia entre fuentes se imprime en vez de promediarse:**
+
+| Fuente | Rojo | Cualquier color | Duración |
+| --- | --- | --- | --- |
+| Mental Floss / Wikipedia (coincidentes) | **≤ 3 destellos/s** | **≤ 5 destellos/s** | **ningún destello > 2 s** |
+| Guía de producción citada en `pocketmonsters.net` | — | **≤ 1 destello por cada 1/3 s** (8 fotogramas en cine, 10 en TV) ⇒ **≈ 3/s** | — |
+
+⇒ 🔴 **Las dos lecturas son compatibles en el rojo (≈3/s) e IRRECONCILIABLES en el
+resto (5/s contra 3/s). No se promedia. En un SOW japonés hay que ir al texto de
+NHK o de la JBA**, que **este pass no leyó** (vigésimo cuarto pass sin fuente
+normativa primaria).
+
+🔴 **Y la limitación que decide el plano: estas guías mandan sobre la EMISIÓN, no
+sobre el videojuego.** Se siguen aplicando —las pruebas PSE se usan en Japón
+sobre todo para anime, en TV y también en plataformas de *streaming*— pero **un
+juego distribuido por tienda digital no pasa por ellas.** ⇒ **El único número del
+mundo gobierna la capa equivocada.**
+
+- 🔵 **Lo que esto vale para un encargo:** es el **único cuerpo de umbrales
+  citables** que existe. Un estudio que quiera un criterio defendible **adopta de
+  facto el japonés de broadcast** (≤3 rojo/s, ≤5/s, ≤2 s) o **WCAG 2.3.1**, y lo
+  declara. **No hay un tercer criterio.**
+- 🔴 **Hueco declarado: ni un solo repo del censo del plano tiene afiliación APAC
+  documentada**, y `gh api users/{login}` sigue **denegado** en este entorno
+  (noveno pass), así que **ningún repo se ubica por el perfil del dueño.** El
+  `iris-pse-detection` de `tokoroten` (MIT, port a Python del IRIS de EA,
+  empujado el **2026-12-15**) **tiene handle de apariencia japonesa y NO se le
+  asigna región por ello** — exactamente la regla que `healthcare` c44 pagó a la
+  vista. **Se declara como no ubicado.**
+- ⚠️ **Corea, China y Singapur: nada en este eje.** El eje de IA de la región
+  (etiquetado de contenido generado en China desde sep-2025, ley marco japonesa
+  en vigor desde ene-2026, ley nacional de IA de Vietnam prevista para
+  mar-2026) **no toca fotosensibilidad.** Hueco declarado.
 
 ### LATAM
 
@@ -6685,6 +6850,48 @@ el recuento) y de las colisiones de sentido del cycle 46 de esta KB.
    delante: **«¿el deber es PERIÓDICO o DISPARADO?»** Donde es periódico, la
    rectificación no existe porque el ciclo siguiente absorbe el error.
 
+
+### 🥇 La luz que dispara — LATAM (added 2026-12-17, cycle 55)
+
+**La única región de las cuatro cuyo instrumento NOMBRA AL VIDEOJUEGO, y es
+nuevo.** El **Decreto nº 13.138, de 14 de octubre de 2026** (publicado en el DOU
+el 14-10-2026, en vigor, sin alteraciones registradas a la fecha de consulta)
+**reglamenta la Lei nº 14.852, de 3 de mayo de 2024**, el *marco legal da
+indústria de jogos eletrônicos* de Brasil. Entre sus objetivos declarados está
+**la promoción de la accesibilidad en los juegos electrónicos, «inclusive en sus
+interfaces, funcionalidades y recursos de interacción»**, y según la cobertura
+secundaria los proveedores **deberán buscar medidas técnicas que garanticen
+diseño universal y accesibilidad** de los servicios, sistemas y comunidades
+oficiales vinculados a los juegos.
+
+🥇 **Por qué importa más de lo que parece:** las otras tres regiones regulan el
+destello **por carambola** —a través de la emisión (Japón), del derecho penal de
+comunicaciones (Reino Unido) o del chat (EE. UU./UE)—. **Brasil es la única que
+escribe «juego electrónico» y «accesibilidad» en el mismo instrumento.**
+
+🔴 **Y lo que NO trae, dicho con la misma claridad: no hay numeral de destello.**
+Ni umbral de destellos por segundo, ni obligación de prueba, ni referencia a
+WCAG 2.3.1 o a las guías japonesas en lo que se pudo leer. **Es un deber de
+RESULTADO redactado en abstracto («buscar medidas técnicas»), no un criterio
+verificable.** ⇒ **Un cliente brasileño puede preguntar «¿cumplimos el decreto?»
+y la respuesta honesta hoy es: no hay con qué medirlo, hay que elegir un criterio
+—el japonés o WCAG— y declararlo.** Eso es, exactamente, un entregable.
+
+- 🔵 **La vía de atribución, declarada:** la región se asigna por **instrumento
+  jurídico nombrado** (`Decreto 13.138/2026`, `Lei 14.852/2024`), que nombra una
+  jurisdicción. **No por idioma ni por handle** — la regla que `healthcare` c44
+  estableció con `ILPI`.
+- ⚠️ **Procedencia:** el texto íntegro del decreto **no se abrió**. Se cita por
+  **Digital Policy Alert**, **Brasil de Fato**, el portal del Senado y `lex.com.br`.
+  🔴 **`planalto.gov.br` sigue sin leerse desde este entorno.** Verificar plazos y
+  exigencias técnicas en el DOU antes de un contrato.
+- 🔴 **Resto de LATAM: nada.** México, Argentina, Colombia y Chile **no devolvieron
+  instrumento alguno** sobre accesibilidad de videojuego o fotosensibilidad en
+  este pass. **Hueco declarado**, no silencio.
+- 🔴 **Y cero repos del plano con afiliación LATAM.** De los 18 repos verificados,
+  **ninguno declara afiliación en la región.** ⇒ **Brasil tiene la regla y no
+  tiene el código: el reparto inverso al de `healthcare` c44**, donde LATAM puso
+  la única plataforma desplegable y la regla vino de fuera.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
@@ -12655,3 +12862,42 @@ Repos citados verificados con `git ls-remote` + lectura de licencia en HEAD.*
    Dos fuentes secundarias irreconciliables sobre un instrumento que esta flota
    cita en dos industrias. **Hace falta una fuente que no sea ninguna de las dos.**
 
+
+## 🔵 Nota transversal del cycle 55 (2026-12-17) — **el reparto regional de este plano, y la colisión de ids que apareció al escribirlo**
+
+**Ninguna región reúne los tres ejes** (número + deber sobre el juego + código), y
+este plano lo reparte de forma que **ninguna** tiene siquiera dos:
+
+| Eje | Quién lo tiene | Quién NO |
+| --- | --- | --- |
+| **El número** (umbral de destello) | 🥇 **APAC** (Japón, 1998) | las otras tres |
+| **El deber que nombra al videojuego** | 🥇 **LATAM** (Brasil, Decreto 13.138/2026) | las otras tres |
+| **El castigo más duro** | 🥇 **EMEA** (Reino Unido, art. 183 OSA, 5 años) | las otras tres |
+| **El código** | 🥇 **North America** (EA, BSD-3-Clause — por sede de la empresa) | las otras tres |
+
+🥇🥇🥇 **SÉPTIMA confirmación de la ley regional de la flota, y la más limpia hasta
+ahora: cada región tiene EXACTAMENTE UN eje y ninguna tiene dos.** ⇒ **Un encargo
+de seguridad fotosensible es NECESARIAMENTE multirregional, y por eso una studio
+global puede cotizarlo y un proveedor local no.** 🔴 **Y la asignación de
+North America es la más débil de las cuatro: se le atribuye por la SEDE DE EA,
+no por un instrumento ni por una afiliación declarada en repo. Se marca como
+atribución débil.**
+
+🔴 **COLISIÓN DE ESPACIO DE NOMBRES, cazada al acuñar los ids de este pass.**
+`2055-R3` **ya existe en esta KB y es del pase 55 de `enterprise`**, importado y
+citado diez veces (`intel/market.md:107`, `:5241`, `agents/trending.md:16`,
+`:269`, `:442`, y los sobres de los cycles 53 y 54). **El cycle 55 de `gaming`
+iba a acuñar un `2055-R3` distinto con el mismo nombre.** ⇒ **Este pass acuña
+`2055g-R1`…`2055g-R5`** y **no renumera nada**, por la misma disciplina con que
+el cycle 49 se negó a arreglar la `Receta 168`. ⚠️ **El riesgo es de flota: doce
+industrias con contadores de pase independientes comparten un espacio de nombres
+plano, así que cada número de pase que dos industrias alcanzan es una colisión en
+espera.**
+
+🔴 **Y la incidencia de rotación que se comió la cabecera de este pass, por si
+esta KB es lo único que alguien lee:** `rotation.json` no avanzó en 24 h y
+`media-kb` recibió **diecisiete pases consecutivos** (102 → 118) mientras seis
+industrias quedaban **≈40 h sin tocar**. `healthcare` c44 **pre-registró ese
+fallo exacto** para un push perdido; han sido diecisiete. 📌 **Una predicción
+acertada no es una mitigación: hay que cambiar el ORDEN DE LOS PASOS, y este pass
+lo cambió —el avance de rotación se empuja ANTES de investigar.**

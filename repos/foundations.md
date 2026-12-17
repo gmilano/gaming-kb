@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte
@@ -3856,3 +3856,34 @@ estrecho de este plano devolvió **23 repos perfectamente en plano y los 23 eran
 siembra de proveedor** (`2054-R2`). **Ninguna fila de esta tabla sale de ese
 censo**; las diez salieron de censos anchos (`data subject request` 186,
 `right to erasure` 58) y pasaron el detector con estado **LIMPIO**.
+
+## 🆕 cycle 55 (2026-12-17) — fundacionales del plano de **LA LUZ QUE DISPARA**
+
+**Qué cuenta como fundacional aquí:** la pieza sobre la que se puede construir un
+analizador de fotosensibilidad propio, no el analizador terminado (ése está en
+`agents/top.md`).
+
+| Repo | Licencia (bytes → cuerpo) | ★ | `pushed_at` | Por qué es fundacional |
+| --- | --- | --- | --- | --- |
+| [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) | **BSD-3-Clause** 1.513 B | 247 | 2026-12-02 | **Implementa la fórmula de destello de WCAG 2.0 y el umbral de destello rojo.** Es la única implementación permisiva y mantenida de la aritmética del plano |
+| [`electronicarts/IRIS-Unreal-Plugin`](https://github.com/electronicarts/IRIS-Unreal-Plugin) | **BSD-3-Clause** 1.503 B | 91 | 2024-11-22 | Demuestra que el análisis **se puede empotrar en un motor**; el patrón de integración es copiable a Unity y Godot |
+| [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection) | **MIT** 1.088 B → 1.023/`f9c4c77baa38` | 5 | 2026-12-15 | La misma aritmética **en Python**: dependencia trivial, apta para CI y para un *gate* de build |
+| [`martinfrancois/seizurecheck`](https://github.com/martinfrancois/seizurecheck) | **Apache-2.0** 11.357 B → 9.984/`2fe6060f4405` | 0 | 2026-12-13 | **Documenta sus fuentes y define PASA/FALLA.** Su `docs/research/` compara PEAT e IRIS: es la mejor lectura secundaria del plano |
+| [`zz-plant/flash-guard`](https://github.com/zz-plant/flash-guard) | **Unlicense** 1.211 B | 0 | 2026-12-08 | Separa **destello general** de **destello rojo** como dos predicados distintos, que es como lo pide la norma |
+| [`traceRERC/pseGuidelines`](https://github.com/traceRERC/pseGuidelines) | 🔴 **sin fichero de licencia** | 1 | 2024-12-17 | Del **Trace Center** (autores de PEAT): guías PSE propuestas. **Cítalo, no lo revendas** — sin fichero no hay concesión |
+
+🔴 **Seis filas y se dice por qué no son diez:** el censo del plano devolvió
+**73 repos** para `photosensitive epilepsy` y **11** para `photosensitivity
+analysis`, pero la mayor parte son extensiones de navegador de un solo autor,
+trabajos de clase y **avisos de que un repo ajeno parpadea** (p. ej.
+`KangJ0n0/Porto-Gempabumi`, 18 ★, cuya descripción es literalmente una
+advertencia para fotosensibles). **Seis filas reales baten a diez con relleno.**
+
+⚠️ **Advertencia de procedencia del plano, y es nueva:** la cabeza por ★ del censo
+`photosensitive epilepsy` es [`LeoLezury/Hydrogen`](https://github.com/LeoLezury/Hydrogen)
+(56 ★, **AGPL-3.0**), que **no es una herramienta del plano sino malware GDI con
+música bytebeat** cuya descripción menciona fotosensibilidad como efecto de su
+*payload*. 📌 **Tercera especie de contaminación de censo de esta KB, tras
+`age ⊂ agent` (morfológica, cycle 53) y `acrónimo ⊂ HANDLE` (cycle 54): aquí el
+término clínico aparece como ADVERTENCIA DE DAÑO, no como objeto de estudio. Un
+censo que ordene por ★ pone el daño en la cabeza del tier.**

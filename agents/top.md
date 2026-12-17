@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
@@ -7754,3 +7754,45 @@ un envoltorio de la API de Apple.
 MIT/Apache-2.0.** Los cuatro más vistosos no son construibles tal cual. **Para un
 encargo de Globant, el tier útil son `leigest519/OpenGame` (Apache-2.0),
 `Eurekaleo/awesome-ai-for-games` y `ludenio/WebGameTemplateForAgents` (MIT).**
+
+## 🆕 cycle 55 (2026-12-17) — el plano de **LA LUZ QUE DISPARA**: el destello que provoca una crisis fotosensible
+
+🥇🥇🥇 **EL HALLAZGO DEL TIER, Y ES EL INVERSO DEL DE TODOS LOS PLANOS ANTERIORES
+DE ESTA KB: aquí la mejor pieza del mundo la publica UN ESTUDIO DE VIDEOJUEGO, es
+PERMISIVA, y no hay ningún deber legal detrás que obligue a usarla.** En los 54
+cycles anteriores el patrón fue siempre «hay deber y no hay pieza». Aquí hay
+pieza —madura, mantenida y con plugin de motor— **y no hay deber** (`2055g-R2`).
+
+| Nombre | Repo | Licencia (bytes → cuerpo normalizado) | ★ | `pushed_at` | Qué hace |
+| --- | --- | --- | --- | --- | --- |
+| **IRIS** | [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) | **BSD-3-Clause** 1.513 B → 1.433/`706f1fd00f6a` 🔴 **no es constante, ver `2055g-R4`** | 247 | 2026-12-02 | **La referencia del plano.** Análisis de fotosensibilidad de EA sobre vídeo/captura: destello general, destello ROJO y patrones espaciales |
+| **IRIS-Unreal-Plugin** | [`electronicarts/IRIS-Unreal-Plugin`](https://github.com/electronicarts/IRIS-Unreal-Plugin) | **BSD-3-Clause** 1.503 B → 1.433/`706f1fd00f6a` | 91 | 2024-11-22 | El mismo análisis **dentro de Unreal Engine 5** — la única pieza del censo que entra en un motor |
+| **iris-pse-detection** | [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection) | **MIT** 1.088 B → 1.023/`f9c4c77baa38` | 5 | **2026-12-15** | Port **a Python** del IRIS de EA. Es la vía barata para meter el análisis en un CI que no compila C++ |
+| **seizurecheck** | [`martinfrancois/seizurecheck`](https://github.com/martinfrancois/seizurecheck) | **Apache-2.0** 11.357 B → 9.984/`2fe6060f4405` | 0 | **2026-12-13** | Rust. Da **veredicto PASA/FALLA por norma PSE**, no sólo métricas — la forma que un pipeline necesita |
+| **EPI-LENS** | [`Pi-0r-Tau/EPI-LENS`](https://github.com/Pi-0r-Tau/EPI-LENS) | **MIT** 1.066 B → 1.023/`f9c4c77baa38` | 1 | 2026-06-19 | Análisis de extremo a extremo en **navegador**: útil para WebGL y para portales de juego |
+| **flash-guard** | [`zz-plant/flash-guard`](https://github.com/zz-plant/flash-guard) | **Unlicense** 1.211 B / `6b0382b16279` | 0 | 2026-12-08 | Análisis **WCAG 2.3.1** de destello general y rojo sobre secuencias de fotogramas |
+| **Photosensitive-Epilepsy-Content-Detection** | [`HarvielArcilla/Photosensitive-Epilepsy-Content-Detection`](https://github.com/HarvielArcilla/Photosensitive-Epilepsy-Content-Detection) | **MIT** 1.071 B → 1.023/`f9c4c77baa38` | 2 | 2023-03-28 | Detección de patrones visuales disparadores en Python |
+| **FlashDetect** | [`LoopGlitch26/FlashDetect`](https://github.com/LoopGlitch26/FlashDetect) | **MIT** 1.070 B → 1.023/`f9c4c77baa38` | 1 | 2023-03-15 | Umbralizado **adaptativo** — el único del censo que no fija el umbral a mano |
+| **flashy_images_detection** | [`TimothyGillespie/flashy_images_detection`](https://github.com/TimothyGillespie/flashy_images_detection) | **MIT** 1.074 B → 1.023/`f9c4c77baa38` | 1 | 2022-12-08 | Identifica vídeo y **GIF animado** disparadores |
+| **video-safety-check** | [`CosLynxAI/video-safety-check`](https://github.com/CosLynxAI/video-safety-check) | **MIT** 1.064 B → 1.023/`f9c4c77baa38` | 0 | 2026-10-24 | Destello WCAG 2.3.1 **más** subtítulos ilegibles y sonoridad, en una pasada |
+| **media-qa** | [`mateopinto56-go/media-qa`](https://github.com/mateopinto56-go/media-qa) | **MIT** 1.068 B → 1.023/`f9c4c77baa38` | 0 | **2026-12-14** | Comprobaciones `ffmpeg` por CLI: cobertura de subtítulo (WCAG 1.2.2) **y** destello |
+| **Neuroshield** | [`OMARVII/Neuroshield`](https://github.com/OMARVII/Neuroshield) | **MIT** 1.081 B → 1.023/`f9c4c77baa38` | 2 | 2026-12-01 | Extensión de Chrome: protección **en tiempo real** del lado del espectador |
+| **FlashGuard** | [`IshPen/FlashGuard`](https://github.com/IshPen/FlashGuard) | **MIT** 1.071 B → 1.023/`f9c4c77baa38` | 1 | 2025-03-16 | Monitorización PSE (premio ISEF 2024) |
+| **peat-media-converter** | [`dylanhthomas/peat-media-converter`](https://github.com/dylanhthomas/peat-media-converter) | **CC0-1.0** 7.048 B 🔵 *la guarda de tipo la rechazó, no la midió como MIT* | 13 | 2025-07-01 | Prepara vídeo y GIF para que **PEAT** pueda analizarlos |
+| **PEAT_V2** | [`rakeeb-hossain/PEAT_V2`](https://github.com/rakeeb-hossain/PEAT_V2) | 🔴 **sin fichero de licencia** | 7 | 2020-04-27 | El *Photosensitive Epilepsy Analysis Tool* en Qt + OpenCV. **Seis años sin empuje** |
+| **pseGuidelines** | [`traceRERC/pseGuidelines`](https://github.com/traceRERC/pseGuidelines) | 🔴 **sin fichero de licencia** | 1 | 2024-12-17 | Guías PSE **propuestas** por el Trace Center, los autores de PEAT |
+| **noflashy** | [`alexdelifer/noflashy`](https://github.com/alexdelifer/noflashy) | 🔴 **sin fichero de licencia** | 1 | 2026-11-19 | Supresor de destello de pantalla en **Linux/Wayland** |
+| **flashlint** | [`rajathtirumangalam/flashlint`](https://github.com/rajathtirumangalam/flashlint) | 🟠 **GPL-3.0** 35.149 B | 0 | 2026-11-04 | Cribado en navegador, privado por diseño. **Copyleft: no incorporable a un entregable cerrado** |
+
+**18 filas, 18 repos verificados PRESENTES** con `gh api -X GET search/repositories -f q='repo:owner/name'`,
+y **14 licencias leídas POR BYTES** en `raw.githubusercontent.com`. 🔵 **Masa de
+licencia del plano: 11 permisivas MIT/Apache/BSD/CC0/Unlicense de 18 = 61,1 %** —
+**el plano más limpio jurídicamente que ha medido esta KB** (compárese con el
+81,3 % **sin licencia** del plano de deglución de `healthcare` c44).
+
+🔴 **Lo que el tier NO tiene, y es lo que habría que escribir:** **ninguna de las
+18 piezas analiza el fotograma que el motor ESTÁ A PUNTO DE PRESENTAR.** Todas
+analizan un vídeo o una captura **ya grabada**. Para un juego —donde el destello
+nace de la combinación de efectos, HDR y la acción del jugador, y no existe
+«el vídeo final»— eso significa que **el plano entero mide el ENSAYO y no la
+FUNCIÓN**. Es el hueco de la `Receta 203`.
