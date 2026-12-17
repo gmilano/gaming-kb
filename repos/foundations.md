@@ -3887,3 +3887,91 @@ música bytebeat** cuya descripción menciona fotosensibilidad como efecto de su
 `age ⊂ agent` (morfológica, cycle 53) y `acrónimo ⊂ HANDLE` (cycle 54): aquí el
 término clínico aparece como ADVERTENCIA DE DAÑO, no como objeto de estudio. Un
 censo que ordene por ★ pone el daño en la cabeza del tier.**
+
+## 🆕 cycle 56 (2026-12-17) — fundacionales del plano de **EL DINERO DEL TORNEO**: inscripción → estructura → resultado → **bolsa** → **custodia** → **pago** → **retención** → expediente
+
+**Los ocho eslabones del plano, medidos uno a uno.** 🔴 **Los cuatro primeros
+tienen piezas permisivas y maduras. Los cuatro últimos —que son el dinero— NO
+TIENEN NINGUNA.** La frontera cae exactamente entre el eslabón 3 y el 4.
+
+### Eslabones 1-3 — inscripción, estructura y resultado: **resueltos y MIT**
+
+| Eslabón | Pieza fundacional | ★ | Licencia | Rama | Por qué es la fundacional |
+| --- | --- | --- | --- | --- | --- |
+| **1. Inscripción e identidad del competidor** | [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.896 | **Apache-2.0** | `master` | Cuentas, grupos y autenticación de jugador ya resueltos; el torneo se cuelga de aquí |
+| **2. Estructura de la competición** | [`slashinfty/tournament-organizer`](https://github.com/slashinfty/tournament-organizer) | 57 | **MIT** | `main` | Única biblioteca del tier con empuje en 2026 que cubre eliminación simple, doble, suizo y round-robin |
+| **2b. Emparejamiento de precisión** | [`BieremaBoyzProgramming/bbpPairings`](https://github.com/BieremaBoyzProgramming/bbpPairings) | 118 | 🔴 **NOASSERTION** | `master` | Implementa **Burstein**; es el estándar de hecho del suizo. 🔴 **Licencia sin resolver: leer antes de embeber** |
+| **3. Presentación del resultado** | [`MohOulabi/react-brackets`](https://github.com/MohOulabi/react-brackets) | 159 | **MIT** | `main` | La llave que el espectador ve, en React y React Native |
+
+### Eslabones 4-7 — **bolsa, custodia, pago y retención: CERO piezas fundacionales, y el cero está medido**
+
+🔴 **No hay ninguna pieza abierta, permisiva y mantenida que (a) constituya una
+bolsa, (b) la custodie hasta el final del torneo, (c) la pague a N ganadores en
+M países, ni (d) retenga el impuesto.** Lo que existe:
+
+- **`prize pool escrow in:name` → `total_count` = 0.** Controles positivos en la
+  misma sesión: `prize pool` **107**, `tournament payout` **11**,
+  `esports tournament` **407**. **El cero es del mundo.**
+- **Lo más cercano al eslabón 4** es un **libro mayor de propósito general**:
+  [`getlago/lago`](https://github.com/getlago/lago) (11.004 ★, **AGPL-3.0**,
+  `main`, empuje 2026-12-17). **Sirve, y es copyleft de red.**
+- **Lo más cercano al eslabón 5 (custodia)** no es software de torneo: es un
+  **contrato de depósito**, y en Norteamérica **la propia ley lo empuja ahí** —
+  en los estados restrictivos la bolsa debe venir de un **patrocinador tercero** y
+  no de las cuotas de inscripción (recopilación de ≈1.170 días; **se publica con
+  su edad**).
+- **Eslabón 7 (retención)**: lo único permisivo del eje es
+  [`DougButdorf/TaxClaw`](https://github.com/DougButdorf/TaxClaw) (7 ★, **MIT**),
+  que **extrae** documentos fiscales; **no retiene nada**.
+
+⇒ 📌 **Es la reproducción, en otro eje, del 791 : 1 del cycle 54: donde el
+problema es de ALGORITMO el tier abierto está lleno; donde es de
+RESPONSABILIDAD está vacío.** La estructura de un torneo es matemática; la bolsa
+es dinero de otra persona.
+
+### Eslabón 8 — el expediente: **se construye con lo que ya hay, y es lo vendible**
+
+| Pieza | ★ | Licencia | Rama | Papel |
+| --- | --- | --- | --- | --- |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | 42.244 | **GPL-3.0** | **`develop`** | Libro mayor, proveedores y pagos. Copyleft |
+| [`firefly-iii/firefly-iii`](https://github.com/firefly-iii/firefly-iii) | 25.518 | **AGPL-3.0** | `main` | Contabilidad de los movimientos de la bolsa |
+| [`yishengliuname/excel-data-toolbox-ai`](https://github.com/yishengliuname/excel-data-toolbox-ai) | 4 | **Apache-2.0** | — | Conciliación local de *payouts*. **Permisivo** |
+
+### 🔴 El reparto de licencias del plano, contado
+
+**Las diez piezas nombradas en esta sección, contadas una por una** (y el
+recuento se hace sobre las filas, no de memoria):
+
+- **Permisivas — 5:** `slashinfty/tournament-organizer` (MIT) ·
+  `MohOulabi/react-brackets` (MIT) · `DougButdorf/TaxClaw` (MIT) ·
+  `heroiclabs/nakama` (Apache-2.0) · `yishengliuname/excel-data-toolbox-ai`
+  (Apache-2.0) → **3 MIT + 2 Apache-2.0**
+- **Copyleft — 4:** `getlago/lago` (AGPL-3.0) · `firefly-iii/firefly-iii`
+  (AGPL-3.0) · `frappe/erpnext` (GPL-3.0) ·
+  `alexqfredrickson/tournament-payout-generator` (GPL-3.0)
+- **Sin concesión resuelta — 1:** `BieremaBoyzProgramming/bbpPairings`
+  (`NOASSERTION`)
+
+🔴 **Y el reparto que decide la propuesta: de las 5 permisivas, CUATRO están en
+los eslabones 1-3 (estructura) y la quinta —`TaxClaw`, 7 ★— sólo EXTRAE
+documentos fiscales.** ⇒ **No hay ni una sola pieza permisiva que constituya,
+custodie, pague o retenga.** Los eslabones 4-7 se cubren con **copyleft de
+propósito general** (`lago`, `erpnext`) o con nada.
+
+### 🧪 La medición de licencia por bytes, con el defecto de la sonda corregido
+
+Los seis `LICENSE` MIT de este plano, leídos por `raw.githubusercontent` con
+`-w '%{http_code}'` (**200 en 6 de 6**) y medidos con guarda de tipo primero:
+
+| Repo | Crudo | MIT-A bytes | MIT-A hash | Desplegado |
+| --- | --- | --- | --- | --- |
+| `slashinfty/tournament-organizer` | 1.070 B | **1022** | `21a2121221d2` | `bccaa8b6c09f` |
+| `MohOulabi/react-brackets` | 1.082 B | **1022** | `21a2121221d2` | `bccaa8b6c09f` |
+| `Heroyt/tournament-generator` | 1.071 B | **1022** | `21a2121221d2` | `bccaa8b6c09f` |
+| `kosmotive/tournaments` | 1.073 B | **1022** | `21a2121221d2` | `bccaa8b6c09f` |
+| `codeaashu/GameX` | 1.071 B | **1022** | `21a2121221d2` | `bccaa8b6c09f` |
+| `teijo/jquery-bracket` | 1.072 B | **1022** | 🔴 `c181eed254a6` | `bccaa8b6c09f` |
+
+⇒ **bytes 6/6 · hash 5/6 · desplegado 6/6.** El disidente lo es **sólo por
+ajuste de línea** y su desvío inicial lo fabricaba un defecto de la sonda del
+cycle 55 (`The MIT License` no se recortaba). Detalle en `2056g-R5`.

@@ -9621,3 +9621,107 @@ cadena de televisión aplicaría. Si el título lleva emisión o anuncio en TV, 
 *gate* abierto NO es suficiente y hay que pagar la certificación propietaria.
 Decírselo al cliente por adelantado es más barato que descubrirlo en el *flight
 check* de la campaña.**
+
+## 🧩 Recetas del cycle 56 (2026-12-17) — **el dinero del torneo**: `Receta 206`, `207` y `208`
+
+### 🥇 `Receta 206` — **El torneo que PAGA: atar la estructura MIT a un ERP, porque el premiado es un proveedor** (Global; el eslabón que no existe en abierto)
+
+**El problema, medido:** los eslabones 1-3 (inscripción, estructura, resultado)
+tienen piezas permisivas y maduras; los eslabones 4-7 (bolsa, custodia, pago,
+retención) **no tienen ninguna** (`prize pool escrow` = 0 con tres controles
+positivos). **No se construye lo que falta: se RECATEGORIZA el acto.**
+
+**Las piezas, con licencia y rama verificadas el 2026-12-17:**
+
+1. [`slashinfty/tournament-organizer`](https://github.com/slashinfty/tournament-organizer)
+   (**MIT**, `main`, 57 ★) — corre la competición y **emite el resultado
+   ordenado**. Es la única del tier con empuje en 2026.
+2. [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama)
+   (**Apache-2.0**, 🔴 rama **`master`**, 13.896 ★) — identidad del competidor,
+   grupos y *leaderboard*. **El torneo cuelga de aquí.**
+3. [`frappe/erpnext`](https://github.com/frappe/erpnext)
+   (**GPL-3.0**, 🔴 rama **`develop`**, 42.244 ★) — **la pieza clave y la
+   contraintuitiva**: cada ganador se da de alta como **proveedor (`Supplier`)**
+   y el premio se emite como **`Payment Entry`** contra él.
+4. [`DougButdorf/TaxClaw`](https://github.com/DougButdorf/TaxClaw) (**MIT**) —
+   extracción local del documento fiscal del beneficiario.
+
+**El cableado, concreto:**
+
+```
+tournament-organizer  --(standings JSON: [{player_id, rank}])-->  adaptador
+        nakama        --(player_id -> identidad real + país)----->  adaptador
+                                                                      |
+                                      ERPNext REST: POST /api/resource/Supplier
+                                      ERPNext REST: POST /api/resource/Payment Entry
+                                                                      |
+                                  retención, comprobante y libro de auditoría: GRATIS
+```
+
+**Por qué funciona:** un ERP ya sabe **pagar a N beneficiarios en M países con
+retención y comprobante**. Son exactamente los cuatro eslabones que el tier
+abierto de torneos no tiene, y **no hay que escribirlos**. 🔴 **Las dos cautelas,
+dichas: (a) `ERPNext` es GPL-3.0 ⇒ el adaptador se despliega como servicio
+separado, no embebido en el cliente de juego; (b) la rama es `develop`, no
+`main`** — leer `/main/` da 404.
+
+### 🥇 `Receta 207` — **El *gate* de elegibilidad del torneo: tres preguntas antes de abrir inscripciones** (por región, y el orden importa)
+
+**El hallazgo que la motiva:** el riesgo no está donde el organizador mira. Las
+tres preguntas, **en este orden**, porque la primera invalida a las otras dos:
+
+1. **¿Tengo el permiso del *publisher*?** No es metafórico: es la **licencia
+   única de competición comunitaria** de Riot (LoL ago-2026 / VALORANT jun-2026)
+   o lo que corresponda al título. 🔴 **Es el permiso que de verdad hace falta, no
+   lo da ningún Estado, y cambió en 2026 sin período transitorio.**
+2. **¿De dónde sale la bolsa?** ⇒ **Si sale de las cuotas de inscripción, el
+   evento se acerca a juego de azar en Norteamérica Y en Japón, por doctrinas
+   distintas.** Mitigación idéntica en ambas: **las cuotas cubren sólo gasto
+   operativo y la bolsa la financia el patrocinio.** En los estados restrictivos
+   de EE. UU. esto no es prudencia, es requisito (bolsa de tercero patrocinador).
+3. **¿Dónde está el JUGADOR?** No dónde está el organizador. **AL/AR** exigen
+   bolsa ≥ 75 % de inscripciones (⚠️ dato de ≈1.170 días); **CA/CO/CT** piden
+   registro; **Portugal** prohíbe; **Japón** puede exigir **visado** al jugador
+   no residente para cobrar.
+
+**Implementación mínima, con lo que hay:** una tabla de reglas por jurisdicción
+evaluada en el alta, montada sobre el motor de flags que esta KB ya publicó en el
+cycle 49 (`Receta 176` y siguientes). 📌 **La salida del *gate* no es
+«permitido/prohibido»: es «permitido / permitido con bolsa de patrocinador /
+permitido con registro / bloqueado», que son cuatro estados y no dos.**
+
+### 🔵 `Receta 208` — **El detector de familia coordinada antes de adoptar una dependencia de nicho** (Global; sustituye y amplía a la `Receta 202`)
+
+**Por qué hace falta otra:** la `Receta 202` (cycle 54) propuso el
+`detector_sembrado.py`, cuyo discriminador decisivo es el **tallo cruzado de
+vertical**. Este pass midió que **declara `LIMPIO` a 10 de 11 miembros de la
+familia `stillfield`**, porque esa familia **no se plantilla sobre industrias
+sino sobre palabras de PRODUCTO** (`-studio`, `-legal`, `bank`, `---Documents`).
+
+**Los dos discriminadores que sí la cazan**, ya como código con self-test
+(**33 aserciones**) en `compose/code/c56-el-dinero-del-torneo/sonda_y_detector.py`:
+
+```python
+colision_de_nombre(repos, minimo=3)     # el MISMO nombre bajo >=3 duenos distintos
+sincronia_entre_duenos(repos, ventana)  # empujes a <=120 s entre duenos DISTINTOS
+clasificar_familia(repos)               # FAMILIA_COORDINADA / _SOSPECHOSA / SIN_SENAL
+```
+
+**Evidencia sobre la que se calibró:** `stillfield` bajo **4 dueños**;
+`stillfield-legal` bajo **2 dueños** creados con **146 s** de diferencia; y
+`aliashifc/stillfield` ~ `AliveOrdinary/stillfield` empujando con **UN SEGUNDO**
+de diferencia. Sobre los repos reales del plano: `SIN_SENAL_DE_FAMILIA`.
+
+🔴 **La regla de salida se conserva del c54: ningún indicio condena en solitario.**
+Y se añade una de publicación: **un repo citado sin `owner/` no es una dirección,
+es una cadena** — el cycle 55 publicó `stillfield` así, y la cadena tenía once
+dueños.
+
+### 🧪 Y la corrección de instrumento que arrastra a todas las recetas de licencia
+
+La sonda del cycle 55 recortaba el título MIT con `startswith(b'mit license')` y
+**dejaba pasar `The MIT License`**, fabricando un disidente falso
+(`teijo/jquery-bracket`: `1041 B`). Corregido: **bytes `1022` en 6/6**, hash
+`21a2121221d2` en 5/6, y **desplegado `bccaa8b6c09f` en 6/6**. 📌 **Toda receta
+de esta KB que cite el invariante MIT debe citar también SU CORTE: el c54 publicó
+`1022` y el c55 `1023`, y la diferencia es el salto de línea final.**

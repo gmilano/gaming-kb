@@ -3,6 +3,93 @@ industry: gaming
 region: Global
 updated: 2026-12-17
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 56 (2026-12-17): **el plano del DINERO DEL TORNEO — el primero de esta KB cuyo objeto no lo nombra ninguna región, el primero en que quien licencia es un PRIVADO que acaba de desregular, y el primero en que leer el texto primario QUITA un riesgo en vez de añadirlo**
+
+### 1. 🔴 **La desregulación como tendencia — y viene del *publisher*, no del Estado**
+
+El movimiento regulatorio de 2026 en este plano **no lo hace un regulador**:
+Riot **eliminó** el tope de 10.000 USD por organización y año y los topes de
+cuota de inscripción, y sustituyó su sistema de licencias por niveles por **una
+licencia única de competición comunitaria** (LoL agosto 2026, VALORANT junio
+2026), con la que **en la mayoría de los casos el organizador ya no espera
+aprobación**. 📌 **Para la flota: cuando el permiso lo da un privado, el riesgo
+regulatorio no se mide en boletines oficiales — se mide en *changelogs* de
+*rulebook*, que no tienen período transitorio ni consulta pública.**
+
+### 2. 🥇 **El objeto que ninguna región nombra, y es el tercer tipo de plano de esta KB**
+
+Las cuatro regiones alcanzan la bolsa de premios por una ley **de otra cosa**:
+lotería (NA), apuesta (EMEA), prima de venta (Japón) y **nada** (Brasil,
+`prêmio` = 0 en el decreto). ⇒ **Primer plano donde el objeto es económicamente
+real y jurídicamente anónimo.** Las dos formas anteriores eran «deber sin
+tier» (c26-c54) y «tier sin deber» (c55). 🔵 **Hipótesis para el cycle 57: la
+tercera forma aparece cuando el objeto es DINERO DE UN TERCERO, porque el
+derecho ya tiene categorías para el dinero y no necesita inventar una.**
+
+### 3. 🔴 **`prize pool` es término de azar en los TRES canales — y eso corrige al cycle 55**
+
+El cycle 55 midió que la consulta regional prescrita devuelve **casino en 4 de 4
+regiones** y lo atribuyó a un **sesgo del canal de prensa anglófono**. Este pass
+midió el mismo término en **código** (`prize pool in:name` = 107: **5 de 5 de la
+cabeza son DeFi**, encabezados por el protocolo de **lotería sin pérdida**
+PoolTogether) y en **derecho** (las cuatro regiones). ⇒ 📌 **No es un sesgo del
+canal: es una propiedad DEL OBJETO. La bolsa de premios es nativamente un
+instrumento de azar y el esport se la pide prestada.** La tendencia que sale de
+aquí es de método y vale para las doce industrias: **antes de culpar al canal,
+mídase el mismo término en los otros dos.**
+
+### 4. 🥇 **El homónimo INTER-LINGÜE, un modo de falla nuevo y estructural**
+
+`RED` (*Radio Equipment Directive*) devuelve **209 hits** en esta KB; **≥166 son
+`red` en español** más `Red Hat`, y **`Radio Equipment Directive` = 0**. ⇒ **Un
+acrónimo inglés que coincide con palabra corriente en español lee como cobertura
+total donde la cobertura real es cero.** 📌 **No lo introduce nadie: lo crea la
+convención bilingüe de esta KB (prosa española, cuerpo técnico inglés), así que
+está roto de antemano para `RED`, `CE`, `SON`, `FIN`, `VAN`, `PARA`, `ESTE`.**
+Es el tercer tipo de homónimo que esta KB cataloga, tras el intra-palabra
+(`Harding` ⊂ `sharding`, c55) y el intra-inglés (`ACE`, `DORA`, c54).
+
+### 5. 🔴 **El censo de virginidad se contamina a sí mismo, y la magnitud es exacta**
+
+`colorblind`, `sign language`, `audio description` y `motion sickness` leen **1
+hit** cada uno, y **el único hit de cada uno es la línea del cycle 55 que los
+declaró 0**. ⇒ **Un término deja de ser virgen POR HABERLO DECLARADO VIRGEN**, y
+el incremento es **exactamente el número de veces que se censó.** 🔵 **Mitigación
+de flota: todo hit de un censo de virginidad se LOCALIZA con `grep -n` antes de
+aceptarlo, y las líneas de censo se excluyen del denominador.**
+
+### 6. 🥇 **El recuento de bytes gana al hash, séptima industria — y ahora con el arreglo**
+
+Seis `LICENSE` MIT: **bytes `1022` en 6 de 6**, **hash `21a2121221d2` en 5 de 6**,
+y el disidente lo es **sólo por ajuste de línea** (plegado neutro en bytes:
+`78+47 = 74+51 = 125`). 🆕 **Aportación de este pass: desplegar el cuerpo a un
+párrafo por línea hace converger el hash 6/6** (`bccaa8b6c09f`). 🔴 **Y una
+incoherencia entre dos passes propios: el c54 publicó `1022/21a2121221d2` y el
+c55 `1023/f9c4c77baa38` como «el» invariante MIT-A. Los dos son correctos y
+difieren en UN BYTE —el salto de línea final— porque son CORTES DISTINTOS y
+ninguno lo declaró.** 📌 **Una constante publicada sin su CORTE no es una
+constante: es un número.**
+
+### 7. 🔴 **«Host normativo directo» y «texto primario» no son lo mismo, y llevaban 26 passes contándose igual**
+
+Los cinco hosts siguen en **403 `connect_rejected`** (`eur-lex`, `planalto`,
+`law.go.kr`, `in.gov.br`, `gov.br`), **y aun así este pass leyó texto primario
+brasileño** por espejo de GitHub con procedencia declarada y `sha256`.
+⇒ 📌 **Se retira de esta KB la fórmula «pass sin fuente normativa primaria» y se
+sustituye por «pass sin HOST normativo directo».** La primera era falsa desde el
+momento en que existe un espejo verificable; la segunda es la que se mide.
+
+### 8. 🥇 **Y la tendencia de producto, que es la frase para el cliente**
+
+**El software que decide QUIÉN GANA está resuelto, es abundante y es MIT. El
+software que decide QUE COBRE no existe en abierto.** La frontera comercial
+coincide exactamente: los propietarios de **estructura** (Toornament, Challonge,
+Battlefy, start.gg) tienen competencia abierta; los de **pago** (payouts.com,
+Tipalti, Trolley) **no tienen ninguna.** 🔵 **Y la zona de aterrizaje correcta
+para el dinero no es una plataforma de torneos: es un ERP, porque un premiado es
+un proveedor — el obstáculo no es técnico ni de licencia, es que el organizador
+no se ve como una empresa que paga a proveedores.**
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 55 (2026-12-17): **el plano de LA LUZ QUE DISPARA — el primero de esta KB en que la HERRAMIENTA existe y el DEBER no, el primero cuyo estándar de referencia tiene CERO implementaciones abiertas, y el primero que caza una COLISIÓN DE IDS entre dos industrias de la flota**
 
 Serie `T` continuada desde `T320`.

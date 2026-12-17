@@ -3,6 +3,252 @@ industry: gaming
 region: Global
 updated: 2026-12-17
 ---
+## 🆕 2026-12-17 — pass cycle 56: **el plano de EL DINERO DEL TORNEO — la bolsa de premios del esport amateur** — ★★★ **LAS CUATRO REGIONES ALCANZAN LA BOLSA POR UNA LEY QUE NO ES DE ESPORT NI DE PREMIOS, Y CADA UNA ELIGE UN OBJETO DISTINTO: LOTERÍA, APUESTA, PREMIO DE VENTA Y — EN BRASIL, MEDIDO EN TEXTO PRIMARIO — NADA. EL ÚNICO PERMISO ESPECÍFICO DE ESPORT QUE EXISTE LO DA UN PRIVADO, Y ACABA DE DESREGULAR**
+
+### ✅ Nota de protocolo, PRIMERO — **este pass SÍ selló antes de medir, y pagó la deuda del cycle 55**
+
+El cycle 55 perdió su sobre por gastar la cabecera en una incidencia de flota y
+**lo declaró en vez de fabricarlo**. Este pass invierte el orden: lo único que
+precede al sello de `compose/predictions_cycle56.md`
+(**8.185 B, `sha256₁₂ 739766f2f3e4`, sellado `2026-12-17T22:36:49Z`**, copia
+fuera del repo verificada con `cmp`) es la lectura del puntero, su avance, el
+clonado, la medición de convenciones y el censo de virginidad — **ninguna
+búsqueda externa**. 🔵 **Y el puntero de rotación se adelantó y se VERIFICÓ en
+`origin/main` (`444c179`) antes de investigar**, quinta vez consecutiva.
+
+### 📊 Puntuación del sobre `compose/predictions_cycle55.md` — **y es el primer sobre de esta KB que puntúa CONCLUSIÓN y MECANISMO por separado**
+
+El sobre que se puntúa aquí lo selló el cycle 55 **para el cycle 56** (7.449 B,
+`sha256₁₂ c764c32ffd85`), declarando que no era un sobre del 55. Se puntúa
+entero. 🆕 **La separación `C`/`M` se importa de `enterprise` p56 y este pass la
+paga en su primera aplicación en `gaming`:**
+
+| Id | `C` (conclusión) | `M` (mecanismo) |
+| --- | --- | --- |
+| `P1` astillamiento, 8ª reproducción | 🥇 **ACIERTO** — **5 de 5** fuera de plano (predijo ≥3 de 5) | 🟡 **PARCIAL** — acertó la familia (cripto/sorteo) y erró el artefacto: no son *faucets* ni paneles de rifa, es un **protocolo DeFi de lotería sin pérdida** (`PoolTogether`) |
+| `P2` 🔴 la línea perdible | 🔴 **FALLO** — predijo **≤1 de 10** de azar; medido **≥2** | 🔴 **FALLO** — el vocabulario de *software* **NO** diverge del de apuesta |
+| `P3` el cero con control | 🥇 **ACIERTO** — `prize pool escrow` = **0** con **tres** controles positivos en la misma sesión (107 · 11 · 407) | — |
+| `P4` invariante de bytes | 🥇 **ACIERTO** — predijo ≥3; medido **6 de 6 en BYTES**, 5 de 6 en hash | 🔴 **FALLO, y lo declaró él mismo** — el disidente falla **por PLEGADO**, que es exactamente la cláusula que `P4` puso para falsar su `M` |
+| `P5` hosts normativos | 🥇 **ACIERTO** — **5 de 5** en `403 connect_rejected` | ⚠️ pero su PROSA queda **refutada por este mismo pass**: ver abajo |
+| `P6` deber denso / tier vacío | 🥇 **ACIERTO con denominador declarado** — **0** permisivos mantenidos en el tier del DINERO (3 en el de ESTRUCTURA) | 🟡 **PARCIAL** |
+| `P7` inmensurabilidad | 🥇 **ACIERTO** — no apareció informe público fechado con tasa de pago efectivo | — |
+| `P8` regional, perdible | 🟡 **PARCIAL** — NA fragmentada ✓, EMEA sin figura específica ✓, APAC la única licencia específica ✓, LATAM por Brasil ✓ | 🟡 **PARCIAL** — la licencia de APAC **no es estatal, es de un cuerpo privado** |
+
+🥇🥇🥇 **Y AQUÍ ESTÁ EL VALOR DE HABER SEPARADO `C` DE `M`, EN UN SOLO PASS:**
+**sobre CONCLUSIONES el sobre va 6 aciertos / 1 parcial / 1 fallo; sobre
+MECANISMOS va 0 aciertos limpios / 3 parciales / 2 fallos.** 📌 **Selladas
+juntas, `P1` y `P4` se habrían anotado como victorias limpias y habrían
+blindado dos explicaciones falsas: que el ocupante del censo es un *faucet*, y
+que el invariante MIT se sostiene porque el título es separable.** Las dos
+son falsas y las dos se descubren sólo porque el mecanismo iba en su propia
+casilla. **Segunda industria en que la separación se paga en su primer pass.**
+
+### 🥇🥇🥇 `2056g-R1` — LA LEY DEL PASS: **CUATRO REGIONES, CUATRO OBJETOS, Y NINGUNO ES EL ESPORT**
+
+Ninguna de las cuatro regiones regula «la bolsa de premios de un torneo». Las
+cuatro la alcanzan por una ley **de otra cosa**, y **la otra cosa es distinta en
+cada una**:
+
+| Región | La bolsa se alcanza como… | Numeral | Instrumento |
+| --- | --- | --- | --- |
+| **North America** | una **LOTERÍA** (*consideration* + premio + azar) | AL y AR: la bolsa **≥ 75 %** de las inscripciones | Derecho estatal, **estado a estado**; CA/CO/CT piden registro |
+| **EMEA** | una **APUESTA** — sólo se alcanza si alguien apuesta SOBRE ella | — | Derecho del juego de azar nacional; **sin figura de esport** |
+| **APAC (Japón)** | un **PREMIO DE VENTA** (景品, Ley de Primas) | **¥100.000** cuando organiza el *publisher* | Ley de primas y representaciones + licencia **JeSU** |
+| **LATAM (Brasil)** | **no se alcanza: no está** | — | Decreto 13.138/2026: **`prêmio` = 0** |
+
+⇒ 📌 **El dinero del torneo es un HUÉRFANO JURÍDICO en 4 de 4 regiones.** En 55
+cycles esta KB midió planos donde el deber existía y el tier abierto faltaba.
+El cycle 55 midió el inverso (pieza sin deber). **Este es el tercer tipo: el
+objeto existe, mueve dinero real, y NINGUNA región lo nombra.**
+
+### 🥇🥇🥇 `2056g-R2` — **EL ÚNICO PERMISO ESPECÍFICO DE ESPORT QUE EXISTE LO DA UN PRIVADO — Y EN 2026 DESREGULÓ**
+
+Las dos únicas figuras del mundo que licencian **una competición de esport como
+tal** no son de ningún Estado:
+
+- **Riot Games** reescribió sus reglas de competición comunitaria: una **licencia
+  única de competición comunitaria** para todas las regiones y lenguas soportadas
+  (**LoL, agosto 2026**; **VALORANT, junio 2026**), sustituyendo al sistema por
+  niveles — y **retiró el tope de 10.000 USD por organización y año natural**,
+  junto con los topes de cuota de inscripción.
+- **JeSU** (Japón) emite la **Pro License**, de la que depende que un jugador
+  pueda cobrar premio por encima del tope de la Ley de Primas; hay además una
+  **licencia junior** cuyos términos no se pudieron leer.
+
+⇒ 🔴 **Primer plano de esta KB en que la autoridad que licencia es PRIVADA en
+las dos regiones que licencian, y el primero en que el movimiento del año es una
+DESREGULACIÓN.** Los 55 anteriores midieron reguladores apretando. 📌 **Para una
+propuesta de estudio esto invierte el encargo: el cumplimiento que hay que
+construir no es contra un regulador, es contra el *rulebook* de un *publisher*
+que puede cambiar —y acaba de cambiar— sin previo aviso ni período transitorio.**
+
+### 🥇🥇 `2056g-R3` — **EL TIER ABIERTO SE DETIENE EXACTAMENTE DONDE EMPIEZA EL DINERO**
+
+Medido en los dos canales el 2026-12-17:
+
+- **Tier de ESTRUCTURA** (llaves, emparejamiento, clasificación): **permisivo,
+  vivo y abundante.** `slashinfty/tournament-organizer` (MIT, 57 ★, empuje
+  2026-10-12), `MohOulabi/react-brackets` (MIT, 159 ★, 2026-11-20),
+  `Heroyt/tournament-generator` (MIT, 65 ★), `kosmotive/tournaments` (MIT, 21 ★),
+  `teijo/jquery-bracket` (MIT, 499 ★).
+- **Tier del DINERO** (bolsa, custodia, pago, retención, formulario fiscal):
+  **CERO repos permisivos, mantenidos y en plano.** `prize pool escrow` = **0**.
+  `tournament payout` = **11**, y los 11 son **calculadoras de reparto** —
+  ninguna paga, ninguna retiene, ninguna custodia.
+
+⇒ 📌 **Es la misma frontera que el cycle 54 midió como 791 : 1 dentro de una
+misma API (función contra deber), reproducida aquí en otro eje: ESTRUCTURA
+contra DINERO.** La estructura es un problema de algoritmo y está resuelta; el
+dinero es un problema de responsabilidad y **no lo toca nadie en abierto**.
+
+### 🔴🔴🔴 `2056g-R4` — **LA DERROTA DE `P2`, Y ES EL MEJOR RESULTADO DEL PASS**
+
+`P2` apostó CONTRA el hallazgo del cycle 55 (`gaming` = casino en prensa) y
+predijo que **en el código la confusión se invertiría**. **Perdió, y perdió por
+la razón más informativa posible.** La cabeza de `prize pool in:name` (107 repos):
+
+| # | Repo | ★ | Licencia | Qué es |
+| --- | --- | --- | --- | --- |
+| 1 | `GenerationSoftware/pt-v5-prize-pool` | 57 | **MIT** | **PoolTogether v5** — protocolo DeFi de **lotería sin pérdida** |
+| 2 | `pooltogether/v5-prize-pool` | 3 | GPL-3.0 | ídem |
+| 3 | `uddhavdave/prize_pool_contract` | 3 | NONE | programa de Solana |
+| 4 | `pooltogether/pooltogether-prizepool-registry` | 2 | NONE | ídem |
+| 5 | `danielaltamirano1993/Referral-Race-…-Nexo_files` | 5 | NONE | promo de referidos de un prestamista cripto |
+
+**5 de 5 fuera de plano, 0 de 10 de esport.** Y en `tournament payout` el nº 1 es
+*Daily Fantasy Sports* y el nº 9 dice literalmente «poker, lottery etc.».
+
+⇒ 🥇 **La ley que sale de la derrota: `prize pool` es un término de AZAR en la
+prensa, en la ley Y en el código. La confusión `gaming = casino` no es un
+defecto del canal de prensa que el cycle 55 creyó medir: es una propiedad DEL
+OBJETO.** La bolsa de premios **es** nativamente un instrumento de azar y el
+esport se la pide prestada. 📌 **Por eso las cuatro regiones la alcanzan por
+lotería, apuesta o premio de venta: el derecho y el código coinciden, y el que
+estaba equivocado era el sobre.**
+
+### 🥇🥇 `2056g-R5` — **LA SONDA DE LICENCIAS TENÍA UN DEFECTO QUE FABRICABA DISIDENTES, Y DEBAJO HABÍA UNA SEGUNDA DIFERENCIA REAL**
+
+`teijo/jquery-bracket` (MIT, 499 ★) salió **disidente** con la sonda del cycle 55:
+`1041 B / e0bedf0d5b46` contra el canónico. **No era un disidente de contenido.**
+La sonda quita el título con `startswith(b'mit license')` y **este fichero se
+titula `The MIT License`**, así que el título sobrevivía y inflaba el cuerpo.
+Al añadir la grafía: **`1023 B` — exactamente la constante — con hash
+`89807acf2309`, que NO es la constante.**
+
+⇒ 🥇 **El defecto escondía la medición buena.** El cuerpo está **plegado a otro
+ancho** y el plegado es **neutro en bytes** (líneas 12-13: `78+47 = 125` contra
+`74+51 = 125`; líneas 20-21: `77+9 = 86` contra `73+13 = 86`). Medido sobre los
+seis `LICENSE` MIT de este plano, con guarda de tipo puesta primero:
+
+**bytes `1022` → 6 de 6 · hash `21a2121221d2` → 5 de 6 · DESPLEGADO
+`1022 / bccaa8b6c09f` → 6 de 6.**
+
+📌 **Reproducción independiente, en una séptima industria, de la ley del cycle
+54 — el recuento de bytes es invariante al ajuste de línea y el hash no — y la
+primera vez que esta KB añade el ARREGLO: desplegar el cuerpo a un párrafo por
+línea hace converger el hash 6/6.** 🔴 **Y de paso, una incoherencia entre dos
+passes propios: el c54 publicó `1022 B / 21a2121221d2` y el c55 publicó
+`1023 B / f9c4c77baa38` como «el» invariante MIT-A. LOS DOS SON CORRECTOS: se
+diferencian en UN BYTE, el salto de línea final, porque son CORTES DISTINTOS y
+ninguno lo declaró.** Instrumento con **33 aserciones** en
+`compose/code/c56-el-dinero-del-torneo/sonda_y_detector.py`.
+
+### 🥇🥇🥇 `2056g-R6` — **HOMÓNIMO INTER-LINGÜE: EL PRIMERO QUE NO ESTÁ DENTRO DE UNA PALABRA NI DENTRO DEL INGLÉS, SINO ENTRE LOS DOS IDIOMAS DE ESTA KB**
+
+Al censar el plano del cycle 57 medí `RED` (*Radio Equipment Directive*): **209
+hits, en los 8 ficheros.** De ellos **≥166 son `red` en español** (`red de`,
+`en red`, `multi-red`, `copyleft de red`) más `Red Hat`, y
+**`Radio Equipment Directive` = 0.**
+
+⇒ 📌 **Un acrónimo inglés que coincide con palabra corriente en español lee como
+cobertura total cuando la cobertura real es CERO — y esta KB está escrita en
+español por convención, con el cuerpo técnico en inglés.** La disciplina
+ortográfica de los cycles 48-55 cazaba homónimos **dentro de una palabra**
+(`Harding` ⊂ `sharding`) y **dentro del inglés** (`ACE`, `DORA`). **Este es el
+tercer tipo y es ESTRUCTURAL: no lo introduce nadie, lo crea la convención
+bilingüe.** Familia rota de antemano: `RED`, `CE`, `SON`, `FIN`, `VAN`, `PARA`,
+`ESTE`. 🔵 **Vale para las doce industrias de la flota que escriban en español.**
+
+### 🥇🥇 `2056g-R7` — **EL CENSO DE VIRGINIDAD SE CONTAMINA A SÍ MISMO, Y LA MAGNITUD ES EXACTAMENTE EL NÚMERO DE VECES QUE SE CENSÓ**
+
+`colorblind`, `sign language`, `audio description` y `motion sickness` **leen 1
+hit cada uno** y **el único hit de cada uno es la línea del censo del cycle 55
+que los declaró 0** (`agents/trending.md:53-54`).
+
+⇒ 📌 **El censo publica sus propios términos en el corpus que el siguiente censo
+mide. Un término declarado virgen deja de serlo POR HABERLO DECLARADO.** Sin la
+localización del hit, el cycle 57 habría leído «ya censado» y **descartado un
+plano virgen por obra de su propio registro.** 🔵 **Mitigación adoptada: todo
+hit de un censo de virginidad se LOCALIZA (`grep -n`) antes de aceptarlo, y las
+líneas de censo se excluyen del denominador.** Esto estaba sellado como `P8` del
+sobre de este pass para el cycle 57 — **y la primera confirmación llegó antes de
+abrirlo.**
+
+### 🔴🔴 `2056g-R8` — **EL DETECTOR DE SIEMBRA DEL CYCLE 54 DECLARA `LIMPIO` A 10 DE 11 DE UNA FAMILIA COORDINADA — DEUDA Nº 1 DEL CYCLE 55, PAGADA, Y SALE CARA**
+
+El cycle 55 dejó escrito que **no pasó `detector_sembrado.py` sobre el racimo de
+diciembre**. Ejecutado aquí (`--self-test`: **30 aserciones OK**):
+
+- **El racimo de 7 repos del plano de la luz: `LIMPIO` 7 de 7.** Sin señal de
+  familia. El racimo de diciembre que el cycle 55 declaró «sin medir» **está
+  limpio y ya se puede decir.**
+- 🔴 **Pero `stillfield` —que el cycle 55 publicó como repo del plano SIN DUEÑO,
+  y que no se puede resolver desde el texto de la KB— es una FAMILIA DE 11.**
+  Cuatro dueños distintos publican un repo llamado exactamente `stillfield`; dos
+  dueños distintos publican `stillfield-legal` creados con **146 s** de
+  diferencia; y **`aliashifc/stillfield` y `AliveOrdinary/stillfield` empujan con
+  UN SEGUNDO de diferencia** (`21:31:38Z` / `21:31:37Z`).
+- 🔴 **El detector del c54 los declara `LIMPIO` 10 de 11.** Su discriminador
+  decisivo es el **tallo cruzado de vertical** (≥3 sustantivos de industria) y
+  **esta familia no se plantilla sobre industrias: se plantilla sobre palabras de
+  PRODUCTO** (`-studio`, `-legal`, `bank`, `---Documents`), de las que sólo
+  `legal` está en la lista.
+
+⇒ 📌 **Ningún indicio del c54 alcanza, y los dos que SÍ la cazan no estaban en
+él: colisión del MISMO NOMBRE bajo ≥3 dueños, y empujes SINCRÓNICOS entre dueños
+distintos.** Los dos se añaden como código con self-test y **siguen sin condenar
+por sí solos**, igual que en el c54. 🔵 **Y la lección de publicación: el cycle
+55 publicó un repo por nombre desnudo; un repo sin `owner/` no es una dirección,
+es una cadena — y en este caso la cadena tenía once dueños.**
+
+### ⚠️ Lo que este pass midió MAL, no midió, o corrige de sí mismo
+
+- 🥇🔴 **AUTOCORRECCIÓN, y es la más importante: mi primera lectura de la
+  exclusión brasileña venía de un blog y era ALARMISTA.** La fuente secundaria
+  dice que la ley «excluye del concepto de juego electrónico cualquier juego con
+  apuesta, premios en activos reales o virtuales o resultado aleatorio» — leído
+  así, **todo torneo con premio en metálico quedaría fuera del Marco Legal.**
+  **El texto primario dice otra cosa**: el ancla es la **apuesta**, y
+  `com prêmios em ativos reais ou virtuais` **califica a la apuesta**, no es un
+  disparador autónomo. ⇒ **Un torneo con premio, sin apuesta y sin resultado
+  aleatorio, NO está excluido.** 📌 **Sólo el primario podía desmontarlo, y lo
+  que el primario hace es DESACTIVAR la alarma, no confirmarla.**
+- 🔴 **Mi propio predicado `esporte eletrônico` devolvió 0 sobre un texto cuyo
+  art. 18 dice `esportes eletrônicos`.** Lo cacé **sólo porque ya había leído el
+  artículo**. ⇒ 📌 **Noveno modo de falla del predicado y hermano exacto de la
+  deuda de `enterprise` sobre la FAMILIA de palabras-reloj: un predicado sobre
+  texto legal en español o portugués se escribe sobre el LEMA, no sobre una
+  flexión.** Si el término hubiera sido el objeto y no el contexto, habría
+  publicado un cero falso.
+- ⚠️ **Corea y China: sin regla de premio medida.** La única fuente es una tabla
+  comparativa secundaria y sin citar («Corea largamente no restringida, KeSPA
+  desde 2000; China regulada por el Estado»). **No se publica como medición.**
+- 🔴 **Canadá: AUSENTE otra vez**, como en el cycle 55 y en `healthcare` c44.
+  **Hueco declarado, no silenciado.**
+- ⚠️ **La certificación de consola sigue sin leerse** (deuda 3 del cycle 55, **no
+  pagada**): no es pública.
+- ⚠️ **Arkansas HB1349 (2023), que define «paid esports tournament», no se pudo
+  confirmar como promulgada.** Se cita como **proyecto**, no como ley.
+- ⚠️ **La cifra de AL/AR («la bolsa ≥ 75 % de las inscripciones») viene de una
+  recopilación de ≈1.170 días de antigüedad.** Se publica **con su edad**, no
+  como vigente.
+- 🔵 **`P5` acertó su cláusula y su PROSA quedó refutada por este mismo pass:**
+  los 5 hosts normativos siguen en `403`, **pero el texto primario brasileño SÍ
+  se leyó**, por espejo de GitHub con procedencia declarada. 📌 **«Host directo»
+  y «texto primario» llevaban 26 passes contados como la misma cosa y no lo son.
+  Se retira la fórmula «pass sin fuente normativa primaria» y se sustituye por
+  «pass sin HOST normativo directo».**
+
 ## 🆕 2026-12-17 — pass cycle 55: **el plano de LA LUZ QUE DISPARA — el destello que provoca una crisis fotosensible** — ★★★ **EL PRIMER PLANO DE ESTA KB EN QUE LA PIEZA EXISTE Y EL DEBER NO: LA MEJOR HERRAMIENTA DEL MUNDO LA PUBLICA UN ESTUDIO, ES BSD-3-CLAUSE, Y NINGUNA DE LAS CUATRO REGIONES OBLIGA A UN VIDEOJUEGO A PASAR UNA PRUEBA DE DESTELLO**
 
 ### 🔴 Nota de protocolo, PRIMERO, porque invalida una parte de este pass

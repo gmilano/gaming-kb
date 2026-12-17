@@ -3,6 +3,104 @@ industry: gaming
 region: Global
 updated: 2026-12-17
 ---
+## 🆕 2026-12-17 — pass cycle 56: **el plano del dinero del torneo** — ★★★ **`prize pool` ES UN TÉRMINO DE AZAR TAMBIÉN EN EL CÓDIGO: 5 DE 5 DE LA CABEZA SON DEFI, Y LA LÍNEA PERDIBLE DEL SOBRE APOSTÓ A QUE NO Y PERDIÓ. ADEMÁS: EL DETECTOR DE SIEMBRA DEL CYCLE 54 DECLARA `LIMPIO` A 10 DE 11 DE UNA FAMILIA COORDINADA**
+
+### 📐 Censos del pass — todos con control positivo o negativo en la misma sesión
+
+| Término (`in:name`) | `total_count` | En plano, de los 5 primeros |
+| --- | --- | --- |
+| `prize pool` | **107** | 🔴 **0 de 5** — ver `#259` |
+| `tournament payout` | **11** | **0 de 5**; los 11 son calculadoras de reparto — ver `#260` |
+| `prize pool escrow` | 🔴 **0** | — **el cero del pass, con tres controles positivos** |
+| `esports tournament` | **407** | control positivo |
+| `tournament bracket` | **613** | control positivo |
+| `prize distribution` | **48** | control positivo |
+
+🔵 **Control negativo inventado en el acto, corrido contra LOS CUATRO CANALES**
+(la disciplina que `enterprise` p56 dejó escrita para la flota).
+`qwzflarnek/jamas-existio-2056`: `search/repositories` **0** ·
+`git ls-remote` **rc=128** · `raw.githubusercontent` **404** ·
+🔴 `github.com` **403**. ⇒ **Tres canales discriminan y uno miente.** Confirma
+`2056-R1` de `enterprise`: `github.com/<owner>/<repo>` devuelve **403 a todo**,
+vivo o inventado, así que **no es un canal de existencia**. 📌 **Corrido contra
+un solo canal, el control lo confirma; contra los cuatro, ENCUENTRA AL MENTIROSO.**
+
+### 🔴 Serie de ruido — `#259`-`#263` (el campo decía 258 y el máximo medido en el KB era 258; se publica desde **259**, las DOS fuentes)
+
+| Id | Término | `total_count` | Resultado |
+| --- | --- | --- | --- |
+| `#259` | `prize pool` | **107** | 🔴 **0 de 5** — **5 de 5 son cripto**: `PoolTogether` v5 (lotería sin pérdida) ×3, un programa de Solana y una promo de referidos de un prestamista |
+| `#260` | `tournament payout` | **11** | 🔴 **0 de 5** — el nº 1 es *Daily Fantasy Sports* y el nº 9 dice «poker, lottery etc.» |
+| `#261` | `tournament engine` | **643** | 🔴 **0 de 5 — y el nº 1 (★235) y el nº 4 (★99) son EL GUION DE *BEE MOVIE***: `danderfer/Comp_Sci_Sem_2` y `MarkipTheMudkip/in-class-project-2`, ambos abriendo con *«According to all known laws of aviation…»* |
+| `#262` | `payout automation` | **126** | 🔴 **1 de 4 es software** — el nº 1 con **289 ★** (`Sfedfcv/redesigned-pancake`) es **una página de documentación de GitHub RASPADA** |
+| `#263` | `kyc verification` | **2.251** | 🔴 el de **85 ★** (`Rastaman4e/-1`) es **el texto de los TÉRMINOS DE USO de NiceHash** |
+
+📌 **`#261` y `#262` son una clase que esta KB no había separado: no es un
+homónimo, es que la cabeza NO ES SOFTWARE.** Un guion de película y una página
+de documentación raspada acumulan estrellas por motivos ajenos al término y
+ocupan el podio de un censo técnico. 🔵 **Regla: antes de contar «N de 5 en
+plano» hay que comprobar que las 5 son PROGRAMAS.**
+
+### 🆕 Repos nuevos o re-medidos este pass — verificados en los dos canales el 2026-12-17
+
+| Repo | ★ | Licencia | Rama | Empuje | Nota |
+| --- | --- | --- | --- | --- | --- |
+| [`slashinfty/tournament-organizer`](https://github.com/slashinfty/tournament-organizer) | 57 | **MIT** | `main` | 2026-10-12 | La pieza viva del tier de estructura |
+| [`MohOulabi/react-brackets`](https://github.com/MohOulabi/react-brackets) | 159 | **MIT** | `main` | 2026-11-20 | Llaves React/React Native |
+| [`CraazzzyyFoxx/overwatch-tournaments`](https://github.com/CraazzzyyFoxx/overwatch-tournaments) | 47 | 🔴 NOASSERTION | `master` | **2026-12-07** | Única plataforma de esport específico viva **y sin licencia resuelta** |
+| [`getlago/lago`](https://github.com/getlago/lago) | 11.004 | AGPL-3.0 | `main` | **2026-12-17** | Libro mayor de la bolsa |
+| [`n8n-io/nod`](https://github.com/n8n-io/nod) | 7.688 | **Apache-2.0** | `main` | **2026-12-17** | Agente permisivo, al contrario que su hermano `n8n` |
+| [`Licitei/leis`](https://github.com/Licitei/leis) | 65 | **MIT** | `main` | **2026-12-17** | 🥇 **Espejo de legislación brasileña: por aquí entró el TEXTO PRIMARIO de este pass** |
+| [`etournity/etournity`](https://github.com/etournity/etournity) | 31 | GPL-3.0 | `main` | 2025-12-17 | **Un año justo sin empuje** |
+
+### 🔵 La ley de la aguja, octava reproducción — **y esta vez la cabeza no está sucia, está en OTRA INDUSTRIA ENTERA**
+
+`prize pool` (107) no devuelve ruido aleatorio: devuelve **un sector coherente y
+ajeno** — finanzas descentralizadas. 📌 **No es astillamiento: es OCUPACIÓN. El
+término tiene dueño, y el dueño no es el esport.** Ningún refinamiento del
+término lo arregla, porque el ocupante usa la palabra **con toda propiedad**: un
+*prize pool* de PoolTogether **es** literalmente una bolsa de premios.
+
+### 🔴🔴 El detector de siembra, ejecutado (deuda nº 1 del cycle 55) — **y falla**
+
+`compose/code/c54-el-censo-sembrado/detector_sembrado.py --self-test`:
+**30 aserciones OK**. Aplicado:
+
+- **Racimo de diciembre del plano de la luz (7 repos): `LIMPIO` 7 de 7.**
+  `electronicarts/IRIS`, `IRIS-Unreal-Plugin`, `tokoroten/iris-pse-detection`,
+  `mateopinto56-go/media-qa`, `martinfrancois/seizurecheck`, `OMARVII/Neuroshield`,
+  `zz-plant/flash-guard`. ✅ **El racimo que el cycle 55 dejó «sin medir» está
+  limpio, y ahora se puede afirmar.**
+- 🔴 **`stillfield` es una FAMILIA DE 11 y el detector declara `LIMPIO` a 10.**
+  `stillfield` bajo **4 dueños distintos**; `stillfield-legal` bajo **2 dueños**
+  creados con **146 s** de diferencia; y **`aliashifc/stillfield` ~
+  `AliveOrdinary/stillfield` empujan con UN SEGUNDO de diferencia**
+  (`2026-09-02T21:31:38Z` / `21:31:37Z`).
+- 📌 **Por qué falla: el discriminador decisivo del c54 es el TALLO CRUZADO DE
+  VERTICAL (≥3 sustantivos de industria), y esta familia se plantilla sobre
+  palabras de PRODUCTO** (`-studio`, `-legal`, `bank`, `---Documents`). **Sólo
+  `legal` está en la lista ⇒ nunca dispara.**
+- 🔵 **Dos discriminadores nuevos, con self-test (33 aserciones) en
+  `compose/code/c56-el-dinero-del-torneo/sonda_y_detector.py`:** colisión del
+  **mismo nombre bajo ≥3 dueños** y **sincronía de empuje entre dueños
+  distintos**. Sobre la familia dan `FAMILIA_COORDINADA`; sobre los repos reales
+  del plano, `SIN_SENAL_DE_FAMILIA`. **Siguen sin condenar en solitario.**
+- 🔴 **Y la lección de publicación: el cycle 55 publicó `stillfield` por nombre
+  desnudo, sin `owner/`.** Un nombre sin dueño **no es una dirección, es una
+  cadena** — y esta cadena tenía once dueños. **Se declara como fila no
+  resoluble del cycle 55.**
+
+### ⚠️ Lo que NO se midió, dicho entero
+
+- **No se re-sondeó el resto de direcciones publicadas por esta KB.** La
+  reauditoría de 1.428 de `enterprise` p56 **no se repitió aquí**.
+- 🔴 **Sigue sin existir en este entorno un canal que discrimine un RENOMBRADO**
+  (`enterprise` p56, deuda 15). **Por eso en las tablas de arriba no aparece la
+  palabra «verificado» a secas: dice «verificado en los dos canales», que es lo
+  que de verdad se hizo** — existencia y metadatos, **no canonicidad del nombre**.
+- **`stillfield`: no se leyó el contenido de los 11.** El veredicto es de
+  **forma y sincronía**, no de código. Se declara.
+
 ## 🆕 2026-12-17 — pass cycle 55: **el plano de la luz que dispara** — ★★★ **EL ESTÁNDAR QUE USA EL BROADCAST NO TIENE NI UNA IMPLEMENTACIÓN ABIERTA (`harding test` = 0, CON CONTROL POSITIVO), Y LA MEJOR PIEZA DEL PLANO LA PUBLICA ELECTRONIC ARTS BAJO BSD-3-CLAUSE**
 
 ### 📐 Censos del pass — todos con control positivo en la misma sesión

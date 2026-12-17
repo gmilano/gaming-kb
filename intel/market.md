@@ -3,6 +3,62 @@ industry: gaming
 region: Global
 updated: 2026-12-17
 ---
+## 🔴 Lo que cambió — pass cycle 56 (2026-12-17): **el plano de EL DINERO DEL TORNEO es el primero de esta KB cuyo objeto NO LO NOMBRA NINGUNA REGIÓN —las cuatro lo alcanzan por una ley de otra cosa, y la otra cosa es distinta en cada una— y el primero en que la autoridad que licencia es PRIVADA y acaba de DESREGULAR**
+
+Los 55 cycles anteriores midieron dos formas de plano: **deber con numeral y
+tier abierto vacío** (cycles 26-54) y, una sola vez, **pieza madura sin deber
+alguno** (cycle 55). **Este es el tercer tipo y no se había visto: el objeto
+existe, mueve dinero real y comprobable, y NINGUNA de las cuatro regiones lo
+nombra.** La bolsa de premios de un torneo de esport es un **huérfano
+jurídico**: se la alcanza siempre de rebote, por una ley escrita para otra cosa.
+
+### 📋 El mapa, por región — y los cuatro objetos son distintos
+
+| Región | La bolsa se alcanza como… | ¿Numeral? | Quién manda de verdad |
+| --- | --- | --- | --- |
+| **North America** | una **LOTERÍA** (*consideration* + premio + **azar**) | **AL/AR: bolsa ≥ 75 % de inscripciones**; CA/CO/CT registro · **1099 a 2.000 USD en 2026** y **24 % de retención** | **Cada estado**, con dos pruebas incompatibles (predominio de destreza / cualquier azar) |
+| **EMEA** | una **APUESTA** — sólo si alguien apuesta SOBRE ella | **ninguno para el premio** | Reguladores nacionales. **Sin figura de esport.** Bélgica: basta con que el premio **tenga valor para el jugador** |
+| **APAC (Japón)** | un **PREMIO DE VENTA** (景品) | **¥100.000** cuando organiza el *publisher* (estado actual **en disputa, se imprime la discrepancia**) | **JeSU**, cuerpo **privado**, vía **Pro License** |
+| **LATAM (Brasil)** | **no se alcanza** | — | **Decreto 13.138/2026: `prêmio` = 0, `premiaç` = 0, `aposta` = 0** (texto primario) |
+
+### 🥇🥇🥇 Los tres resultados que ordenan el pass
+
+1. **El permiso específico de esport existe, y lo da un PRIVADO en las dos
+   regiones que lo tienen — y en 2026 DESREGULÓ.** Riot sustituyó su sistema por
+   niveles por **una licencia única de competición comunitaria** (LoL ago-2026,
+   VALORANT jun-2026) y **retiró el tope de 10.000 USD por organización y año**
+   junto con los topes de cuota. JeSU emite la **Pro License** japonesa. 📌 **En
+   55 cycles esta KB midió reguladores apretando; este mide a un privado
+   AFLOJANDO, y el cumplimiento que hay que construir es contra un *rulebook* que
+   puede cambiar sin período transitorio.**
+2. **El tier abierto se detiene exactamente donde empieza el dinero.** Estructura
+   (llaves, emparejamiento): permisiva, viva, MIT. Dinero (bolsa, custodia, pago,
+   retención): **cero piezas permisivas mantenidas**, con `prize pool escrow` = 0
+   y tres controles positivos. **Misma frontera que el 791 : 1 del cycle 54, en
+   otro eje: ALGORITMO contra RESPONSABILIDAD.**
+3. **Brasil resuelve por DEFINICIÓN lo que los demás litigan.** El art. 18 del
+   Decreto 13.138 exige *«critérios de resultado previamente estabelecidos»* —
+   **el ancla de destreza escrita dentro de la definición** — y la sanción por
+   cruzar a la apuesta **no es multa sino PÉRDIDA DEL SUBSIDIO**. 🥇 **Y el
+   primario DESACTIVA una alarma que la fuente secundaria creaba** (ver el bloque
+   LATAM): el ancla de la exclusión es la **apuesta**, no el premio, así que un
+   torneo premiado sin apuesta **no** queda fuera del Marco Legal.
+
+### 🔵 Posicionamiento para una propuesta de estudio, en una frase por región
+
+- **North America:** el entregable no es software de torneo, es un **motor de
+  reglas por estado** más el **expediente fiscal** (1099 + retención del 24 %).
+  **Canadá sigue ausente: hueco declarado.**
+- **EMEA:** el riesgo **no nace del premio sino de que un tercero apueste sobre
+  él** ⇒ el cumplimiento **se vigila, no se diseña**.
+- **APAC:** el trabajo es de **ingeniería de financiación** (cuotas a gastos,
+  bolsa a patrocinio) y de **gestión de licencia y visado**. **Corea y China:
+  no medido, hueco declarado.**
+- **LATAM:** es la **única región donde un torneo premiado puede ENTRAR en un
+  régimen de fomento en vez de salir de él**, y el camino es **Sinesp + el
+  criterio de resultado previo del art. 18**. **Es la propuesta más limpia de
+  las cuatro.**
+
 ## 🔴 Lo que cambió — pass cycle 55 (2026-12-17): **el plano de LA LUZ QUE DISPARA es el primero en que la HERRAMIENTA existe y el DEBER no — y los cuatro instrumentos regionales mandan sobre cuatro OBJETOS distintos, ninguno de los cuales es el juego**
 
 Los 54 cycles anteriores midieron planos con la misma forma: **un deber con
@@ -2067,6 +2123,39 @@ declaración pública, no medición**, y así se escribe.
 - 🔴 **Canadá: AUSENTE otra vez.** Ni un instrumento, ni un repo, ni una cifra en
   este eje. **Hueco declarado**, como en `healthcare` c44.
 
+### 🥇 El dinero del torneo — North America (added 2026-12-17, cycle 56)
+
+**La región más fragmentada de las cuatro, y la única que alcanza la bolsa como
+una LOTERÍA.** La prueba es de tres elementos —**consideration** (la cuota de
+inscripción), **premio** y **azar**— y la cuota sola **no** convierte el torneo en
+lotería: hace falta además el azar. 🔴 **Pero el umbral de azar lo fija cada
+estado:** unos aplican la **prueba de predominio de la destreza** y otros la
+**prueba de cualquier azar**, que es la que crea exposición real.
+
+🥇 **Los numerales de la región, y son de ESTADO:** **Alabama y Arkansas** exigen
+que **la bolsa sea ≥ 75 % de las inscripciones recaudadas**; **California,
+Colorado y Connecticut** piden **licencia o registro** para competiciones de
+destreza. ⚠️ **Procedencia declarada: la recopilación que lo lista tiene ≈1.170
+días, así que se publica CON SU EDAD y no como vigente.** **Arkansas HB1349
+(2023)** define «*paid esports tournament*» y a su organizador; **no se pudo
+confirmar su promulgación** y por eso se cita **como proyecto**.
+
+🔵 **La estructura de financiación decide la exposición.** Una bolsa de
+patrocinador no se parece a veinte jugadores que ponen y los dos primeros se
+reparten el bote; en los estados restrictivos **la bolsa debe venir de un tercero
+patrocinador y no de las cuotas.** 📌 **Es el único sitio del mundo donde la LEY
+empuja hacia el patrocinio, y a la vez el eslabón de CUSTODIA no tiene una sola
+pieza abierta** (ver `repos/foundations.md`).
+
+🥇 **Y el deber que SÍ es federal y SÍ tiene número es FISCAL, no de esport:** el
+umbral de declaración del **1099 subió a 2.000 USD** para pagos de **2026**
+(frente a 600), con ajuste por inflación anual, y el **24 % de retención de
+respaldo** se aplica al ganador sin identificación fiscal correcta. 📌 **En
+Norteamérica la bolsa de premios es, antes que nada, RENTA.**
+
+- 🔴 **Canadá: AUSENTE otra vez.** Ni instrumento, ni cifra, ni repo en este eje
+  — tercera vez que esta KB lo declara (cycle 55, `healthcare` c44). **Hueco.**
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -3176,6 +3265,39 @@ fuera.**
   aparece en resultados pero **no se abrió el texto del art. 183**; se cita por
   guía de la **CPS** y notas de despacho. **Contrastar antes de meterlo en un
   contrato.**
+
+### 🔵 El dinero del torneo — EMEA (added 2026-12-17, cycle 56)
+
+**La región donde la bolsa de premios NO TIENE FIGURA PROPIA, y la pregunta se
+contesta con derecho de APUESTAS.** Medido: **no existe un marco europeo de
+premio de torneo.** La UE **no tiene enfoque unificado de juego de azar** —los
+Estados miembros conservan autonomía por subsidiariedad— y **ningún** resultado
+regional aborda bolsas, cuotas de inscripción ni clasificación destreza/azar
+**para esport**.
+
+🔵 **Lo que sí hay, y es de apuesta sobre el esport, no de premio:** el regulador
+británico (**UKGC**) sostiene desde su documento de posición de 2017 que
+**apostar sobre esport es juego regulado** cuando hay dinero real o artículos con
+valor real; la **Isle of Man** cubre el esport dentro de su licencia **OGRA**
+única; y **Portugal lo prohíbe**, porque su regulador sólo autoriza deportes y
+competiciones listados.
+
+🥇 **El análogo más cercano al premio es la mecánica de azar, y en 2026 se movió:**
+el **Tribunal Supremo austríaco** resolvió el **28-ene-2026** que las cajas de
+botín de FIFA **no son juego de azar**. El **Tratado Interestatal alemán** exige
+los tres elementos (apuesta de «activos no insignificantes», premio con valor
+monetario real y **resultado por azar**); **Bélgica es el más estricto**: el
+premio **no necesita ser «dinero o su equivalente»**, basta con que **tenga valor
+para el jugador**.
+
+⚠️ **Contexto de reforma, declarado como contexto:** la prohibición sueca de
+juego a crédito entró en vigor en **mayo de 2026** y la revisión del **GlüStV**
+alemán vence en **diciembre de 2026**.
+
+📌 **La consecuencia operativa para un estudio: en EMEA el riesgo del torneo no
+nace del premio sino de QUE ALGUIEN APUESTE SOBRE ÉL, y eso lo decide un tercero
+que el organizador no controla.** El cumplimiento, por tanto, **no se diseña: se
+vigila.**
 
 ### APAC
 
@@ -4338,6 +4460,41 @@ mundo gobierna la capa equivocada.**
   en vigor desde ene-2026, ley nacional de IA de Vietnam prevista para
   mar-2026) **no toca fotosensibilidad.** Hueco declarado.
 
+### 🥇🥇 El dinero del torneo — APAC (added 2026-12-17, cycle 56)
+
+**La única región del mundo con una licencia específica de esport — y la emite un
+cuerpo PRIVADO.** Japón es además **la única de las cuatro con un NUMERAL sobre
+el premio**, y el numeral no viene de derecho del deporte ni del juego de azar:
+viene de la **Ley de Primas y Representaciones** (景品表示法), que trata el premio
+como **incentivo de venta**.
+
+🥇 **El numeral:** la Ley de Primas **limitó el premio a ¥100.000** (~672 USD)
+**cuando el torneo lo organiza el propio *publisher***. ⚠️ **Las fuentes
+discrepan sobre su estado actual y la discrepancia se imprime en vez de
+promediarse:** una dice que la regla **se ha relajado**; otra, que la agencia de
+consumo **revisó su opinión anterior** y considera **legales** los torneos con
+premio por encima de ¥100.000; una tercera, que la interpretación **sigue en
+discusión**. 📌 **Lo que no está en disputa es el MECANISMO: el premio se mide
+como prima de venta, así que el tope depende de QUIÉN ORGANIZA, no de cuánto se
+premia.**
+
+🥇 **La licencia:** la **JeSU Pro License** es la vía por la que un jugador cobra
+premio tratándolo como **remuneración** en lugar de prima; existe además una
+**licencia junior** cuyos términos **no se pudieron leer** (hueco declarado).
+🔴 **Y hay requisito de VISADO**: un jugador no japonés puede necesitar
+autorización para cobrar premio en Japón (reglamento de **CAPCOM CUP 13**, 2026).
+
+🔴 **El riesgo estructural de la región:** si las **cuotas de inscripción
+alimentan la bolsa**, el evento **puede tratarse como juego de azar**. La
+solución de mercado es que **las cuotas cubran sólo gastos operativos y la bolsa
+la financie el patrocinio.** 📌 **Es la MISMA ingeniería que exigen los estados
+restrictivos de EE. UU., llegando por una doctrina completamente distinta.**
+
+⚠️ **Corea y China: NO MEDIDO.** La única fuente es una tabla comparativa
+secundaria y sin citar («Corea largamente no restringida, **KeSPA** desde 2000,
+esport reconocido como deporte formal; China regulada por el Estado, con límites
+horarios para menores»). **No se publica como medición: se publica el hueco.**
+
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -5499,6 +5656,77 @@ referencia; en plazo de supresión, no tiene cifra.
   MÁS CORTO de los mercados donde vende** — normalmente **el mes del RGPD**. ⇒
   **Se diseña contra EMEA y se cumple en todas partes.**
 
+
+### 🥇🥇🥇 El dinero del torneo — LATAM (added 2026-12-17, cycle 56) — **TEXTO PRIMARIO LEÍDO, Y DESMONTA LA ALARMA QUE LA FUENTE SECUNDARIA CREABA**
+
+🔴 **Deuda saldada: el cycle 55 no escribió bloque LATAM** pese a que su propio
+resultado nº 2 nombraba a Brasil como el único instrumento específico de
+videojuego. **Aquí está, y con texto primario.**
+
+**Procedencia declarada.** Los hosts normativos siguen rechazados por política de
+red (`planalto.gov.br`, `in.gov.br`, `gov.br`: **403 `connect_rejected`**), así
+que el texto se leyó por **espejo de GitHub con procedencia declarada**:
+[`Licitei/leis`](https://github.com/Licitei/leis) (**MIT**, 65 ★, rama `main`,
+empuje 2026-12-17), ficheros leídos por `raw.githubusercontent` con
+`-w '%{http_code}'` → **200**:
+
+- `federal/br-federal-lei-2024-05-03-14852.md` — **19.911 B, `sha256₁₂ 41ad0cb14b13`**
+- `federal/br-federal-decreto-2026-10-14-13138.md` — **18.205 B, `sha256₁₂ 2832b1fab6d8`**
+
+El fichero enlaza las URN oficiales (`normas.leg.br`). 🔵 **El texto de ley en
+Brasil no es obra protegida (Lei 9.610, art. 8º, I), así que el espejo MIT no
+arrastra el defecto que `enterprise` p56 halló en `manfredjr/legal-br`** (repo
+MIT republicando contenido CC BY-ND sin declararlo).
+
+🥇🥇🥇 **LO QUE DICE EL DECRETO, Y ES EL RESULTADO DEL PASS.** **Decreto
+13.138/2026, art. 18** (14-oct-2026): *«Os esportes eletrônicos constituem
+manifestação esportiva de natureza competitiva, realizada individual ou
+coletivamente mediante a utilização de jogos eletrônicos, **segundo regras e
+critérios de resultado previamente estabelecidos**»*. **Art. 19**: esas
+organizaciones **pueden integrar el Sistema Nacional do Esporte (Sinesp)**, y el
+Ministerio del Deporte promueve su integración en políticas de formación,
+competiciones, **integridad**, inclusión y accesibilidad.
+
+📌 **La cláusula «critérios de resultado previamente estabelecidos» es el ANCLA
+DE DESTREZA escrita EN LA DEFINICIÓN.** Norteamérica litiga el predominio de la
+destreza estado a estado; Japón lo rodea con una licencia; EMEA ni lo plantea.
+**Brasil lo resuelve por definición, y una definición se IMPLEMENTA mientras que
+una prueba caso a caso sólo se gana.** 🔵 **Misma forma que `enterprise` p56
+halló en la Res. ANPD 18/2024: Brasil resuelve con ESTRUCTURA lo que otros
+dejan al reloj o al litigio.**
+
+🔴🔴 **Y AHORA EL RECUENTO, QUE ES LO QUE SÓLO EL PRIMARIO PODÍA DAR.** Sobre el
+decreto entero: **`prêmio` = 0 · `premiaç` = 0 · `aposta` = 0** · `torneio` = **1**
+(dentro del parágrafo único del art. 18) · `Sinesp` = 2 · `integridade` = 1 ·
+`menor|adolescente` = 3. ⇒ 🥇 **El único instrumento del mundo que reconoce el
+esport como manifestación deportiva NO MENCIONA EL PREMIO NI UNA VEZ.** Regula
+el DEPORTE y calla sobre el DINERO.
+
+🥇🥇 **LA AUTOCORRECCIÓN, y es la más importante de este pass.** Una fuente
+secundaria describe la Lei 14.852 como excluyendo del concepto de juego
+electrónico *«cualquier juego con apuesta, premios en activos reales o virtuales
+o resultado aleatorio»*. **Leído así, todo torneo con premio en metálico quedaría
+fuera del Marco Legal** — y eso fue lo primero que este pass creyó. **El texto
+primario (art. 3º, parágrafo único) dice otra cosa:** *«qualquer tipo de jogo que
+ofereça **algum tipo de aposta**, com prêmios em ativos reais ou virtuais, ou que
+envolva resultado aleatório ou de prognóstico, não são considerados jogo
+eletrônico»*. **El ancla es la APUESTA**, y `com prêmios em ativos reais ou
+virtuais` **califica a la apuesta**: no es un disparador autónomo. ⇒ 🥇 **Un
+torneo con premio, sin apuesta y sin resultado aleatorio, NO está excluido.**
+📌 **La fuente secundaria creaba una alarma que el primario DESACTIVA. Es la
+primera vez en esta KB que leer el primario quita un riesgo en vez de añadirlo.**
+
+🔵 **La sanción real, y no es una multa:** el mismo parágrafo veda a las empresas
+y profesionales de esas actividades **beneficiarse de cualquier ventaja definida
+en la Ley**. ⇒ **Cruzar hacia la apuesta no vuelve el torneo ilegal: lo deja sin
+los incentivos** (Rouanet-games, crédito del FSA, los **R$ 200 millones de
+Finep** del FNDCT que el decreto moviliza). 📌 **El castigo es PERDER EL
+SUBSIDIO — el instrumento más suave de las cuatro regiones y, por eso mismo, el
+más fácil de cumplir para un estudio.**
+
+⚠️ **Lo no medido en la región:** **ni la Lei ni el Decreto traen fiscalidad**
+(`imposto` = 0, `retenção` = 0 en la Lei). La retención sobre el premio vive en
+la legislación tributaria general, **que no se leyó**. Hueco declarado.
 
 ### Global
 

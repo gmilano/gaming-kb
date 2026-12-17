@@ -3059,3 +3059,57 @@ requisitos de certificación de ninguna de las tres plataformas de consola —no
 públicos sin acuerdo de confidencialidad— así que **«la certificación exige
 prueba de destello» es INFERENCIA desde la declaración pública de Microsoft, no
 medición.** Se escribe como inferencia.
+
+## 🆕 cycle 56 (2026-12-17) — el tier de **plataforma donde puede VIVIR el dinero de un torneo**: cinco zonas de aterrizaje alojables, **ninguna de videojuegos**, y el **duodécimo veredicto que esta página no había tenido: la zona de aterrizaje correcta es un ERP, y el obstáculo no es técnico ni de licencia sino que el torneo NO SABE QUE ES UN PROVEEDOR**
+
+### Las cinco zonas de aterrizaje, con licencia y rama medidas
+
+| Plataforma | ★ | Licencia | Rama | Empuje | Qué parte del plano absorbe | Veredicto |
+| --- | --- | --- | --- | --- | --- | --- |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | 42.244 | **GPL-3.0** | 🔴 **`develop`** | 2026-12-17 | **Proveedores, pagos, retención y libro mayor.** El ganador del plano: un premiado **es un proveedor** y un ERP ya sabe pagar a proveedores en N países | 🥇 **La mejor, y es de gestión empresarial** |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | 56.554 | 🔴 **NOASSERTION** | 🔴 **`20.0`** | 2026-12-17 | Lo mismo, con más módulos | ⚠️ **Licencia sin resolver por el clasificador** (LGPL/OEEL partido por edición): **leer antes de prometer** |
+| [`getlago/lago`](https://github.com/getlago/lago) | 11.004 | **AGPL-3.0** | `main` | 2026-12-17 | **Constitución y contabilidad de la bolsa**, eventos de pago | 🔵 Madura. **AGPL ⇒ servicio separado** |
+| [`firefly-iii/firefly-iii`](https://github.com/firefly-iii/firefly-iii) | 25.518 | **AGPL-3.0** | `main` | 2026-12-17 | Movimientos y conciliación de la bolsa | 🔵 Para el expediente, no para pagar |
+| [`akaunting/akaunting`](https://github.com/akaunting/akaunting) | 10.389 | 🔴 **NOASSERTION** | 🔴 **`master`** | 2026-12-17 | Contabilidad pequeña, multi-empresa | ⚠️ Licencia sin resolver |
+
+🔴 **Tres de las cinco no están en `main`** (`develop`, `20.0`, `master`) y
+**tres de las cinco no resuelven licencia en el clasificador.** 📌 **En el tier
+de plataforma de este plano, el `spdx_id` falla más que acierta: 2 limpias de 5.**
+
+### 🥇 El veredicto, dicho sin adornos
+
+En los 55 cycles anteriores el obstáculo de la zona de aterrizaje fue siempre
+**la licencia** (copyleft), **la capacidad** (no existe la pieza) o **el
+departamento** (la opera otro, cycle 50). **Aquí es otro y es nuevo:**
+
+📌 **La zona de aterrizaje correcta ya existe, es madura, hay cinco, y el
+problema es que el organizador de un torneo amateur NO SE VE COMO UNA EMPRESA
+QUE PAGA A PROVEEDORES.** Se ve como alguien que «reparte la bolsa». ⇒ **El
+trabajo de estudio no es construir software: es RECATEGORIZAR el acto.** Un
+premio pagado desde un ERP trae, sin escribir una línea: identidad del
+beneficiario, retención, comprobante, trazabilidad y libro de auditoría —
+exactamente los cuatro eslabones que el tier abierto de torneos no tiene.
+
+### 🔴 Lo que NINGUNA plataforma del tier cubre, y es la mitad facturable
+
+1. **La custodia de la bolsa hasta el final del torneo.** Ninguna de las cinco
+   es un depositario. En los estados restrictivos de EE. UU. **la ley empuja
+   justo ahí** (bolsa de patrocinador tercero, no de cuotas) y **no hay pieza
+   abierta de depósito**.
+2. **La decisión de si el torneo es legal donde está el JUGADOR**, no donde está
+   el organizador. Es la pregunta cara y **ninguna plataforma la responde**.
+3. **El permiso del *publisher*.** Ninguna de las cinco sabe que existe un
+   *rulebook* de Riot o una Pro License de JeSU. **Y es el permiso que de verdad
+   se necesita** (`2056g-R2`).
+4. **El menor de edad.** Tres menciones a menores en el decreto brasileño, cero
+   piezas en el tier. **Hueco declarado.**
+
+### 🟡 El mercado propietario a desplazar
+
+**Toornament**, **Challonge**, **Battlefy** y **start.gg** (todos propietarios)
+ocupan la estructura, y **payouts.com**, **Tipalti** y **Trolley** ocupan el
+pago. 📌 **La frontera comercial coincide EXACTAMENTE con la frontera del tier
+abierto medida en `repos/foundations.md`: los propietarios de estructura tienen
+competencia abierta y MIT; los de pago NO TIENEN NINGUNA.** Por eso el pago es
+donde el proveedor cobra, y por eso es donde el estudio no puede prometer
+sustitución sin construir.

@@ -7796,3 +7796,100 @@ analizan un vídeo o una captura **ya grabada**. Para un juego —donde el deste
 nace de la combinación de efectos, HDR y la acción del jugador, y no existe
 «el vídeo final»— eso significa que **el plano entero mide el ENSAYO y no la
 FUNCIÓN**. Es el hueco de la `Receta 203`.
+
+## 🆕 cycle 56 (2026-12-17) — el plano de **EL DINERO DEL TORNEO**: la capa agéntica **existe para la ESTRUCTURA y no existe para el DINERO**, y el permiso lo da un *publisher*
+
+**Todas las filas: `owner/repo` real, licencia de `search/repositories` y rama
+por defecto PEDIDA antes de leer bytes.** 🔴 **Ninguna fila es cabecera ni
+ejemplo.** Donde un tier está vacío **se escribe el cero y se dice qué se buscó**,
+que es la regla de esta KB desde el cycle 32.
+
+### 🧩 Tier 1 — **la ESTRUCTURA del torneo**: permisivo, vivo y suficiente
+
+Siete piezas reales. **Es el único tier sano del plano.**
+
+| Pieza | ★ | Licencia | Rama | Último empuje | Qué hace, y qué NO |
+| --- | --- | --- | --- | --- | --- |
+| [`slashinfty/tournament-organizer`](https://github.com/slashinfty/tournament-organizer) | 57 | **MIT** | `main` | 2026-10-12 | Biblioteca JS para **correr** torneos: eliminación simple/doble, suizo, round-robin. **La más viva del tier.** No toca dinero |
+| [`MohOulabi/react-brackets`](https://github.com/MohOulabi/react-brackets) | 159 | **MIT** | `main` | 2026-11-20 | Llaves para React y React Native, simple y doble eliminación. **Presentación**, no cálculo |
+| [`teijo/jquery-bracket`](https://github.com/teijo/jquery-bracket) | 499 | **MIT** | `master` | 2023-07-30 | La más estrellada del tier y **la más quieta: 3 años sin empuje.** Se cita por peso histórico, **no se recomienda para obra nueva** |
+| [`Heroyt/tournament-generator`](https://github.com/Heroyt/tournament-generator) | 65 | **MIT** | `master` | 2025-07-24 | Clases PHP para generar múltiples tipos de llave y calendario |
+| [`kosmotive/tournaments`](https://github.com/kosmotive/tournaments) | 21 | **MIT** | `master` | 2025-11-24 | Gestión de torneos web sobre **Django** — la única del tier con modelo de datos y panel ya hechos |
+| [`johnridesabike/coronate`](https://github.com/johnridesabike/coronate) | 179 | MPL-2.0 | `master` | 2026-11-22 | Emparejamiento **suizo** de ajedrez. **Copyleft de fichero**: usable como servicio, revisar antes de embeber |
+| [`BieremaBoyzProgramming/bbpPairings`](https://github.com/BieremaBoyzProgramming/bbpPairings) | 118 | 🔴 **NOASSERTION** | `master` | 2026-07-31 | Motor de emparejamiento suizo que implementa el sistema **Burstein**. **El clasificador no resuelve su licencia: hay que leer el fichero antes de tocarlo** |
+
+### 🎮 Tier 2 — **la plataforma de esport como tal**: existe, es poca, y la que se declara «open source» es COPYLEFT
+
+| Pieza | ★ | Licencia | Rama | Último empuje | Nota |
+| --- | --- | --- | --- | --- | --- |
+| [`CraazzzyyFoxx/overwatch-tournaments`](https://github.com/CraazzzyyFoxx/overwatch-tournaments) | 47 | 🔴 **NOASSERTION** | `master` | **2026-12-07** | **La única pieza de esport específico viva del plano**: plataforma multi-inquilino para correr torneos de Overwatch. **Sin licencia resuelta ⇒ no adoptable tal cual** |
+| [`etournity/etournity`](https://github.com/etournity/etournity) | 31 | **GPL-3.0** | `main` | 2025-12-17 | Se anuncia como *«Esports Tournament Platform. Fast. Easy. Open-Source.»* 🔴 **Empuje de hace exactamente un año** y **GPL-3.0**: no sirve de base propietaria |
+| [`SeanFranklin/hemaScorecard`](https://github.com/SeanFranklin/hemaScorecard) | 31 | 🔴 **NONE** | — | 2026-12-06 | Gestión y marcador de torneos (HEMA). Vivo, **y sin concesión alguna** |
+
+### 💸 Tier 3 — **EL DINERO**: el tier que este pass vino a medir, y está **VACÍO**
+
+🔴 **Cero repos permisivos, mantenidos y en plano.** No es una impresión: es un
+censo con controles positivos en la misma sesión (2026-12-17).
+
+- `prize pool escrow in:name` → **`total_count` = 0**
+- Controles positivos corridos en la misma sesión: `prize pool` **107** ·
+  `tournament payout` **11** · `esports tournament` **407** · `tournament
+  bracket` **613**. ⇒ **El cero es del mundo, no del instrumento.**
+- **Los 11 de `tournament payout` son calculadoras de REPARTO.** Ninguna paga,
+  ninguna retiene impuesto, ninguna custodia fondos. La menos mala:
+  [`alexqfredrickson/tournament-payout-generator`](https://github.com/alexqfredrickson/tournament-payout-generator)
+  (★1, **GPL-3.0**, 2024-05-10) — genera estructuras de reparto para Google
+  Sheets. **El nº 1 del censo es de *Daily Fantasy Sports* y el nº 9 dice
+  «poker, lottery etc.»**: ver `2056g-R4`.
+
+📌 **La frase para el cliente, y es literal: el software que decide QUIÉN GANA
+está resuelto y es MIT; el software que decide QUE COBRE no existe en abierto.**
+
+### 🤖 Tier 4 — **lo agéntico que sí se puede componer**, aunque **ninguno es de videojuego**
+
+🔴 **Aviso de censo, porque la cabeza de este eje está podrida:** de los cinco
+primeros de `payout automation in:name,description` (126), **el nº 1 con 289 ★
+(`Sfedfcv/redesigned-pancake`) es una PÁGINA DE DOCUMENTACIÓN DE GITHUB
+RASPADA**, no software; y en `kyc verification` (2.251) el de 85 ★
+(`Rastaman4e/-1`) es **el texto de los TÉRMINOS DE USO de NiceHash**. **Se
+publican sólo las filas que son software de verdad.**
+
+| Pieza | ★ | Licencia | Rama | Empuje | Papel en el plano |
+| --- | --- | --- | --- | --- | --- |
+| [`getlago/lago`](https://github.com/getlago/lago) | 11.004 | **AGPL-3.0** | `main` | **2026-12-17** | Motor de facturación y monetización. **La única pieza madura capaz de llevar el libro mayor de una bolsa.** 🔴 AGPL: servicio separado o acuerdo comercial |
+| [`n8n-io/nod`](https://github.com/n8n-io/nod) | 7.688 | **Apache-2.0** | `main` | **2026-12-17** | Agente de propósito general con su propio ordenador. **Apache-2.0 de verdad** — al contrario que su hermano (abajo) |
+| [`DoubangoTelecom/KYC-Documents-Verif-SDK`](https://github.com/DoubangoTelecom/KYC-Documents-Verif-SDK) | 79 | 🔴 **NONE** | — | **2026-12-13** | Reconocimiento y verificación de documentos de identidad. Vivo y **sin concesión**: se cita como referencia, **no como dependencia** |
+| [`DougButdorf/TaxClaw`](https://github.com/DougButdorf/TaxClaw) | 7 | **MIT** | — | 2026-11-17 | Extracción local de documentos fiscales. **Pequeño, pero es lo único permisivo del eje fiscal** |
+| [`yishengliuname/excel-data-toolbox-ai`](https://github.com/yishengliuname/excel-data-toolbox-ai) | 4 | **Apache-2.0** | — | **2026-12-12** | Conciliación local de pedidos y **payouts** en Excel. Permisivo y vivo |
+| [`heroiclabs/nakama`](https://github.com/heroiclabs/nakama) | 13.896 | **Apache-2.0** | `master` | 2026-12-15 | *Backend* de juego: identidad, grupos, *leaderboards*. **Donde aterriza el torneo**; ya estaba en esta KB y se re-mide aquí |
+
+🔴 **LA TRAMPA DEL EJE, y es de 214.477 ★:**
+[`n8n-io/n8n`](https://github.com/n8n-io/n8n) resuelve a **`NOASSERTION`** (rama
+`master`) — *Sustainable Use License*, **no es OSI-permisiva**. Su hermano `nod`
+**sí** es Apache-2.0. 📌 **Dos repos de la misma organización, el mismo día, y
+licencias de naturaleza opuesta: el nombre de la organización no hereda
+licencia.** Misma clase de trampa que el cycle 30 catalogó con 21.159 ★.
+Idéntico aviso para [`invoiceninja/invoiceninja`](https://github.com/invoiceninja/invoiceninja)
+(10.738 ★, **NOASSERTION**, rama **`v5-stable`**).
+
+### 📐 La rama por defecto, séptimo pass consecutivo en que pedirla evita un error
+
+🔴 **De las 24 direcciones citadas en este pass, 13 NO están en `main`** —
+recuento exacto, hecho sobre la salida de `search/repositories` y no a ojo:
+
+- **`master` (10):** `teijo/jquery-bracket` · `Heroyt/tournament-generator` ·
+  `kosmotive/tournaments` · `CraazzzyyFoxx/overwatch-tournaments` ·
+  `johnridesabike/coronate` · `BieremaBoyzProgramming/bbpPairings` ·
+  `heroiclabs/nakama` · `n8n-io/n8n` · `akaunting/akaunting` ·
+  `SeanFranklin/hemaScorecard`
+- **`20.0`:** `odoo/odoo` · **`develop`:** `frappe/erpnext` ·
+  **`v5-stable`:** `invoiceninja/invoiceninja`
+- **Y una decimocuarta fuera de las citadas:** `electronicarts/IRIS-Unreal-Plugin`
+  (`master`), del racimo de diciembre.
+
+📌 **Leer `/main/` a ciegas habría dado 404 en TRECE direcciones vivas.**
+🔴 **Autocorrección antes de publicar: la primera redacción de este párrafo dijo
+«12» y omitía `hemaScorecard`.** El número se recontó con `awk` sobre la salida
+del índice y se corrigió a 13. 📌 **Un recuento escrito a mano junto a la lista
+que lo contradice es el defecto que esta KB lleva 56 cycles cazando en fuentes
+ajenas; aquí lo cazó su propia verificación de direcciones.**
