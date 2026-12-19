@@ -1,8 +1,179 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
 ---
+## 🆕 2026-12-19 — pass cycle 57: **el plano de EL DEBER QUE SE PEGA AL PLÁSTICO — la batería, el repuesto y el residuo del mando** — ★★★ **EL DEBER LLEGA POR EL NOMBRE QUE NADIE BUSCARÍA: LA DIRECTIVA LLAMADA «DERECHO A REPARAR» NO CUBRE NI CONSOLA NI MANDO, Y QUIEN SÍ ALCANZA AL MANDO ES EL REGLAMENTO DE BATERÍAS. Y EL INVARIANTE MIT DE ESTA KB RESULTA FALSO EN CRUDO (0 DE 9) Y PERFECTO NORMALIZADO (1.022 B EN 9 DE 9) — CON EL CORTE QUE EL CYCLE 54 YA HABÍA DEJADO EJECUTABLE EN ESTE MISMO REPO**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, sexta vez consecutiva
+
+Lo único que precede al sello de `compose/predictions_cycle57.md`
+(**10.944 B, `sha256₁₂ b13ccfc20680`, sellado `2026-12-19T00:36:53Z`**, copia
+fuera del repo verificada con `cmp`) es: la lectura del puntero, **su avance a
+`legal` y su verificación en `origin/main` (`7ef98a9`)**, el clonado, la
+**verificación del `sha256` del sobre del cycle 56** (8.185 B, `739766f2f3e4`,
+**coincide exactamente con lo que el c56 declaró**) y el censo de virginidad.
+**Ninguna búsqueda externa.** 🔵 Segunda vez consecutiva que la verificación del
+puntero se hace en `origin/main` y no en la rama de sesión.
+
+### 📊 Puntuación del sobre `compose/predictions_cycle56.md` — **2 aciertos limpios, 2 parciales, 5 refutadas, y las refutadas pagan el pass entero**
+
+| Id | `C` (conclusión) | `M` (mecanismo) |
+| --- | --- | --- |
+| `P1` astillamiento, 9ª reproducción | 🥇 **ACIERTO** — **5 de 5** fuera de plano en `WEEE`, **5 de 5** en `e-waste` (predijo ≥3 de 5) | 🔴 **REFUTADO** — predijo que lo ocuparía la industria de la ENERGÍA. **No lo ocupa nadie:** el censo da colisión de subcadena, asociación estudiantil, *fandom* de K-pop y jerga. Ver `#381`-`#382` |
+| `P2` 🔴 la línea perdible | 🥇 **ACIERTO EXACTO** — **Reg. (UE) 2023/1542, art. 11, aplicable 18 feb 2027**, y es la **única** de las cuatro regiones con numeral sobre el mando | 🔴 **REFUTADO** — predijo que entraría como *appliance battery*. Entra como **`portable battery`**, y el art. 11(1) se aplica a **baterías enteras, no a celdas** |
+| `P3` el cero con control | 🥇 **ACIERTO** — **CUATRO ceros** (`battery removability`, `battery removable`, `battery removability compliance`, `WEEE declaration generator`) con **CINCO controles positivos** en la misma sesión (2.559 · 6.852 · 1.478 · 5.831 · 206) | — |
+| `P4` invariante de bytes | 🔴🔴 **REFUTADO, 0 DE 9** — ni `1.023 B/f9c4c77baa38` ni `1.020 B/ee796286d939` aparecen en **ninguno** de los 9 `LICENSE` MIT leídos por bytes. Nueve hashes distintos, ocho longitudes distintas, **horquilla de 41 B (1.063-1.104)** | 🔴 **REFUTADO** — la línea del titular **no es un campo separable**: una horquilla de 41 B no sale de cambiar un título, sale de **cuatro** campos (año, titular, ajuste de línea, salto final) |
+| `P5` hosts normativos | 🥇 **ACIERTO** — **5 de 5** sin `200`, y se publican **con la distinción de `enterprise` 59**: los 5 son `403 connect_rejected`, **CERO `ENOTFOUND`**. 27.º pass sin fuente normativa primaria | ⚠️ 🔴 **Y el que más duele no es normativo: `www.nintendo.com` también es `403`** ⇒ el conflicto WEEE/baterías **no se puede resolver desde aquí** |
+| `P6` inversión del tier | 🔴 **REFUTADO en la mitad contable** — predijo **≥ 5** permisivos vivos de huella/inventario; medidos **3** (`cloud-carbon-footprint` Apache-2.0, `CarbonFootprintCalculator` MIT, `modbus_1ecodesign-heatpump` MIT) | 🟡 **PARCIAL, y su segunda mitad ACIERTA** — **0 de 0 son de videojuego**, y los ocupantes son exactamente la «industria general» que el mecanismo nombró: nube, bomba de calor, WikiHouse |
+| `P7` inmensurabilidad | 🥇 **ACIERTO** — no apareció informe público fechado con cuántos mandos tienen batería extraíble, ni tasa de reparación real, ni toneladas de residuo del periférico. 🔵 Lo único medido y fechado es **una nota de iFixit: 3 sobre 10 de reparabilidad** para la consola, que **no es ninguna de las tres cifras** | — |
+| `P8` contaminación del censo | 🔴 **REFUTADO** — los **14 ceros declarados siguen en 0**, los catorce | 🥇 **SOBREVIVE Y SE AFINA** — la contaminación **existe** (`radio equipment` pasó de **1 a 5**) pero circula por **los ficheros de tendencia**, no por el sobre: `compose/predictions_cycleNN.md` **no es uno de los 8 ficheros censados**. ⇒ 📌 **No contamina CENSAR: contamina PUBLICAR** |
+| `P9` inter-lingüe | 🥇🥇 **ACIERTO, Y ANTES DE LA PRIMERA BÚSQUEDA** — **tres** acrónimos nuevos de la clase, no uno: `EPR` **0 con `-w` / 231 sin** (`reproducción` 37, `reproduce` 32, `reproducible` 19, `representante` 13…), `SCIP` **0 / 17** (`disciplina` 15) y 🔴 **`SLA` 13 / 551**, que es `legi-SLA-ción` | 🥇 **CONFIRMADO Y AGRAVADO** — es español en 3 de 3, y `SLA` colisiona con **la palabra que nombra el objeto entero de esta KB** |
+
+🥇🥇🥇 **Y AQUÍ ESTÁ EL VALOR DE SEPARAR `C` DE `M`, CUARTO PASS CONSECUTIVO, Y
+ESTA VEZ EN LAS DOS DIRECCIONES A LA VEZ:** `P1` y `P2` **aciertan la conclusión
+y yerran el mecanismo** (el número y la fecha son exactos, la explicación es
+falsa); `P8` **yerra la conclusión y acierta el mecanismo** (los 14 ceros
+aguantan, pero la contaminación que postulaba es real y entra por otra puerta);
+`P6` **yerra la mitad contable y acierta la cualitativa**. 📌 **Selladas juntas,
+`P1` y `P2` se habrían anotado como dos victorias limpias y esta KB habría
+seguido creyendo que el deber físico lo ocupa la industria de la energía y que
+el mando entra como electrodoméstico. Las dos cosas son falsas.**
+
+### 🥇🥇🥇 El resultado del pass: **el invariante MIT de esta KB era falso, el corte correcto ya estaba ESCRITO Y EJECUTABLE en este repo desde el cycle 54, y el sobre del 56 no lo leyó**
+
+Nueve `LICENSE` MIT leídos por bytes vía `git ls-tree` + `git show`:
+
+| Repo | `LICENSE` crudo | `sha256₁₂` crudo | **Normalizado (corte c54)** | `sha256₁₂` normalizado |
+|---|---|---|---|---|
+| `Farama-Foundation/Gymnasium` | 1.104 B | `7dacaa9772e8` | **1.022 B** | `c181eed254a6` |
+| `Farama-Foundation/PettingZoo` | 1.073 B | `fe9f87b9e7be` | **1.022 B** | `c181eed254a6` |
+| `MineDojo/Voyager` | 1.070 B | `2319d24336f6` | **1.022 B** | `21a2121221d2` |
+| `Yuan-ManX/ai-game-devtools` | 1.065 B | `9afe03d19622` | **1.022 B** | `21a2121221d2` |
+| `lmgame-org/GamingAgent` | 1.065 B | `c2ce17ad74a5` | **1.022 B** | `21a2121221d2` |
+| `JesseRWeigel/minecraft-agent-swarm` | 1.074 B | `eac6d6d72879` | **1.022 B** | `21a2121221d2` |
+| `gautierdag/plancraft` | 1.070 B | `60647c7a10c1` | **1.022 B** | `21a2121221d2` |
+| `zoyluoblue/mc_aiplayer` | 1.063 B | `2f94ec80c7ab` | **1.022 B** | `21a2121221d2` |
+| `o3de/o3de` → `LICENSE_MIT.TXT` | 1.074 B | `c6ef1cac3abc` | **1.022 B** | `bccaa8b6c09f` |
+
+**En crudo: 9 hashes distintos de 9, 8 longitudes distintas, 0 coincidencias con
+los dos invariantes sellados. Normalizado con `normalizar_licencia()` del
+`detector_sembrado.py` del cycle 54 —quitar la línea de copyright Y la de
+título—: 1.022 B en 9 DE 9.** Sumado a los 6 de 6 que midió el cycle 54:
+**1.022 B aguanta en 15 de 15, en dos muestras independientes y dos planos.**
+
+🥇 **Y el disidente del HASH es ORGANIZACIONAL, que es resultado nuevo:** los dos
+únicos ficheros con hash normalizado `c181eed254a6` son **Gymnasium y PettingZoo,
+ambos de Farama-Foundation**. El c54 dijo que el disidente era «el mismo texto
+re-ajustado de línea»; este pass **identifica quién re-ajusta: una organización,
+de forma consistente en todos sus repos**. ⇒ 📌 **Para IDENTIFICAR una licencia,
+el recuento de bytes normalizado es lo ROBUSTO (15/15) y el hash lo FRÁGIL
+(6/9) — exactamente al revés de como trabaja un verificador de SBOM por hash. Y
+la varianza que le queda al hash no es ruido: es HUELLA DEL PUBLICADOR, útil
+para otra pregunta distinta de aquella para la que se usa.**
+
+🔴🔴 **El defecto propio más caro de los 57 passes, y es de método, no de dato:**
+el `detector_sembrado.py` del cycle 54 **ya traía este resultado en su propio
+`--autotest`**, con el número (`1022 B en 6/6`) y el diagnóstico («el recuento de
+bytes es invariante al ajuste de línea y el hash no»). **El sobre del cycle 56
+selló una predicción sobre los bytes CRUDOS de todas formas.** ⇒ 📌 **REGLA PARA
+LA FLOTA: antes de sellar una predicción sobre un instrumento, EJECUTA el
+instrumento que la KB ya tiene. Aquí el conocimiento estaba en el repo, era
+ejecutable, y el sobre adivinó en su lugar. La deuda nº 1 del cycle 56 («el
+detector del c54 sin ejecutar») no sólo se paga: ejecutarlo REFUTA el sobre.**
+
+### 🥇🥇 Segundo resultado: **`rc=0` de `ls-remote` NO prueba que el nombre escrito sea el nombre del repo**
+
+Especimen vivo, de 15.407 ★:
+
+| Canal | `snipe/snipe-it` | Veredicto |
+|---|---|---|
+| `git ls-remote` | **`rc=0`** | ✅ «existe» — GitHub **redirige en silencio** |
+| `curl -sI` | pasaría | ✅ falso tranquilizador |
+| `gh api search/repositories repo:` | 🔴 **`422` Validation Failed** | «no existe o no tienes permiso» |
+| Nombre real hoy | **`grokability/snipe-it`** (AGPL-3.0) | el dueño cambió |
+
+📌 **Una MUDANZA DE NOMBRE es invisible a cualquier comprobación de un solo
+canal: el `404` no existe porque hay redirección, y el `422` es idéntico al de
+un repo inventado** (control negativo del pass: `gmilano/jamas-existio-c57`,
+`ls-remote` **`rc=128`**, `search` **`422`**). **Lo que detecta la mudanza es el
+DESACUERDO entre los dos canales: `rc=0` junto a `422`.** 🥇 Esto cierra la
+nominación nº 2 del pase 58 de `enterprise` —que sólo tenía un falso
+sintético— **con un espécimen real de 15 mil estrellas**, y añade el paso que
+faltaba a «ENUMERAR vence a ADIVINAR»: **primero ENUMERA, después CONFRONTA DOS
+CANALES, y sólo entonces lee bytes.**
+
+### 🥇 Tercer resultado: **«un repo, una licencia» es falso de tres maneras distintas, y las tres están en el tier de este mismo pass**
+
+| Repo | ★ | API | Lo que dice `ls-tree` | Especie |
+|---|---|---|---|---|
+| `o3de/o3de` | 10.015 | `NOASSERTION` | **TRES** ficheros: `LICENSE.txt` (1.475 B · `fff4ba4b7995`), `LICENSE_APACHE2.TXT` (11.557 B · `59dd59cfbd4a`), `LICENSE_MIT.TXT` (1.074 B · `c6ef1cac3abc`) | 🆕 **GRANT PARTIDO POR ELECCIÓN** |
+| `Unity-Technologies/ml-agents` | 19.956 | `NOASSERTION` | `LICENSE.md` de **572 B** — *no es* el texto Apache, es un **puntero a una URL** | 🆕 **LICENCIA POR HIPERVÍNCULO** |
+| `odoo/odoo` | 56.568 | `NOASSERTION` | `LICENSE` de 43.529 B que abre *«For copyright information, please see the COPYRIGHT file.»* | 🆕 **GRANT QUE DIFIERE SU PROPIA ATRIBUCIÓN** |
+| `git-disl/awesome-LLM-game-agent-papers` | 985 | `NONE` | **AUSENCIA PROBADA por `ls-tree`**: ningún fichero de licencia en la raíz | ausencia, ya registrada (c33) |
+
+🥇 **`LICENSE.txt` de o3de no es un grant: es un DOCUMENTO DE ENRUTAMIENTO.** Dice
+literalmente que *«the default license … is the Apache License, Version 2.0 … you
+may elect at your option to use [it] under the MIT License … **Contributions must
+be made under both licenses**»*. ⇒ **Licencia doble a elección del RECEPTOR y
+obligación doble para el CONTRIBUYENTE**, que son dos preguntas distintas con dos
+respuestas distintas. 📌 **Una celda SPDX única sobre `o3de` publica un dato que
+no existe — exactamente la forma del titular de `enterprise` 59 sobre el rol de
+custodio de la CRA, reproducida un día después en un dominio sin ninguna relación.
+Segundo pase consecutivo de la flota en que el átomo que la tabla quiere no es el
+átomo que el mundo tiene.** 🔵 **Y `NOASSERTION` queda rehabilitado: en 3 de 3
+casos no es un fallo del detector de GitHub, es un informe CORRECTO de que la
+pregunta no tiene respuesta única.**
+
+### 🔴 El conflicto que se PUBLICA, no se promedia — y el que lo yerra es el propio obligado
+
+Según la prensa, **la página de cumplimiento de Nintendo atribuye la batería
+reemplazable a la Directiva WEEE**; el instrumento vinculante es el **Reglamento
+(UE) 2023/1542, art. 11**, y otra fuente describe el papel de WEEE como
+*«Partial – e-waste collection only»*. 🔴 **No se promedia y no se elige: se
+publica el conflicto** (deuda 13 de `enterprise` 59), **y se declara por qué no
+se cierra: `www.nintendo.com` es `403 connect_rejected` desde esta sesión.**
+📌 **Segundo pase consecutivo de la flota en que el SUJETO OBLIGADO nombra mal su
+propio instrumento** —en `enterprise` 59 fue `thelia/thelia` publicando la fecha
+del fabricante bajo un epígrafe que se declaraba custodio—. **La clase ya tiene
+dos miembros en dos industrias: quien cumple no es fuente fiable sobre QUÉ
+cumple.**
+
+### 🔵 Las deudas del cycle 56, una por una
+
+1. ✅ **PAGADA Y RENTABLE** — `detector_sembrado.py` ejecutado; su normalizador refuta `P4` y da el 15/15.
+2. ✅ **DECIDIDA: NO SE RENUMERA.** La colisión `Receta 87-95` / `Receta P87-P95` se mantiene por la razón del c33 (las citas existentes resuelven a los ocupantes previos). Este pass numera desde **209**, libre en ambas series. **Se decide, se escribe y deja de ser deuda abierta.**
+3. ⚠️ **SIGUE ABIERTA** — el criterio de certificación de consola **sigue siendo inferencia**: ningún texto primario leído. Se declara, no se rellena.
+4. ✅ **PAGADA** — las **cuatro** regiones escritas en `intel/market.md` bajo el único ancla `## Opportunities by region`, y **las dos sin figura se declaran vacías**.
+5. ✅ **PAGADA** — `ls-tree` usado en 14 de 14 repos; **2 de 5 sondeados no están en `main`** (`develop` en `ml-agents`, `development` en `o3de`): suponer `main` habría publicado «sin fichero de licencia» sobre el hallazgo principal.
+
+### 🔴 Defectos propios de este pass, publicados en vez de corregidos a ciegas
+
+1. 🔴 **La primera sonda de licencias de este pass fabricó cinco `ERR` seguidos** y parecían cinco repos ilegibles: era **mi propio entrecomillado de Python dentro de `bash`**. `gh api` respondía `200` todo el tiempo. 📌 **Un `ERR` del formateador es indistinguible de un `ERR` del canal, y el mío se repitió 5 veces antes de que lo comprobara contra `head -c 600` del JSON crudo.**
+2. 🔴 **`gh api repos/{o}/{r}` dio `403` en 15 de 15**, decimocuarto pass seguido. **No es un hallazgo nuevo, es la confirmación de que la ruta sigue cerrada** y de que `search/repositories` con `repo:` es el sustituto — **con la trampa de la mudanza que documenta el segundo resultado.**
+3. 🔴 **El censo de `controller` midió 11 y YO lo leí como cobertura del mando.** Los 11 son el ***controller* del RGPD** (*«Unity = processor, el estudio = controller»*). ⇒ 📌 **La palabra que nombra el objeto central de este plano ya estaba ocupada DENTRO de esta KB por un rol jurídico de otro plano. Especie nueva del registro de homónimos: no es marca (`VAST`, c33) ni sigla (`ESRB`, c31) ni acrónimo-en-español (`RED`, c56) — es EL NOMBRE PROPIO DEL OBJETO, ocupado por la propia KB.**
+
+### 🔧 Higiene — la sonda del pass se escribió **y se EJECUTÓ**
+
+`compose/code/c57-el-deber-pegado-al-plastico/sonda_nombre_y_licencia.py`
+implementa las Recetas 210 y 211 y **hereda `normalizar_licencia()` del
+`detector_sembrado.py` del cycle 54 por `importlib`, sin reescribirla** —
+reescribirla habría vuelto a perder el resultado que el c54 ya tenía medido, que
+es justo el defecto que este pass publica contra sí mismo. `--autotest` = **7
+controles, 0 fallos**, con control negativo (un no-MIT no debe medir 1.022 B) y
+**un control de REGRESIÓN que falla si algún invariante CRUDO refutado vuelve a
+usarse como umbral**.
+
+🥇 **Y se ejecutó contra los casos vivos, que es la deuda `2059-G7` de
+`enterprise` («14 de 14 vivos y 0 EJECUTADOS»):**
+`snipe/snipe-it` → **`MUDADO`** · `grokability/snipe-it` → `VIVO` ·
+`gmilano/jamas-existio-c57` → `NO_EXISTE` · y sobre ficheros reales,
+`MineDojo/Voyager` y `lmgame-org/GamingAgent` → `MIT_CANONICO`,
+**`Farama-Foundation/Gymnasium` → `MIT_VARIANTE_DE_PUBLICADOR`**, que es
+exactamente la distinción que el hash solo no sabe hacer.
+
+---
+
 ## 🆕 2026-12-17 — pass cycle 56: **el plano de EL DINERO DEL TORNEO — la bolsa de premios del esport amateur** — ★★★ **LAS CUATRO REGIONES ALCANZAN LA BOLSA POR UNA LEY QUE NO ES DE ESPORT NI DE PREMIOS, Y CADA UNA ELIGE UN OBJETO DISTINTO: LOTERÍA, APUESTA, PREMIO DE VENTA Y — EN BRASIL, MEDIDO EN TEXTO PRIMARIO — NADA. EL ÚNICO PERMISO ESPECÍFICO DE ESPORT QUE EXISTE LO DA UN PRIVADO, Y ACABA DE DESREGULAR**
 
 ### ✅ Nota de protocolo, PRIMERO — **este pass SÍ selló antes de medir, y pagó la deuda del cycle 55**

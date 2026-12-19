@@ -1,7 +1,45 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
+---
+
+## 🏆 Pass 2026-12-19 (cycle 57) — el tier de **plataforma que sabe qué aparato tienes**: seis zonas de aterrizaje alojables, **cinco copyleft y ninguna de videojuego**
+
+**Sexta vez que esta página mira «plataforma que se aloja y se personaliza», y la
+PRIMERA en que el tier abierto es utilizable y aun así NO SE PUEDE VENDORIZAR** —
+porque lo que existe no es un hueco de madurez, es un **sesgo de licencia**: el
+registro de activos abierto lo escribieron proyectos copyleft.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+|---|---|---|---|---|
+| [odoo/odoo](https://github.com/odoo/odoo) + [OCA/maintenance](https://github.com/OCA/maintenance) | ✅ | ⚠️ **LGPL-3** (`LICENSE` 43.529 B · `abc09dad5f84`) / ⚠️ **AGPL-3.0** | 56.568 / 119 | **La zona de aterrizaje más completa.** Odoo da producto, inventario y partner; `OCA/maintenance` añade **órdenes de reparación y equipos**, que es literalmente el objeto del plano. 🔴 **El módulo OCA es AGPL: el límite HTTP/RPC de Odoo NO salva a un módulo AGPL que corre DENTRO del mismo proceso.** Precedente de esta flota (`getlago/lago`, c33) ⇒ **si se personaliza, se publica.** |
+| [grokability/snipe-it](https://github.com/grokability/snipe-it) | ✅ | ⚠️ **AGPL-3.0** | 15.407 | **El registro de activos más usado del mundo.** Alta por número de serie, custodio, fecha de compra, baja. **Es el censo que un expediente WEEE necesita antes que nada.** 🔴 **AGPL ⇒ servicio separado por API, nunca fuente en un entregable propietario.** 🔴 **Y el nombre mudó de `snipe/` a `grokability/`: toda referencia vieja redirige y NO da 404.** |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | ✅ | ⚠️ **GPL-3.0** | 42.265 | ERP completo con activos y amortización. Más integrado que Odoo en contabilidad de activo fijo, con menos ecosistema de módulos. GPL-3 ⇒ mismo límite. |
+| [glpi-project/glpi](https://github.com/glpi-project/glpi) | ✅ | ⚠️ **GPL-3.0** | 6.764 | Parque + ITIL + ciclo de vida del aparato, con **inventario automático de agente**. **La más cercana a «fin de vida» de las generalistas**, y europea. |
+| [cloud-carbon-footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint) | ✅ | ✅ **Apache-2.0** | 1.058 | 🥇 **La ÚNICA permisiva del tier** ⇒ la única vendorizable. 🔴 **Y mide la huella de la NUBE, no del aparato físico.** Se tabula para marcar exactamente dónde el único permiso útil apunta al objeto equivocado. ⚠️ Sin empujes desde abr-2026. |
+| [WEEE-Open/tarallo](https://github.com/WEEE-Open/tarallo) | ✅ | ⚠️ **AGPL-3.0** | 20 | 🥇 **La única del mundo medida que gestiona residuo electrónico REAL** — inventario de una asociación que recupera y reacondiciona aparatos. **20 estrellas.** Se tabula porque el tamaño del único proyecto en plano **es el dato**. |
+| **Sphera · Assent · los 27 portales WEEE nacionales** | ⛔ **No** | Propietario / administrativo | — | **Los incumbentes del plano.** El cumplimiento de materiales y la declaración de residuo son **producto cerrado o trámite estatal**; no hay contraparte abierta que desplazar. |
+
+### 🔴 Lo que NINGUNA vertical cubre, y es lo que decide la conformidad
+
+Las seis alojables **saben qué aparato existe y qué le pasó**. Ninguna responde:
+
+1. **¿La batería sale con herramientas comunes?** — el art. 11 es un requisito de
+   **DISEÑO**, y no hay software que lo compruebe: se comprueba con un
+   destornillador.
+2. **¿Qué SKU va a qué región?** — la respuesta real del mercado es
+   **un modelo distinto para la UE** (Pro Controller `BEE-008(-01)`, 897 mAh).
+3. **¿A qué registro nacional se declara?** — WEEE está transpuesta 27 veces.
+4. **¿Y el dato que queda dentro del aparato?** — único texto medido que lo
+   obliga: **Brasil, Decreto 10.240/2020, art. 31**.
+
+📌 **Para una propuesta de estudio, la frase honesta es ésta: el tier abierto
+resuelve el INVENTARIO y no toca la CONFORMIDAD, y además está licenciado de
+forma que obliga a entregarlo como servicio y no como código.** La oportunidad de
+Globant no es construir el registro —ya existe cinco veces— sino **la capa de
+dictamen por encima**, que es donde no hay nada y donde la licencia no estorba.
+
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — el tier de **plataforma que paga al creador**: cinco zonas de aterrizaje alojables, y **ninguna es de videojuegos**

@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
@@ -30,6 +30,105 @@ updated: 2026-12-17
 > numérico**, y aquí además `## P…` **no es el formato de este fichero** (es
 > `## 🆕 Receta …`). La sonda correcta es:
 > `grep -oE 'Receta P?[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n | tail -1`
+
+## 🆕 Receta 209: **El dictamen de extraibilidad del periférico** (EMEA) — el entregable no es software, es un ÁRBOL DE DECISIÓN sobre un destornillador
+
+**Para quién:** estudio, editor o fabricante de accesorio que vende un periférico
+con batería en la UE. **Aplica aunque la empresa sea de EEUU o de LATAM:** el
+ámbito lo fija la **puesta en el mercado de la UE**, no el domicilio.
+
+**Por qué no se puede comprar hecho:** medido en este pass,
+`battery removability in:name` = **0**, `battery removable` = **0** y
+`WEEE declaration generator` = **0**, con cinco controles positivos en la misma
+sesión. **No existe un solo repo que modele el art. 11.**
+
+**Cómo se arma, con las piezas concretas de este pass:**
+
+1. **Registro del aparato** — [grokability/snipe-it](https://github.com/grokability/snipe-it)
+   (AGPL-3.0, 15.407 ★) **como servicio separado tras su API REST**. Una fila por
+   SKU y por revisión de hardware, no por unidad. 🔴 **AGPL: no se vendoriza.
+   Y la referencia vieja `snipe/snipe-it` redirige sin dar 404 — escribir
+   `grokability/`.**
+2. **Órdenes de reparación y equipo** — [OCA/maintenance](https://github.com/OCA/maintenance)
+   (AGPL-3.0) sobre [odoo/odoo](https://github.com/odoo/odoo) (LGPL-3), **si y
+   sólo si** el cliente acepta publicar la personalización: el módulo es AGPL y
+   corre en el proceso de Odoo, así que **el límite RPC no lo salva**.
+3. **El dictamen** — se escribe, no se instala. Cuatro preguntas, en este orden:
+   (a) ¿es `portable battery` en el sentido del Reglamento? (el art. 11(1) se
+   aplica a **baterías enteras, no a celdas**); (b) ¿se puso el producto en el
+   mercado **antes del 18 feb 2027**? ⇒ **fuera de alcance**; (c) ¿cae en alguna
+   de las **derogaciones parciales** ampliadas por el acto delegado de **jul-2026**
+   (sustitución por **profesional independiente** en vez de usuario final)?;
+   (d) ¿se sostiene «herramientas comunes» con la tapa que el producto lleva?
+4. **La prueba** — 🔴 **es FÍSICA.** El criterio se verifica con un
+   destornillador y una foto fechada, no con un `assert`. El entregable de
+   software es el **expediente** que guarda esa foto junto al SKU y la revisión.
+
+**Lo que esta receta NO hace:** no decide la conformidad. **Declara el estado de
+cada SKU y deja la firma a quien pueda darla.**
+
+## 🆕 Receta 210: **El verificador de licencia que cuenta bytes en vez de comparar hashes** (Global) — y por qué un verificador de SBOM por hash se equivoca
+
+**Para quién:** cualquier estudio que tenga que decir, por contrato, bajo qué
+licencia está cada dependencia de un entregable.
+
+**El hallazgo que la motiva, medido en este pass sobre 9 ficheros `LICENSE` MIT
+reales:** los bytes CRUDOS dan **9 hashes distintos de 9** y **8 longitudes
+distintas** (horquilla 1.063-1.104 B). Un verificador que compare el `sha256` del
+fichero contra una tabla de licencias canónicas **falla en 9 de 9**.
+
+**La receta, en cuatro pasos y sin dependencias:**
+
+1. **ENUMERA, no adivines.**
+   `git clone --filter=blob:none --no-checkout --depth 1 <url>` y después
+   `git ls-tree HEAD --name-only | grep -iE 'licen[sc]|copying|notice'`.
+   🔴 **Antes, `git ls-remote --symref <url> HEAD`**: en este pass **2 de 5**
+   repos no tenían HEAD en `main` (`develop` en `ml-agents`, `development` en
+   `o3de`), y suponer `main` publica una ausencia falsa.
+2. **LEE los bytes** con `git show HEAD:<fichero>` — no `curl` sobre grafías
+   conjeturadas, que es una **lista de conjeturas con aspecto de censo**.
+3. **NORMALIZA con el corte del cycle 54** —
+   `compose/code/c54-el-censo-sembrado/detector_sembrado.py`,
+   función `normalizar_licencia()`: fuera la línea de copyright **y** la de
+   título. **Impórtala por `importlib`, no la reescribas.**
+4. **COMPARA EL RECUENTO DE BYTES, no el hash.** MIT normalizado = **1.022 B**,
+   medido en **15 de 15** (6 del c54 + 9 de éste). El hash normalizado sólo
+   acierta **6 de 9**, y los disidentes **son de la misma organización**
+   (Gymnasium y PettingZoo comparten `c181eed254a6`).
+
+📌 **La regla, y es contraintuitiva: para IDENTIFICAR una licencia el byte-count
+normalizado es lo ROBUSTO y el hash lo FRÁGIL, porque el recuento es invariante
+al ajuste de línea y el hash no. Y la varianza que le queda al hash no es ruido:
+es HUELLA DEL PUBLICADOR.** ⇒ Úsese el byte-count para la pregunta «¿qué licencia
+es?» y el hash para la pregunta distinta «¿quién la publicó?».
+
+## 🆕 Receta 211: **La sonda de nombre mudado** (Global) — cómo cazar un repo que cambió de dueño y que ningún `404` delata
+
+**Para quién:** quien mantenga una tabla de dependencias, una KB o un SBOM con
+URL de GitHub escritas a mano.
+
+**El caso medido:** `snipe/snipe-it`, 15.407 ★. `git ls-remote` ⇒ **`rc=0`**
+(GitHub **redirige en silencio**), `curl -sI` ⇒ pasaría, y
+`gh api search/repositories repo:snipe/snipe-it` ⇒ **`422`**, el **mismo código**
+que devuelve el falso conocido `gmilano/jamas-existio-c57`. **El nombre real hoy
+es `grokability/snipe-it`.**
+
+**La sonda, dos canales y una tabla de verdad:**
+
+| `ls-remote` | `search repo:` | Veredicto |
+|---|---|---|
+| `rc=0` | encuentra | ✅ **vivo y con el nombre correcto** |
+| `rc=0` | `422` | 🔴 **MUDADO** — resuelve por redirección, el nombre escrito ya no es el suyo |
+| `rc=128` | `422` | ⛔ **no existe** |
+
+**Cómo se usa:** córranse **los dos** sobre cada URL antes de escribirla, y
+**trátese el DESACUERDO como el hallazgo**, no como un fallo de canal. 🔴 **Un
+comprobador de enlaces por código HTTP no puede detectar esto nunca**, porque la
+redirección devuelve `200`/`301`, no `404`. ⇒ 📌 **Complemento obligatorio de
+«ENUMERAR vence a ADIVINAR»: primero ENUMERA, después CONFRONTA DOS CANALES, y
+sólo entonces lee bytes.**
+
+---
 
 ## 🆕 Receta 96: **El expediente DAC7 del portal de creadores** (EMEA) — el entregable NO es un cálculo, es un archivo que vive DIEZ AÑOS
 

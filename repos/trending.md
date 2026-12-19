@@ -1,8 +1,73 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
 ---
+## 🆕 2026-12-19 — pass cycle 57: **el plano del deber que se pega al plástico** — ★★★ **EL VOCABULARIO DEL DEBER FÍSICO NO LO OCUPA UNA INDUSTRIA RIVAL: NO LO OCUPA NADIE. `WEEE` ES UNA LIBRERÍA DE ARDUINO, UNA ASOCIACIÓN ESTUDIANTIL Y UN GRUPO DE K-POP; `e-waste` ES UN RESETEADOR DE IMPRESORAS EPSON. Y `right to repair in:name` = 22 CON EL PRIMERO A UNA ESTRELLA**
+
+### 📐 Censos del pass — todos con control positivo o negativo en la misma sesión
+
+| Término (`in:name`) | `total_count` | En plano, de los 5 primeros |
+| --- | --- | --- |
+| `battery removability` | 🔴 **0** | — |
+| `battery removable` | 🔴 **0** | — |
+| `battery removability compliance` | 🔴 **0** | — |
+| `WEEE declaration generator` | 🔴 **0** | — |
+| `WEEE` | **2.559** | 🔴 **0 de 5** — ver `#381` |
+| `e-waste` | **6.852** | 🔴 **0 de 5** — ver `#382` |
+| `right to repair` | **22** | 🔴 **0 de 5, y el nº 1 tiene 1 ★** — ver `#384` |
+| `digital product passport` | **108** | **2 de 5** (el nº 1, MIT, 6 ★) |
+| `material passport` | **46** | 🔴 **1 de 4** — ver `#383` |
+| `ecodesign` | **80** | 🔴 **0 de 4** — ver `#385` |
+| `battery management` | **1.478** | control positivo |
+| `carbon footprint` | **5.831** | control positivo — ver `#386` |
+| `controller battery` | **206** | control positivo |
+
+🔵 **Cuatro ceros con CINCO controles positivos en la misma sesión.** El cero
+suelto no se publica nunca: `P3` del sobre exige que el cero venga acompañado o
+que no se escriba.
+
+🔵 **Control negativo del pass, contra los dos canales que discriminan.**
+`gmilano/jamas-existio-c57`: `git ls-remote` **`rc=128`** ·
+`search/repositories repo:` **`422`**. 🔴 **Y el hallazgo es que `422` NO
+distingue inventado de MUDADO:** `snipe/snipe-it` da `rc=0` + `422`, y su nombre
+real hoy es `grokability/snipe-it`. ⇒ **Con un solo canal el control confirma;
+con dos, el DESACUERDO (rc=0 junto a 422) es lo que detecta una mudanza.**
+
+### 🔴 Serie de ruido — `#381`-`#387` (el campo compartido decía **381** y el máximo local de esta KB era **263**; se publica desde `max(381, 264)` = **381**, las DOS fuentes)
+
+| Id | Término | `total_count` | Resultado |
+| --- | --- | --- | --- |
+| `#381` | `WEEE` | **2.559** | 🔴 **0 de 5.** El nº 1 (**522 ★**) es `itead/ITEADLIB_Arduino_WeeESP8266`, una librería **Arduino para ESP8266**: `WEEE` ⊂ `WeeESP8266`. Tres de los cinco son `WEEE-Open/*`, una **asociación estudiantil** del Politecnico di Torino que tomó la sigla como NOMBRE. Y el nº 4 es `weeekly-website-fanmade`, un **fansite del grupo de K-pop WEEEKLY** |
+| `#382` | `e-waste` | **6.852** | 🔴 **0 de 5.** El nº 1 (**642 ★**) es `RxNaison/Epson-Waste-Reset`, que **resetea el contador de la almohadilla de tinta de una impresora Epson**. El nº 2 es una **lista de cajas de TV ARM** donde `e-waste` es **JERGA** de hardware barato. El nº 3 es `Waste-Wood/e-CARE`, un **dataset de razonamiento causal de ACL 2022** |
+| `#383` | `material passport` | **46** | 🔴 **1 de 4 en plano.** Los tres primeros son **boilerplate de autenticación**: `laravel-react-…-passport-redux-and-material-ui` y `react-material-passport`. ⇒ **el «pasaporte de materiales» de la economía circular colide con `Passport.js` / Laravel Passport**. El único en plano (`theopensystemslab/material-passport`, WikiHouse) tiene **2 ★ y ninguna licencia** |
+| `#384` | `right to repair` | **22** | 🔴 **0 de 5 Y EL MÁXIMO DE TODO EL CENSO ES 1 ★.** Veintidós repos, ninguno pasa de una estrella: `willsower/RightToRepair` (1 ★, sin licencia), `Alchemy-Coin/RightToRepair` (1 ★, GPL-3.0), un proyecto escolar y un EPQ de instituto. 🥇 **El movimiento de electrónica de consumo más prominente de la década tiene superficie de software ESENCIALMENTE NULA** |
+| `#385` | `ecodesign` | **80** | 🔴 **0 de 4.** El nº 1 es `frankol/ecodesign-homeassistant`, integración de **Home Assistant para una bomba de calor «EcoDesign»**, y el único MIT del censo es `modbus_1ecodesign-heatpump`. ⇒ **`EcoDesign` es una MARCA DE BOMBA DE CALOR antes que una figura regulatoria** — el homónimo de marca del c33, cuarta reproducción |
+| `#386` | `carbon footprint` | **5.831** | 🔵 **Control positivo, y es el que refuta `P6`:** de los 6 primeros sólo **2 son permisivos y vivos** (`cloud-carbon-footprint` Apache-2.0 **1.058 ★**; `CarbonFootprintCalculator` MIT 90 ★). Dos no tienen licencia, uno es GPL-3.0 y uno es un trabajo escolar **de 2018** |
+| `#387` | 🔴 **ruido PROPIO** | **551** | `SLA` sin `-w` sobre los 8 ficheros da **551** y con `-w` da **13**: la causa es **`legi-SLA-ción`**. 🥇 **En una KB cuyo objeto entero es la legislación, el acrónimo colisiona con la palabra que nombra su objeto.** Junto a `EPR` (0/231, por `reproducción`) y `SCIP` (0/17, por `disciplina`) ⇒ **tres acrónimos rotos de antemano por el español, medidos ANTES de la primera búsqueda** |
+
+📌 **`#381`-`#385` separan una clase que esta KB no tenía escrita.** El c56 ya
+había distinguido «el homónimo» de «la cabeza NO ES SOFTWARE». Aquí aparece la
+tercera: **el término regulatorio SIN PRÁCTICA DE SOFTWARE DETRÁS.** Las ocho
+reproducciones anteriores de la ley de astillamiento encontraron siempre una
+**industria adyacente** sosteniendo la palabra (energía, finanzas, salud). Esta
+no encuentra a nadie, porque **no hay nada que compita por una sigla que sólo
+vive en un boletín oficial**: lo que llena la cabeza es colisión de subcadena,
+*fandom*, jerga y marca. ⇒ 🥇 **REGLA: cuando el término del plano es una CADENA
+REGULATORIA y no un artefacto, el censo no mide ocupación — mide RUIDO DE
+ÍNDICE, y su `total_count` alto es engañoso en el sentido contrario al habitual.**
+
+### 🔵 El tier medido por bytes — 14 repos, `ls-tree` antes de leer, `ls-remote` para existencia
+
+**14 de 14 `rc=0`** en `git ls-remote` (código de salida, no `head` de tubería),
+falso conocido `gmilano/jamas-existio-c57` **`rc=128`**. **`--symref` ANTES del
+primer byte: 2 de 5 sondeados fuera de `main`** — `develop` en
+`Unity-Technologies/ml-agents`, `development` en `o3de/o3de`. 🔴 **Suponer `main`
+habría publicado «sin fichero de licencia» sobre los dos hallazgos principales de
+licencia del pass.**
+
+---
+
 ## 🆕 2026-12-17 — pass cycle 56: **el plano del dinero del torneo** — ★★★ **`prize pool` ES UN TÉRMINO DE AZAR TAMBIÉN EN EL CÓDIGO: 5 DE 5 DE LA CABEZA SON DEFI, Y LA LÍNEA PERDIBLE DEL SOBRE APOSTÓ A QUE NO Y PERDIÓ. ADEMÁS: EL DETECTOR DE SIEMBRA DEL CYCLE 54 DECLARA `LIMPIO` A 10 DE 11 DE UNA FAMILIA COORDINADA**
 
 ### 📐 Censos del pass — todos con control positivo o negativo en la misma sesión

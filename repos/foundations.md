@@ -1,7 +1,66 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
+---
+
+## 🏆 Pass 2026-12-19 (cycle 57) — fundaciones del **plano del deber que se pega al plástico**: registro de activo → inventario de materiales → huella → declaración → fin de vida
+
+**Virgen medido ANTES de abrir el plano**, sobre 55.342 líneas: `battery` **0**,
+`WEEE` **0**, `e-waste` **0**, `RoHS` **0**, `recycling` **0**,
+`repairability` **0**, `spare parts` **0**, `teardown` **0**,
+`battery removability` **0**, `2023/1542` **0**. 🔵 **Lo no virgen se declara:**
+`right to repair` **1**, `ecodesign` 3, `USB-C` 2, `radio equipment` **5 — y 4 de
+los 5 los escribió el cycle 56**.
+
+🔴 **La fundación de este plano NO EXISTE, y hay que decirlo antes de la tabla.**
+`battery removability` = **0**, `battery removable` = **0**,
+`WEEE declaration generator` = **0**, con cinco controles positivos en la misma
+sesión. **No hay un solo repo que modele la obligación del art. 11.** Lo que sí
+existe es la capa de abajo —**saber qué aparatos tienes y de qué están hechos**—
+y ésa es la que se tabula, declarando exactamente dónde deja de servir.
+
+### El tier, con licencia **byte-leída** (`ls-tree` antes de `git show`, nunca grafías adivinadas)
+
+| Repo | ★ | Licencia (bytes · `sha256₁₂`) | `pushed_at` | Papel en el plano |
+|---|---|---|---|---|
+| [odoo/odoo](https://github.com/odoo/odoo) | 56.568 | ⚠️ **LGPL-3 vía fichero que DIFIERE su atribución** — `LICENSE` 43.529 B · `abc09dad5f84`, abre *«For copyright information, please see the COPYRIGHT file.»*; API dice `NOASSERTION` | 2026-12-19 | ERP alojable: altas de producto, inventario y la base sobre la que montar una declaración de residuo. **El precedente LGPL de esta flota (`openeducat`) ya aceptó el límite.** |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | 42.265 | ⚠️ **GPL-3.0** | 2026-12-18 | ERP alternativo, con módulo de activos y amortización. 🔴 **GPL-3 ⇒ integrar por servicio separado, nunca vendorizar.** |
+| [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | 19.956 | 🔴 **Apache-2.0 POR HIPERVÍNCULO** — `LICENSE.md` de **572 B** · `21169a6cd5de`, **no es el texto de la licencia**; HEAD en **`develop`**, no en `main` | 2026-12-14 | El puente entre el juego y el modelo. **Se tabula aquí porque es la fundación de IA de videojuego más usada del mundo y su grant es una URL.** |
+| [grokability/snipe-it](https://github.com/grokability/snipe-it) | 15.407 | ⚠️ **AGPL-3.0** | 2026-12-17 | **Registro de activos de TI/hardware**: la pieza que un expediente WEEE necesita primero (qué aparatos existen, dónde y desde cuándo). 🔴 **OJO AL NOMBRE: era `snipe/snipe-it` y MUDÓ.** AGPL ⇒ **sólo por RPC.** |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12.925 | ✅ **MIT** (1.104 B · `7dacaa9772e8` · **norm. 1.022 B / `c181eed254a6`**) | 2026-12-19 | API estándar de entornos de RL de un agente. **Empujado hoy.** Fundación del tier de agentes. |
+| [o3de/o3de](https://github.com/o3de/o3de) | 10.015 | 🔴 **GRANT PARTIDO POR ELECCIÓN** — `LICENSE.txt` 1.475 B · `fff4ba4b7995` (enrutamiento), `LICENSE_APACHE2.TXT` 11.557 B · `59dd59cfbd4a`, `LICENSE_MIT.TXT` 1.074 B · `c6ef1cac3abc`; HEAD en **`development`** | 2026-12-18 | Motor 3D de la Linux Foundation. **Apache-2.0 por defecto, MIT a elección del receptor, y las contribuciones obligan a AMBAS.** |
+| [glpi-project/glpi](https://github.com/glpi-project/glpi) | 6.764 | ⚠️ **GPL-3.0** | 2026-12-18 | Gestión de activos + ITIL + inventario de parque. Alternativa europea a Snipe-IT, con más ciclo de vida y menos API. |
+| [Farama-Foundation/PettingZoo](https://github.com/Farama-Foundation/PettingZoo) | 3.571 | ✅ **MIT** (1.073 B · `fe9f87b9e7be` · **norm. 1.022 B / `c181eed254a6`**) | 2026-12-18 | API estándar multi-agente. 🥇 **Hash normalizado IDÉNTICO al de Gymnasium y distinto del canónico: la huella es de la ORGANIZACIÓN.** |
+| [cloud-carbon-footprint/cloud-carbon-footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint) | 1.058 | ✅ **Apache-2.0** | 2026-04-23 | **EL ÚNICO PERMISIVO DE TODA LA CAPA DE SOSTENIBILIDAD.** Estima kWh y CO₂e. 🔴 **Y mide la NUBE, no el plástico: es el objeto equivocado.** ⚠️ Sin empujes desde abr-2026. |
+| [WEEE-Open/tarallo](https://github.com/WEEE-Open/tarallo) | 20 | ⚠️ **AGPL-3.0** | 2026-12-14 | 🥇 **El único repo del censo que de verdad hace lo que el plano pide**: sistema de inventario de una asociación que **reacondiciona residuo electrónico real**. **20 ★.** Ancla EMEA (Politecnico di Torino). |
+
+🔵 **Once filas, once repos reales, once URL verificadas vivas (`ls-remote`
+`rc=0`) antes de escribirse.** **Mínimo de 5 superado con datos, no con relleno.**
+
+### 🔴 Lo que el tier NO cubre, y es exactamente la mitad facturable
+
+**Nueve de las once son de REGISTRO** (qué tienes, cuánto pesa, cuánto emite).
+**Ninguna responde las cuatro preguntas que deciden si el aparato es legal:**
+
+1. **¿Es la batería extraíble por el usuario final con herramientas comunes?** (art. 11, Reg. 2023/1542)
+2. **¿Entra el producto en una derogación parcial** —sustitución por profesional independiente— tras el acto delegado de **jul-2026** que añadió seis categorías?
+3. **¿Qué declaración de residuo toca, y a qué registro nacional?** (WEEE se transpone 27 veces)
+4. **¿Y qué pasa con el DATO que queda dentro?** (Brasil, Decreto 10.240/2020 **art. 31**)
+
+🔴 **Y el hueco de licencia, que es el que decide si Globant puede construir:**
+de las once, **sólo tres son permisivas** (Gymnasium MIT, PettingZoo MIT,
+cloud-carbon-footprint Apache-2.0) **y ninguna de las tres toca el objeto del
+plano**. Las cinco que sí lo tocan son **AGPL-3.0, GPL-3.0, GPL-3.0, LGPL-3 y
+AGPL-3.0**. ⇒ 📌 **La zona de aterrizaje permisiva de este plano está VACÍA. No
+es que falte madurez: es que el deber físico lo construye quien vende
+cumplimiento, y lo abierto que existe es copyleft de registro.**
+
+**Mercado propietario a desplazar, nombrado:** los portales de registro WEEE
+nacionales (uno por Estado miembro), **Sphera** y **Assent** (cumplimiento de
+materiales y minerales de conflicto), y los verificadores de pasaporte digital de
+producto, **ninguno de los cuales tiene contraparte abierta medible.**
+
 ---
 
 ## 🏆 Pass 2026-12-01 (cycle 33) — fundaciones del **plano del pago al creador**: libro mayor → rail de payout → cribado del pagado → retención → reporte

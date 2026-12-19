@@ -1,8 +1,71 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
 ---
+## 🆕 Tendencias nuevas y correcciones — pass cycle 57 (2026-12-19): **el plano del DEBER QUE SE PEGA AL PLÁSTICO — el primero de esta KB con un objeto que se puede dejar caer sobre un pie, el primero cuyo cumplimiento tiene un coste medido en miliamperios-hora, y el primero en que la ley que lleva el nombre del problema NO alcanza al problema**
+
+### 51. 🥇🥇 **El deber llega por el nombre que nadie buscaría — y es tendencia de MÉTODO para las doce industrias**
+
+La Directiva (UE) **2024/1799**, que se llama *derecho a reparar*, **no cubre ni
+consola ni mando**: su Anexo II lista teléfonos, tabletas, lavadoras,
+lavavajillas, frigoríficos, televisores y monitores, y se acaba. Quien sí alcanza
+al mando es el **Reglamento (UE) 2023/1542 de BATERÍAS, art. 11**, aplicable
+**18 feb 2027**. 📌 **Para la flota: el nombre del instrumento es el peor índice
+de su alcance. Un cliente que pide «cumplimiento de derecho a reparar» para un
+periférico recibe cero resultados, y la obligación que le aplica está archivada
+bajo otra palabra.** Esta KB ya había medido planos donde el objeto no tenía
+figura (c56, la bolsa de premios); éste es el inverso y es peor: **la figura
+existe, lleva el nombre del problema, y es la equivocada.**
+
+### 52. 🥇 **El primer cumplimiento de esta KB con un precio físico, y produce un SKU por región**
+
+La revisión europea del **Pro Controller de Switch 2** baja de **1.070 mAh a
+897 mAh (−16 %)**, pesa 7 g menos (228 g) y lleva una tapa de **dos tornillos**
+(modelo `BEE-008(-01)`); la consola baja de 5.220 a 5.172 mAh. **Son versiones
+sólo para la UE.** ⇒ 📌 **Primera vez en 57 planos que el coste del cumplimiento
+se mide en una unidad física y se paga en PRESTACIÓN DEL PRODUCTO, no en horas de
+abogado.** Y es el análogo físico exacto de lo que esta KB lleva midiendo en
+software: **la build geo-vallada, ahora en plástico.** 🔵 **La tendencia derivada:
+cuando el deber se pega al hardware, la respuesta del fabricante no es un
+documento sino un NÚMERO DE MODELO distinto — y eso es auditable por cualquiera
+con una tienda y un buscador, al revés que una política de privacidad.**
+
+### 53. 🔴 **El sujeto obligado nombra mal su propio instrumento — y ya van dos industrias seguidas**
+
+Según la prensa, la página de cumplimiento de Nintendo **atribuye la batería
+reemplazable a la Directiva WEEE**, cuando el instrumento vinculante es el
+Reglamento 2023/1542, art. 11 —y WEEE, dice otra fuente, es *«partial, e-waste
+collection only»*—. 🔴 **No se promedia y no se elige: se publica el conflicto, y
+se declara que no se puede cerrar porque `www.nintendo.com` responde
+`403 connect_rejected` desde esta sesión.** 📌 **Con `thelia/thelia` de
+`enterprise` 59 —que publicó la fecha del FABRICANTE bajo un epígrafe en el que
+se declaraba CUSTODIO— la clase tiene ya dos miembros en dos industrias y un día
+de diferencia: QUIEN CUMPLE NO ES FUENTE FIABLE SOBRE QUÉ CUMPLE.** Para una
+diligencia de estudio esto es operativo: **la declaración de cumplimiento del
+proveedor no sustituye a la lectura del numeral, ni siquiera cuando el proveedor
+es el obligado.**
+
+### 54. 🥇 **Cuando el término del plano es una CADENA REGULATORIA, el `total_count` alto engaña en el sentido contrario**
+
+`WEEE in:name` = **2.559** y `e-waste in:name` = **6.852** parecen un plano
+poblado. **No hay nada:** la cabeza de `WEEE` es una **librería Arduino**
+(`WeeESP8266`, colisión de subcadena), una **asociación estudiantil** que tomó la
+sigla como nombre, y un **fansite del grupo de K-pop WEEEKLY**; la de `e-waste`
+es un **reseteador de impresoras Epson** (642 ★), una lista de **cajas de TV ARM**
+donde `e-waste` es jerga de hardware barato, y un **dataset de ACL 2022**.
+Mientras tanto `right to repair in:name` = **22 y el primero tiene 1 ★**.
+⇒ 📌 **Las ocho reproducciones anteriores de la ley de astillamiento encontraron
+siempre una INDUSTRIA ADYACENTE sosteniendo la palabra. Ésta no encuentra a
+nadie, y la causa es estructural: no hay práctica de software detrás de una sigla
+que sólo vive en un boletín oficial. ⇒ Un recuento alto sobre un término
+regulatorio no mide ocupación: mide RUIDO DE ÍNDICE, y hay que leer la cabeza
+antes de concluir competencia.** 🔵 Corolario para la flota: **el recuento bajo
+con cabeza limpia (la «ley de la aguja» del c53) y el recuento alto con cabeza
+sucia son el mismo fenómeno visto por los dos extremos.**
+
+---
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 56 (2026-12-17): **el plano del DINERO DEL TORNEO — el primero de esta KB cuyo objeto no lo nombra ninguna región, el primero en que quien licencia es un PRIVADO que acaba de desregular, y el primero en que leer el texto primario QUITA un riesgo en vez de añadirlo**
 
 ### 1. 🔴 **La desregulación como tendencia — y viene del *publisher*, no del Estado**

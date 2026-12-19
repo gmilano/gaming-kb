@@ -1,7 +1,7 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 ## 🔴 Lo que cambió — pass cycle 56 (2026-12-17): **el plano de EL DINERO DEL TORNEO es el primero de esta KB cuyo objeto NO LO NOMBRA NINGUNA REGIÓN —las cuatro lo alcanzan por una ley de otra cosa, y la otra cosa es distinta en cada una— y el primero en que la autoridad que licencia es PRIVADA y acaba de DESREGULAR**
 
@@ -2156,6 +2156,39 @@ Norteamérica la bolsa de premios es, antes que nada, RENTA.**
 - 🔴 **Canadá: AUSENTE otra vez.** Ni instrumento, ni cifra, ni repo en este eje
   — tercera vez que esta KB lo declara (cycle 55, `healthcare` c44). **Hueco.**
 
+### 🔵 Ocho leyes de reparación, ninguna nombra una consola, y la falla viva es el EMPAREJAMIENTO DE PIEZAS — North America (added 2026-12-19, cycle 57)
+
+**No hay figura federal.** Medido en este pass: a noviembre de 2026 hay leyes de
+reparación de electrónica **en vigor en ocho estados** — Nueva York, Minnesota,
+California, Oregón, Colorado, Washington, Connecticut y Texas (los dos últimos
+entrados en vigor en **jul-2026** y **sep-2026**; Texas es el primer estado de
+mayoría republicana en aprobar una).
+
+🔴 **Ninguna de las ocho nombra una consola ni un mando.** El periférico de
+videojuego entra, si entra, como *«digital electronic product»* genérico — en
+Nueva York, los productos **de más de 10 USD** puestos a la venta en el estado
+desde el **1 jul 2023**.
+
+**La falla que de verdad se mueve en 2026 no es el acceso a la pieza: es el
+EMPAREJAMIENTO (*parts pairing*)** — que el aparato reconozca o no un repuesto no
+autorizado. **Colorado y Washington lo restringen desde el 1 ene 2026**, para
+equipos fabricados y vendidos a partir de esa fecha. 🔴 **Conflicto publicado, no
+promediado:** sobre Oregón las fuentes discrepan —una lo sitúa en equipos
+posteriores al **1 ene 2025** y otra al **1 ene 2026**— y una tercera dice que
+**en Oregón y Kansas nada es exigible antes del 1 jul 2027**. **No se elige entre
+ellas**, y la causa de que no se cierre está declarada: ningún host normativo
+primario respondió `200` en este pass.
+
+**Lo único con numeral sobre la batería** es de otra familia: **California añadió
+los productos con batería incorporada a su programa estatal de residuo
+electrónico**. Y California fija los plazos de repuesto por **precio mayorista**:
+**3 años** para 50-99,99 USD y **7 años** desde 100 USD.
+
+🔵 **Posicionamiento para una propuesta:** aquí el entregable no es conformidad de
+diseño sino **una matriz de 8 estados × (acceso a pieza / documentación /
+herramienta / emparejamiento) por SKU**, porque la obligación cambia de contenido
+en cada frontera estatal y **ninguna de las ocho habla del objeto por su nombre**.
+
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -3298,6 +3331,47 @@ alemán vence en **diciembre de 2026**.
 nace del premio sino de QUE ALGUIEN APUESTE SOBRE ÉL, y eso lo decide un tercero
 que el organizador no controla.** El cumplimiento, por tanto, **no se diseña: se
 vigila.**
+
+### 🥇 La única región con numeral sobre el mando — y la ley que lleva el nombre del problema es la que NO lo alcanza — EMEA (added 2026-12-19, cycle 57)
+
+**EMEA es la única de las cuatro regiones con una obligación numerada y fechada
+sobre la batería de un mando**, y llega por donde nadie la buscaría.
+
+| Instrumento | ¿Alcanza consola/mando? | Numeral · fecha |
+|---|---|---|
+| Directiva (UE) **2024/1799**, *«derecho a reparar»* | 🔴 **NO** — **no están en el Anexo II** (teléfonos, tabletas, lavadoras, lavavajillas, frigoríficos, televisores, monitores) | aplicable **31 jul 2026** |
+| Reglamento (UE) **2023/1542**, **art. 11** | ✅ **SÍ**, como **`portable battery`** | **18 feb 2027** |
+
+**Lo que el art. 11 dice, leído en la nota de orientación de la Comisión
+(`OJ:C_202500214`):** la obligación de extraibilidad y sustituibilidad por el
+usuario final se aplica a **baterías ENTERAS, no a celdas individuales**, y **no
+alcanza a los productos puestos en el mercado antes de esa fecha**. Un **acto
+delegado de jul-2026** añadió **seis categorías** a las derogaciones parciales, en
+las que la sustitución la hace un **profesional independiente** y no el usuario.
+🔴 **Conflicto de fecha publicado, no promediado:** una fuente da la entrada en
+vigor de ese acto delegado el **11 nov 2026**, veinte días tras su publicación;
+no se pudo contrastar contra el Diario Oficial.
+
+🥇 **La consecuencia medida, y es física:** la revisión europea del **Pro
+Controller de Switch 2** baja de **1.070 a 897 mAh (−16 %)**, pesa 228 g (−7 g) y
+lleva tapa de **dos tornillos** (`BEE-008(-01)`); la consola, de 5.220 a
+5.172 mAh. **Son SKU exclusivos de la UE.** iFixit puntúa la reparabilidad de la
+consola en **3 sobre 10**.
+
+🔴 **Y el conflicto que no se cierra:** la prensa recoge que la página de
+cumplimiento de Nintendo atribuye el cambio a la **Directiva WEEE**, no al
+Reglamento de baterías. **`www.nintendo.com` es `403 connect_rejected` desde esta
+sesión** ⇒ se publica la discrepancia y se declara por qué no se resuelve.
+
+🔵 **Lo que NO está donde se dice que está:** el plan de trabajo de ecodiseño
+**ESPR 2025-2030 (COM(2025) 187, 16 abr 2025)** **no lista consolas**; sus
+prioridades son hierro y acero, textiles, neumáticos, aluminio, muebles,
+colchones, **TIC** y productos relacionados con la energía, y las TIC entran por
+**dos medidas horizontales**, no como grupo propio. 🔴 **Una fuente secundaria
+afirmaba que «auriculares, consolas y textiles» están en el *pipeline* de
+revisión del ESPR: el texto oficial no lo sostiene, y además no se ha adoptado
+ningún acto delegado de ecodiseño ni de pasaporte digital para NINGÚN grupo del
+plan.** Se publica el conflicto y se nombra la mejor fuente.
 
 ### APAC
 
@@ -4494,6 +4568,31 @@ restrictivos de EE. UU., llegando por una doctrina completamente distinta.**
 secundaria y sin citar («Corea largamente no restringida, **KeSPA** desde 2000,
 esport reconocido como deporte formal; China regulada por el Estado, con límites
 horarios para menores»). **No se publica como medición: se publica el hueco.**
+
+### 🔴 Buscado en tres jurisdicciones y NO ENCONTRADO: APAC regula el FIN DE VIDA, no el TORNILLO — APAC (added 2026-12-19, cycle 57)
+
+🔴 **Esta región se declara VACÍA de figura de extraibilidad, y se declara en vez
+de callarse.** Se buscó en **Japón, Corea del Sur y China**, y **ninguna de las
+tres tiene un requisito de diseño sobre que la batería salga.** Lo que hay es
+recogida y reciclaje, que es el otro extremo de la vida del aparato:
+
+| Jurisdicción | Lo que sí hay | Lo que NO hay |
+|---|---|---|
+| **Japón** | Designación prevista de **baterías portátiles y aparatos similares** como *«specified recyclable items»*, con obligaciones esperadas desde el **año fiscal 2026**. 🔴 **Conflicto publicado:** una fuente secundaria dice **abril de 2026** por orden de METI; otra habla del ejercicio fiscal. No contrastado contra texto oficial — **`www.meti.go.jp` es `403 connect_rejected`** | ningún requisito de **extraibilidad por el usuario** |
+| **China** | Medidas provisionales para **baterías de vehículo eléctrico retiradas**, en vigor desde el **1 abr 2026**, con objetivos de recuperación y **pasaporte digital de batería**; los modelos de **batería intercambiable quedan excluidos** (fuente secundaria, sin contrastar). La ley de reciclaje de electrodomésticos es de **2001** y no se localizó actualización 2026 | nada sobre electrónica de consumo portátil ni sobre periférico |
+| **Corea del Sur** | Lo más reciente localizado es la **Ley de promoción de la transición a una sociedad circular, de 2024** | 🔴 **nada de 2026**; ningún requisito de extraibilidad — **`www.law.go.kr` es `403 connect_rejected`** |
+
+📌 **El resultado regional, y es una forma que esta KB no tenía escrita: APAC pone
+el deber en el VERTEDERO y EMEA lo pone en el BANCO DE DISEÑO.** Son dos
+regulaciones del mismo objeto que **nunca se cruzan**: un fabricante puede cumplir
+íntegramente en Japón y China **sin cambiar un solo tornillo**, y cumplir en la UE
+**sin recoger un solo aparato**. ⇒ **Para una propuesta de estudio, APAC no
+compra dictamen de conformidad de producto: compra TRAZABILIDAD DE RETORNO.**
+
+🔵 **Y el ancla de oferta de la región sí existe, en el otro tier:**
+[fuxiAIlab/CivAgent](https://github.com/fuxiAIlab/CivAgent) (MPL-2.0, 169 ★),
+de **Fuxi AI Lab (NetEase)** — la única pieza del tier de agentes publicada por un
+estudio de videojuego de APAC.
 
 ### LATAM
 
@@ -9350,6 +9449,46 @@ operación, no vender el arte.
 | **Inworld AI / Convai** | AI NPC (cerrado) | NPCs con voz, memoria, emoción. | Pricing por personaje o por llamada, cerrado. | SaaS |
 
 ---
+
+### 🥇 Sin figura de extraibilidad, pero con la ÚNICA obligación ya EN VIGOR, con metas numéricas y sanción — y la única del mundo que mete protección de datos dentro de un decreto de basura — LATAM (added 2026-12-19, cycle 57)
+
+🔴 **Tampoco aquí hay requisito de extraibilidad: se buscó y NO EXISTE.** Pero
+LATAM es **la única de las cuatro regiones cuyo instrumento del plano ya está en
+vigor, con metas numéricas, calendario y sanción administrativa** — mientras el
+numeral de EMEA todavía espera a feb-2027.
+
+**Brasil — Decreto 10.240/2020**, logística reversa de productos
+electroelectrónicos de uso doméstico, dentro de la PNRS:
+
+- **Portaria GM/MMA nº 1.560/2026**, publicada en el Diário Oficial el
+  **05/01/2026**, mantiene durante 2026 las metas de la **fase 2** fijadas para
+  2025.
+- Meta medida: **17 % en peso** de lo puesto en el mercado doméstico, con **año
+  base 2018**. 🔴 **Conflicto publicado, no promediado:** otra fuente afirma que
+  para equipos de hasta 240 V las metas **superan el 17 % en 2026** y suben cada
+  año hasta 2029. **No se promedian** — y no se cierra porque
+  **`www.planalto.gov.br` es `403 connect_rejected` desde esta sesión.**
+- **Sanción administrativa** por incumplimiento de metas, sin perjuicio de la
+  civil y la penal. **Obligados: fabricantes e importadores.**
+
+🥇🥇 **Y el hallazgo propio de la región, que no tiene equivalente en ninguna de
+las otras tres ni en los 56 planos anteriores: el art. 31 obliga al CONSUMIDOR a
+separar el aparato y a BORRAR SUS DATOS PERSONALES antes de desecharlo.** ⇒ 📌 **Es
+el único texto medido por esta KB en el que un deber de PROTECCIÓN DE DATOS vive
+dentro de un decreto de RESIDUOS.** Para una consola o un mando con
+emparejamiento guardado, eso convierte el contenedor de reciclaje en un punto de
+tratamiento: **el disco de la consola es un problema del responsable del dato
+también en el vertedero, y la norma que lo dice no es la ley de datos.**
+
+🔴 **México: buscado y NO ENCONTRADO.** La NOM aplicable a residuos electrónicos
+no apareció en el canal de prensa ni en el de búsqueda; **se declara el hueco en
+vez de rellenarlo con la figura brasileña.**
+
+🔵 **Posicionamiento para una propuesta:** LATAM es la región donde el entregable
+se puede facturar **hoy** y no en 2027, y su forma no es un dictamen de diseño
+sino **un expediente de metas: cuánto se puso en el mercado, cuánto se recogió,
+contra el año base 2018, con la evidencia que soporte una sanción.** Y lleva
+adosada una pieza que ninguna otra región pide: **la constancia de borrado.**
 
 ## Opportunities by region — archivo histórico (passes ≤ 24)
 

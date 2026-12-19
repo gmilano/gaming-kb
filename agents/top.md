@@ -1,7 +1,91 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-17
+updated: 2026-12-19
+---
+
+## 🔴 Lo más importante del pass 2026-12-19 (cycle 57): **el plano del DEBER QUE SE PEGA AL PLÁSTICO** —la batería, el repuesto y el residuo del mando— y la **25ª lección: «un repo, una licencia» es falso de TRES maneras, y el invariante MIT de esta KB era un artefacto de muestreo**
+
+**El plano.** Los 56 planos anteriores midieron bits, deberes, dinero, datos y
+personas. **Ninguno midió un objeto que se pueda dejar caer sobre un pie.** Censo
+de virginidad ANTES de buscar, sobre **55.342 líneas**: `battery` **0**,
+`removable` **0**, `e-waste` **0**, `WEEE` **0**, `RoHS` **0**,
+`conflict minerals` **0**, `common charger` **0**, `CE marking` **0**,
+`recycling` **0**, `takeback` **0**, `repairability` **0**, `spare parts` **0**,
+`peripheral` **0**, `teardown` **0**, `battery removability` **0**,
+`2023/1542` **0**, `appliance battery` **0**, `portable battery` **0**.
+🔵 **Lo que NO era virgen se declara en vez de revenderse:** `radio equipment`
+**5** (y **4 de los 5 los escribió el propio cycle 56**: ver `P8`),
+`ecodesign` 3, `USB-C` 2, `right to repair` **1**.
+
+🔴 **Y la trampa cazada en el censo, que es de una especie nueva:** `controller`
+daba **11** y parecía cobertura del mando. **Los 11 son el *controller* del
+RGPD** (*«Unity = processor, el estudio = controller»*, desde el cycle 22). ⇒ **No
+es homónimo de marca (`VAST`, c33), ni sigla ambigua (`ESRB`, c31), ni acrónimo
+que es palabra española (`RED`, c56): es EL NOMBRE PROPIO DEL OBJETO DEL PLANO,
+ya ocupado DENTRO de esta misma KB por un rol jurídico de otro plano.**
+
+### 🔴 El hallazgo del pass: el deber llega **por el nombre que nadie buscaría**
+
+| Instrumento | ¿Alcanza al mando? | Numeral y fecha |
+|---|---|---|
+| Directiva (UE) **2024/1799**, la llamada **«derecho a reparar»** | 🔴 **NO** — consola y mando **no están en su Anexo II** (teléfonos, tabletas, lavadoras, lavavajillas, frigoríficos, televisores, monitores… y se acaba) | aplicable desde **31 jul 2026** |
+| Reglamento (UE) **2023/1542** de baterías, **art. 11** | ✅ **SÍ**, como **`portable battery`** | **18 feb 2027** |
+
+📌 **Un cliente que pida «cumplimiento de derecho a reparar» para un periférico
+de videojuego recibe CERO; la obligación vinculante está en el reglamento de
+BATERÍAS.** Y la única consecuencia medida y fechada del plano es una pérdida de
+capacidad: **el Pro Controller de Switch 2 pasa de 1.070 mAh a 897 mAh (−16 %)**
+en su revisión europea.
+
+### El tier de agentes de IA para videojuego, con licencia **byte-leída** (9 ficheros leídos por `ls-tree` + `git show`, 1 ausencia PROBADA)
+
+| Repo | ★ | Licencia (bytes crudos · `sha256₁₂` · **normalizado c54**) | `pushed_at` | Papel |
+|---|---|---|---|---|
+| [Farama-Foundation/ChatArena](https://github.com/Farama-Foundation/ChatArena) | 1.578 | ✅ **Apache-2.0** (11.405 B · `28e6396b3ba8`) | 2025-08-11 | Entornos de **juego de lenguaje multi-agente** para LLMs. El arnés de evaluación más maduro del tier. ⚠️ Sin empujes desde ago-2025. |
+| [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) | 1.444 | ✅ **MIT** (1.065 B · `9afe03d19622` · **1.022 B**) | 2026-12-16 | Índice curado de herramientas de IA para desarrollo de juegos. **El más vivo del tier.** 🔵 Es un índice, no un ejecutable: sirve de mapa, no de pieza. |
+| [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent) | 1.018 | ✅ **MIT** (1.065 B · `c2ce17ad74a5` · **1.022 B**) | 2025-11-16 | **[ICLR 2026]** Agentes LLM/VLM que juegan, y **evaluación de modelos A TRAVÉS de juegos**. La pieza con respaldo académico fechado. |
+| [git-disl/awesome-LLM-game-agent-papers](https://github.com/git-disl/awesome-LLM-game-agent-papers) | 985 | 🔴 **SIN LICENCIA — ausencia PROBADA por `ls-tree`** (ningún fichero de licencia en la raíz de `main`) | 2026-12-07 | Compañero del *survey* de **ACM CSUR** sobre agentes de juego basados en LLM. 🔴 **985 ★ y ningún grant ⇒ se LEE, no se copia.** |
+| [fuxiAIlab/CivAgent](https://github.com/fuxiAIlab/CivAgent) | 169 | ⚠️ **MPL-2.0** (16.725 B · `1f256ecad192`) | 2025-03-17 | Agente humanoide que juega como **jugador digital** en un 4X de estrategia. De **Fuxi AI Lab (NetEase)** ⇒ **ancla APAC del tier**. MPL ⇒ copyleft POR FICHERO: se puede enlazar, no se puede modificar en silencio. |
+| [zoyluoblue/mc_aiplayer](https://github.com/zoyluoblue/mc_aiplayer) | 142 | ✅ **MIT** (1.063 B · `2f94ec80c7ab` · **1.022 B**) | 2026-09-02 | Agente autónomo que juega Minecraft **como mod Fabric del lado SERVIDOR**. 🔵 La única pieza del tier que se integra **dentro del juego** y no por encima. |
+| [JesseRWeigel/minecraft-agent-swarm](https://github.com/JesseRWeigel/minecraft-agent-swarm) | 41 | ✅ **MIT** (1.074 B · `eac6d6d72879` · **1.022 B**) | 2026-12-18 | Enjambre auto-mejorante de agentes con **LLM LOCAL**. **Empujado ayer.** Pocas estrellas, pero es el único que demuestra multi-agente local sin coste por llamada. |
+| [gautierdag/plancraft](https://github.com/gautierdag/plancraft) | 31 | ✅ **MIT** (1.070 B · `60647c7a10c1` · **1.022 B**) | 2025-11-07 | Entorno + suite de agentes para **evaluar PLANIFICACIÓN**. Útil como banco de pruebas, no como producto. |
+
+🔵 **Ocho filas, ocho repos reales, ocho URL verificadas vivas por `ls-remote`
+(`rc=0`) antes de escribirse.** No se tabuló ningún agente sin dirección git
+verificable, ni ninguna entrada de directorio comercial sin repo.
+
+🔴 **Y la advertencia de licencia que ordena el tier para Globant:** de los ocho,
+**cinco son MIT y uno Apache-2.0 ⇒ vendorizables**; `CivAgent` es **MPL-2.0**
+(copyleft por fichero) y `awesome-LLM-game-agent-papers` **no tiene grant
+ninguno**. El repo con más estrellas del tier después de los dos primeros **es
+justamente el que no se puede usar.**
+
+### 🔴 La 25ª lección: «un repo, una licencia» es falso de TRES maneras distintas
+
+No es un caso raro: **las tres aparecen en el tier de este mismo pass.**
+`o3de/o3de` tiene **tres** ficheros y su `LICENSE.txt` es un **documento de
+enrutamiento** que ofrece Apache-2.0 **o** MIT a elección del receptor y exige
+**ambas** al contribuyente; `Unity-Technologies/ml-agents` tiene un `LICENSE.md`
+de **572 B que es un hipervínculo**, no el texto; `odoo/odoo` tiene un `LICENSE`
+de 43.529 B que **difiere su atribución a otro fichero**. **Los tres salen como
+`NOASSERTION` en la API — y en los tres casos eso es CORRECTO**, porque la
+pregunta no tiene respuesta única. ⇒ 📌 **`NOASSERTION` no es un hueco del
+detector: es un informe. Tratarlo como «licencia desconocida, averíguala» es el
+error; lo que hay que averiguar es CUÁL DE LAS DOS PREGUNTAS se está haciendo.**
+
+### 🔴🔴 Y el defecto propio: **el invariante MIT de esta KB era un artefacto de muestreo**
+
+Los dos invariantes que esta página lleva citando (**MIT-A `1.023 B /
+f9c4c77baa38`**, 11 apariciones en este fichero, y **MIT-B `1.020 B /
+ee796286d939`**) **no aparecen en ninguno de los 9 `LICENSE` MIT leídos por
+bytes en este pass**. Nueve hashes distintos, ocho longitudes, horquilla de
+41 B. **Lo que sí reproduce es el corte del cycle 54** —quitar la línea de
+copyright Y la de título—: **1.022 B en 9 de 9**, que sumado a los 6 de 6 del
+c54 da **15 de 15**. ⇒ **El invariante crudo medía el GENERADOR (repos andamiados
+por la misma herramienta), no la LICENCIA.** Ver la puntuación completa del sobre
+en `agents/trending.md`.
+
 ---
 
 ## 🔴 Lo más importante del pass 2026-12-01 (cycle 33): **el plano del PAGO AL CREADOR** —el dinero que SALE hacia quien hizo el contenido— y la **17ª lección: el grant puede estar partido POR ARTEFACTO DE DISTRIBUCIÓN, y el repo insignia de la ASF no tiene fichero `LICENSE`**
