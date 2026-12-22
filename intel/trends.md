@@ -1,8 +1,82 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 58 (2026-12-22): **el plano de EL SALDO QUE NO SE GASTÓ — el primero de esta KB en que TRES regiones alcanzan el objeto PARA SOLTARLO, cada una con una técnica distinta, y el primero cuyo censo de virginidad resultó MEDIR EL IDIOMA EQUIVOCADO**
+
+### 55. 🥇🥇🥇 **La exclusión es un RÉGIMEN, no una salida — y es tendencia de método para las doce industrias**
+
+El reflejo del analista es que «excluido» significa «no hay nada que hacer».
+**Este plano lo refuta con números.** La exclusión de red limitada de PSD2
+(**art. 3(k)**, con las guías **EBA/GL/2022/02** aplicables desde
+**2022-06-01**) **trae techo y deber**: si los pagos superan **€1.000.000 en 12
+meses**, nace la **obligación de notificar al regulador**. Y se pierde si el
+saldo es **retirable a dinero**.
+
+📌 **Para la flota: un carve-out tiene tres partes —condición, techo y deber
+residual— y el comentario sólo publica la primera.** Quien lea «los juegos están
+exentos» y pare ahí, se come el techo y la notificación. ⇒ **Regla: ante una
+exención, buscar SIEMPRE su cifra; si no aparece, declararlo como hueco de
+lectura, no como ausencia de cifra.**
+
+### 56. 🥇🥇🥇 **Buscar el nombre del sujeto en el texto legal acierta EXACTAMENTE AL REVÉS**
+
+Cuatro regiones, y la correlación entre *«¿el texto nombra el videojuego?»* y
+*«¿el texto obliga?»* sale **invertida**:
+
+- **EEUU NOMBRA el contenido de videojuego** —RUUPA 2016 exceptúa literalmente
+  *«game-related digital content»*, e Illinois lo escribe en su definición de
+  *stored-value card*— **y lo nombra PARA SOLTARLO**. Delaware llegó a
+  **eliminar** *virtual currency* de su ley.
+- **Japón NO nombra el videojuego en ningún sitio** —sólo ve un 前払式支払手段—
+  **y es la única región con un deber numérico duro: depósito de ≥50 % del saldo
+  no usado, art. 14(1), medido a 31-mar y 30-sep.**
+
+📌 **Es la misma forma que el c57 halló en el NOMBRE DEL INSTRUMENTO (la
+directiva llamada *derecho a reparar* no cubre el mando), ahora sobre el SUJETO.
+Dos cycles seguidos, dos ejes distintos, la misma conclusión: el índice
+lingüístico obvio es el peor índice.** ⇒ **Para las doce industrias: no se
+busca por el nombre del cliente, se busca por la CATEGORÍA JURÍDICA del objeto
+—y hay que adivinarla antes de poder buscarla.**
+
+### 57. 🥇🥇 **El deber regulatorio le pone FECHA a un hueco de producto que esta KB llevaba cinco cycles declarando abierto**
+
+`virtual currency ledger game` = **2 repos en todo GitHub**, medido por esta KB
+en **cinco cycles**, con el veredicto *«Libro de moneda virtual → NO EXISTE →
+hay que construirlo»*. Hasta este pass era una carencia sin consecuencia.
+
+**Ahora tiene consecuencia, cifra y calendario:** el art. 14(1) japonés exige
+depositar **la mitad del saldo no gastado**, y para depositar la mitad **hay que
+conocer el saldo a 31 de marzo y a 30 de septiembre**. ⇒ 📌 **El libro que no
+existe es el que produce el número que el depósito exige, dos veces al año.**
+
+🥇 **Tendencia de método, y es la lección más cara del pass:** el censo de
+virginidad de este pass declaró el plano virgen con **diez términos legales a 0**
+y **no vio** el hueco que la propia KB tenía medido, **porque la ley dice
+*unused balance* y el producto dice *ledger*.** ⇒ **El censo de virginidad
+necesita DOS vocabularios —el del deber y el de la pieza— o fabrica un plano
+nuevo encima de un hueco viejo.**
+
+### ⚠️ Límite de verificación de este pass, escrito como límite y no como dato
+
+**Ninguna de las cuatro patas regionales se leyó en texto primario.** Los tres
+hosts que sirven el texto oficial —`ilga.gov` (RUUPA de Illinois),
+`www.japaneselawtranslation.go.jp` (資金決済法) y `www.planalto.gov.br`
+(Decreto 13.138/2026)— devolvieron **`ENOTFOUND` por estar fuera de los dominios
+permitidos de esta sesión**. El **50 %** japonés y las **fechas base** están
+citados de traducción oficial a través de fuente secundaria; **el umbral de
+¥10.000.000 viene de un despacho y NO se pudo confirmar**: el texto remite a
+Orden del Gabinete. **Se publica como cita, no como lectura.**
+
+*Contexto de industria de este pass: adopción de IA medida en encuestas, no
+auditada — CESA cifra en **más de la mitad** las compañías japonesas que ya usan
+IA generativa en desarrollo; una cifra de la industria china sitúa el uso en I+D
+en **86,36 %**; KPMG/UNLV puntúa la **gobernanza en 30 sobre 100** y su muestra
+es de ***gambling***, no de videojuegos — esta KB ya lo etiquetaba así y se
+confirma por tercer cycle. Corea: **7,2 %** de la facturación global, su mínimo
+desde 2020. 2026-12-22.*
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 57 (2026-12-19): **el plano del DEBER QUE SE PEGA AL PLÁSTICO — el primero de esta KB con un objeto que se puede dejar caer sobre un pie, el primero cuyo cumplimiento tiene un coste medido en miliamperios-hora, y el primero en que la ley que lleva el nombre del problema NO alcanza al problema**
 
 ### 51. 🥇🥇 **El deber llega por el nombre que nadie buscaría — y es tendencia de MÉTODO para las doce industrias**

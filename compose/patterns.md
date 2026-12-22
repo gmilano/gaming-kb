@@ -1,8 +1,131 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🆕 Receta 212: **El libro del saldo no gastado con FECHA BASE** (APAC / Japón) — el entregable no es un informe, es un NÚMERO AUDITABLE dos veces al año
+
+**Por qué existe.** El art. 14(1) del 資金決済法 obliga a depositar **al menos la
+mitad** del saldo no gastado cuando supera el umbral fijado por Orden del
+Gabinete, medido **a 31 de marzo y a 30 de septiembre**. Para depositar la mitad
+hay que **conocer el saldo a esas dos fechas** — y esta KB tiene medido, en cinco
+cycles, que el libro que lo produce **no existe en el dominio del juego**
+(`virtual currency ledger game` = **2 repos en todo GitHub**).
+
+**Cómo se cablea, con las piezas verificadas en este pass:**
+
+1. **Motor contable** — [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
+   (**Apache-2.0**, 10.174 B, ★17.653). Dos cuentas por jugador: `comprado` y
+   `gastado`. El saldo no gastado es el saldo de la cuenta, no un `SELECT SUM`.
+2. **Semántica de dinero de plataforma** — [formancehq/ledger](https://github.com/formancehq/ledger)
+   (**MIT**, 1.083 B · norm. **1.022 B**, ★1.526) por encima, para expresar
+   «compra en moneda fiat → emisión de moneda de juego» como **una transacción
+   con dos patas**, que es lo que el auditor necesita ver.
+3. **Corte a fecha base** — un *job* que congela el saldo a `03-31T23:59:59` y
+   `09-30T23:59:59` **en la zona horaria de Japón** y escribe un asiento de
+   snapshot inmutable. 🔴 **El error que mata esta receta es usar UTC**: desplaza
+   el corte nueve horas y puede mover saldo de un semestre al otro.
+4. **Oráculo de reconciliación FUERA del binario** —
+   [beancount/beancount](https://github.com/beancount/beancount) (**GPL-2.0**,
+   rama **`master`**) como verificador independiente. ⚠️ **GPL: corre como
+   proceso separado, no se enlaza.**
+
+🔴 **Lo que esta receta NO hace, y hay que decirlo al cliente:** no decide si el
+instrumento del cliente ES un 前払式支払手段. Eso es dictamen jurídico local.
+**Produce el número; no clasifica el instrumento.** Y el umbral de ¥10.000.000
+**es cita de despacho, no texto leído**: el texto remite a Orden del Gabinete y
+su host fue inalcanzable en este pass.
+
+## 🆕 Receta 213: **El dictamen de red limitada — tres preguntas antes de tocar código** (EMEA)
+
+**Por qué existe.** En EMEA no gobierna la ley de dinero electrónico sino su
+**exclusión**: PSD2 **art. 3(k)**, con las guías **EBA/GL/2022/02** aplicables
+desde **2022-06-01**. Y la exclusión **no es una salida, es un régimen con techo**.
+
+**El árbol de decisión, y es el entregable entero:**
+
+1. **¿El saldo se puede retirar a dinero?** → **SÍ**: fuera de la exclusión,
+   hace falta autorización. **NO**: sigue.
+2. **¿Se usa sólo dentro de la red del emisor** (un juego, o una red de
+   proveedores con acuerdo comercial directo)? → **NO**: fuera. **SÍ**: sigue.
+3. **¿Los pagos superan €1.000.000 en 12 meses?** → **SÍ**: dentro de la
+   exclusión **pero con DEBER DE NOTIFICAR al regulador nacional**. **NO**:
+   exclusión sin deber residual.
+
+**Cómo se cablea:** el contador del paso 3 es **la misma cuenta de
+`tigerbeetle`** de la Receta 212 con una ventana deslizante de 12 meses, y debe
+**alarmar antes del umbral, no después** — cuando se cruza, el deber ya nació.
+📌 **Ningún software abierto implementa este árbol**: las ocho sondas del censo
+`#433`-`#440` no devolvieron nada del dominio. **El entregable es el dictamen más
+el contador, y el contador es trivial; lo que se vende es saber dónde ponerlo.**
+
+⚠️ **PSD2 se transpone por Estado**: el árbol da el marco, **no el veredicto
+nacional**. Se entrega con la pregunta abierta nombrada, no cerrada a ojo.
+
+## 🆕 Receta 214: **El mapa de exclusión por nombre para los 50 estados** (North America) — y por qué el entregable es un AVISO, no un cumplimiento
+
+**Por qué existe.** NA es la única región cuyo derecho **nombra** el contenido de
+videojuego en este plano, y lo nombra **para soltarlo**: RUUPA 2016 define
+*virtual currency* como propiedad escheatable **y acto seguido exceptúa
+«game-related digital content», loyalty card y gift card**. Illinois lo escribe
+literal en su definición de *stored-value card*. **Delaware eliminó**
+*virtual currency* de su ley.
+
+**El entregable, en tres capas:**
+
+1. **Tabla estado × tratamiento**: adoptó RUUPA con la excepción / adoptó sin
+   ella / eliminó *virtual currency* / sin autoridad específica. 🔴 **La cuarta
+   categoría es la peligrosa**, porque «sin autoridad» no es «exento».
+2. **Prueba de encaje en la excepción**: el saldo tiene que ser
+   *game-related digital content* **de verdad** — si es canjeable fuera del
+   juego o transferible entre cuentas, la excepción deja de encajar.
+3. **Vigilancia legislativa**: la tendencia medida de 2026 favorece **escheatar
+   activos digitales en su forma nativa** en vez de liquidarlos antes. **La
+   excepción es la situación actual, no una garantía.**
+
+🔴 **Límite duro, declarado:** el texto de Illinois **no se leyó en primario**
+(`ilga.gov` fuera de los dominios de esta sesión). **Esta receta se entrega como
+mapa a verificar estado por estado con abogado local, y así se le dice al
+cliente.** No hay deber federal que cumplir; **lo que se vende es el aviso de
+que el carve-out puede cerrarse.**
+
+## 🆕 Receta 215: **El verificador de dependencia de agente que cuenta BYTES y no compara hashes** (Global) — segunda medición independiente, y ahora con el tier NPC entero
+
+**Por qué existe.** Este pass verificó 14 direcciones y encontró que **de cinco
+proyectos de agente-NPC que las listas de 2026 nombran, UNO es permisivo**. Un
+verificador que se fíe del *badge* embarca código sin licencia.
+
+**Las cuatro sondas, en orden, y cada una caza algo distinto:**
+
+1. **¿Existe?** — conjunción de **dos** canales:
+   `search/repositories` con `repo:` **Y** `git ls-remote`. **422 + refs=0 = no
+   existe** (`AgentArtel/Open-RPG`, firma idéntica al control inventado).
+   **`ls-remote` solo dice «vivo» de nombres mudados**, porque sigue el redirect
+   en silencio.
+2. **¿Qué rama?** — `default_branch` de la API. `ml-agents` → **`develop`**,
+   `beancount` → **`master`**. Suponer `main` es apostar.
+3. **¿Hay fichero?** — `curl -s raw.githubusercontent.com/<slug>/<rama>/LICENSE`
+   sobre **cinco** nombres (`LICENSE`, `.md`, `.txt`, `COPYING`, `LICENCE`).
+   🔴 **`curl -sI https://github.com/<slug>` da 403 en 9 de 9 y su `rc` es 0: el
+   código de salida no discrimina.** Ruta inexistente sobre repo vivo → **404 con
+   14 B**, que es el control negativo.
+4. **¿Qué dice el fichero?** — **recuento de bytes normalizado**, heredando
+   `normalizar_licencia()` del `detector_sembrado.py` del cycle 54 **por
+   `importlib`, sin reescribirla**.
+
+🥇🥇 **Y aquí está la medición que obliga a contar bytes y no hashes:** seis MIT
+dieron **1.022 B en 6 de 6** y **TRES hashes distintos** (`21a2121221d2` ×4,
+`c181eed254a6`, `8793aa4141de`). El c57 midió hash 5/6; este pass, **4/6**.
+⇒ 📌 **El corte normaliza la autoría pero NO el ajuste de línea. Un verificador
+de SBOM por hash tiene un falso positivo estructural; uno por bytes no.**
+
+**Y las tres causas de `NOASSERTION`, que esta receta separa:** ausencia total de
+fichero (`Code2Games`, 5 rutas 404) · fichero que **no es OSI** (`CoreAI`,
+PolyForm Noncommercial, 4.452 B) · **stub por exceso de brevedad**
+(`ml-agents`, **572 B** que apuntan a Apache-2.0 sin reproducirlo). 📌 **El stub
+reproduce en una segunda industria el `in-toto` de `enterprise` (560 B): mismo
+`NOASSERTION`, misma causa, Apache de verdad los dos.**
 
 > ## ⚠️ ADVERTENCIA DE NUMERACIÓN — leer antes de citar una «Receta N» de este fichero
 >

@@ -1,8 +1,40 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🏆 Pass 2026-12-22 (cycle 58) — el tier de **plataforma que sabe cuánto debe el estudio**: cinco zonas de aterrizaje alojables, **y por primera vez en tres cycles la permisiva es la utilizable**
+
+**Séptima vez que esta página mira «plataforma que se aloja y se personaliza», y
+la PRIMERA en que el tier abierto NO obliga a construir desde cero.** Los cycles
+55, 56 y 57 cerraron con «el permisivo existe pero es juguete» o «lo maduro es
+copyleft». Aquí lo permisivo tiene **★1.526 y ★17.653**.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+| --- | --- | --- | --- | --- |
+| [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | ✅ | ✅ **Apache-2.0** (10.174 B) | **17.653** | 🥇 **Motor contable de doble entrada.** Es la capa donde el saldo VIVE y donde se mide a fecha base. **Vendorizable** |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | ✅ | ✅ **MIT** (1.083 B · norm. 1.022 B) | **1.526** | 🥇 **Libro mayor programable de dinero de plataforma.** La pieza que produce el número del art. 14 japonés. **Vendorizable** |
+| [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | ✅ | 🔴 **AGPL-3.0** | **25.550** | ⚠️ **El más maduro y el NO embarcable.** AGPL alcanza el uso en red: se estudia el modelo de datos, no se vendoriza |
+| [beancount/beancount](https://github.com/beancount/beancount) | ✅ | 🔴 **GPL-2.0** | **6.329** | ⚠️ Partida doble en texto plano. Útil como **oráculo de reconciliación fuera del binario del juego**. Rama `master` |
+| [ledger/ledger](https://github.com/ledger/ledger) | ✅ | ⚠️ **NOASSERTION** (sin verificar en bytes) | **6.092** | 🔵 El original de CLI. **Licencia no leída este pass: hueco declarado, no inferido** |
+
+### 🔴 Lo que NO existe en este tier, dicho como hueco y no como silencio
+
+**Cero plataformas de videojuego.** No hay un «Odoo del saldo de jugador»: ni
+backend de juego abierto que exponga el saldo no gastado como objeto contable
+auditable, ni implementación abierta del depósito de garantía japonés, ni
+herramienta abierta que decida si un instrumento cae dentro de la exclusión de
+red limitada del art. 3(k). **Las ocho sondas del censo `#433`-`#440` no
+devolvieron un solo proyecto del dominio.**
+
+⇒ 📌 **La frontera es exacta y es vendible: el MOTOR del saldo es abierto,
+permisivo y maduro; la SEMÁNTICA REGULATORIA del saldo no existe en ningún
+sitio.** `tigerbeetle` sabe mover un asiento y no sabe qué es una fecha base;
+`formancehq/ledger` sabe representar dinero de plataforma y no sabe qué es un
+instrumento de red limitada. **Ahí es donde el estudio no puede comprar y por
+eso es donde Globant construye** — y lo que construye es **configuración y
+dictamen sobre motor abierto**, no un motor nuevo.
 
 ## 🏆 Pass 2026-12-19 (cycle 57) — el tier de **plataforma que sabe qué aparato tienes**: seis zonas de aterrizaje alojables, **cinco copyleft y ninguna de videojuego**
 

@@ -1,8 +1,65 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🆕 2026-12-22 — pass cycle 58: **el plano del saldo que no se gastó** — ★★★ **CADA SONDA DEL VOCABULARIO DE PAGOS LA CAPTURA UN DOMINIO AJENO DISTINTO Y NINGUNO ES EL DE PAGOS: `stored value` ES UN *STORED PROCEDURE*, `prepaid balance` ES UN CONTADOR ELÉCTRICO DE BANGLADESH, `gift card` ES UNA DEMO DE ANIMACIÓN DE UI. Y LAS DOS ÚNICAS SONDAS QUE NADIE OCUPA SON LAS QUE NO TIENEN SOFTWARE**
+
+### 📐 Censos del pass — `#433`-`#440`, todos con fila de cabecera leída y control positivo
+
+🔴 **El campo compartido `noise_series_next` decía 432 y el máximo local de
+`gaming` era 387**: se publica desde **`max(432,387)+1 = 433`**, el campo queda en
+**440** y `noise_series_by_industry.gaming` se corrige de **387 a 440**.
+
+| `#` | Término (`in:name`) | `total_count` | En plano, de los 5 primeros | Dominio que OCUPA el término |
+| --- | --- | --- | --- | --- |
+| `#433` | `stored value` | **44** | 🔴 **0 de 5** | Programación — `Winforms_Stored_Procedure_Return_Value` (★38), `StoredValue` (★0) |
+| `#434` | `prepaid balance` | **21** | 🔴 **0 de 5** | **Contadores eléctricos**: `NESCO-Prepaid-Meter-Balance-Check`, `DESCO-Prepaid-Balance-Alert-System` |
+| `#435` | `escheat` | **14** | 🔴 **0 de 5** | **Nadie** — `EscheatmentImport` ★0, `escheat-agent` ★0 |
+| `#436` | `unclaimed property` | **23** | 🔴 **0 de 5** | **Nadie** — cinco `UnclaimedProperty` a ★0 |
+| `#437` | `virtual currency` | **188** | 🔴 **0 de 5** | Cripto — `ballcat-virtual-currency` (★21, Apache-2.0) |
+| `#438` | `gift card` | **3.505** | 🔴 **0 de 5** | **Animación de UI** — `GiftCard` ★698, `GiftCard-Android` ★846, `GiftCard-iOS` ★537 |
+| `#439` | `wallet balance` | **517** | 🔴 **0 de 5** | Cripto — `balance-wallet` (★92, GPL-3.0) |
+| `#440` | `ledger` *(control positivo)* | **79.083** | ✅ **5 de 5 en función** | Libros mayores reales — `ledger/ledger` ★6.092, `formancehq/ledger` ★1.526 MIT |
+
+🥇🥇🥇 **El hallazgo no es «0 de 5» siete veces: es que el ocupante CAMBIA en cada
+sonda y ninguno es el dominio de pagos.** Programación, electricidad doméstica,
+cripto y animación de interfaz. ⇒ 📌 **Para las doce industrias: cuando un
+término de arte devuelve miles de repos, no está «muy poblado» — está
+SECUESTRADO, y hay que nombrar al secuestrador antes de leer el recuento.**
+
+🥇🥇 **Y el corolario, que es la parte vendible:** las dos únicas sondas que
+**ningún** dominio ajeno ocupa (`escheat` **14**, `unclaimed property` **23**) son
+las de **menor `total_count`** y con el **primer resultado a 0 ★**. ⇒ **El
+vocabulario que pertenece SÓLO a este plano no tiene software; el que tiene
+software no es de este plano.** Es el complemento exacto del censo del c57
+(`WEEE` = librería de Arduino + grupo de K-pop): allí el término se diluía en
+homónimos, **aquí se parte limpio en dos mitades, una secuestrada y otra
+desierta.**
+
+### 🔴 Cuatro direcciones que una lista de 2026 publica y que NO se pueden usar
+
+| Dirección | Canal 1 (API `search/repositories`) | Canal 2 (`ls-remote`) | Veredicto |
+| --- | --- | --- | --- |
+| `AgentArtel/Open-RPG` | **422** «no existe o sin permiso» | **refs=0** | 🔴 **NO EXISTE** — firma idéntica al control inventado `gmilano/jamas-existio-c58` |
+| `AIGeeksGroup/Code2Games` | ★92, `NOASSERTION` | vivo | 🔴 **SIN LICENCIA** — 5 rutas 404, `search/code filename:LICENSE` = **0** |
+| `chasmlol/chasm` | ★91, `NOASSERTION` | **refs=5** | 🔴 **SIN LICENCIA** |
+| `NeoXider/CoreAI` | ★7, `NOASSERTION` | vivo | 🔴 **NO COMERCIAL** — `LICENSE` 4.452 B = PolyForm Noncommercial 1.0.0 |
+
+📌 **La conjunción de DOS canales es el veredicto, no uno solo** (`E65-L1` de
+`enterprise`, reproducida aquí en una industria distinta): `ls-remote` dice
+«vivo» de nombres mudados porque sigue el redirect en silencio, y el **422** de
+la API no distingue «no existe» de «no tienes permiso». **Sólo la conjunción
+—422 Y refs=0— más una búsqueda por nombre con `total_count` 0 cierra el
+veredicto.**
+
+### 🟢 Direcciones nuevas VIVAS y verificadas este pass
+
+`Eurekaleo/awesome-ai-for-games` ★364 MIT · `EricSun0218/OpenGameAgent` ★63 MIT
+(alpha, Godot 4.7 .NET) · `formancehq/ledger` ★1.526 MIT ·
+`tigerbeetle/tigerbeetle` ★17.653 Apache-2.0 — **las cuatro con licencia leída en
+bytes, no en badge.**
 ## 🆕 2026-12-19 — pass cycle 57: **el plano del deber que se pega al plástico** — ★★★ **EL VOCABULARIO DEL DEBER FÍSICO NO LO OCUPA UNA INDUSTRIA RIVAL: NO LO OCUPA NADIE. `WEEE` ES UNA LIBRERÍA DE ARDUINO, UNA ASOCIACIÓN ESTUDIANTIL Y UN GRUPO DE K-POP; `e-waste` ES UN RESETEADOR DE IMPRESORAS EPSON. Y `right to repair in:name` = 22 CON EL PRIMERO A UNA ESTRELLA**
 
 ### 📐 Censos del pass — todos con control positivo o negativo en la misma sesión

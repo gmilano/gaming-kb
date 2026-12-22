@@ -1,8 +1,91 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🔴 Lo más importante del pass 2026-12-22 (cycle 58): **el plano de EL SALDO QUE NO SE GASTÓ** —la gema comprada y no gastada— y la **33ª lección: un censo de virginidad sobre el VOCABULARIO LEGAL certifica virgen un plano cuyo HUECO DE PRODUCTO esta KB ya había medido tres veces**
+
+**El plano.** El objeto es el **pasivo**: el jugador pagó 1.000 gemas con dinero
+real y no las ha gastado. No es la caja de botín (c47), ni el camino del dinero
+al creador (c20, c33), ni la bolsa del torneo (c56). Es lo que queda en el
+balance del estudio cuando el jugador se va.
+
+### 🥇🥇🥇 LA LEY DEL PASS: **tres de las cuatro regiones alcanzan el saldo PARA EXCLUIRLO, y cada una lo excluye por una TÉCNICA DISTINTA; la única que lo incluye no nombra el videojuego en ningún sitio**
+
+| Región | ¿Alcanza el saldo? | Técnica | Cifra dura |
+| --- | --- | --- | --- |
+| **APAC** (Japón) | ✅ **SÍ, y es la única** | **Inclusión genérica**: el saldo es 前払式支払手段 (instrumento de pago prepago). La ley **no menciona videojuegos** | **≥50 %** del saldo no usado en depósito de garantía (資金決済法 art. 14(1)); fechas base **31-mar / 30-sep** |
+| **EMEA** | 🔴 **NO — por EXCLUSIÓN DE RED** | PSD2 **art. 3(k)**, red limitada. El texto que gobierna es el que dice «esto no se aplica» | **€1.000.000 / 12 meses** → nace el deber de **NOTIFICAR** (EBA/GL/2022/02, aplicables desde **2022-06-01**) |
+| **North America** | 🔴 **NO — por EXCLUSIÓN POR NOMBRE** | RUUPA 2016 define *virtual currency* como escheatable **y acto seguido excluye «game-related digital content»** | **Sin deber federal.** Delaware **eliminó** *virtual currency* de su ley |
+| **LATAM** | 🔴 **NO — por SILENCIO** | **Decreto 13.138/2026** (14-oct-2026), 7 capítulos y 24 artículos, **69 días de vigencia**, y no dice una palabra del saldo | **cero** instrumentos |
+
+🥇🥇 **LA INVERSIÓN, y es el titular vendible:** **la única región cuyo derecho
+NOMBRA el contenido de videojuego lo nombra PARA SOLTARLO** (NA, «game-related
+digital content»), **y la única que impone un deber numérico duro no nombra el
+videojuego jamás** (Japón, que sólo ve un instrumento prepago). ⇒ **Buscar
+«videojuego» en el texto legal es el peor índice posible de si el texto obliga:
+en este plano acierta exactamente al revés.** Es la misma forma que el c57
+encontró en el nombre del instrumento (*derecho a reparar* no cubre el mando),
+ahora sobre el **sujeto** en vez del **nombre**.
+
+### 🏆 El tier de agentes del pass — **14 direcciones sondeadas, licencia leída EN BYTES por `raw.githubusercontent`, 9 de 9 con `github.com` devolviendo 403**
+
+| Agente / repo | ★ | Licencia (byte-leída) | Normalizada (corte c54) | Veredicto para Globant |
+| --- | --- | --- | --- | --- |
+| [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | **19.968** | **Apache-2.0** — `LICENSE.md` **572 B**, *stub que APUNTA* al texto, no lo reproduce | n/a | ✅ **Base de RL en engine.** Rama por defecto `develop` |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | **12.938** | ✅ **MIT** (1.104 B) | **1.022 B** · `c181eed254a6` | ✅ **El estándar de entornos.** Vendorizable |
+| [MineDojo/Voyager](https://github.com/MineDojo/Voyager) | **7.392** | ✅ **MIT** (1.070 B) | **1.022 B** · `21a2121221d2` | ✅ Agente LLM con currículo abierto |
+| [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent) | **1.016** | ✅ **MIT** (1.065 B) | **1.022 B** · `21a2121221d2` | ✅ Agentes que juegan en PC local |
+| [Eurekaleo/awesome-ai-for-games](https://github.com/Eurekaleo/awesome-ai-for-games) | **364** | ✅ **MIT** (1.082 B) | **1.022 B** · `21a2121221d2` | 🔵 **Es un ÍNDICE, no código**: se cita, no se empaqueta |
+| [EricSun0218/OpenGameAgent](https://github.com/EricSun0218/OpenGameAgent) | **63** | ✅ **MIT** (1.096 B) | **1.022 B** · `21a2121221d2` | ⚠️ Addon Godot 4.7 .NET, **v0.3.0-alpha.3**: el único permisivo del tier NPC |
+
+🔴 **Y el tier NPC que las listas de 2026 publican NO es utilizable, medido pieza
+a pieza:**
+
+| Dirección publicada por una lista de 2026 | Estado medido | Por qué no se puede usar |
+| --- | --- | --- |
+| `AIGeeksGroup/Code2Games` (★92) | **VIVO, SIN LICENCIA** | `LICENSE`, `LICENSE.md`, `COPYING`, `license.txt`, `LICENCE` → **404 los cinco**; `search/code … filename:LICENSE` → **0**. El `NOASSERTION` de la API **ACIERTA**. Sin licencia = todos los derechos reservados |
+| `NeoXider/CoreAI` (★7) | **VIVO, NO COMERCIAL** | `LICENSE` **4.452 B** = **PolyForm Noncommercial 1.0.0**. `NOASSERTION` **ACIERTA** otra vez |
+| `chasmlol/chasm` (★91) | **VIVO, SIN LICENCIA** | `ls-remote` refs=**5**, pero ningún fichero de licencia |
+| `AgentArtel/Open-RPG` | 🔴 **NO EXISTE** | API **422** + `ls-remote` **refs=0** — **firma byte-idéntica al control inventado `gmilano/jamas-existio-c58`**. Búsqueda por nombre: **total_count 0**, no hay mudanza |
+
+📌 **De CINCO proyectos de agente-NPC que las listas de 2026 nombran, UNO es
+permisivo** (`OpenGameAgent`, y está en alpha). **Uno no existe.** Dos no tienen
+licencia y uno es no comercial.
+
+### 🥇🥇 La 33ª lección — **y es contra el instrumento de este pass, no contra una fuente ajena**
+
+El censo de virginidad declaró el plano virgen con **diez términos legales a 0**
+(`stored value`, `prepaid`, `e-money`, `FinCEN`, `money transmitter`,
+`Payment Services Act`, `資金決済`, `premium currency`, `in-game currency`,
+`unused balance`). **Y el plano no era virgen.** Las 9 apariciones de
+`virtual currency` resultaron ser **la misma sonda de esta KB**,
+`virtual currency ledger game` = **2 repos en todo GitHub**, escrita en
+**cinco cycles distintos**, con el veredicto ya publicado:
+**«Libro de moneda virtual → 🔴 NO EXISTE → hay que construirlo»**.
+
+⇒ 📌 **Un censo sobre el VOCABULARIO DE LA LEY certifica virgen un plano cuyo
+HUECO DE PRODUCTO la KB ya tenía medido, porque la ley y el producto nombran el
+mismo objeto con palabras distintas.** La ley dice *unused balance*; el producto
+dice *ledger*. **Para las doce industrias: el censo de virginidad necesita DOS
+vocabularios, el del deber y el de la pieza, o fabrica un plano nuevo encima de
+un hueco viejo.**
+
+🥇 **Y el pass lo convierte en activo, no en excusa:** el hueco que el c47 y el
+c53 declararon «hay que construirlo» **ahora tiene fecha y cifra** — el art. 14
+japonés exige conocer el saldo no gastado **a 31 de marzo y 30 de septiembre**.
+**El libro que faltaba es el que produce el número que el depósito necesita.**
+
+### 🔧 Verificación de direcciones — el canal que `enterprise` validó, estrenado aquí
+
+`curl -sI https://github.com/<slug>` → **403 en 9 de 9**.
+`curl -s https://raw.githubusercontent.com/<slug>/<rama>/LICENSE` → **200 con el
+fichero entero en 8 de 9**; ruta inexistente sobre repo vivo → **404 con 14 B**.
+📌 **Leer `/main/` a ciegas en `ml-agents` habría sido correcto por accidente**
+(el fichero está en `develop` **y** en `main`): se corrige el matiz del c57, que
+presentó `develop` como trampa — la rama **por defecto** difiere, el **fichero**
+no falta.
 
 ## 🔴 Lo más importante del pass 2026-12-19 (cycle 57): **el plano del DEBER QUE SE PEGA AL PLÁSTICO** —la batería, el repuesto y el residuo del mando— y la **25ª lección: «un repo, una licencia» es falso de TRES maneras, y el invariante MIT de esta KB era un artefacto de muestreo**
 

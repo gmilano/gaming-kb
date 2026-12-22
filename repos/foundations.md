@@ -1,8 +1,62 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🏆 Pass 2026-12-22 (cycle 58) — fundaciones del **plano del saldo que no se gastó**: medición del saldo → libro mayor → depósito de garantía → declaración → fin de vida del saldo
+
+**Virgen medido ANTES de abrir el plano**, sobre 56.060 líneas: `stored value`
+**0**, `prepaid` **0**, `e-money` **0**, `FinCEN` **0**, `money transmitter`
+**0**, `Payment Services Act` **0**, `資金決済` **0**, `premium currency` **0**,
+`in-game currency` **0**, `unused balance` **0**.
+🔵 **Lo no virgen se declara, y aquí está el hallazgo del pass:**
+`virtual currency` **9 — y las nueve son UNA SONDA PROPIA de esta KB**
+(`virtual currency ledger game` = 2), `MiCA` **40**, `gift card` **2**,
+`emoney` **10 que en realidad son 0** (subcadena dentro de
+`opensanctions/followthemoney`).
+
+### 🔴 El tier abierto de este plano está VACÍO de videojuego, y lo más cercano viene de OTRA industria
+
+**Ninguna de las ocho sondas del censo `#433`-`#440` devolvió un solo proyecto de
+videojuego.** El libro mayor que este plano necesita **no existe en el dominio
+del juego** — y esta KB **ya lo había declarado tres veces** antes de este pass
+(`virtual currency ledger game` = 2 repos, veredicto *«hay que construirlo»*).
+Lo que sí existe, y es vendorizable, es **infraestructura financiera de
+propósito general**:
+
+| Repo | ★ | Licencia (byte-leída) | Normalizada | Qué aporta a este plano |
+| --- | --- | --- | --- | --- |
+| [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | **17.653** | ✅ **Apache-2.0** (10.174 B) | 10.038 B | **Base de datos contable de doble entrada** diseñada para alto volumen de transacciones financieras. El motor donde vive el saldo |
+| [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | **25.550** | 🔴 **AGPL-3.0** | n/a | Gestor financiero maduro. **AGPL: NO vendorizable** en producto cerrado — se cita como referencia de modelo de datos |
+| [beancount/beancount](https://github.com/beancount/beancount) | **6.329** | 🔴 **GPL-2.0** | n/a | Contabilidad de partida doble en texto plano. **Rama `master`, no `main`** |
+| [ledger/ledger](https://github.com/ledger/ledger) | **6.092** | ⚠️ **NOASSERTION** por la API | n/a | El libro mayor de línea de comandos original. **Licencia sin verificar en bytes este pass** |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | **1.526** | ✅ **MIT** (1.083 B) | **1.022 B** · `8793aa4141de` | 🥇 **El único permisivo y moderno del tier.** Libro mayor programable para dinero de plataforma — **la pieza que este plano puede embarcar** |
+
+🥇🥇 **De CINCO libros mayores abiertos, DOS son permisivos
+(`formancehq/ledger` MIT, `tigerbeetle` Apache-2.0) y el más estrellado es
+AGPL.** 📌 **Es el mismo sesgo de licencia que el c57 midió en el registro de
+activos: lo maduro es copyleft y lo permisivo es lo joven** — pero aquí, a
+diferencia del c57, **el permisivo ES utilizable y tiene ★1.526**, así que el
+tier **sí se puede vendorizar**. **Primera vez en tres cycles que el tier abierto
+del plano no obliga a construir desde cero.**
+
+### 🧱 Fundaciones de agente verificadas este pass — 5 permisivas de 6
+
+| Repo | ★ | Licencia (byte-leída) | Normalizada | Rama |
+| --- | --- | --- | --- | --- |
+| [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | **19.968** | ✅ **Apache-2.0** (`LICENSE.md` **572 B**, *stub* que apunta al texto) | n/a | **`develop`** (y el fichero también está en `main`) |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | **12.938** | ✅ **MIT** (1.104 B) | **1.022 B** | `main` |
+| [MineDojo/Voyager](https://github.com/MineDojo/Voyager) | **7.392** | ✅ **MIT** (1.070 B) | **1.022 B** | `main` |
+| [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent) | **1.016** | ✅ **MIT** (1.065 B) | **1.022 B** | `main` |
+| [Eurekaleo/awesome-ai-for-games](https://github.com/Eurekaleo/awesome-ai-for-games) | **364** | ✅ **MIT** (1.082 B) | **1.022 B** | `main` |
+| [EricSun0218/OpenGameAgent](https://github.com/EricSun0218/OpenGameAgent) | **63** | ✅ **MIT** (1.096 B) | **1.022 B** | `main` |
+
+⇒ **licencia leída en bytes 6/6 · normalizada 1.022 B en 5 de 5 MIT · `github.com`
+HEAD 403 en 9 de 9 · `raw.githubusercontent` 200 en 8 de 9.**
+📌 **El recuento crudo va de 1.065 a 1.104 —39 bytes de dispersión— y el
+normalizado es exacto: por eso el invariante de esta KB se cita SIEMPRE con su
+corte.**
 
 ## 🏆 Pass 2026-12-19 (cycle 57) — fundaciones del **plano del deber que se pega al plástico**: registro de activo → inventario de materiales → huella → declaración → fin de vida
 

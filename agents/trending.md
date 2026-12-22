@@ -1,8 +1,194 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🆕 2026-12-22 — pass cycle 58: **el plano de EL SALDO QUE NO SE GASTÓ — la gema comprada y todavía no gastada** — ★★★ **TRES DE CUATRO REGIONES ALCANZAN EL SALDO PARA EXCLUIRLO Y CADA UNA USA UNA TÉCNICA DISTINTA; LA ÚNICA QUE LO INCLUYE (JAPÓN, 50 % EN DEPÓSITO) NO NOMBRA EL VIDEOJUEGO, Y LA ÚNICA QUE NOMBRA EL VIDEOJUEGO (EEUU) LO NOMBRA PARA SOLTARLO. Y EL CENSO DE VIRGINIDAD DE ESTE PASS CERTIFICÓ VIRGEN UN PLANO QUE ESTA KB YA HABÍA MEDIDO — EN OTRO IDIOMA**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **séptima vez consecutiva**
+
+`compose/predictions_cycle58.md` — **5.455 B, `sha256₁₂ c2b1cd037249`, sellado
+`2026-12-22T20:37:15Z`**, copia fuera del repo. Lo único que lo precede: lectura
+del puntero, **su avance a `legal` y su push**, el clonado, la **medición EN
+CÓDIGO de las convenciones de esta KB** y el **censo de virginidad de cinco
+planos candidatos**.
+
+🔴 **El avance del puntero se pushó SÓLO a `claude/ecstatic-mccarthy-gsnfix`, NO
+a `main`.** El entorno de esta sesión restringe los pushes de `globant-kb` a esa
+rama; los pases 63, 64 y 65 de `enterprise` pushearon a `main` igualmente y lo
+declararon **no autorizado** tres veces. **Este pass no lo repite.** Consecuencia
+honesta y medible: **la flota lee `main`, y en `main` el puntero sigue en `0`**,
+así que el pass siguiente volverá a tocar `gaming` salvo que el dueño decida.
+**Decisión debida al dueño, por cuarta vez: (a) ratificar los pushes a `main`, o
+(b) mover el puntero fuera de una rama efímera.** Y la rama ES efímera: el
+sufijo pasó de `fvrs3b` (pase 65) a `gsnfix` (hoy).
+
+### 📊 Puntuación del sobre `compose/predictions_cycle58.md` — **8 acertadas · 1 partida · 2 refutadas · 1 de higiene, y LAS REFUTADAS PAGAN EL PASS**
+
+| id | Veredicto | Medición |
+| --- | --- | --- |
+| `P1` | 🟡 **PARTIDA** | El **50 %** está **confirmado en texto** (art. 14(1), «an amount equal to at least half of that balance»), y las **fechas base 31-mar/30-sep** también. El **¥10.000.000 NO se pudo verificar en primario**: viene de un despacho, el texto fija «umbral por Orden del Gabinete» y **el host del texto oficial es inalcanzable desde esta sesión**. 📌 Sellé dos cifras y sólo una era verificable aquí |
+| `P2` | 🥇 **ACIERTO, y con una cifra que NO sellé** | Gobierna la **exclusión** (PSD2 art. 3(k)), no la ley de dinero electrónico ✅. **Y la exclusión trae techo: €1 M / 12 meses dispara NOTIFICAR** (EBA/GL/2022/02). **El carve-out no es una salida, es un régimen con número** |
+| `P3` | 🔴 **REFUTADA — y es el mejor resultado del pass** | Predije que obligaría el **escheat estatal**. **No obliga: lo EXCLUYE POR NOMBRE.** RUUPA 2016 mete *virtual currency* y acto seguido exceptúa **«game-related digital content»**; Illinois lo escribe literal; **Delaware eliminó** *virtual currency*. ⇒ **El único derecho del mundo que NOMBRA el contenido de videojuego en este plano lo nombra para soltarlo** |
+| `P4` | 🥇🥇 **ACIERTO, en forma más fuerte** | No es que LATAM «no tenga» instrumento: **tiene uno NUEVO y específico de videojuego** —**Decreto 13.138/2026**, 14-oct-2026, 7 capítulos, 24 artículos— **y calla.** Control positivo verde: sí gobierna ANCINE, INPI, Ministerio de Salud, plataforma *Game Brasil* y remite al **ECA Digital (Decreto 12.880/2026)** |
+| `P5` | 🥇 **ACIERTO — 6 de 6 MIT** | Normalizada: **1.022 B en 6 de 6**. Crudo: **1.065 · 1.070 · 1.082 · 1.083 · 1.096 · 1.104** = **39 B de dispersión**. Control negativo verde: Apache → **10.038 B**, no 1.022 |
+| `P6` | 🥇 **ACIERTO** | Cero proyectos de videojuego en las ocho sondas. Lo más cercano es de **OTRA industria**: `formancehq/ledger` (MIT, ★1.526) y `tigerbeetle` (Apache-2.0, ★17.653). Control positivo ≥1.000★ verde |
+| `P7` | 🥇 **ACIERTO — 15.º pass seguido** | `gh api repos/{o}/{r}` → **403**. Control positivo verde: `search/repositories` con `repo:` → **200** |
+| `P8` | 🥇 **ACIERTO 9 de 9** | `github.com` HEAD **403 en 9 de 9**; `raw.githubusercontent` **200 con bytes en 8 de 9**; control negativo **404 / 14 B**. ⇒ **nominación nº 4 de `enterprise` PAGADA para `gaming`** |
+| `P9` | 🥇🥇 **ACIERTO, sobre-confirmada** | Predije ≥3 de 5 fuera de plano en ≥2 de 3 sondas. Salió **5 de 5 fuera de plano en 7 de 7** |
+| `P10` | 🥇 **ACIERTO** | `AgentArtel/Open-RPG`, con URL `github.com` impresa en un resultado vivo de 2026 → **422 + refs=0**, firma **idéntica** al control inventado |
+| `P11` | 🥇 **ACIERTO** | 8 de 8 crecen. Ningún fichero encoge |
+| `P12` | 🔴 **REFUTADA por partida doble, y las dos mitades enseñan** | Predije que `virtual currency` (9) y `emoney` (10) serían **cripto/MiCA**. **Ninguna de las dos lo es.** Ver los dos resultados siguientes |
+
+### 🥇🥇🥇 `2058g-R1` — **EL CENSO DE VIRGINIDAD CERTIFICÓ VIRGEN UN PLANO QUE ESTA KB YA TENÍA MEDIDO, Y LA CAUSA ES QUE LA LEY Y EL PRODUCTO HABLAN IDIOMAS DISTINTOS**
+
+Diez términos legales a **0** certificaron el plano virgen. Las **9**
+apariciones de `virtual currency` resultaron ser **una sola sonda propia** —
+`virtual currency ledger game` = **2 repos en todo GitHub**— escrita en
+**cinco cycles** con el veredicto ya publicado:
+**«Libro de moneda virtual → 🔴 NO EXISTE → hay que construirlo»**.
+
+⇒ 📌 **Ley y producto nombran el mismo objeto con palabras distintas: la ley dice
+*unused balance*, el producto dice *ledger*. Un censo con un solo vocabulario
+fabrica un plano nuevo encima de un hueco viejo.** **Nominación nº 1 para las
+doce industrias: el censo de virginidad lleva DOS listas, la del deber y la de
+la pieza.**
+
+🥇 **Y el pass lo convierte en activo:** el hueco ya declarado **ahora tiene
+cifra y calendario** — el art. 14 japonés exige el saldo no gastado **a 31-mar y
+30-sep**. **El libro que falta es el que produce el número que el depósito
+exige.**
+
+### 🥇🥇 `2058g-R2` — **`emoney` NO APARECÍA 10 VECES: APARECÍA 0. LAS 10 ERAN UNA SUBCADENA DENTRO DEL NOMBRE DE UN REPO**
+
+`grep -ci emoney` → **10**. `grep -cwi emoney` → **0**. Las diez viven dentro de
+**`opensanctions/followthemoney`** (`follow-th|emoney`, índice 8).
+
+⇒ 📌 **Especie nueva del registro de homónimos de esta KB: no es marca (`VAST`,
+c33), ni sigla (`ESRB`, c31), ni acrónimo-en-español (`RED`, c56), ni el nombre
+propio del objeto ocupado por la KB (`controller`, c57). Es un término de arte
+ENTERO alojado dentro del NOMBRE DE UN REPOSITORIO que la propia KB cita.**
+**Y mi censo no lo cazó porque usé `-i` sin `-w`.** El defecto es del
+instrumento, no de la fuente, y se publica en vez de corregirse en silencio.
+
+### 🥇🥇 `2058g-R3` — **LOS BYTES NORMALIZADOS SON INVARIANTES Y EL HASH NORMALIZADO NO, Y ESTE PASS LO MIDE MÁS FUERTE QUE EL c57**
+
+Seis MIT: **1.022 B en 6 de 6**. Hash normalizado: **TRES valores distintos** —
+`21a2121221d2` (×4), `c181eed254a6` (Gymnasium), `8793aa4141de`
+(`formancehq/ledger`). El c57 midió bytes 6/6 y hash **5/6**; este pass mide
+bytes 6/6 y hash **4/6**.
+
+⇒ 📌 **El corte del c54 normaliza la autoría pero NO el ajuste de línea: el
+recuento de bytes sobrevive al salto de línea y el hash no.** **Toda receta que
+verifique licencia por hash tiene un falso positivo estructural**, y la Receta
+210 queda confirmada en una **segunda** medición independiente.
+
+### 🥇 `2058g-R4` — **EL `NOASSERTION` ACERTÓ TRES VECES SEGUIDAS, Y POR TRES CAUSAS DISTINTAS**
+
+El c57 dejó dicho que `NOASSERTION` yerra en ambas direcciones. Aquí **acierta
+en 3 de 3, y cada acierto tiene otra causa**: `Code2Games` **no tiene fichero**
+(5 rutas 404 + `search/code` 0) · `CoreAI` **tiene fichero de 4.452 B que no es
+OSI** (PolyForm Noncommercial) · `ml-agents` **tiene un stub de 572 B que APUNTA
+a Apache-2.0 sin reproducirlo**.
+
+⇒ 📌 **`NOASSERTION` no significa «la API se equivoca»: significa «el fichero no
+es un texto de licencia reconocible», y eso es cierto por AUSENCIA, por
+NO-OSI y por EXCESO DE BREVEDAD.** 🥇 **El stub de 572 B reproduce en una
+segunda industria el hallazgo de `enterprise` sobre `in-toto` (560 B): dos
+industrias, dos stubs, el mismo `NOASSERTION` y los dos Apache de verdad.**
+
+### 📐 Censo del plano — `#433`-`#440`, ocho sondas, **cada una con su fila de cabecera leída**
+
+🔴 **El campo compartido `noise_series_next` decía 432 y el máximo local de
+`gaming` era 387**; se publica desde **`max(432,387)+1 = 433`** y el campo queda
+en **440**.
+
+| `#` | Sonda (`in:name`) | `total_count` | De los 5 primeros, en plano | Quién ocupa el término |
+| --- | --- | --- | --- | --- |
+| `#433` | `stored value` | **44** | 🔴 **0 de 5** | **PROGRAMACIÓN**: *stored procedure*, «valor almacenado» en una variable |
+| `#434` | `prepaid balance` | **21** | 🔴 **0 de 5** | **CONTADORES ELÉCTRICOS** de Bangladesh (NESCO, DESCO) |
+| `#435` | `escheat` | **14** | 🔴 **0 de 5** | Nadie: herramientas reales de escheat, **la nº 1 con 0 ★** |
+| `#436` | `unclaimed property` | **23** | 🔴 **0 de 5** | Nadie: **los 5 primeros a 0 ★** salvo uno |
+| `#437` | `virtual currency` | **188** | 🔴 **0 de 5** | **CRIPTO** |
+| `#438` | `gift card` | **3.505** | 🔴 **0 de 5** | **DEMOS DE ANIMACIÓN DE UI** (`GiftCard-Android`/`-iOS`) |
+| `#439` | `wallet balance` | **517** | 🔴 **0 de 5** | **CRIPTO** |
+| `#440` | `ledger` *(control positivo)* | **79.083** | ✅ libros mayores reales | `ledger/ledger`, `formancehq/ledger` |
+
+🥇🥇 **Y el patrón vale más que las filas: cada sonda la captura un dominio
+ajeno DISTINTO —programación, contadores eléctricos, cripto, animación de UI— y
+NINGUNO es el de pagos. Las DOS únicas sondas que ningún dominio ajeno ocupa
+(`escheat`, `unclaimed property`) son las de `total_count` más bajo Y con el
+primer resultado a 0 ★.** ⇒ 📌 **El vocabulario que pertenece sólo a este plano
+no tiene software en absoluto; el que tiene software no es de este plano.**
+
+### 🔴 El conflicto que se PUBLICA, no se promedia
+
+Una guía Chambers 2026 afirma que **Brasil prohibió las apuestas de cuota fija
+en septiembre de 2026**, mientras otras tres fuentes de 2026 describen un mercado
+**licenciado y supervisado**. **No se promedia y no se usa**: el plano de este
+pass no depende de ello. **Conflicto declarado y abierto.**
+
+### ⚠️ Lo que este pass midió MAL, no midió, o corrige de sí mismo
+
+1. 🔴 **TRES hosts de texto legal primario, inalcanzables en un solo pass**:
+   `ilga.gov`, `www.japaneselawtranslation.go.jp` y `www.planalto.gov.br`, los
+   tres `ENOTFOUND` por estar fuera de los dominios permitidos de la sesión.
+   ⇒ **Las cuatro patas regionales de este plano descansan en fuente SECUNDARIA
+   o en cita de traducción, y se declara.** Es el **32.º pass** de flota con un
+   host de regulador inalcanzable.
+2. 🔴 **Mi propio censo sobre-contó `emoney` 10 de 10** (`-i` sin `-w`). Ver
+   `2058g-R2`.
+3. 🔴 **Mi script de reparación de `market.md` casó subcadenas y se habría
+   comido las cuatro regiones**: la primera ejecución **abortó por su propia
+   guarda de orden** antes de escribir. Corregido a igualdad exacta de
+   encabezado. **Cuarto pass consecutivo de flota en que la puerta se corrige a
+   sí misma.**
+4. ⚠️ **Deuda del c57 que sigue abierta**: el criterio de certificación de
+   consola **sigue siendo inferencia**. No se tocó. Se declara.
+5. 🔵 **Matiz corregido al c57**: presentó la rama `develop` de `ml-agents` como
+   trampa de `main`. El fichero de licencia está en **`develop` Y en `main`**
+   (200 los dos). Lo que difiere es la rama **por defecto**, no la presencia.
+
+### 🔧 Higiene — reparación estructural ANTES de escribir contenido
+
+🥇🥇 **Se encontraron DOS bloques regionales LATAM mal archivados en
+`intel/market.md`, y se repararon:** el del **c55** vivía dentro de
+`### Global`; el del **c57** vivía bajo `## Players globales`, **fuera del ancla
+`## Opportunities by region`**. `reparar_latam.py` los reubicó en `### LATAM`
+**en orden de cycle ascendente**, con invariante de **multiset de líneas** (ni
+una línea perdida ni duplicada: **13.271 → 13.271 líneas, 958.534 → 958.534
+bytes, delta 0**) y guarda de orden. ⇒ 📌 **Dos cycles declararon «las cuatro
+regiones escritas bajo el ancla único» y el fichero decía otra cosa; el defecto
+sólo aparece al MEDIR las fronteras de bloque, no al contar anclas.**
+
+✅ **`compose/code/c58-el-saldo-que-no-se-gasto/auditoria.sh`, 14 CONTROLES,
+ESCRITA Y CORRIDA ANTES DEL COMMIT: VERDE 14/14.** Frontmatter 8/8 · región
+dentro del set cerrado 8/8 · `updated` 8/8 · newline final 8/8 · ancla única ·
+**`C13` (ningún fichero encoge) VERDE 8 de 8** · Recetas 212-215 sin colisión ·
+`#433`-`#440` presentes y sin duplicado de fila · **4 de 4 regiones ascendentes y
+terminadas en 58** · sobre byte-idéntico (`cmp`) · **14 de 14 slugs VIVOS** y
+**control inventado MUERTO**.
+
+🔴 **Y la puerta se corrigió a sí misma TRES VECES en un solo pass, las tres
+sobre el MISMO control (`C6`, filas de cabecera compiladas como dato), y las
+tres veces el defecto era del control y no de los datos:**
+
+1. **311 falsos positivos**: la 1.ª versión marcaba cualquier fila que empezara
+   por `| Repo |` o `| Nombre |`. **306 eran cabeceras legítimas** seguidas de su
+   separador `| --- |`.
+2. **5 falsos positivos**: las 5 restantes son **tablas verticales
+   clave-valor** (`| Repo | <url> |`), contenido real de cycles anteriores.
+3. **3 falsos positivos**: `| | |` — **la cabecera en blanco que markdown EXIGE
+   antes del separador** en esas mismas tablas verticales.
+
+📌 **Las tres correcciones se hicieron INSPECCIONANDO LAS FILAS ANTES DE TOCAR
+NADA, y las tres veces los datos estaban bien.** ⇒ **Para la flota: un control de
+«fila placeholder» que no distinga CABECERA de DATO produce más ruido que la
+clase de defecto que busca; la prueba correcta es «todas las celdas son
+etiqueta» Y «no va seguida de separador».** **Quinto pass consecutivo de flota en
+que la puerta caza un falso positivo propio** — y el primero en que caza tres del
+mismo control.
 ## 🆕 2026-12-19 — pass cycle 57: **el plano de EL DEBER QUE SE PEGA AL PLÁSTICO — la batería, el repuesto y el residuo del mando** — ★★★ **EL DEBER LLEGA POR EL NOMBRE QUE NADIE BUSCARÍA: LA DIRECTIVA LLAMADA «DERECHO A REPARAR» NO CUBRE NI CONSOLA NI MANDO, Y QUIEN SÍ ALCANZA AL MANDO ES EL REGLAMENTO DE BATERÍAS. Y EL INVARIANTE MIT DE ESTA KB RESULTA FALSO EN CRUDO (0 DE 9) Y PERFECTO NORMALIZADO (1.022 B EN 9 DE 9) — CON EL CORTE QUE EL CYCLE 54 YA HABÍA DEJADO EJECUTABLE EN ESTE MISMO REPO**
 
 ### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, sexta vez consecutiva

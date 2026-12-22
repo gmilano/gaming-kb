@@ -1,8 +1,74 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-19
+updated: 2026-12-22
 ---
+
+## 🔴 Lo que cambió — pass cycle 58 (2026-12-22): **el plano de EL SALDO QUE NO SE GASTÓ es el primero de esta KB en que TRES de las cuatro regiones alcanzan el objeto PARA SOLTARLO —cada una con una técnica distinta— y el primero en que la región que NO nombra al videojuego es la única que le pone una cifra**
+
+Los 57 cycles anteriores midieron cuatro formas de plano: **deber con numeral y
+tier abierto vacío** (c26-c54), **pieza madura sin deber alguno** (c55),
+**objeto que ninguna región nombra** (c56) y **deber que llega por el nombre que
+nadie buscaría** (c57). **Éste es el quinto tipo: un objeto que tres regiones SÍ
+alcanzan, y lo alcanzan para EXCEPTUARLO.**
+
+### 📋 El mapa, por región — y las tres exclusiones no se parecen entre sí
+
+| Región | ¿Deber sobre el saldo? | Técnica | Cifra |
+| --- | --- | --- | --- |
+| **APAC** (Japón) | ✅ **SÍ — el único** | Inclusión genérica como 前払式支払手段. **La ley no nombra el videojuego** | **≥50 %** en depósito (art. 14(1)); base **31-mar / 30-sep** |
+| **EMEA** | 🔴 NO — **exclusión por la RED** | PSD2 art. 3(k), red limitada; EBA/GL/2022/02 desde 2022-06-01 | **€1 M / 12 meses** → deber de **notificar** |
+| **North America** | 🔴 NO — **exclusión por el NOMBRE** | RUUPA 2016 exceptúa *«game-related digital content»*; Delaware eliminó *virtual currency* | **Sin deber federal** |
+| **LATAM** | 🔴 NO — **exclusión por SILENCIO** | Decreto 13.138/2026, 7 cap. / 24 art., **69 días**, calla | **cero** |
+
+### 🥇🥇🥇 Los tres resultados que ordenan el pass
+
+1. 🥇🥇🥇 **LA INVERSIÓN DEL SUJETO.** La única región cuyo derecho **nombra** el
+   contenido de videojuego lo nombra **para soltarlo** (NA); la única con deber
+   numérico duro **no lo nombra jamás** (Japón). ⇒ **Buscar «videojuego» en el
+   texto legal acierta exactamente al revés.** Es el c57 (*el nombre del
+   instrumento es el peor índice*) sobre un eje nuevo: **el del sujeto**.
+2. 🥇🥇🥇 **LA EXCLUSIÓN ES UN RÉGIMEN, NO UNA SALIDA.** La exención de EMEA trae
+   **condición, techo (€1 M/12 meses) y deber residual (notificar)**. **El
+   comentario de industria publica sólo la condición.**
+3. 🥇🥇 **EL DEBER LE PONE FECHA A UN HUECO DE PRODUCTO PROPIO.** Esta KB
+   declaró en **cinco cycles** que el libro de moneda virtual **no existe**
+   (`virtual currency ledger game` = 2 repos). El art. 14 japonés exige el saldo
+   **a 31-mar y 30-sep**: **el libro que falta es el que produce el número que el
+   depósito exige.**
+
+### 🔵 Posicionamiento para una propuesta de estudio, en una frase por región
+
+- **APAC:** *«Su saldo no gastado puede obligarle a inmovilizar la mitad, dos
+  veces al año. ¿Sabe cuánto es a 31 de marzo?»* — y el libro que lo contesta
+  **no se puede comprar hecho**: se construye sobre `tigerbeetle` (Apache-2.0) y
+  `formancehq/ledger` (MIT). **Receta 212.**
+- **EMEA:** *«Está exento, y la exención tiene un contador que hay que vigilar
+  antes de cruzarlo, no después.»* — **Receta 213.**
+- **North America:** *«No tiene nada que cumplir hoy, y su tranquilidad vive en
+  una definición de 2016 que se enmienda en una sesión legislativa.»* —
+  **Receta 214.**
+- **LATAM:** *«Su país acaba de legislar el videojuego entero y no dijo nada de
+  su saldo. Eso no es seguridad: es un hueco con fecha de apertura.»**
+
+### ⚠️ Límite de verificación, dicho entero y por delante
+
+**Ninguna de las cuatro patas se leyó en texto primario.** `ilga.gov`,
+`www.japaneselawtranslation.go.jp` y `www.planalto.gov.br` devolvieron los tres
+**`ENOTFOUND`** por estar fuera de los dominios permitidos de esta sesión.
+**Huecos `2058g-G1`, `2058g-G2` y `2058g-G3`.** El **¥10.000.000** es **cita de
+despacho**, no lectura. 📌 **Tres hosts de regulador caídos en un solo pass es
+el techo de verificación de esta KB, y se publica como techo y no como dato.**
+
+### 🔧 Reparación estructural de ESTE fichero, hecha antes de escribir
+
+Se hallaron **dos bloques regionales LATAM mal archivados** —el del **c55**
+dentro de `### Global`, el del **c57** bajo `## Players globales`, **fuera del
+ancla** `## Opportunities by region`— y se reubicaron en `### LATAM` **en orden
+de cycle ascendente**, con invariante de multiset: **13.271 → 13.271 líneas,
+delta 0 bytes.** 📌 **Dos cycles declararon «las cuatro regiones bajo el ancla
+único» y el fichero decía otra cosa: contar anclas no detecta el defecto, hay que
+medir las FRONTERAS de bloque.**
 ## 🔴 Lo que cambió — pass cycle 56 (2026-12-17): **el plano de EL DINERO DEL TORNEO es el primero de esta KB cuyo objeto NO LO NOMBRA NINGUNA REGIÓN —las cuatro lo alcanzan por una ley de otra cosa, y la otra cosa es distinta en cada una— y el primero en que la autoridad que licencia es PRIVADA y acaba de DESREGULAR**
 
 Los 55 cycles anteriores midieron dos formas de plano: **deber con numeral y
@@ -2189,6 +2255,34 @@ diseño sino **una matriz de 8 estados × (acceso a pieza / documentación /
 herramienta / emparejamiento) por SKU**, porque la obligación cambia de contenido
 en cada frontera estatal y **ninguna de las ocho habla del objeto por su nombre**.
 
+
+#### 🔴 La única región del mundo que NOMBRA el contenido de videojuego en este plano — y lo nombra PARA SOLTARLO — North America (added 2026-12-22, cycle 58)
+
+**El instrumento.** La **Revised Uniform Unclaimed Property Act (RUUPA, 2016)**
+define *virtual currency* como propiedad **escheatable** —un valor digital que
+sirve de medio de cambio, unidad de cuenta o depósito de valor, sin curso
+legal— **y acto seguido exceptúa de esa definición el «game-related digital
+content», la *loyalty card* y la *gift card***. Illinois lo escribe literal en
+su definición de *stored-value card*: *«no incluye gift card, payroll card,
+loyalty card o game-related digital content»*. **Delaware fue más lejos y
+eliminó *virtual currency* de su legislación**, con lo que no se presume
+propiedad sujeta a escheat.
+
+**Lo que esto significa para un estudio.** **No hay deber federal** sobre el
+saldo de juego no gastado. La **CARD Act** gobierna caducidad de certificados de
+regalo minoristas —control positivo de que el 0 es un carve-out y no una
+búsqueda vacía— **y no alcanza la moneda de juego**. El riesgo no es cumplir:
+es que la excepción **se cierre**.
+
+🔴 **La señal de 2026, y es la que se vende:** la legislación reciente de activos
+digitales favorece **escheatar en forma nativa** en vez de exigir liquidación
+previa, y RUUPA **nunca dio** plazos de latencia ni guía de remesa específicos
+para *virtual currency*. ⇒ **El carve-out vive en una definición, no en una
+política, y una definición se enmienda en una sesión legislativa.**
+
+⚠️ **Límite declarado:** el texto de Illinois **no se leyó en primario**
+(`ilga.gov` quedó fuera de los dominios permitidos de esta sesión, `ENOTFOUND`).
+Cita de fuente secundaria especializada, no lectura. **Hueco `2058g-G1`.**
 ### EMEA
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
@@ -3373,6 +3467,33 @@ revisión del ESPR: el texto oficial no lo sostiene, y además no se ha adoptado
 ningún acto delegado de ecodiseño ni de pasaporte digital para NINGÚN grupo del
 plan.** Se publica el conflicto y se nombra la mejor fuente.
 
+
+#### 🥇 La región donde gobierna la EXCLUSIÓN y no la ley — y la exclusión trae techo de €1 M y deber de notificar — EMEA (added 2026-12-22, cycle 58)
+
+**El instrumento que decide es el que dice «esto no se aplica»:** la **exclusión
+de red limitada** del **art. 3(k) de PSD2**, con las **Guías EBA/GL/2022/02**
+aplicables desde **2022-06-01**. Un despacho belga la describe como
+*probablemente la exención más relevante para la industria del videojuego*.
+
+**Las tres condiciones, medidas:**
+
+1. **No retirable a dinero.** Si el saldo se puede convertir en efectivo, se cae
+   de la exclusión. Un token anclado a moneda se regula bajo **MiCA** y PSD2.
+2. **Uso dentro de red limitada** — las propias instalaciones del emisor, o una
+   red de proveedores con **acuerdo comercial directo** con un emisor
+   profesional. Las guías finales confirman que las exclusiones de **red
+   limitada** y **gama muy limitada** **pueden aplicarse a tiendas digitales y en
+   línea**, cosa que el borrador de consulta ponía en duda.
+3. 🥇 **El techo: si los pagos superan €1.000.000 en 12 meses, nace el DEBER DE
+   NOTIFICAR al regulador nacional.**
+
+⇒ 📌 **La lectura corriente —«los juegos están exentos»— se come el techo y la
+notificación.** **Una exención tiene tres partes: condición, techo y deber
+residual.** Aquí las tres están medidas.
+
+⚠️ **PSD2 se transpone Estado por Estado y la exclusión se evalúa caso por
+caso**: lo anterior es el marco de la Unión, **no el veredicto de ningún Estado
+miembro**. Hueco declarado, no rellenado.
 ### APAC
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
@@ -4594,6 +4715,42 @@ compra dictamen de conformidad de producto: compra TRAZABILIDAD DE RETORNO.**
 de **Fuxi AI Lab (NetEase)** — la única pieza del tier de agentes publicada por un
 estudio de videojuego de APAC.
 
+
+#### 🥇🥇🥇 La ÚNICA región con un deber numérico duro sobre el saldo — y su ley no nombra el videojuego en ningún sitio — APAC (added 2026-12-22, cycle 58)
+
+**El instrumento.** El **資金決済法 (Payment Services Act, Ley nº 59 de 2009)** no
+ve un videojuego: ve un **前払式支払手段** (instrumento de pago prepago). Y por
+eso lo alcanza.
+
+**La obligación, con sus cifras:**
+
+- **Art. 14(1):** cuando el saldo no usado supera el umbral fijado por **Orden
+  del Gabinete**, el emisor debe depositar en un depositario oficial próximo
+  **una cantidad igual a AL MENOS LA MITAD de ese saldo**.
+- **Fechas base: 31 de marzo y 30 de septiembre** de cada año.
+- **Art. 18:** el depósito se recupera, total o parcialmente, si el saldo baja
+  del umbral o si lo depositado excede lo exigido.
+- **Finalidad declarada:** proteger el dinero del jugador **incluso si el emisor
+  quiebra**.
+- ⚠️ **Umbral de ¥10.000.000**: lo da una guía de despacho especializada en
+  esport, de unos dos años. **El texto remite a Orden del Gabinete y NO se pudo
+  confirmar**: el host del texto oficial
+  (`www.japaneselawtranslation.go.jp`) quedó fuera de los dominios permitidos de
+  esta sesión. **Cita, no lectura. Hueco `2058g-G2`.**
+
+🥇🥇 **Y ésta es la inversión que ordena el pass:** la región que **no nombra el
+videojuego** es la única que impone un deber con cifra, **y el deber exige
+exactamente el artefacto que esta KB lleva cinco cycles declarando inexistente**
+—un libro que dé el saldo no gastado a fecha base. Ver Receta 212.
+
+**Contexto de industria en la región**, medido en encuestas y no auditado: CESA
+cifra en **más de la mitad** las compañías japonesas que ya usan IA generativa en
+desarrollo; la ley japonesa de promoción de la IA (mayo 2025, vigente junio 2025)
+es **de cumplimiento voluntario**. China: uso en I+D de videojuego al
+**86,36 %** según cifra de industria, con etiquetado de contenido de IA
+**obligatorio desde septiembre de 2025**. Corea: **AI Basic Act** con efecto
+**enero de 2026**, el más estricto de los tres sobre el papel, y su cuota global
+de facturación cayó al **7,2 %**, mínimo desde 2020.
 ### LATAM
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
@@ -5756,6 +5913,48 @@ referencia; en plazo de supresión, no tiene cifra.
   **Se diseña contra EMEA y se cumple en todas partes.**
 
 
+### 🥇 La luz que dispara — LATAM (added 2026-12-17, cycle 55)
+
+**La única región de las cuatro cuyo instrumento NOMBRA AL VIDEOJUEGO, y es
+nuevo.** El **Decreto nº 13.138, de 14 de octubre de 2026** (publicado en el DOU
+el 14-10-2026, en vigor, sin alteraciones registradas a la fecha de consulta)
+**reglamenta la Lei nº 14.852, de 3 de mayo de 2024**, el *marco legal da
+indústria de jogos eletrônicos* de Brasil. Entre sus objetivos declarados está
+**la promoción de la accesibilidad en los juegos electrónicos, «inclusive en sus
+interfaces, funcionalidades y recursos de interacción»**, y según la cobertura
+secundaria los proveedores **deberán buscar medidas técnicas que garanticen
+diseño universal y accesibilidad** de los servicios, sistemas y comunidades
+oficiales vinculados a los juegos.
+
+🥇 **Por qué importa más de lo que parece:** las otras tres regiones regulan el
+destello **por carambola** —a través de la emisión (Japón), del derecho penal de
+comunicaciones (Reino Unido) o del chat (EE. UU./UE)—. **Brasil es la única que
+escribe «juego electrónico» y «accesibilidad» en el mismo instrumento.**
+
+🔴 **Y lo que NO trae, dicho con la misma claridad: no hay numeral de destello.**
+Ni umbral de destellos por segundo, ni obligación de prueba, ni referencia a
+WCAG 2.3.1 o a las guías japonesas en lo que se pudo leer. **Es un deber de
+RESULTADO redactado en abstracto («buscar medidas técnicas»), no un criterio
+verificable.** ⇒ **Un cliente brasileño puede preguntar «¿cumplimos el decreto?»
+y la respuesta honesta hoy es: no hay con qué medirlo, hay que elegir un criterio
+—el japonés o WCAG— y declararlo.** Eso es, exactamente, un entregable.
+
+- 🔵 **La vía de atribución, declarada:** la región se asigna por **instrumento
+  jurídico nombrado** (`Decreto 13.138/2026`, `Lei 14.852/2024`), que nombra una
+  jurisdicción. **No por idioma ni por handle** — la regla que `healthcare` c44
+  estableció con `ILPI`.
+- ⚠️ **Procedencia:** el texto íntegro del decreto **no se abrió**. Se cita por
+  **Digital Policy Alert**, **Brasil de Fato**, el portal del Senado y `lex.com.br`.
+  🔴 **`planalto.gov.br` sigue sin leerse desde este entorno.** Verificar plazos y
+  exigencias técnicas en el DOU antes de un contrato.
+- 🔴 **Resto de LATAM: nada.** México, Argentina, Colombia y Chile **no devolvieron
+  instrumento alguno** sobre accesibilidad de videojuego o fotosensibilidad en
+  este pass. **Hueco declarado**, no silencio.
+- 🔴 **Y cero repos del plano con afiliación LATAM.** De los 18 repos verificados,
+  **ninguno declara afiliación en la región.** ⇒ **Brasil tiene la regla y no
+  tiene el código: el reparto inverso al de `healthcare` c44**, donde LATAM puso
+  la única plataforma desplegable y la regla vino de fuera.
+
 ### 🥇🥇🥇 El dinero del torneo — LATAM (added 2026-12-17, cycle 56) — **TEXTO PRIMARIO LEÍDO, Y DESMONTA LA ALARMA QUE LA FUENTE SECUNDARIA CREABA**
 
 🔴 **Deuda saldada: el cycle 55 no escribió bloque LATAM** pese a que su propio
@@ -5827,6 +6026,83 @@ más fácil de cumplir para un estudio.**
 (`imposto` = 0, `retenção` = 0 en la Lei). La retención sobre el premio vive en
 la legislación tributaria general, **que no se leyó**. Hueco declarado.
 
+### 🥇 Sin figura de extraibilidad, pero con la ÚNICA obligación ya EN VIGOR, con metas numéricas y sanción — y la única del mundo que mete protección de datos dentro de un decreto de basura — LATAM (added 2026-12-19, cycle 57)
+
+🔴 **Tampoco aquí hay requisito de extraibilidad: se buscó y NO EXISTE.** Pero
+LATAM es **la única de las cuatro regiones cuyo instrumento del plano ya está en
+vigor, con metas numéricas, calendario y sanción administrativa** — mientras el
+numeral de EMEA todavía espera a feb-2027.
+
+**Brasil — Decreto 10.240/2020**, logística reversa de productos
+electroelectrónicos de uso doméstico, dentro de la PNRS:
+
+- **Portaria GM/MMA nº 1.560/2026**, publicada en el Diário Oficial el
+  **05/01/2026**, mantiene durante 2026 las metas de la **fase 2** fijadas para
+  2025.
+- Meta medida: **17 % en peso** de lo puesto en el mercado doméstico, con **año
+  base 2018**. 🔴 **Conflicto publicado, no promediado:** otra fuente afirma que
+  para equipos de hasta 240 V las metas **superan el 17 % en 2026** y suben cada
+  año hasta 2029. **No se promedian** — y no se cierra porque
+  **`www.planalto.gov.br` es `403 connect_rejected` desde esta sesión.**
+- **Sanción administrativa** por incumplimiento de metas, sin perjuicio de la
+  civil y la penal. **Obligados: fabricantes e importadores.**
+
+🥇🥇 **Y el hallazgo propio de la región, que no tiene equivalente en ninguna de
+las otras tres ni en los 56 planos anteriores: el art. 31 obliga al CONSUMIDOR a
+separar el aparato y a BORRAR SUS DATOS PERSONALES antes de desecharlo.** ⇒ 📌 **Es
+el único texto medido por esta KB en el que un deber de PROTECCIÓN DE DATOS vive
+dentro de un decreto de RESIDUOS.** Para una consola o un mando con
+emparejamiento guardado, eso convierte el contenedor de reciclaje en un punto de
+tratamiento: **el disco de la consola es un problema del responsable del dato
+también en el vertedero, y la norma que lo dice no es la ley de datos.**
+
+🔴 **México: buscado y NO ENCONTRADO.** La NOM aplicable a residuos electrónicos
+no apareció en el canal de prensa ni en el de búsqueda; **se declara el hueco en
+vez de rellenarlo con la figura brasileña.**
+
+🔵 **Posicionamiento para una propuesta:** LATAM es la región donde el entregable
+se puede facturar **hoy** y no en 2027, y su forma no es un dictamen de diseño
+sino **un expediente de metas: cuánto se puso en el mercado, cuánto se recogió,
+contra el año base 2018, con la evidencia que soporte una sanción.** Y lleva
+adosada una pieza que ninguna otra región pide: **la constancia de borrado.**
+
+
+#### 🔴 La ley de videojuego más nueva del mundo tiene 69 días y no dice una palabra del saldo — LATAM (added 2026-12-22, cycle 58)
+
+**Lo que sí hay, y es nuevo:** el **Decreto nº 13.138, de 14 de octubre de
+2026**, reglamenta la **Lei nº 14.852/2024** (Marco Legal da Indústria de Jogos
+Eletrônicos). **Siete capítulos, 24 artículos**, vigente desde su publicación.
+Reparte competencias —**ANCINE** sobre incentivos del audiovisual y criterios de
+juego brasileño independiente, **Ministerio de Salud** sobre usos terapéuticos,
+**INPI** sobre registro—, crea la plataforma pública **Game Brasil** del
+Ministerio de Cultura, manda simplificar la importación de herramientas de
+desarrollo, reconoce el **esport** como actividad deportiva competitiva y remite
+a la protección infantil del **Decreto nº 12.880/2026 (ECA Digital)**.
+
+🔴 **Y sobre el saldo pagado y no gastado: NADA.** Ni moneda virtual, ni ítem
+virtual, ni crédito, ni caducidad, ni qué pasa cuando el juego cierra.
+
+⇒ 📌 **Éste es el hallazgo de la región, y es más fuerte que «LATAM no tiene
+instrumento»: LATAM TIENE un instrumento NUEVO, ESPECÍFICO de videojuego, de
+hace 69 días, que podía haberlo dicho y no lo dijo.** El silencio es una
+elección, no un retraso. **El control positivo es el propio decreto**: gobierna
+positivamente incentivos, registro, salud, esport e importación.
+
+**Lo que queda, por analogía y sin figura propia:** el **CDC** se aplica a los
+juegos digitales por ser producto (bien inmaterial), y el **art. 49** da los 7
+días de arrepentimiento. **No hay jurisprudencia ni parecer leído sobre
+caducidad de moneda de juego.** Los términos de servicio de los operadores
+afirman que el saldo **se pierde** al cerrar o banear la cuenta — **son cláusulas
+de proveedor, no prueba de validez ante el CDC**.
+
+⚠️ **Límite declarado:** el texto del decreto **no se leyó en primario**
+(`www.planalto.gov.br`, `ENOTFOUND`, fuera de dominios permitidos). Capítulos y
+artículos vienen de tres fuentes secundarias concordantes; **dos discrepan en la
+fecha de publicación (14 vs 15 de octubre)**. **Hueco `2058g-G3`.**
+
+**Contexto regional:** el PNUD advierte que América Latina y el Caribe **van por
+detrás** en adopción de IA, y proyecta **+5,4 % de PIB regional para 2030** frente
+a **14,5 %** en Norteamérica.
 ### Global
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
@@ -7177,48 +7453,6 @@ el recuento) y de las colisiones de sentido del cycle 46 de esta KB.
    delante: **«¿el deber es PERIÓDICO o DISPARADO?»** Donde es periódico, la
    rectificación no existe porque el ciclo siguiente absorbe el error.
 
-
-### 🥇 La luz que dispara — LATAM (added 2026-12-17, cycle 55)
-
-**La única región de las cuatro cuyo instrumento NOMBRA AL VIDEOJUEGO, y es
-nuevo.** El **Decreto nº 13.138, de 14 de octubre de 2026** (publicado en el DOU
-el 14-10-2026, en vigor, sin alteraciones registradas a la fecha de consulta)
-**reglamenta la Lei nº 14.852, de 3 de mayo de 2024**, el *marco legal da
-indústria de jogos eletrônicos* de Brasil. Entre sus objetivos declarados está
-**la promoción de la accesibilidad en los juegos electrónicos, «inclusive en sus
-interfaces, funcionalidades y recursos de interacción»**, y según la cobertura
-secundaria los proveedores **deberán buscar medidas técnicas que garanticen
-diseño universal y accesibilidad** de los servicios, sistemas y comunidades
-oficiales vinculados a los juegos.
-
-🥇 **Por qué importa más de lo que parece:** las otras tres regiones regulan el
-destello **por carambola** —a través de la emisión (Japón), del derecho penal de
-comunicaciones (Reino Unido) o del chat (EE. UU./UE)—. **Brasil es la única que
-escribe «juego electrónico» y «accesibilidad» en el mismo instrumento.**
-
-🔴 **Y lo que NO trae, dicho con la misma claridad: no hay numeral de destello.**
-Ni umbral de destellos por segundo, ni obligación de prueba, ni referencia a
-WCAG 2.3.1 o a las guías japonesas en lo que se pudo leer. **Es un deber de
-RESULTADO redactado en abstracto («buscar medidas técnicas»), no un criterio
-verificable.** ⇒ **Un cliente brasileño puede preguntar «¿cumplimos el decreto?»
-y la respuesta honesta hoy es: no hay con qué medirlo, hay que elegir un criterio
-—el japonés o WCAG— y declararlo.** Eso es, exactamente, un entregable.
-
-- 🔵 **La vía de atribución, declarada:** la región se asigna por **instrumento
-  jurídico nombrado** (`Decreto 13.138/2026`, `Lei 14.852/2024`), que nombra una
-  jurisdicción. **No por idioma ni por handle** — la regla que `healthcare` c44
-  estableció con `ILPI`.
-- ⚠️ **Procedencia:** el texto íntegro del decreto **no se abrió**. Se cita por
-  **Digital Policy Alert**, **Brasil de Fato**, el portal del Senado y `lex.com.br`.
-  🔴 **`planalto.gov.br` sigue sin leerse desde este entorno.** Verificar plazos y
-  exigencias técnicas en el DOU antes de un contrato.
-- 🔴 **Resto de LATAM: nada.** México, Argentina, Colombia y Chile **no devolvieron
-  instrumento alguno** sobre accesibilidad de videojuego o fotosensibilidad en
-  este pass. **Hueco declarado**, no silencio.
-- 🔴 **Y cero repos del plano con afiliación LATAM.** De los 18 repos verificados,
-  **ninguno declara afiliación en la región.** ⇒ **Brasil tiene la regla y no
-  tiene el código: el reparto inverso al de `healthcare` c44**, donde LATAM puso
-  la única plataforma desplegable y la regla vino de fuera.
 
 ## 🔴 Lo que cambió — pass cycle 27 (2026-11-29): **el plano del píxel tiene los estándares abiertos arriba y abajo, y un CUELLO CERRADO en el medio — y es el único de los nueve planos donde la palanca regulatoria PREMIA la optimización en lugar de imponer un control**
 
@@ -9449,46 +9683,6 @@ operación, no vender el arte.
 | **Inworld AI / Convai** | AI NPC (cerrado) | NPCs con voz, memoria, emoción. | Pricing por personaje o por llamada, cerrado. | SaaS |
 
 ---
-
-### 🥇 Sin figura de extraibilidad, pero con la ÚNICA obligación ya EN VIGOR, con metas numéricas y sanción — y la única del mundo que mete protección de datos dentro de un decreto de basura — LATAM (added 2026-12-19, cycle 57)
-
-🔴 **Tampoco aquí hay requisito de extraibilidad: se buscó y NO EXISTE.** Pero
-LATAM es **la única de las cuatro regiones cuyo instrumento del plano ya está en
-vigor, con metas numéricas, calendario y sanción administrativa** — mientras el
-numeral de EMEA todavía espera a feb-2027.
-
-**Brasil — Decreto 10.240/2020**, logística reversa de productos
-electroelectrónicos de uso doméstico, dentro de la PNRS:
-
-- **Portaria GM/MMA nº 1.560/2026**, publicada en el Diário Oficial el
-  **05/01/2026**, mantiene durante 2026 las metas de la **fase 2** fijadas para
-  2025.
-- Meta medida: **17 % en peso** de lo puesto en el mercado doméstico, con **año
-  base 2018**. 🔴 **Conflicto publicado, no promediado:** otra fuente afirma que
-  para equipos de hasta 240 V las metas **superan el 17 % en 2026** y suben cada
-  año hasta 2029. **No se promedian** — y no se cierra porque
-  **`www.planalto.gov.br` es `403 connect_rejected` desde esta sesión.**
-- **Sanción administrativa** por incumplimiento de metas, sin perjuicio de la
-  civil y la penal. **Obligados: fabricantes e importadores.**
-
-🥇🥇 **Y el hallazgo propio de la región, que no tiene equivalente en ninguna de
-las otras tres ni en los 56 planos anteriores: el art. 31 obliga al CONSUMIDOR a
-separar el aparato y a BORRAR SUS DATOS PERSONALES antes de desecharlo.** ⇒ 📌 **Es
-el único texto medido por esta KB en el que un deber de PROTECCIÓN DE DATOS vive
-dentro de un decreto de RESIDUOS.** Para una consola o un mando con
-emparejamiento guardado, eso convierte el contenedor de reciclaje en un punto de
-tratamiento: **el disco de la consola es un problema del responsable del dato
-también en el vertedero, y la norma que lo dice no es la ley de datos.**
-
-🔴 **México: buscado y NO ENCONTRADO.** La NOM aplicable a residuos electrónicos
-no apareció en el canal de prensa ni en el de búsqueda; **se declara el hueco en
-vez de rellenarlo con la figura brasileña.**
-
-🔵 **Posicionamiento para una propuesta:** LATAM es la región donde el entregable
-se puede facturar **hoy** y no en 2027, y su forma no es un dictamen de diseño
-sino **un expediente de metas: cuánto se puso en el mercado, cuánto se recogió,
-contra el año base 2018, con la evidencia que soporte una sanción.** Y lleva
-adosada una pieza que ninguna otra región pide: **la constancia de borrado.**
 
 ## Opportunities by region — archivo histórico (passes ≤ 24)
 
