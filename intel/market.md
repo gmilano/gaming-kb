@@ -4,6 +4,66 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🔴 Lo que cambió — pass cycle 59 (2026-12-22): **el plano de EL NPC QUE HABLA DE MÁS es el primero de esta KB en que DOS regiones eligen el MISMO mecanismo (un reloj) y lo apuntan a poblaciones COMPLEMENTARIAS, y el primero en que la región más legisladora del mundo no tiene el mecanismo en absoluto**
+
+Los 58 cycles anteriores midieron cinco formas de plano: **deber con numeral y
+tier abierto vacío** (c26-c54), **pieza madura sin deber alguno** (c55), **objeto
+que ninguna región nombra** (c56), **deber que llega por el nombre que nadie
+buscaría** (c57) y **objeto que tres regiones alcanzan para EXCEPTUARLO** (c58).
+**Éste es el sexto tipo: un objeto que dos regiones alcanzan con el MISMO
+instrumento y repartiéndose la población.**
+
+### 📋 El mapa, por región — el reloj y a quién apunta
+
+| Región | Instrumento | Vigencia | Mecanismo | Población | Numeral duro |
+| --- | --- | --- | --- | --- | --- |
+| **NA** | California **SB 243**, Cap. 22.6 B&P | **2026-01-01** | Recordatorio de pausa + identificarse como IA + protocolo de suicidio/autolesión publicado | **MENORES** | **cada 3 h**; reporte anual a la *Office of Suicide Prevention* desde **2027-07-01** |
+| **NA** | **Nueva York**, ley base | **2025-11-05** | Divulgación «no eres humano» + detección de ideación suicida + derivación a línea de crisis | **TODO USUARIO** | **cada 3 h** en interacción continuada; **hasta $15.000/día** ⚠️ *(cifra de fuente secundaria única)* |
+| **NA** | **NY S9051B** (firmada 2026-10-28) → **Art. 48 GBL** | **2027-01-01** | Prohíbe «unsafe AI companion features» + **impone AGE ASSURANCE** | **MENORES** | — |
+| **APAC** | **China**, Medidas Provisionales sobre interacción **antropomórfica**, 5 organismos liderados por **CAC** | **2026-07-15** | **PROHIBICIÓN** de pareja/pariente virtual a menores de 18; consentimiento parental **<14**; modo menor con límite horario; aviso de dependencia | **ADULTOS** (los menores quedan fuera por prohibición) | **tras 2 h** continuadas |
+| **EMEA** | **AI Act art. 50** + **Reglamento (UE) 2026/1744** (DOUE 24-jul, vigor 27-jul) | **2026-08-02** | Divulgación **en el instante de inicio** + marcado legible por máquina | todo usuario | 🔴 **sin intervalo**; gracia del marcado 50(2) hasta **2026-12-02** sólo para sistemas ya en mercado |
+| **LATAM** | **PL 2338/2023**: aprobado en Senado 2024-12-10, **sin votar en Cámara** (último registro **2026-11-15**, pendiente de relator) | — | — | — | 🔴 **ninguno** |
+
+🥇🥇🥇 **LA LEY DEL PASS.** Las dos regiones que regulan al NPC de compañía por su
+nombre **eligen el mismo artefacto —un temporizador de sesión— y lo apuntan a
+poblaciones complementarias**: California al **menor**, China al **adulto**,
+porque **al menor lo prohíbe**. **El intervalo es parámetro libre: 3 h / 2 h.**
+⇒ **Una sola pieza de producto satisface NA y APAC**: reloj de sesión con
+intervalo configurable y filtro de población por jurisdicción. **EMEA no se
+satisface con ella en absoluto**, porque su deber es de **ONSET** y de **marcado**,
+no de duración.
+
+🔴 **TENSIÓN DECLARADA CON LA «LEY REGIONAL DE LA FLOTA» (7 confirmaciones).** Esa
+ley dice que **cada región tiene exactamente un eje y ninguna tiene dos**. Aquí
+**APAC se lleva DOS**: el reloj más estricto (2 h) **y** la única prohibición. Y
+**NA se lleva el mismo eje que APAC** (reloj), con dos estados que convergen en
+**3 h de forma independiente**. ⇒ **Se consigna como la PRIMERA tensión seria de
+esa ley en ocho confirmaciones. No se declara refutada —el eje «prohibición» sigue
+siendo exclusivo de APAC— pero el eje «reloj» YA ESTÁ COMPARTIDO, y eso la ley no
+lo contempla.** Que lo resuelva el pase que mida un séptimo tipo de plano.
+
+🔴 **Y el deber de NA podría evaporarse dentro del horizonte de un engagement:**
+una **fuente secundaria única** reporta que **SB 1119 («Adam's Law», 2026) suprime
+los tres deberes de menores de SB 243 desde 2027-01-01**. **Sin confirmar en
+segunda fuente; se publica como señal.** 📌 **Es el primer caso que esta KB mide de
+un requisito que podría desaparecer ANTES de que termine el proyecto que lo
+implementa** — y cambia cómo se cotiza: **el reloj se vende como configurable, no
+como cumplimiento de un artículo concreto.**
+
+### 🔴 Buscado y NO ENCONTRADO: **el benchmark del sector vuelve a ser de GAMBLING, y ahora está medido en las cuatro regiones**
+
+Las cuatro búsquedas regionales (`AI gaming {región} 2026 adoption regulation
+players`) **derivaron a apuestas en las cuatro**: el informe **UNLV/KPMG *State of
+AI in Gaming 2026*** (83 compañías, **índice de madurez 45/100**, **gobernanza
+30/100**, **58,1 % de reguladores en desacuerdo** con que el sector se
+autorregule) **es un benchmark de *gambling***. 📌 **Esta KB ya lo etiquetaba así
+desde el c57; este pass lo confirma por tercera vez y añade el dato nuevo: no es
+que la fuente esté mal clasificada, es que LA CONSULTA REGIONAL MISMA enruta a
+apuestas en las cuatro regiones.** ⇒ **Para videojuego hay que consultar por
+`video game` explícito; `gaming` es un término ocupado** — **es el mismo modo de
+fallo que `age assurance` → «agent assurance» del censo `#444`, en el plano de las
+fuentes en vez del de los repos.**
+
 ## 🔴 Lo que cambió — pass cycle 58 (2026-12-22): **el plano de EL SALDO QUE NO SE GASTÓ es el primero de esta KB en que TRES de las cuatro regiones alcanzan el objeto PARA SOLTARLO —cada una con una técnica distinta— y el primero en que la región que NO nombra al videojuego es la única que le pone una cifra**
 
 Los 57 cycles anteriores midieron cuatro formas de plano: **deber con numeral y
@@ -1262,6 +1322,34 @@ construirla son permisivas.
 
 ### North America
 
+#### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **la única región con DOS instrumentos vivos sobre el mismo objeto, y los dos convergen en 3 h sin copiarse**
+
+**Lo que distingue a NA:** es la única región con **dos jurisdicciones
+legislando el NPC de compañía a la vez** — California (**SB 243**, vigente
+**2026-01-01**) y Nueva York (ley base en vigor **2025-11-05**; **S9051B** firmada
+**2026-10-28** → **Art. 48 GBL** desde **2027-01-01**) — **y ambas aterrizan en el
+mismo numeral: 3 horas.** California lo llama recordatorio de pausa y lo apunta a
+**menores**; Nueva York lo llama divulgación «no eres humano» y lo apunta a **todo
+usuario en interacción continuada**. 📌 **Dos legislaturas, mismo intervalo,
+poblaciones distintas: el 3 h es el consenso de facto de NA.**
+
+**Presión federal sin ley federal:** la **FTC** abrió el **2025-09-11** una
+investigación **6(b)** (obligatoria, voto **3-0**) a **siete** operadores de
+chatbots de compañía: **Alphabet, Instagram, Meta, OpenAI, Snap, xAI y Character
+Technologies**. ⚠️ **Un 6(b) recaba información y no declara responsabilidad**, y
+no consta informe ni resultado. ⇒ **El patrón NA de siempre: estados con numeral,
+federación con requerimiento de información.**
+
+**Oportunidad concreta:** vender el **reloj de sesión configurable con filtro de
+población** (Receta 216) como **un solo componente para los dos estados**, y el
+**protocolo de crisis publicado + reporte anual** (SB 243 exige reporte a la
+*Office of Suicide Prevention* desde **2027-07-01**) como **entregable
+documental fechado**, que es lo que un estudio no tiene. 🔴 **Y cotizarlo
+sabiendo que SB 1119 podría suprimir los deberes de menores de SB 243 desde
+2027-01-01 (fuente secundaria única)**: por eso se vende **el mecanismo
+parametrizable**, no el cumplimiento de un artículo.
+
+
 **El sustrato de aislamiento es institucional y norteamericano, y es la pata con
 la oferta más fuerte y la regulación más débil de las cuatro.**
 
@@ -2284,6 +2372,35 @@ política, y una definición se enmienda en una sesión legislativa.**
 (`ilga.gov` quedó fuera de los dominios permitidos de esta sesión, `ENOTFOUND`).
 Cita de fuente secundaria especializada, no lectura. **Hueco `2058g-G1`.**
 ### EMEA
+
+#### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **la región con más derecho de IA del mundo es la ÚNICA que no pone reloj, y su único plazo del plano vence en DIEZ DÍAS**
+
+**Lo que distingue a EMEA:** el **art. 50 del AI Act** obliga a que quede claro que
+se habla con una IA **en el instante de inicio** —salvo que sea obvio para un
+usuario atento— y a **marcar el contenido sintético de forma legible por
+máquina**. **No hay intervalo, no hay recordatorio periódico, no hay umbral de
+dependencia.** ⇒ **El deber europeo es de ONSET y de MARCADO; el de NA y APAC es
+de DURACIÓN. Son mecanismos disjuntos y no se cubren el uno al otro.**
+
+**Las fechas, y una vence ya:** el **Reglamento (UE) 2026/1744** («Digital
+Omnibus», DOUE **24-jul-2026**, en vigor **27-jul-2026**) **aplazó el Anexo III de
+alto riesgo a 2027-12-02 pero dejó el art. 50 en su fecha original: 2 de agosto de
+2026.** La única holgura es para el **marcado del art. 50(2)**: los sistemas
+generativos **ya en mercado antes del 2026-08-02** tienen hasta el **2026-12-02**;
+los posteriores, **ninguna**. 🔴 **A fecha de este pass (2026-12-22) esa gracia ya
+EXPIRÓ hace 20 días: en EMEA el marcado legible por máquina es exigible a todo
+sistema, sin excepción.**
+
+**Lectura para un engagement:** un estudio que despliegue NPC generativo en la UE
+**no necesita el reloj** y **sí necesita dos cosas que NA no le pide**: la
+divulgación en el arranque de la interacción y el **marcado legible por máquina**
+de lo que el NPC produce. 📌 **Esta KB ya tiene medido el tier abierto de ese
+marcado** (`C2PA` 131 menciones, `art. 50` 225): **la pieza existe; lo que no
+existía hasta hoy era saber que EMEA no comparte el mecanismo de las otras dos
+regiones.** **Oportunidad:** vender **la separación de los dos deberes** —onset+marcado
+para UE, reloj para NA/APAC— **como una sola arquitectura con dos perfiles**, que
+es exactamente lo que un proveedor local de una sola región no puede cotizar.
+
 
 **La pata con el reloj más corto de todo el plano, y por primera vez el reloj
 cae sobre una plataforma de juego nominada.**
@@ -3495,6 +3612,40 @@ residual.** Aquí las tres están medidas.
 caso**: lo anterior es el marco de la Unión, **no el veredicto de ningún Estado
 miembro**. Hueco declarado, no rellenado.
 ### APAC
+
+#### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **la única región que PROHÍBE en vez de divulgar, y por eso su reloj apunta a los adultos; y plataformas grandes ya retiraron producto**
+
+**Lo que distingue a APAC:** China es **la única de las cuatro que prohíbe**. Las
+**Medidas Provisionales sobre servicios de interacción antropomórfica**, emitidas
+conjuntamente por **cinco organismos liderados por la CAC** y vigentes desde el
+**2026-07-15**, cubren los servicios que **simulan la personalidad y el estilo
+comunicativo de una persona**, y **vedan la pareja o el pariente virtual a los
+menores de 18**, con **consentimiento parental por debajo de 14**, verificación de
+edad y **modo menor con límite horario**. Para adultos no hay prohibición sino
+**divulgación + aviso de dependencia tras 2 h continuadas + respuesta ante
+señales de angustia**. 🥇 **De ahí la inversión del pass: el reloj chino apunta al
+ADULTO porque el menor ya está fuera del servicio.**
+
+**Y la norma movió producto, que es lo que ninguna otra región consiguió:**
+**Doubao** (ByteDance) y **Qwen** (Alibaba) **retiraron sus funciones de
+compañía**, y **Tencent sacó la suya de Yuanbao el 2026-06-30** —**quince días
+antes de la entrada en vigor**. 📌 **Es el único caso que esta KB ha medido en
+seis cycles de una norma de IA que retira funcionalidad de plataformas de primer
+nivel ANTES de ser exigible.**
+
+**Endurecimiento en curso:** un **borrador de la CAC del 2026-09-18** (consulta
+hasta **2026-10-17**) extendería la prohibición de «intimidad virtual» y de
+compañía virtual **a todos los menores de 18**. ⚠️ **Es borrador y de fuente
+secundaria única.** ⚠️ **Y la crítica medida también se consigna:** el alcance
+(«simula personalidad») es **vago** y, con un umbral bajo de usuarios, **alcanza a
+chatbots generalistas y no sólo a apps de compañía**.
+
+**Oportunidad concreta:** en APAC el entregable **no es el reloj, es la PUERTA** —
+clasificación de edad + bloqueo de persona/rol antes de que el NPC hable — y el
+**expediente de retirada de función** por mercado. Japón, por contraste, sigue en
+**divulgación voluntaria** (medido por esta KB en passes previos): ⇒ **APAC no es
+una región a efectos de este plano, es al menos dos regímenes.**
+
 
 **La región que ya legisló el contenido de usuarios, y la que publica el loader
 que el fabricante no publica.**
@@ -4752,6 +4903,42 @@ es **de cumplimiento voluntario**. China: uso en I+D de videojuego al
 **enero de 2026**, el más estricto de los tres sobre el papel, y su cuota global
 de facturación cayó al **7,2 %**, mínimo desde 2020.
 ### LATAM
+
+#### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **CERO instrumentos vinculantes sobre el NPC de compañía — y el control positivo obligatorio del sobre SÍ devuelve derecho aplicable**
+
+🔴 **Resultado medido: LATAM no tiene ningún instrumento vinculante sobre chatbots
+de compañía ni sobre NPC generativos.** El **PL 2338/2023** —marco de IA basado en
+riesgo, con la **ANPD** como coordinadora— fue **aprobado por el Senado el
+2024-12-10** y **sigue sin votarse en la Cámara de Diputados**: el último registro
+localizado (**2026-11-15**) lo deja **pendiente del informe del relator** en
+comisión especial. El relator declaró que la votación llegaría **después de las
+elecciones de octubre de 2026**; una previsión anterior apuntaba a mayo de 2026 y
+**no se cumplió**. El **PL 6237/2025** del ejecutivo fue **apensado** al 2338 el
+**2026-03-19**. **Si la Cámara altera el texto, vuelve al Senado.**
+
+✅ **Control positivo del sobre (`P6` exigía ≥1 instrumento general, y los hay):**
+- **Ley 15.487** (Brasil), desde **2026-08-06**: **tipifica como delito el material
+  de abuso sexual infantil simulado por IA**. 📌 **Es el único instrumento
+  brasileño vigente que toca directamente una SALIDA de modelo generativo** — no
+  regula al NPC, pero **penaliza una de sus salidas posibles**, y por tanto es el
+  deber duro que un estudio con NPC generativo y jugadores menores tiene HOY en
+  Brasil.
+- **LGPD**: derechos de revisión de decisiones automatizadas ya aplicables.
+
+⇒ **La lectura honesta, y es distinta de «no hay nada»: LATAM no regula la
+CONVERSACIÓN pero sí penaliza una SALIDA concreta, y lo hace por vía penal, que es
+la más dura de las cuatro regiones.** 📌 **Un estudio que despliegue NPC
+generativo en Brasil tiene exposición PENAL por una salida y CERO obligación de
+divulgación o de reloj. Es exactamente el reparto inverso al de NA.**
+
+**Oportunidad concreta:** vender **el filtro de salida como control penal, no como
+cumplimiento regulatorio** — el clasificador que impide esa clase de salida es la
+misma pieza que NA y APAC piden por razones distintas (Receta 218), así que
+**se construye una vez y se justifica tres veces**. 🔴 **Y advertir lo que el
+censo midió: esa pieza —clasificación de salida dañina— es justo la que NO tiene
+tier abierto permisivo** (Elastic / bespoke de Meta / archivada), **así que en
+LATAM el riesgo es penal y el componente hay que comprarlo o entrenarlo.**
+
 
 **La región está del lado de la demanda en este plano, y el nil está medido y
 acotado — no asumido.**

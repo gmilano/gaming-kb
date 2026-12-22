@@ -4,6 +4,69 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🏆 Pass 2026-12-22 (cycle 59) — fundaciones del **plano del NPC que habla de más**: motor → inferencia local → gobierno del diálogo → clasificación de salida → cola de revisión humana
+
+**Virgen medido ANTES de abrir el plano**, sobre **57.692 líneas**:
+`character.ai` **0**, `duty of care` **0**, `deber de cuidado` **0**,
+`utterance` **0**, `harmful output` **0**, `salida dañina` **0**,
+`moderation of model` **0**, `jailbreak` **0**, `barandilla` **0**.
+🔵 **Lo no virgen se declara, y el pass empieza con una autocorrección:**
+`guardrail` **70 en crudo pero 4 con frontera de palabra**; `enunciado` **26**
+(uso general del castellano, no del plano). 🔴 **Y dos planos candidatos se
+descartaron por NO ser vírgenes, medidos antes de elegir:** el etiquetado de
+contenido sintético (`C2PA` **131**, `art. 50` **225**) y el apagado de
+servidores (`fin de vida` **17**, `Stop Killing Games` **5**, **todo del cycle 30**,
+que además ya registra la respuesta de la Comisión de **2026-06-16**: código de
+conducta **voluntario**, sin requisitos obligatorios).
+
+🥇 **Y la lección del cycle 58 se reprodujo en el primer contacto:** las sondas en
+inglés del plano de etiquetado daban `AI disclosure` **0**, `SynthID` **0**,
+`generative AI disclosure` **0** — **habrían certificado virgen un plano medido
+131 + 225 veces en castellano y en jerga técnica.** **Censar en un solo idioma
+sigue siendo el modo de fallo más caro de esta KB.**
+
+### 🧱 Las fundaciones — **licencia leída POR BYTES**, 11 repos, dos canales
+
+| Capa | Repo | Licencia (byte-leída) | Bytes | Veredicto |
+| --- | --- | --- | --- | --- |
+| **Motor** | [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** (por frase de concesión; **no escribe «MIT»**) | 1.148 | 🥇 **68.018 refs.** Base permisiva real |
+| **Motor** | [bevyengine/bevy](https://github.com/bevyengine/bevy) | ✅ **DOBLE CONCESIÓN: MIT (1.036 B) + Apache-2.0 (10.173 B)** | — | 🥇 Permisivo por partida doble |
+| **Inferencia local** | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ✅ **MIT** | 1.077 | 🥇 El NPC corre **sin servidor**: 32.515 refs |
+| **Inferencia local** | [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | ✅ **Apache-2.0** | 11.357 | 🥇 Despliegue on-device |
+| **Gobierno del diálogo** | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | ✅ **Apache-2.0** (vía `SPDX-License-Identifier`) | **653** | 🥇 **La pieza central del plano** |
+| **Validación de salida** | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | ✅ **Apache-2.0** | 11.357 | 🥇 Core permisivo (**el API server NO**) |
+| **Cola de revisión** | [roostorg/osprey](https://github.com/roostorg/osprey) | ✅ **Apache-2.0** | 11.357 | 🥇 **Motor de reglas nacido en Discord** |
+| **Revisión humana** | [roostorg/coop](https://github.com/roostorg/coop) | ✅ **Apache-2.0** | 11.357 | 🥇 Moderación autoalojable |
+| **PII del transcript** | [microsoft/presidio](https://github.com/microsoft/presidio) | ✅ **MIT** | 1.083 | 🥇 Redacta antes del log |
+| **Entrenamiento/eval** | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** | 1.103 | ✅ Sucesor de `openai/gym` (MIT, 1.463 B) |
+| **Multi-agente** | [Farama-Foundation/PettingZoo](https://github.com/Farama-Foundation/PettingZoo) | ✅ **MIT** | 1.072 | ✅ Varios NPC a la vez |
+
+📌 **11 fundaciones, 11 licencias leídas por bytes, 11 permisivas.** Es la
+**primera vez en seis cycles** que la capa de fundación sale permisiva al 100 %
+— y contrasta con el tier de agente del mismo pass (**5 permisivas de 8**).
+
+### 🔴 La excepción medida, y es la que las listas recomiendan
+
+| Repo | Licencia (byte-leída) | Bytes | Por qué importa |
+| --- | --- | --- | --- |
+| [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) | 🔴 **AGPL-3.0** | **42.561** | Citado como «repo de juego popular» por las fuentes de tendencia de 2026. **Backend de estado para multijugador — y AGPL: contamina el servicio entero** |
+| [code-forge-temple/local-llm-npc](https://github.com/code-forge-temple/local-llm-npc) | 🔴 **CC-BY-4.0** | **18.655** | **Esta KB lo citaba como demo de NPC en Godot.** Es licencia de OBRA, no de código: **no es vendorizable** |
+| [AIGeeksGroup/Code2Games](https://github.com/AIGeeksGroup/Code2Games) | 🔴 **SIN FICHERO DE LICENCIA** | — | Existe (3 refs) y lo lista Trendshift. **Sin concesión = sin derecho de uso** |
+
+🥇 **`2059g-R4`: la doble concesión produjo una AUSENCIA FALSA, y el error volvió a
+INFRA-reportar.** La primera sonda declaró `bevyengine/bevy` **«NO LICENSE FILE
+FOUND»** porque buscaba `LICENSE*` y Bevy publica **`LICENSE-MIT` + `LICENSE-APACHE`**.
+⇒ **Paga la nominación nº5 de `enterprise` c65** (añadir al censo la celda «¿doble
+concesión?») **y confirma `P8` en el 8.º pase consecutivo de flota: el error del
+censo SIEMPRE infra-reporta, nunca sobre-reporta.** Repos sobre-reportados: **0**.
+
+🔵 **Y el invariante de bytes vuelve a pedir su CORTE.** El mismo fichero Apache-2.0
+midió **11.356 B** con `${#body}` y **11.357 B** con `wc -c`: la diferencia es el
+**salto de línea final** que la sustitución de comandos come. 📌 Es exactamente el
+desvío c54 (`1022`) ↔ c55 (`1023`) que esta KB ya documentó, **ahora reproducido
+sobre Apache-2.0 y no sobre MIT**: **toda cifra de bytes de esta KB debe citar la
+herramienta que la midió.** Las cifras de esta tabla son `wc -c`.
+
 ## 🏆 Pass 2026-12-22 (cycle 58) — fundaciones del **plano del saldo que no se gastó**: medición del saldo → libro mayor → depósito de garantía → declaración → fin de vida del saldo
 
 **Virgen medido ANTES de abrir el plano**, sobre 56.060 líneas: `stored value`

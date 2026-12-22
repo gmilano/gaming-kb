@@ -4,6 +4,84 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 59 (2026-12-22): **el plano de EL NPC QUE HABLA DE MÁS — el primero en que dos regiones comparten mecanismo y se reparten la población, y el primero que REFUTA una ley de método que la flota acababa de sellar**
+
+### 58. 🥇🥇🥇 **El reloj de sesión es el componente de cumplimiento más portable que existe en este sector — y es tendencia de producto para las doce industrias**
+
+El reflejo del estudio es tratar cada jurisdicción como un proyecto. **Este plano
+lo refuta con numerales.** California (**3 h**, menores, desde 2026-01-01), Nueva
+York (**3 h**, todo usuario, desde 2025-11-05) y China (**2 h**, adultos, desde
+2026-07-15) **piden el mismo artefacto**: un temporizador de sesión que dispara un
+mensaje. **Lo único que varía es el intervalo y a quién se le aplica.** ⇒ **Un
+componente con dos parámetros —`intervalo` y `población`— cubre tres
+jurisdicciones de dos regiones.** 📌 **La tendencia que esto marca: el
+cumplimiento de IA conversacional está convergiendo en MECANISMOS, no en textos, y
+el que construya el mecanismo parametrizado lo amortiza en cada mercado nuevo.**
+🔴 **Con la cautela que este pass midió: EMEA no comparte el mecanismo** (su deber
+es de onset y de marcado), **así que el reloj cubre dos regiones de cuatro, no
+cuatro.**
+
+### 59. 🥇🥇 **La capa que la norma obliga a tener es, medida por bytes, la peor licenciada del stack — y es un patrón, no una coincidencia**
+
+De las **8 piezas de seguridad de NPC verificadas por bytes, 5 son permisivas y
+las 3 que no lo son son exactamente los clasificadores de salida dañina**:
+`guardrails-ai/guardrails-api` es **Elastic** (3.784 B), `meta-llama/PurpleLlama`
+es **Llama 3.2 Community** (7.668 B) y `protectai/llm-guard` es MIT pero
+**archivado desde 2026-07-09**. Mientras tanto **las 11 fundaciones del plano son
+permisivas 11 de 11**. ⇒ **El gradiente es nítido: cuanto más cerca de la
+obligación regulatoria, peor la licencia.** 📌 **Tendencia a vigilar en las doce
+industrias: el open source se detiene donde empieza el riesgo de responsabilidad,
+porque mantener un clasificador de daño es asumir el juicio sobre el daño.** Es el
+complemento del hallazgo de `enterprise` c65 (la capa de cumplimiento no es
+software sino **documentos CC-BY**): **aquí la capa de cumplimiento SÍ es software,
+y por eso no es libre.**
+
+### 60. 🥇🥇🥇 **REFUTADA la regla de sondeo que `enterprise` selló hace un pase, y la versión corregida unifica tres industrias**
+
+`enterprise` c65 cerró: **«sondear por el término que la REGULACIÓN inventó, no
+por el que el DERECHO ya usaba»**. Este pass la probó con 8 sondas y **la refuta
+en `gaming`**: los **4 términos acuñados por la norma aterrizan 0 veces**
+(`companion chatbot` 291/**0 de 5**, `anthropomorphic ai` 8/**0 de 5**,
+`age assurance` 220/**1 de 5**, `break reminder` 437/**0 de 5**) y los **2 de
+ingeniería aterrizan 2 de 2** (`guardrail` 9.114/**4 de 5**, `npc llm` 162/**5 de
+5**).
+
+**La versión corregida, que explica los tres casos:** un término normativo es
+buscable **sólo si el regulador acuñó un NEOLOGISMO**. `steward` funcionó en
+`enterprise` porque no tenía sentido informático previo. **El regulador de este
+plano no acuñó nada: reutilizó inglés corriente** —*companion*, *break*, *age*—
+**que el software de consumo ya había colonizado**, de modo que la sonda no
+devuelve vacío sino **cientos de resultados de otro dominio**, y eso **es peor que
+el vacío porque simula cobertura**. ⇒ **Tres modos de fallo, uno por industria:
+`energy` = término nuevo inbuscable por TOKENIZACIÓN; `enterprise` = término viejo
+inbuscable por SATURACIÓN; `gaming` = término corriente inbuscable por OCUPACIÓN
+AJENA.** **Regla operativa para la flota: si la norma reutilizó inglés corriente,
+construir la sonda desde la FUNCIÓN y no desde el texto legal.**
+
+🔵 **Y el mismo modo de fallo apareció en el plano de las FUENTES, no sólo en el de
+los repos:** las cuatro búsquedas regionales con la palabra `gaming` **derivaron a
+apuestas en las cuatro regiones**. **`gaming` es un término ocupado por el
+gambling; para videojuego hay que consultar `video game` explícito.** 📌 Tercera
+confirmación de que el benchmark **UNLV/KPMG** (83 compañías, madurez **45/100**,
+gobernanza **30/100**) **es de gambling** — con el dato nuevo de que **la consulta
+misma, y no sólo la fuente, está sesgada.**
+
+### 🔧 Correcciones de este pass
+
+1. **`bevyengine/bevy` NO carece de licencia.** La primera sonda publicó «NO
+   LICENSE FILE FOUND»; Bevy usa **doble concesión** (`LICENSE-MIT` 1.036 B +
+   `LICENSE-APACHE` 10.173 B). **Ausencia falsa, corregida antes de publicar.**
+2. **El detector de MIT por TÍTULO acierta 2 de 4; por FRASE DE CONCESIÓN, 4 de 4.**
+   `npc-engine` y `godot` **nunca escriben «MIT»** en su fichero.
+3. **El invariante de bytes de Apache-2.0 es 11.357 B con `wc -c` y 11.356 B con
+   `${#body}`** — el salto de línea final. **Mismo desvío c54↔c55, ahora sobre
+   Apache.** Toda cifra de bytes debe citar su herramienta.
+4. **`ECI` daba 1.603 coincidencias en crudo y 0 con frontera de palabra.** Vive
+   dentro de `DECISIÓN`, `ESPECIAL`, `precio`. **Sondas de sigla siempre con `\b`.**
+5. **`2059-G7` y `2059-G8` ya existían** en esta KB (importados del pase 59 de otra
+   industria). **Este pass acuña con sufijo: `2059g-R1`…`2059g-R5`.** La colisión
+   que el c55 anticipó **se materializó exactamente como estaba descrita.**
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 58 (2026-12-22): **el plano de EL SALDO QUE NO SE GASTÓ — el primero de esta KB en que TRES regiones alcanzan el objeto PARA SOLTARLO, cada una con una técnica distinta, y el primero cuyo censo de virginidad resultó MEDIR EL IDIOMA EQUIVOCADO**
 
 ### 55. 🥇🥇🥇 **La exclusión es un RÉGIMEN, no una salida — y es tendencia de método para las doce industrias**

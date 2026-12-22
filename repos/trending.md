@@ -4,6 +4,75 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🆕 2026-12-22 — pass cycle 59: **el plano del NPC que habla de más** — ★★★ **LOS CUATRO TÉRMINOS QUE ACUÑÓ LA NORMA FALLAN Y LOS DOS DE INGENIERÍA ATERRIZAN. TRES DE LOS CUATRO FALLAN PORQUE OTRO DOMINIO YA OCUPABA LA PALABRA: `age assurance` ES «AGENT ASSURANCE», `break reminder` ES UNA APP DE DESCANSO VISUAL, Y EL ÚNICO ACIERTO REAL DE `age assurance` ES UNA HERRAMIENTA PARA DESACTIVARLA**
+
+### 📐 Censos del pass — `#441`-`#448`, los ocho con fila de cabecera leída y control positivo
+
+🔴 **El campo compartido `noise_series_next` decía 432 y el máximo local de
+`gaming` era 440**: se publica desde **`max(432,440)+1 = 441`**, el campo queda en
+**448** y `noise_series_by_industry.gaming` se corrige de **387 a 448**.
+📌 **Causa medida, y es nueva:** el cycle 58 ya había corregido `gaming` a 440,
+pero **un pase de `enterprise` del MISMO DÍA escribió `rotation.json` con el valor
+viejo (387)**. ⇒ **El campo compartido no se degrada por descuido sino por
+CONCURRENCIA: dos pases el mismo día y el último en escribir gana.**
+**Segundo pase consecutivo en que el campo entra por debajo del máximo local.**
+
+| `#` | Término (`in:name`) | `total_count` | En plano, de los 5 primeros | Dominio que OCUPA el término |
+| --- | --- | --- | --- | --- |
+| **#441** | `companion chatbot` | **291** | **0 de 5** | Juguetes de estudiante. Máx **★14**. Son el OBJETO regulado, ninguno es la capa de CUMPLIMIENTO |
+| **#442** | `chatbot` | **584.139** | **0 de 5** | Interfaces de chat (`chatbot-ui` ★33.287). **Saturado: es fondo, no señal** |
+| **#443** | `guardrail` | **9.114** | 🥇 **4 de 5** | **EL PLANO MISMO** (NeMo ★7.753, guardrails-ai ★7.707, `guardrail-dev` ★539, `alibaba/open-guardrail` ★287) |
+| **#444** | `age assurance` | **220** | 🔴 **1 de 5** | **«AGENT assurance»** — IA agéntica, no edad (`age` ⊂ `agent`). **El único acierto real es `makotocolors/X-Disable-Age-Assurance` (★3, GPL-3.0): una herramienta para DESACTIVAR la verificación de edad en X** |
+| **#445** | `npc llm` | **162** | 🥇 **5 de 5** | **EL PLANO MISMO** (`Interactive-LLM-Powered-NPCs` ★745 MIT) |
+| **#446** | `anthropomorphic ai` | **8** | **0 de 5** | Nada. Máx **★3**, **las cinco sin licencia**. Es el término de la norma china |
+| **#447** | `content moderation` | **1.506** | ✅ 4 de 5 | El plano adyacente; máx ★407 |
+| **#448** | `break reminder` | **437** | **0 de 5** | **Ergonomía de escritorio** (`Eye_Break_Reminder` ★30, pomodoros). Es el deber de 3 h de SB 243 |
+
+### 🥇🥇🥇 `2059g-R5` — **REFUTACIÓN de `P11`, y la refutación vale más que el acierto habría valido: un término de la norma es buscable sólo si el regulador acuñó un NEOLOGISMO; si echó mano del inglés corriente, es MENOS buscable que la jerga de ingeniería**
+
+`enterprise` c65 cerró que **«hay que sondear por el término que la REGULACIÓN
+inventó, no por el que el DERECHO ya usaba»** (`steward` aterrizó, `liability` y
+`DCO` se ahogaron). **Este pass lo refuta en `gaming` con 8 sondas y control
+positivo:**
+
+| Clase de término | Sondas | Aterrizan |
+| --- | --- | --- |
+| **Acuñado por la norma** | `companion chatbot`, `anthropomorphic ai`, `age assurance`, `break reminder` | 🔴 **0 de 4** |
+| **Jerga de ingeniería** | `guardrail`, `npc llm` | 🥇 **2 de 2** |
+
+**Y la causa está medida, no conjeturada:** `steward` funcionó porque **no tenía
+sentido informático previo**. En cambio el regulador de este plano **no acuñó
+nada**: tomó palabras corrientes —*companion*, *break*, *age*, *reminder*— que el
+software de consumo **ya había colonizado**. Tres de las cuatro no dan 0: dan
+**cientos de resultados de OTRO dominio**, que es peor que el vacío, porque un
+`total_count` alto **simula cobertura**. ⇒ **La regla correcta, que unifica las
+tres industrias: sondear por el término que no existía antes de la norma. Si la
+norma reutilizó inglés corriente, la sonda hay que construirla desde la FUNCIÓN**
+(y así se encontró `guardrail`). **Complementa `energy` (término nuevo inbuscable
+por tokenización) y `enterprise` (término viejo inbuscable por saturación) con un
+tercer modo: término corriente inbuscable por OCUPACIÓN AJENA.**
+
+### 🔴 El hueco duro del pass: **la capa de edad, que es la PRECONDICIÓN de todo el plano, no tiene tier abierto**
+
+NY **S9051B** (vigente **2027-01-01**) impone **age assurance**; China exige
+verificación de edad y **consentimiento parental bajo 14**; **SB 243** dispara sus
+deberes sólo cuando el operador **«sabe que el usuario es menor»**. **Sin esa capa
+no hay deber ejecutable.** Y lo abierto es embrionario:
+
+| Repo | Licencia (byte-leída) | Señal | Veredicto |
+| --- | --- | --- | --- |
+| [tn3w/OpenAge](https://github.com/tn3w/OpenAge) | ✅ **Apache-2.0** (11.357 B) | **3 refs** | ⚠️ Widget de navegador, no modelo. **Embrionario** |
+| [KOKOSde/localmod](https://github.com/KOKOSde/localmod) | ✅ **MIT** (1.080 B) | 50 refs | ✅ API de moderación autoalojable, offline |
+
+⇒ **Dos repos, uno de ellos con 3 refs, contra un deber vigente en dos estados y
+un país.** 📌 **Es el hueco de producto más limpio que esta KB ha medido en seis
+cycles: la norma exige una capa cuyo tier abierto son dos proyectos.**
+
+🔵 **Nota de higiene sobre el censo:** `ECI` daba **1.603** coincidencias en crudo
+y **0** con frontera de palabra (vive dentro de `DECISIÓN`, `ESPECIAL`, `precio`).
+**Misma clase que el `emoney` = «10 que en realidad son 0» del cycle 58.**
+**Toda sonda de sigla de esta KB debe correrse con `\b`.**
+
 ## 🆕 2026-12-22 — pass cycle 58: **el plano del saldo que no se gastó** — ★★★ **CADA SONDA DEL VOCABULARIO DE PAGOS LA CAPTURA UN DOMINIO AJENO DISTINTO Y NINGUNO ES EL DE PAGOS: `stored value` ES UN *STORED PROCEDURE*, `prepaid balance` ES UN CONTADOR ELÉCTRICO DE BANGLADESH, `gift card` ES UNA DEMO DE ANIMACIÓN DE UI. Y LAS DOS ÚNICAS SONDAS QUE NADIE OCUPA SON LAS QUE NO TIENEN SOFTWARE**
 
 ### 📐 Censos del pass — `#433`-`#440`, todos con fila de cabecera leída y control positivo

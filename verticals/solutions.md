@@ -4,6 +4,54 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🏆 Pass 2026-12-22 (cycle 59) — el tier de **plataforma que decide qué puede decir un personaje**: cinco zonas de aterrizaje alojables, **y por primera vez la permisiva la liberó un operador de plataforma grande**
+
+**Octava vez que esta página mira «plataforma que se aloja y se personaliza».** Los
+cycles 55-57 cerraron con «lo permisivo es juguete o lo maduro es copyleft»; el
+c58 encontró por fin permisivo maduro. **Aquí pasa algo distinto y mejor: la pieza
+permisiva viene de DENTRO de un operador que resolvió el problema a escala real
+—Discord— y la liberó.**
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ / refs | Veredicto de integración |
+| --- | --- | --- | --- | --- |
+| [roostorg/osprey](https://github.com/roostorg/osprey) | ✅ | ✅ **Apache-2.0** (11.357 B) | **★523** | 🥇 **Motor de reglas + consola de investigación, nacido dentro de Discord** contra spam/abuso/botting. Evalúa eventos en tiempo real ⇒ **es donde se evalúa el enunciado del NPC**. **Vendorizable** |
+| [roostorg/coop](https://github.com/roostorg/coop) | ✅ | ✅ **Apache-2.0** (11.357 B) | 1.471 refs | 🥇 **Cola de revisión humana** configurable y autoalojable, con imágenes Docker. **Es el «analista mira el caso» que la norma presupone** |
+| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | ✅ | ✅ **Apache-2.0** (653 B, vía SPDX) | **★7.753** | 🥇 **La barrera EN EL DIÁLOGO**, no sobre el texto ya emitido. Flujos Colang = política de conversación versionable |
+| [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | ✅ | ✅ **Apache-2.0** (11.357 B) | **★7.707** | ✅ Validadores de salida. 🔴 **Pero su `guardrails-api` es ELASTIC: alojar el core sí, el servidor NO** |
+| [KOKOSde/localmod](https://github.com/KOKOSde/localmod) | ✅ | ✅ **MIT** (1.080 B) | 50 refs | ✅ API de moderación de texto/imagen **offline**, para estudio que no puede sacar el transcript de su red |
+
+🔴 **Y el tier que NO es utilizable, medido en el mismo movimiento:**
+**`guardrails-ai/guardrails-api` (Elastic, 3.784 B)**, **`meta-llama/PurpleLlama`
+(Llama 3.2 Community, 7.668 B)** y **`protectai/llm-guard` (MIT pero ARCHIVADO
+2026-07-09)**. ⇒ **De OCHO piezas de la capa de seguridad, tres no se pueden
+empaquetar y las tres son precisamente clasificadores de salida dañina** — la
+función que SB 243 y la norma china exigen por su nombre.
+
+### 🥇🥇 La frontera comercial de este plano, y coincide con la frontera abierta
+
+**Quién ocupa qué**, medido contra lo que la norma obliga:
+
+| Función que la norma obliga | ¿Tier abierto permisivo? | Quién cobra por ella |
+| --- | --- | --- |
+| Reglas sobre el evento / enunciado | 🥇 **SÍ** (`osprey`, Apache) | Hive, ActiveFence, Sift |
+| Revisión humana del caso | 🥇 **SÍ** (`coop`, Apache) | Checkstep, Cinder |
+| Política de diálogo del NPC | 🥇 **SÍ** (`NeMo Guardrails`, Apache) | Inworld, Convai, NVIDIA ACE |
+| Clasificación de salida dañina | 🔴 **NO** (Elastic / bespoke / archivado) | OpenAI mod API, Google Model Armor, AWS Bedrock Guardrails, Azure Content Safety |
+| **Garantía de edad** | 🔴 **NO** (dos repos, uno con 3 refs) | **Yoti, Incode, Privately, k-ID** |
+
+📌 **La frontera es nítida y es la misma que en el c58 con otro objeto: lo que se
+puede ESTRUCTURAR tiene competencia abierta y permisiva; lo que exige un MODELO
+ENTRENADO o una PRUEBA SOBRE UNA PERSONA no tiene ninguna.** Por eso el estudio
+puede prometer sustitución en las tres primeras filas y **no puede prometerla en
+las dos últimas sin comprar o entrenar**. 🥇 **Y la línea cae exactamente donde
+cae el riesgo regulatorio**: las dos filas sin tier abierto son las dos que
+disparan responsabilidad por menor de edad.
+
+🔵 **Nota sobre `mashbean/coop`** (Apache-2.0, 11.357 B, 52 refs): es un
+**espejo/fork** de `roostorg/coop`, no el canónico. Se consigna para que una
+próxima lista semanal no lo imprima como proyecto independiente — **es el mismo
+modo de fallo que `2059g-R3` pero por duplicación en vez de por renombrado**.
+
 ## 🏆 Pass 2026-12-22 (cycle 58) — el tier de **plataforma que sabe cuánto debe el estudio**: cinco zonas de aterrizaje alojables, **y por primera vez en tres cycles la permisiva es la utilizable**
 
 **Séptima vez que esta página mira «plataforma que se aloja y se personaliza», y

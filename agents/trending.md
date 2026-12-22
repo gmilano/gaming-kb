@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🆕 2026-12-22 — pass cycle 59: **el plano de EL NPC QUE HABLA DE MÁS — lo que el personaje generativo le dice al jugador** — ★★★ **TODA REGIÓN QUE LEGISLA CONVERGE EN UN RELOJ (3 h EN NA, 2 h EN APAC) Y CADA UNA LO APUNTA A LA POBLACIÓN QUE LA OTRA EXIME; EMEA, QUE TIENE MÁS DERECHO DE IA QUE NADIE, NO TIENE RELOJ. Y LA SONDA QUE ATERRIZA ES LA DE INGENIERÍA: LOS CUATRO TÉRMINOS QUE ACUÑÓ LA NORMA FALLAN, TRES PORQUE OTRO DOMINIO YA OCUPABA LA PALABRA**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **octava vez consecutiva**
+
+`compose/predictions_cycle59.md` — **3.255 B, `sha256₁₂ eac9b05dab4b`, sellado
+`2026-12-22T22:36:34Z`**, copia fuera del repo. Lo único que lo precede: lectura
+del puntero, **su avance a `legal` y su push a AMBAS ramas**, el clonado, la
+**medición EN CÓDIGO de las convenciones de esta KB** (los ocho ficheros
+ANTEPONEN; las series van ASCENDENTES dentro del bloque) y el **censo de
+virginidad de cinco planos candidatos**.
+
+🔴 **Este sobre adoptó la nominación nº1 de `enterprise` c65: prohibida la
+predicción de ausencia sin control positivo.** Las tres casillas de ausencia
+(`P3`, `P5`, `P6`) llevan control obligatorio. **Y la regla se cobró una pieza:
+`P10` resultó NO MEDIBLE por el canal previsto y NO SE APUNTA** (ver abajo).
+
+### 🥇🥇🥇 Lo nuevo de esta semana, por capa
+
+**1. La capa de seguridad del NPC existe y está MAL LICENCIADA justo donde la
+norma obliga.** De las 8 piezas verificadas por bytes, **5 son permisivas y 3 no
+lo son — y las 3 son la capa de seguridad**:
+
+- 🔴 **[guardrails-ai/guardrails-api](https://github.com/guardrails-ai/guardrails-api)
+  es ELASTIC LICENSE** (3.784 B; su propia primera línea dice literalmente
+  `## THE FOLLOWING LICENSE HAS BEEN ADOPTED FROM THE ELSSTIC LICENSE ##`, con la
+  errata incluida). **El core `guardrails-ai/guardrails` SÍ es Apache-2.0
+  (11.357 B, ★7.707).** ⇒ **Un estudio que «adopta Guardrails AI» leyendo
+  listicles y despliega el servidor despliega software source-available.**
+  **Es el hallazgo más accionable del pass.**
+- 🔴 **[meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)**
+  (LlamaFirewall, Llama Guard, Prompt Guard) **no es Apache ni MIT: es la
+  `LLAMA 3.2 COMMUNITY LICENSE AGREEMENT`** (7.668 B, fechada 2024-09-25).
+- ⚠️ **[protectai/llm-guard](https://github.com/protectai/llm-guard)** es MIT
+  (1.093 B) pero **ARCHIVADO el 2026-07-09** y de solo lectura (★3.200).
+
+**2. La pieza que SÍ sirve, y es una sola.**
+**[NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)**
+(★7.753, Apache-2.0): el único paquete abierto y permisivo que gobierna el
+**diálogo** (flujos Colang: qué temas puede tocar un NPC), no sólo la cadena ya
+generada.
+
+**3. Trust & safety abierto de verdad, y nuevo: ROOST.**
+**[roostorg/osprey](https://github.com/roostorg/osprey)** — motor de reglas
+**originado dentro de Discord** y liberado por ROOST — **Apache-2.0 (11.357 B),
+★523**, y **[roostorg/coop](https://github.com/roostorg/coop)** — Apache-2.0
+(11.357 B), revisión/moderación autoalojable. 📌 **Primera vez que esta KB mide
+infraestructura de seguridad infantil abierta y permisiva salida de un operador
+de plataforma grande.**
+
+**4. La capa de edad —precondición de TODO el plano— está VACÍA.**
+NY S9051B (vigente **2027-01-01**) impone **age assurance**; China exige
+**verificación de edad y consentimiento parental por debajo de 14**; SB 243
+dispara sus deberes cuando el operador **«sabe que el usuario es menor»**. ⇒ **Sin
+capa de edad no hay deber que cumplir — y el censo `#444` dice que el tier abierto
+de esa capa no existe** (ver `repos/trending.md`).
+
+### 🔴 `2059g-R3`: **el nombre que imprimen TODAS las listas de guardarraíles de 2026 no es el canónico**
+
+`NVIDIA/NeMo-Guardrails` y `NVIDIA-NeMo/Guardrails` devuelven **el MISMO
+`HEAD` (`7b101d4`) y las MISMAS 2.534 refs** ⇒ son el mismo objeto; el canónico
+es **`NVIDIA-NeMo/Guardrails`** (confirmado en la página: título y breadcrumb
+`NVIDIA-NeMo > Guardrails`, rama por defecto `develop`, 3.986 commits).
+`ls-remote` sigue el redirect **en silencio** y por eso da «vivo» al nombre viejo.
+📌 **Tercera industria consecutiva con esta lección** (`energy`: `lfenergy/energnn`;
+`enterprise`: `All-Hands-AI/OpenHands` → `OpenHands/OpenHands`). **Ya no es
+anécdota: es el modo de fallo por defecto de una lista semanal.**
+
+### 🔴 `P10` NO SE APUNTA — y el motivo es una pérdida de canal, no un error de predicción
+
+`gh api repos/{slug}` responde **«GitHub access to this repository is not enabled
+for this session»** para TODO repo de terceros: **el canal que los cycles 54-58
+usaban para el badge de licencia está cerrado.** El sobre predecía discrepancia
+badge↔bytes y **el badge no era obtenible por ese canal**.
+🔵 **Pero `search/repositories` SÍ responde y trae `license.spdx_id`** — y por ahí
+la discrepancia **aparece**: `NVIDIA-NeMo/Guardrails` → badge **`NOASSERTION`**,
+bytes → **`Apache-2.0` declarado por `SPDX-License-Identifier` en 653 B**.
+📌 **Se consigna como medición, NO como acierto del sobre**: la predicción nombraba
+un canal y el canal murió. **Honestidad sobre marcador.**
+
 ## 🆕 2026-12-22 — pass cycle 58: **el plano de EL SALDO QUE NO SE GASTÓ — la gema comprada y todavía no gastada** — ★★★ **TRES DE CUATRO REGIONES ALCANZAN EL SALDO PARA EXCLUIRLO Y CADA UNA USA UNA TÉCNICA DISTINTA; LA ÚNICA QUE LO INCLUYE (JAPÓN, 50 % EN DEPÓSITO) NO NOMBRA EL VIDEOJUEGO, Y LA ÚNICA QUE NOMBRA EL VIDEOJUEGO (EEUU) LO NOMBRA PARA SOLTARLO. Y EL CENSO DE VIRGINIDAD DE ESTE PASS CERTIFICÓ VIRGEN UN PLANO QUE ESTA KB YA HABÍA MEDIDO — EN OTRO IDIOMA**
 
 ### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **séptima vez consecutiva**

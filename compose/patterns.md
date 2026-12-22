@@ -4,6 +4,118 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🆕 Receta 216: **El reloj de sesión con intervalo y población configurables** (NA + APAC) — un componente, tres jurisdicciones
+
+**Por qué existe.** California **SB 243** pide recordatorio de pausa **cada 3 h** a
+**menores**; Nueva York pide divulgación «no eres humano» **cada 3 h** a **todo
+usuario** en interacción continuada; China pide aviso de dependencia **tras 2 h** a
+**adultos**. **Es el mismo artefacto con dos parámetros.**
+
+**Cómo se cabletea, con piezas verificadas en este pass:**
+
+1. **Estado de sesión** en el backend del juego. Si ya hay
+   [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB),
+   sirve — 🔴 **pero es AGPL-3.0 (42.561 B) y contamina el servicio**: para un
+   estudio que no publica fuente, el contador va en su propio backend.
+2. **Política declarativa** en [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)
+   (Apache-2.0): un flujo Colang por jurisdicción, con `interval` y `audience`
+   como variables del flujo — **la política queda versionada en git, que es lo que
+   un regulador puede auditar.**
+3. **Disparo del mensaje** por el canal del NPC, no por un *toast* de UI: SB 243
+   habla del chatbot identificándose, no del cliente.
+4. **Bitácora fechada** del disparo → es la prueba. Redactar PII del transcript con
+   [microsoft/presidio](https://github.com/microsoft/presidio) (MIT, 1.083 B)
+   **antes** de escribir el log.
+
+**Entregable:** una tabla `jurisdicción → (intervalo, población, canal)` y el
+registro fechado. **Se construye una vez y se reparametriza por mercado.**
+🔴 **Se vende como mecanismo configurable, NUNCA como «cumplimiento de SB 243»:**
+SB 1119 podría suprimir los deberes de menores desde **2027-01-01** (fuente única).
+
+## 🆕 Receta 217: **La puerta de edad ANTES de que el NPC hable** (APAC primero, NA desde 2027-01-01)
+
+**Por qué existe.** China **prohíbe** pareja/pariente virtual a menores de 18 y
+exige **consentimiento parental bajo 14**; NY **S9051B** impone **age assurance**
+desde **2027-01-01**; SB 243 sólo dispara cuando el operador **«sabe que el usuario
+es menor»**. ⇒ **Sin capa de edad no hay deber ejecutable — y no hay tier abierto.**
+
+**Cómo se cablea, declarando el hueco:**
+
+1. **Clasificación de edad.** Lo abierto es embrionario:
+   [tn3w/OpenAge](https://github.com/tn3w/OpenAge) (**Apache-2.0**, 11.357 B) es un
+   **widget de navegador con modo autoalojado y modo serverless con token firmado
+   en cliente** — **3 refs**: prototipo, no producción. 🔴 **El resto del tier es
+   comercial (Yoti, Incode, Privately, k-ID). Aquí se COMPRA.**
+2. **Compuerta de persona/rol**: antes de instanciar el NPC, no después. En Colang
+   se expresa como flujo que rechaza la persona «pareja/pariente» si
+   `age_band < 18`.
+3. **Registro de consentimiento parental** para `<14` (requisito chino explícito).
+4. **Modo menor con límite horario** — se compone con la Receta 216 cambiando
+   `audience`.
+
+🔴 **Advertencia de alcance medida en este pass:** el arXiv **2605.17347** sostiene
+que los estimadores de edad **no tratan datos biométricos** porque no identifican,
+y la **ICO** británica adoptó una postura parecida en su *sandbox* con Yoti;
+**si eso no se sostiene bajo el art. 4(14) del RGPD, la puerta de edad se convierte
+en tratamiento de categoría especial en EMEA.** **Se declara como incertidumbre
+abierta, no como vía libre.**
+
+## 🆕 Receta 218: **El filtro de salida que se justifica tres veces** (LATAM penal + NA protocolo + APAC angustia)
+
+**Por qué existe.** La misma pieza responde a tres obligaciones distintas:
+**Brasil Ley 15.487** (desde **2026-08-06**) **penaliza** el material de abuso
+sexual infantil simulado por IA; **SB 243** exige **protocolo publicado** de
+suicidio/autolesión con derivación a crisis; **China** exige **respuesta ante
+señales de angustia**. ⇒ **Un clasificador, tres justificaciones.**
+
+**Cómo se cablea, y dónde está la trampa de licencia:**
+
+1. **Reglas sobre el evento** con [roostorg/osprey](https://github.com/roostorg/osprey)
+   (**Apache-2.0**, 11.357 B, **★523**) — motor de reglas **nacido dentro de
+   Discord**, evalúa en tiempo real y permite acción automática + revisión.
+2. **Validación de la cadena** con [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails)
+   (**Apache-2.0**, ★7.707). 🔴 **NO desplegar `guardrails-ai/guardrails-api`:
+   es ELASTIC LICENSE (3.784 B), source-available. Usar el core como biblioteca.**
+3. **Clasificador de daño.** 🔴 **Aquí no hay opción permisiva:**
+   `meta-llama/PurpleLlama` es **Llama 3.2 Community** (7.668 B) y
+   `protectai/llm-guard` está **archivado (2026-07-09)**. **Se compra, se entrena,
+   o se acepta la licencia de Meta — y se dice al cliente.**
+4. **Cola humana** con [roostorg/coop](https://github.com/roostorg/coop)
+   (**Apache-2.0**): el protocolo de crisis presupone que **alguien mira el caso**.
+5. **Moderación offline** con [KOKOSde/localmod](https://github.com/KOKOSde/localmod)
+   (**MIT**, 1.080 B) si el transcript no puede salir de la red del estudio.
+
+**Entregable:** el protocolo publicado + la cola + el informe anual (SB 243:
+*Office of Suicide Prevention*, desde **2027-07-01**).
+
+## 🆕 Receta 219: **El perfil EMEA, que NO lleva reloj** — onset + marcado legible por máquina
+
+**Por qué existe.** **EMEA es la única región del plano sin temporizador.** El
+**art. 50** obliga a dejar claro que se habla con IA **al inicio** y a **marcar el
+contenido sintético de forma legible por máquina**; el **Reglamento (UE) 2026/1744**
+aplazó el alto riesgo a **2027-12-02** **pero dejó el art. 50 en 2026-08-02**, y la
+gracia del marcado 50(2) **venció el 2026-12-02** (hace 20 días a fecha de este
+pass). ⇒ **Montar el reloj de la Receta 216 en la UE no cumple nada; faltaría lo
+que sí se pide.**
+
+**Cómo se cablea:**
+
+1. **Divulgación en el arranque** de la interacción con el NPC — flujo Colang de
+   apertura, no letra pequeña del EULA. La excepción («obvio para un usuario
+   atento») **no se autoconcede: se documenta por título.**
+2. **Marcado legible por máquina** de lo que el NPC genera — esta KB ya tiene
+   medido el tier C2PA (**131 menciones**, `art. 50` **225**): se reutiliza, no se
+   vuelve a investigar.
+3. **Perfil por mercado**: `UE → {onset, marcado}`, `NA → {reloj 3 h}`,
+   `APAC → {puerta de edad, reloj 2 h}`, `BR → {filtro penal}`. **Una arquitectura,
+   cuatro perfiles.**
+
+📌 **Esta es la receta que justifica a una studio global frente a un proveedor
+local: los cuatro perfiles son disjuntos y ninguno cubre a otro.** 🔴 **Y el aviso
+de alcance: el deber del art. 50 recae primariamente en el PROVEEDOR del sistema;
+un estudio que sólo despliega un modelo de tercero debe confirmar cuál de los dos
+papeles tiene antes de aceptar la obligación.**
+
 ## 🆕 Receta 212: **El libro del saldo no gastado con FECHA BASE** (APAC / Japón) — el entregable no es un informe, es un NÚMERO AUDITABLE dos veces al año
 
 **Por qué existe.** El art. 14(1) del 資金決済法 obliga a depositar **al menos la

@@ -4,6 +4,101 @@ region: Global
 updated: 2026-12-22
 ---
 
+## 🔴 Lo más importante del pass 2026-12-22 (cycle 59): **el plano de EL NPC QUE HABLA DE MÁS** —lo que el personaje generativo le dice al jugador— y la **34ª lección: EL RELOJ ES LA ÚNICA PIEZA QUE TODAS LAS REGIONES QUE LEGISLAN COMPARTEN, Y CADA UNA LO APUNTA A LA POBLACIÓN QUE LA OTRA EXIME**
+
+**El plano.** El objeto es **el enunciado**: lo que un NPC *generativo* le dice a
+un jugador. No es `LA VOZ EN VIVO` (allí el hablante es el JUGADOR y el estudio
+es el conducto); aquí **el hablante es el modelo del estudio** y no hay tercero a
+quien señalar. No es el etiquetado del ASSET (ese plano lo midió esta KB con
+`C2PA` 131 veces y `art. 50` 225). Es la frase, en tiempo de ejecución.
+
+### 🥇🥇🥇 LA LEY DEL PASS: **toda región que regula al NPC de compañía converge en UN RELOJ, el intervalo es parámetro libre, y la región con más derecho de IA del mundo no tiene reloj ninguno**
+
+| Región | Instrumento | ¿Reloj? | Intervalo | ¿A quién apunta? |
+| --- | --- | --- | --- | --- |
+| **NA** | **California SB 243** (Cap. 22.6 B&P), vigente **2026-01-01** | ✅ | **3 h** | **MENORES** (recordatorio de pausa) |
+| **NA** | **Nueva York**, en vigor **2025-11-05**; **S9051B** firmada **2026-10-28** → **Art. 48 GBL** vigente **2027-01-01** | ✅ | **3 h** | **TODO USUARIO** (recordatorio «no soy humano») |
+| **APAC** | **China**, Medidas Provisionales sobre servicios de interacción **antropomórfica**, vigentes **2026-07-15**, cinco organismos liderados por **CAC** | ✅ | **2 h** | **ADULTOS** (aviso de dependencia) |
+| **EMEA** | **AI Act art. 50** + **Reglamento (UE) 2026/1744** (DOUE 24-jul, en vigor 27-jul) | 🔴 **NO** | — | — (deber de **ONSET**, no de duración) |
+| **LATAM** | **PL 2338/2023** sigue **sin votar** en Cámara (último registro 2026-11-15) | 🔴 **NO** | — | — |
+
+🥇🥇 **La inversión, y es el hallazgo vendible:** California apunta el reloj a los
+**MENORES**; China apunta el suyo a los **ADULTOS** — **porque a los menores los
+prohíbe de plano** (nada de parejas ni parientes virtuales para menores de 18;
+consentimiento parental por debajo de 14). ⇒ **Las dos regiones que más
+estrictamente regulan al NPC de compañía usan el MISMO mecanismo sobre
+poblaciones COMPLEMENTARIAS, y el mecanismo es un temporizador de sesión con
+intervalo configurable.** Para un estudio: **una sola pieza de producto
+—un reloj de sesión con intervalo y filtro de población por jurisdicción—
+satisface NA y APAC**. EMEA **no se satisface con ella en absoluto**: el art. 50
+obliga en el **instante de inicio** y en el **marcado legible por máquina**.
+
+🔴 **Y el reloj de NA puede evaporarse:** una fuente única (`aicomplianceatlas`)
+reporta que **SB 1119 («Adam's Law», 2026) SUPRIME los tres deberes específicos
+de menores de SB 243 desde 2027-01-01**. **No confirmado en segunda fuente — se
+publica como señal, no como hecho**, y es el primer caso que esta KB mide de un
+deber que podría **desaparecer dentro del horizonte de un engagement**.
+
+### 🏆 La tabla — 8 agentes/piezas, **licencia leída POR BYTES**, dos canales
+
+🔴 **El canal de la API de repositorios está CERRADO esta sesión**
+(`gh api repos/{slug}` → «GitHub access to this repository is not enabled for
+this session»). Se verificó con **`git ls-remote`** (vivo/muerto) y
+**`raw.githubusercontent`** (licencia por bytes). `search/repositories` **sí**
+responde y es el tercer canal que desempata.
+
+| Pieza | Repo | Licencia (byte-leída) | ★ (o `refs` si no verificado) | Para qué sirve EN ESTE PLANO |
+| --- | --- | --- | --- | --- |
+| **NeMo Guardrails** | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | ✅ **Apache-2.0** (`LICENSE.md` **653 B**, por `SPDX-License-Identifier`) | **7.753** | 🥇 **La única pieza abierta que gobierna el DIÁLOGO** (flujos Colang): qué temas puede tocar un NPC y cuáles no |
+| **Guardrails AI (core)** | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | ✅ **Apache-2.0** (11.357 B) | **7.707** | Validadores de salida estructurada; **filtra la frase ya generada** |
+| 🔴 **Guardrails AI (API server)** | [guardrails-ai/guardrails-api](https://github.com/guardrails-ai/guardrails-api) | 🔴 **ELASTIC LICENSE** (3.784 B) — **NO es open source** | 174 refs | **La trampa del pass.** El core es Apache; **el servidor que se despliega NO** |
+| 🔴 **LlamaFirewall / Llama Guard** | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 🔴 **LLAMA 3.2 COMMUNITY LICENSE** (7.668 B) — bespoke | 281 refs | Clasificador de salida dañina. **No permisivo: Globant no puede tratarlo como Apache** |
+| ⚠️ **LLM Guard** | [protectai/llm-guard](https://github.com/protectai/llm-guard) | ✅ MIT (1.093 B) **pero ARCHIVADO 2026-07-09** | **3.200** | Escaneo de prompt/salida. **Read-only: no recibe parche de seguridad** |
+| **NPC-Engine** | [npc-engine/npc-engine](https://github.com/npc-engine/npc-engine) | ✅ **MIT** (1.072 B, **sin línea de título**) | 78 refs | Motor de inferencia para NPC con lenguaje natural |
+| **Interactive LLM NPCs** | [AkshitIreddy/Interactive-LLM-Powered-NPCs](https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs) | ✅ **MIT** | **745** | El repo de NPC generativo más estrellado del censo `#445` |
+| **Presidio** | [microsoft/presidio](https://github.com/microsoft/presidio) | ✅ **MIT** (1.083 B) | 2.260 refs | Redacta PII **del transcript del NPC** antes de que entre al log |
+
+📌 **Licencias leídas por bytes: 8 de 8. Permisivas utilizables: 5 de 8** (NeMo,
+guardrails core, npc-engine, Interactive-LLM-NPCs, Presidio). **Tres de las ocho
+NO son construibles** y **las tres son exactamente la capa de seguridad**:
+el servidor de Guardrails es Elastic, PurpleLlama es bespoke de Meta, y LLM Guard
+es MIT pero está archivado. ⇒ **🥇🥇 La capa que la norma OBLIGA a tener es la
+capa cuyo tier abierto está peor licenciado.**
+
+### 🔴 `2059g-R1`: **ni `ls-remote` ni los bytes ven «ARCHIVADO». Los dos canales que esta sesión tiene dan SANO a un repo de solo lectura**
+
+`protectai/llm-guard`: **300 refs** (vivo), `LICENSE` **1.093 B** MIT (legible),
+`HEAD` resoluble — **y lleva archivado desde 2026-07-09**. El aviso («*This
+repository was archived by the owner on Jul 9, 2026. It is now read-only*») vive
+**sólo en el HTML de la página**. ⇒ **«vivo» ≠ «mantenido», y la distinción es
+invisible a los dos canales de máquina.** Para una KB que RECOMIENDA repos esto
+es un defecto de primer orden: se recomendaría una dependencia de seguridad
+congelada. **Tercer eje del veredicto de licencia, después de API↔bytes y de la
+doble concesión: `vivo ↔ mantenido`.**
+
+### 🔴 `2059g-R2`: **el detector de MIT debe leer la FRASE DE CONCESIÓN, no el TÍTULO — medido 3 vs 2 sobre los mismos ficheros**
+
+| Repo | `^MIT License` (título) | `Permission is hereby granted` (concesión) | Bytes | Veredicto real |
+| --- | --- | --- | --- | --- |
+| `npc-engine/npc-engine` | 🔴 **0** | ✅ **1** | 1.072 | **MIT** |
+| `godotengine/godot` | 🔴 **0** | ✅ **1** | 1.148 | **MIT** |
+| `protectai/llm-guard` | ✅ 1 | ✅ 1 | 1.093 | MIT |
+| `Eurekaleo/awesome-ai-for-games` | ✅ 1 | ✅ 1 | 1.081 | MIT |
+
+**El título acierta 2 de 4; la concesión acierta 4 de 4.** Las dos que el título
+pierde empiezan por `Copyright (c) …` y **nunca escriben «MIT»**. 📌 Es el
+refinamiento exacto de la sonda defectuosa del cycle 55 (que no recortaba
+`The MIT License`): **el defecto no era el recorte, era elegir el título como
+ancla.** Toda fila de licencia MIT de esta KB debe citar la concesión.
+
+### 📐 Verificación de direcciones — 28 slugs, control positivo y control negativo
+
+**Vivos (`refs>0`): 26.** **Muertos (`refs=0`): 2** — el control inventado
+`gmilano/control-inventado-cycle59` **y `roostorg/roost`**, que es un nombre
+PLAUSIBLE (la organización existe, el repo no). 📌 **El control negativo salió de
+una conjetura real, no de un nombre absurdo: es mejor control.**
+**Renombrado detectado: 1** — ver `2059g-R3` abajo.
+
 ## 🔴 Lo más importante del pass 2026-12-22 (cycle 58): **el plano de EL SALDO QUE NO SE GASTÓ** —la gema comprada y no gastada— y la **33ª lección: un censo de virginidad sobre el VOCABULARIO LEGAL certifica virgen un plano cuyo HUECO DE PRODUCTO esta KB ya había medido tres veces**
 
 **El plano.** El objeto es el **pasivo**: el jugador pagó 1.000 gemas con dinero
