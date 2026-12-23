@@ -1,8 +1,60 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🏆 Pass 2026-12-23 (cycle 60) — fundaciones del **plano de la cuenta que no juega su dueño**: motor → backend de sesión → telemetría de identidad → grafo de relación → cola de revisión humana
+
+**Virgen medido ANTES de abrir el plano**, sobre **57.594 líneas**: `boosting` **0**,
+`RMT` **0**, `real money trading` **0**, `secondary market` **0**, `granja de bots`
+**0**, `inference cost` **0**, `smurf` **1**. 🔵 **Lo no virgen se declara:**
+`anti-cheat` **43**, `trampa` **179**, `DSA` **135**, `Digital Fairness` **35**.
+🔴 **Y un plano candidato se descartó POR MEDICIÓN, no por intuición:** la
+accesibilidad (`accesibilidad` **64**, `accessibility` **47**, `WCAG` **22**,
+`EN 301 549` **15**, `EAA` **22**) — **no era virgen, y el reflejo habría sido
+abrirlo igual.**
+
+### El stack, con licencia LEÍDA POR BYTES y rama verificada por `ls-remote --symref`
+
+| Capa | Repo | Licencia (byte-leída) | ★ | Rama | Papel en el plano |
+| --- | --- | --- | --- | --- | --- |
+| **Motor** | [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** | **122.764** | 🔴 `master` | El motor permisivo de referencia. Sin fricción de licencia en entregable de cliente |
+| **Motor** | [bevyengine/bevy](https://github.com/bevyengine/bevy) | ✅ **Apache-2.0** | **50.767** | `main` | Rust, data-driven (ECS). **El ECS es lo que hace barato instrumentar eventos por entidad** |
+| **Motor** | [o3de/o3de](https://github.com/o3de/o3de) | ✅ **Apache-2.0 O MIT, a elección** (1.475 B) | **10.032** | 🔴 `development` | 🥇 **Doble permisiva** — la API decía `NOASSERTION`. ⚠️ Arrastra **Qt bajo LGPLv3**, declarado en su propio fichero |
+| **Backend de sesión** | [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | **13.931** | 🔴 `master` | 🥇 **Donde VIVE la cuenta**: autenticación, sesiones, *leaderboards*, amistades. **El plano se mide aquí o no se mide** |
+| **Emparejamiento** | [googleforgames/open-match](https://github.com/googleforgames/open-match) | ✅ **Apache-2.0** | **3.428** | `main` | Emparejamiento extensible. **El *boosting* se ve como una distorsión del MMR, y el MMR se calcula aquí** |
+| **Orquestación** | [googleforgames/agones](https://github.com/googleforgames/agones) | Apache-2.0 *(declarada; API devolvió `422`)* | — | `main` | Servidores de juego sobre Kubernetes. ⚠️ **Verificado VIVO por `ls-remote` (3.718 refs), NO por la API de búsqueda** |
+| **Tiempo real** | [colyseus/colyseus](https://github.com/colyseus/colyseus) | ✅ **MIT** | **7.704** | 🔴 `master` | Framework multijugador en Node.js. Alternativa ligera cuando Nakama es demasiado |
+| **Grafo de relación** | [awslabs/sagemaker-graph-fraud-detection](https://github.com/awslabs/sagemaker-graph-fraud-detection) | ✅ **Apache-2.0** (10.142 B, `09e8a9bcec80`) | 111 | 🔴 `master` | 🥇 **La pieza que FALTA en gaming y SOBRA en banca**: GNN sobre grafo de transacciones. **Un RMT es una arista anómala** |
+| **Estado del arte** | [safe-graph/graph-fraud-detection-papers](https://github.com/safe-graph/graph-fraud-detection-papers) | ⚠️ `NOASSERTION` (es lista, no código) | **1.916** | 🔴 `master` | El mapa de métodos de detección de fraude en grafo. **Lectura obligada antes de diseñar el detector** |
+| **Detección (CTF)** | [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden) | ✅ **Apache-2.0** (11.343 B, `dca07891d645`) | 32 | `main` | 🥇 **La única pieza abierta que nombra «cuenta compartida» Y «agente de IA»**. Portable por primitivas, no por código |
+
+🔴 **NO ENTRAN EN EL TIER, y por qué — las dos son correcciones de catálogo:**
+
+- [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) (★25.622)
+  🔴 **NO es AGPL-3.0, que es lo que esta KB publicó en la Receta 216 del cycle 59.**
+  Su `LICENSE.txt` (**42.562 B**, `sha256₁₂ 4ec3c7712cc6`) es **Business Source
+  License 1.1** de Clockwork Laboratories sobre *SpacetimeDB 2.19.1*, con **Change
+  Date 2031-12-17** y *Change License* AGPL-3.0-con-excepción-de-enlazado.
+  📌 **La consecuencia práctica es la CONTRARIA de la que publicamos:** el problema
+  no es contagio copyleft del servicio, es que el **Additional Use Grant permite UNA
+  SOLA instancia en producción** y prohíbe ofrecerlo como *Database Service*. ⇒ **Es
+  un techo de ESCALA, no un deber de divulgación.** El byte-count que el cycle 59
+  anotó (42.561 B) casi coincide: **leyó el fichero correcto y le puso el nombre
+  equivocado.**
+- [minerllabs/minerl](https://github.com/minerllabs/minerl) (★984, rama `dev`)
+  🔴 **`LICENSE` = CC-BY-NC-SA-4.0** (NonCommercial) **vs `setup.py` = `license='MIT'`**.
+  **Fuera de entregable de cliente** hasta aclaración escrita de los autores.
+
+🥇 **`60-L3` — LA RAMA POR DEFECTO VUELVE A NO SER `main`, Y AHORA HAY SERIE DE DOS
+INDUSTRIAS.** De **11 repos de este tier medidos por `ls-remote --symref`**,
+**7 no usan `main`**: `godot`, `nakama`, `colyseus`, `SpacetimeDB`,
+`sagemaker-graph-fraud-detection`, `safe-graph/...` (**master**), `o3de`
+(**development**), más `ml-agents` (**develop**) y `minerl` (**dev**) del tier de
+agentes. **`enterprise` c66 midió 7 de 9 en ERP/CRM; `gaming` c60 mide 7 de 11 en
+motores y backends.** ⇒ **Ya no es anécdota de un sector: un censo hecho sobre
+`main` no devuelve datos malos, NO DEVUELVE NINGÚN DATO.** `P11` CONFIRMADA.
 
 ## 🏆 Pass 2026-12-22 (cycle 59) — fundaciones del **plano del NPC que habla de más**: motor → inferencia local → gobierno del diálogo → clasificación de salida → cola de revisión humana
 

@@ -30,3 +30,46 @@ Declarado NO virgen: `anti-cheat` **43**, `trampa` **179**, `DSA` **135**,
 | **P12** | La consulta de tendencias 2026 devolverá **NPC/compañero agéntico** como narrativa dominante, NO «IA que juega» | Devuelve lo segundo | — |
 
 **Series de censo de este pase:** desde **max(456 global, 448 local)+1 = 457**.
+
+---
+
+## 🎯 MARCADOR AL CIERRE — **9 ACERTADAS · 3 REFUTADAS · 0 NO MEDIBLES**
+
+Sobre sello `sha256₁₂ 4a6ba951e6b3`, commit `2a652ff`, verificado por `cmp` contra
+la copia guardada fuera del repo.
+
+| # | Veredicto | Evidencia |
+| --- | --- | --- |
+| **P1** | ✅ **ACERTADA** | 4 de 5 del tier son entorno/benchmark (`Gymnasium`, `PettingZoo`, `open_spiel`, `GamingAgent`); sólo `Voyager` es agente puro |
+| **P2** | ✅ **ACERTADA** | Cuatro de Minecraft: `Voyager`, `Odyssey`, `minecraft-agent-harness`, `mc_aiplayer` |
+| **P3** | 🔴 **REFUTADA — y es el mejor hallazgo del pase** | [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden) (Apache-2.0) declara detectar *«AI agents … shared accounts»*. **Control positivo VERDE** (`anti-cheat` 2.314, máx ★825) ⇒ cayó por hallazgo, no por canal roto. **Pero NO es del dominio videojuego: es un plugin de CTFd** |
+| **P4** | 🔴 **REFUTADA** | **China también nombra el objeto** (Reglamento de Protección de Menores en Línea + aviso NPPA 2021: prohibido dar a menores acceso a alquiler/venta de cuenta). Corea no es la única |
+| **P5** | ✅ **ACERTADA** | `github.com` → **403**, `raw.githubusercontent.com` → **200**. **8.º pase** |
+| **P6** | ✅ **ACERTADA** | `planalto.gov.br`, `eur-lex.europa.eu` y `kpmg.com` → **`connect_rejected` 403** por política de red; control positivo `raw` → 200. **`eur-lex` inalcanzable: 33.º pase** |
+| **P7** | ✅ **ACERTADA (al máximo)** | **5 de 5** MIT o Apache-2.0 por lectura de bytes |
+| **P8** | ✅ **ACERTADA (×4)** | **12 ficheros de licencia leídos íntegros.** Cuatro discrepancias API↔bytes: `ml-agents`, `o3de`, `minerl`, `SpacetimeDB` |
+| **P9** | ✅ **ACERTADA** | Brasil **Decreto 13.138/2026** existe y **no menciona cuentas ni ítems**; hueco informado con instrumento fechado. Control positivo VERDE (LATAM devolvió material relevante) |
+| **P10** | ✅ **ACERTADA** | `boosting in:name` = **8.321**, **0 de 5 en plano** (gradient boosting). Control de umbral VERDE |
+| **P11** | ✅ **ACERTADA (ampliamente)** | **13 de 25** repos verificados no usan `main`: 10 `master`, `develop`, `dev`, `development` |
+| **P12** | 🔴 **REFUTADA** | La consulta de tendencias 2026 **no** devolvió NPC/compañero como narrativa dominante, sino **adopción amplia, uso en back-end, *backlash* de IA, despidos y brecha de valoración** |
+
+### 🔑 Lo que el sobre NO previó y resultó ser el titular
+
+**Ninguna casilla preguntaba por la ESTRUCTURA de `NOASSERTION`.** El sobre asumía
+—como `66-L1`— que la discrepancia sería *entre* canales (API vs bytes) y en una
+sola dirección. Lo medido es más fuerte: **`NOASSERTION` tiene cuatro causas y se
+reparten a los dos lados de la decisión de uso** (dos repos mejores de lo que dice
+la API, dos peores, uno de ellos ni siquiera open source). 📌 **`P8` acertó el
+hecho y se quedó corta en la forma: predecir «habrá discrepancia» es barato;
+lo que informa es CUÁNTAS CLASES de discrepancia hay y hacia dónde apunta cada una.**
+
+### ⚠️ Lo que este pase NO hizo, y conviene no olvidar
+
+- **Ninguna fuente normativa primaria leída (8.º pase).** Toda cita legal —GIPA
+  art. 32(1)7, Reglamento chino de menores, Decreto 13.138/2026, Digital Omnibus—
+  es **extracto de buscador** y está marcada así en cada punto.
+- **Código de terceros NO EJECUTADO (27 pases).** Leer bytes de licencia y nombres
+  de rama no es ejecutar.
+- **Cero acciones hacia fuera:** 0 issues, 0 PR, 0 comentarios. **44.ª pasada.**
+- **Nadie miró esta ejecución en vivo** ⇒ lo declarado aquí es declarado, no
+  aprobado por un humano.

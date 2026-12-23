@@ -1,8 +1,118 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🆕 Receta 220: **El detector de «esta cuenta no la juega su dueño»** (Global) — tres señales que una VPN no oculta, compuestas sobre Nakama
+
+**Por qué existe.** No hay producto abierto que detecte *boosting* ni cuenta
+compartida en videojuego (`player behavior anomaly detection` = **9** repos, todos
+★0). Lo que sí hay es **una pieza vecina que lo resolvió en CTF** y **capacidad
+genérica madura de fraude en grafo**. Esta receta las cablea.
+
+**Cómo se cabletea, con piezas verificadas en este pass:**
+
+1. **La cuenta y la sesión** en [heroiclabs/nakama](https://github.com/heroiclabs/nakama)
+   (**Apache-2.0**, 11.358 B, ★13.931, rama `master`). Es la única capa permisiva
+   que ya modela *cuenta + sesión + dispositivo + amistades*. La lógica del detector
+   va en sus **hooks de servidor (Go/TS/Lua)**, no en un servicio aparte: así el
+   veredicto llega **antes** de conceder la recompensa.
+2. **Señal 1 — dispositivo compartido.** Portar la primitiva de
+   [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden) (**Apache-2.0**,
+   11.343 B): **cookie/ID de dispositivo aleatorio por instalación**, y listar
+   dispositivos vistos por cuentas distintas. 🥇 **Es la señal que una VPN no
+   oculta** — la VPN cambia la IP, no el identificador de instalación.
+3. **Señal 2 — censo de cliente automático.** También de Warden: registrar
+   **agentes autoidentificados** (cadenas de ChatGPT/Claude/Gemini/Perplexity/
+   browser-use), **librerías de automatización** (`python-requests`, `curl`,
+   Playwright, Selenium) y marcas tipo `navigator.webdriver` en clientes web.
+   📌 **Es censo, no veredicto:** un agente autoidentificado puede ser legítimo.
+4. **Señal 3 — anomalía de relación**, con
+   [awslabs/sagemaker-graph-fraud-detection](https://github.com/awslabs/sagemaker-graph-fraud-detection)
+   (**Apache-2.0**, 10.142 B): grafo *cuenta — dispositivo — transacción — ítem* y
+   **GNN** sobre él. Un RMT es **una arista anómala entre comunidades que no deberían
+   tocarse**. Método previo de lectura obligada:
+   [safe-graph/graph-fraud-detection-papers](https://github.com/safe-graph/graph-fraud-detection-papers) (★1.916).
+5. 🔴 **La cola de revisión humana NO ES OPCIONAL, y no lo decimos nosotros.** El
+   trabajo de NCSOFT sobre detección de bots en MMORPG sostiene que **la supervisión
+   humana sigue siendo necesaria por falsos positivos y RIESGO LEGAL**. Un baneo
+   automático sobre una cuenta con compras es una disputa de consumo.
+
+**Qué NO hacer, medido:** no poner el detector en el cliente.
+[mc_aiplayer](https://github.com/zoyluoblue/mc_aiplayer) (MIT, ★143) corre **como
+mod de servidor** ⇒ **el anti-trampa de cliente es ciego a él por construcción.**
+
+🔴 **Aviso de licencia para esta receta:** **no** usar
+[SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) como almacén de estado
+—es **BSL 1.1**, una sola instancia en producción— ni
+[minerl](https://github.com/minerllabs/minerl) para entrenar nada entregable —su
+`LICENSE` es **CC-BY-NC-SA-4.0**—. Ambas corregidas en este pase.
+
+---
+
+## 🆕 Receta 221: **El perfil APAC de cesión de cuenta** (Corea + China) — dos normas que nombran el objeto y piden cosas distintas
+
+**Por qué existe.** Es la única región con instrumentos que **nombran** el alquiler
+o la venta de cuenta, y **piden artefactos diferentes**:
+
+| Jurisdicción | Lo que hay que construir | Dónde vive |
+| --- | --- | --- |
+| **Corea — Art. 32(1)7 GIPA** | **Bloquear la INTERMEDIACIÓN**: que el propio servicio no facilite cambiar moneda/ítems por dinero real, ni recomprarlos | Reglas de mercado y de *trade* en Nakama; política de listados |
+| **China — Reglamento de Protección de Menores en Línea** | **Puerta de EDAD sobre el acceso a servicios de alquiler/venta** + verificación de identidad real contra el sistema estatal | Capa de identidad, antes del mercado |
+
+**Cómo se cabletea:** un **único servicio de política** con dos parámetros —
+`jurisdicción` y `rol del usuario` — delante de las rutas de mercado de
+[nakama](https://github.com/heroiclabs/nakama). La puerta de edad **ya existe** en
+esta KB como patrón (Receta 217, cycle 59) y **se reutiliza tal cual**: lo que
+cambia es a qué ruta se aplica (allí, al diálogo del NPC; aquí, al mercado).
+
+⚠️ **El límite que esta receta NO cruza, y hay que decírselo al cliente:** según el
+propio regulador coreano (respuestas de GRAC/FSC recogidas en foro de desarrollador,
+**fuente secundaria**), el comercio de ítems *Limited* de Roblox **no parecería
+violar** el Art. 32(1)7, y **el trato privado entre usuarios queda en general al
+margen**. ⇒ **Cumplir Corea NO elimina el *boosting*: elimina la intermediación
+propia.** El daño económico sigue, y se ataca con la Receta 220, no con ésta.
+
+🔵 **Señal de mercado APAC, del mismo plano:** Tencent anunció el **2026-07-03** una
+campaña de protección de menores con un modelo de **«doble motor anti-adicción» con
+IA** que, según Baidu Baike (⚠️ **wiki editable por usuarios**), marca perfiles de
+**«menor sospechoso»** y de **«mercado negro de alquiler de cuentas»**. 📌 **Un
+operador grande ya construyó el detector que el open source no tiene.**
+
+---
+
+## 🆕 Receta 222: **El expediente de cesión de cuenta defendible ante consumo** (NA + EMEA + LATAM) — donde no hay norma, el deber lo pone el contrato
+
+**Por qué existe.** En NA, EMEA y LATAM **no hay instrumento que nombre el objeto**
+(medido en este pase). ⇒ **La base jurídica de un baneo es el ToS**, y un baneo
+sobre una cuenta con compras es **una disputa de consumo**, no un asunto técnico.
+El entregable no es un modelo: **es un expediente que aguante una reclamación.**
+
+**Cómo se cabletea:**
+
+1. **Cláusula de ToS que describa la CONDUCTA, no la herramienta.** «Operar la
+   cuenta mediante terceros o procesos automatizados» alcanza al agente MCP; «usar
+   bots» no alcanza a un LLM de suscripción que juega por la interfaz oficial.
+2. **Registro de evidencia reproducible** desde las tres señales de la Receta 220,
+   con **sello temporal y versión del modelo** que emitió el veredicto. Si el
+   detector cambia, el expediente viejo tiene que seguir explicándose.
+3. **Revisión humana ANTES de la sanción económica** (confiscación de ítems,
+   cierre), por el argumento de falsos positivos y riesgo legal de la literatura.
+4. **Vía de apelación** con plazo, y **conservación de la cuenta** mientras dure.
+5. **LATAM — Brasil, dato nuevo y acotado:** el **Decreto nº 13.138/2026**
+   (publicado **2026-10-14**, DOU extra) reglamenta la **Lei nº 14.852/2024**, Marco
+   Legal da Indústria de Jogos Eletrônicos. **No menciona cuentas ni transferencia
+   de ítems**, confirma que **no hace falta autorización pública para explotar
+   juegos**, mantiene la **classificação indicativa** considerando riesgos de
+   **compras dentro del juego**, y remite la protección de menores al **ECA Digital**
+   (Lei 15.211/2025, Decreto 12.880/2026). ⇒ **Para el plano es hueco; para el
+   proyecto es el marco bajo el que se firma.** ⚠️ Extracto de buscador, texto del
+   decreto **no abierto** (`2060-G3`).
+
+🔑 **La pieza reutilizable que esta receta deja para las doce industrias:** cuando
+un objeto no tiene norma, el entregable no es «cumplimiento», es **un expediente
+defendible** — y eso se diseña igual en juego, en banca y en *marketplace*.
 
 ## 🆕 Receta 216: **El reloj de sesión con intervalo y población configurables** (NA + APAC) — un componente, tres jurisdicciones
 

@@ -1,8 +1,108 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🆕 2026-12-23 — pass cycle 60: **el plano de LA CUENTA QUE NO JUEGA SU DUEÑO** — ★★★ **LA DEFENSA DE ESTE PLANO EXISTE EN OPEN SOURCE Y NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO: LA ESCRIBIÓ LA COMUNIDAD CTF. Y LA CONSULTA QUE LA ENCONTRÓ FUE LA DEL OBJETO (`"account sharing"`), NO LA DEL DOMINIO (`game`)**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **novena vez consecutiva**
+
+`compose/predictions_cycle60.md` — **2.942 B, `sha256₁₂ 4a6ba951e6b3`**, commit
+`2a652ff`, copia fuera del repo. Lo único que lo precede: lectura del puntero,
+**su avance a `legal` y su push**, el clonado, la **medición EN CÓDIGO de las
+convenciones de esta KB** (los ocho ficheros ANTEPONEN; `Receta` y tendencias van
+ASCENDENTES dentro del bloque; `market.md` tiene **CINCO** regiones canónicas,
+`Global` incluida — **no cuatro, como `enterprise`**) y el **censo de virginidad de
+dos tandas de candidatos**.
+
+🔴 **La regla heredada se cobró una pieza, otra vez:** las tres casillas de ausencia
+(`P3`, `P6`, `P9`) llevaban control positivo obligatorio. **`P3` cayó — y el control
+positivo es lo que demuestra que cayó por hallazgo y no por canal roto.**
+
+### 🥇🥇🥇 REFUTADA `P3`, y la refutación es el mejor hallazgo del pase: **la pieza que detecta «cuenta compartida + agente de IA» existe, es Apache-2.0, y es un plugin de CTFd**
+
+[**0xZyyz/ctfd-warden**](https://github.com/0xZyyz/ctfd-warden) — **Apache-2.0**
+(11.343 B, `sha256₁₂ dca07891d645`), **★32**, creado **2026-10-29**, último push
+**2026-12-22** (ayer). Nació del *tooling* anti-trampa de **Securinets CTF Quals
+2026**. Su descripción declara literalmente que detecta *«AI agents, scripts,
+**shared accounts**, shared flags, flag brute-forcing and suspiciously fast
+solves»*. **Es el plano entero, nombrado.**
+
+Las cuatro primitivas que trae, y **las cuatro son portables a un videojuego**:
+
+| Primitiva de Warden | Cómo funciona | Por qué sirve en juego |
+| --- | --- | --- |
+| **Dispositivos compartidos** | Cookie de `device-ID` aleatoria por navegador; lista dispositivos usados por cuentas de **equipos distintos** | 🥇 **Señal fuerte de cuenta compartida «que una VPN no oculta»** — la VPN mueve la IP, no el dispositivo |
+| **Actividad de cliente** | Registra agentes de IA **autoidentificados** (ChatGPT, Claude, Gemini, Perplexity, Cursor, browser-use), librerías de automatización (`python-requests`, `curl`, Playwright, Selenium) y marcas en página como `navigator.webdriver` | Es el **censo de quién llama**, antes de inferir nada del comportamiento |
+| **Banderas trampa (*honeypot*)** | Señuelos plantados donde «sólo un tramposo los tomaría», incluido **texto oculto que los agentes de IA leen** | 🥇🥇 **Es un canario dirigido AL AGENTE, no al humano.** El equivalente en juego: contenido que sólo un lector automático de la escena recogería |
+| **Resoluciones sospechosamente rápidas** | Umbral de velocidad por reto | Anomalía de velocidad = el *boosting* clásico |
+
+🔑 **`60-L1` — LA LECCIÓN DE MÉTODO DEL PASE: se buscó el DOMINIO y no apareció;
+se buscó el OBJETO y apareció a la primera.** `bot detection game` (**#460**, 163
+repos) devuelve **los bots, no los detectores**. `"account sharing"` (**#462**, 400
+repos) devuelve Warden en los cinco primeros. ⇒ **Cuando una capacidad no aparece
+en su industria, hay que buscarla por el objeto en las industrias vecinas: el
+problema «una cuenta la opera quien no es su dueño» es idéntico en CTF, en examen
+remoto, en *streaming* y en banca, y una de esas cuatro comunidades YA lo resolvió
+en abierto.** Esto es el inverso útil de `56-L` («buscar el nombre del sujeto en el
+texto legal acierta al revés»): **en código acierta el objeto; en norma, no.**
+
+### 🔴 La asimetría que define el plano: **el ataque está EMPAQUETADO y la defensa NO**
+
+| Censo | Consulta | `total_count` | De los 5 primeros, ¿cuántos son DEFENSA? |
+| --- | --- | --- | --- |
+| **#462b** | `"gold farming"` | **48** | **0 de 5** — los cinco son **bots de farmeo** (`Wow-Gold-Farming-Automation`, `orion`, `rr3_lite`…) |
+| **#460** | `bot detection game in:name,description` | **163** | **1 de 5** — sólo [infinitesm/AimAware](https://github.com/infinitesm/AimAware) (MIT, ★15) |
+| **#465** | `player behavior anomaly detection` | **9** | 5 de 5, **pero los cinco tienen ★0** y son trabajos de estudiante (DBSCAN) |
+
+⇒ **La ofensa de este plano se instala; la defensa se escribe.** 📌 **Y eso ES la
+oportunidad de servicio:** no hay producto abierto que comprar, hay un sistema que
+construir, y las piezas genéricas para construirlo sí existen y son permisivas
+(ver `repos/foundations.md`, tier de grafo).
+
+### 📐 Censos del pass — `#457`-`#466`, los diez con fila de cabecera leída y control
+
+🔵 **El campo compartido `noise_series_next` decía 456 y el máximo local de `gaming`
+era 448**: se publica desde **`max(456,448)+1 = 457`**, el campo queda en **466** y
+`noise_series_by_industry.gaming` pasa de **448 a 466**. **Tercer pase consecutivo
+en que el máximo local y el global discrepan** — la causa sigue siendo la medida en
+el cycle 59: **concurrencia, dos pases el mismo día, gana el último en escribir.**
+
+| `#` | Consulta | `total_count` | En plano, de los 5 primeros | Qué ocupa el término |
+| --- | --- | --- | --- | --- |
+| **#457** | `anti-cheat in:name` | **2.314** | — | ✅ **CONTROL POSITIVO de `P3`, VERDE**: máx **★825** (`niemand-sec/AntiCheat-Testing-Framework`) |
+| **#458** | `anticheat in:name` | **2.453** | — | La variante sin guion devuelve **139 repos MÁS**: el guion no es neutro |
+| **#459** | `boosting in:name` | **8.321** | **0 de 5** | 🔴 **Homógrafo puro: `gradient boosting`.** `P10` CONFIRMADA |
+| **#460** | `bot detection game in:name,description` | **163** | 1 de 5 | Los **bots mismos** |
+| **#461** | `gold farming OR RMT in:name,description` | **176.714** | **0 de 5** | 🔴 **ARTEFACTO DE MEDICIÓN, ver abajo** |
+| **#462** | `"account sharing"` | **400** | **1 de 5** 🥇 | Plex/Jellyfin y bloqueo de IP — **y Warden** |
+| **#462b** | `"gold farming"` | **48** | 0 de 5 (defensa) | Bots de farmeo |
+| **#463** | `"account takeover" detection` | **195** | 0 de 5 | Fraude bancario / OCR de identidad |
+| **#464** | `player behavior anomaly detection` | **9** | 5 de 5 pero **★0** | Trabajos de estudiante |
+| **#465** | `fraud detection graph in:name` | **520** | 0 de 5 en juego, **5 de 5 en capacidad** | 🥇 Genérico y **maduro**: `safe-graph/graph-fraud-detection-papers` ★1.916 |
+| **#466** | `repo:googleforgames/agones` | **422** | — | 🔴 **El repo EXISTE. Ver trampa de canal** |
+
+🔴🔴 **DOS TRAMPAS DE CANAL MEDIDAS, Y LA SEGUNDA INVALIDA UN CONTROL QUE ESTA
+FLOTA VENÍA USANDO:**
+
+1. **`OR` no hace lo que parece en `search/repositories`.** `gold farming OR RMT`
+   dio **176.714** y cinco primeros fuera de plano (`gold-miner`, `goldmark`,
+   `golden-layout`); la misma idea **entrecomillada** dio **48** y en plano. ⇒ **El
+   operador degradó la consulta a sopa de tokens.** Un `total_count` de seis cifras
+   en una sonda de nicho **no es señal de un campo poblado: es señal de consulta
+   rota.**
+2. 🔴🔴 **`422` NO ES PRUEBA DE INEXISTENCIA, y el control negativo de los pases
+   anteriores no discrimina.** `repo:googleforgames/agones` devuelve **HTTP 422
+   «the listed users and repositories cannot be searched either because the
+   resources do not exist or you do not have permission»** — **el mismo código que
+   devuelve un repo inventado**. Pero `git ls-remote` sobre `agones` da **3.718
+   refs** y `--symref` da `main`: **el repo existe y está vivo.** ⇒ **El `422`
+   mezcla «no existe» con «no tienes permiso», y en esta sesión significa casi
+   siempre lo segundo.** 📌 **`60-L2`: un pase que trate el `422` como «repo
+   inexistente» BORRARÁ DEL CATÁLOGO REPOS REALES. El control negativo
+   (`gmilano/repo-inventado-control-c60`, refs=0) sigue siendo correcto por
+   `ls-remote`, pero por la API de búsqueda es INDISTINGUIBLE de un acierto.**
 
 ## 🆕 2026-12-22 — pass cycle 59: **el plano de EL NPC QUE HABLA DE MÁS — lo que el personaje generativo le dice al jugador** — ★★★ **TODA REGIÓN QUE LEGISLA CONVERGE EN UN RELOJ (3 h EN NA, 2 h EN APAC) Y CADA UNA LO APUNTA A LA POBLACIÓN QUE LA OTRA EXIME; EMEA, QUE TIENE MÁS DERECHO DE IA QUE NADIE, NO TIENE RELOJ. Y LA SONDA QUE ATERRIZA ES LA DE INGENIERÍA: LOS CUATRO TÉRMINOS QUE ACUÑÓ LA NORMA FALLAN, TRES PORQUE OTRO DOMINIO YA OCUPABA LA PALABRA**
 

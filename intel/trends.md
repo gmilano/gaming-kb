@@ -1,8 +1,93 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 60 (2026-12-23): **el plano de la cuenta que no juega su dueño — el primero de esta KB en que DOS regiones nombran el objeto y NINGUNA de las dos alcanza el caso agéntico, y el primero que corrige una licencia que la propia KB publicó mal hace un pase**
+
+### 61. 🥇🥇🥇 **`NOASSERTION` no es un estado, son cuatro, y se reparten a los DOS lados de la decisión — tendencia de método para las doce industrias**
+
+Este pase midió cuatro repos que la API de GitHub marca igual —`NOASSERTION`— y
+cuyos bytes dicen cuatro cosas distintas: **Apache-2.0 por aviso corto**
+(`ml-agents`, 572 B), **doble permisiva a elección declarada en prosa** (`o3de`,
+1.475 B), **conflicto interno entre `LICENSE` y `setup.py`** (`minerl`), y
+**Business Source License** (`SpacetimeDB`, 42.562 B). 🔑 **Los dos primeros son
+MEJORES de lo que dice la API; los dos últimos son PEORES, y uno ni siquiera es
+open source.** ⇒ **Un backlog que ordena los `NOASSERTION` como una sola cola de
+«pendiente de revisión» prioriza igual un repo que podía usarse sin trámite y uno
+que no debió instalarse.** 📌 **La tendencia que marca: el dato de licencia útil no
+es el SPDX, es el PAR (código, contenido) —y cuando discrepan DENTRO del repo, el
+desempate es documental, no técnico.** Extiende `66-L1` de `enterprise`.
+
+### 62. 🥇🥇🥇 **El agente que juega se empaquetó como servidor MCP, y eso mueve la detección del cliente al backend — tendencia de producto**
+
+Hasta 2025 el *boosting* exigía un bot a medida por juego: binario, inyección,
+superficie que el anti-trampa de cliente sabe mirar. En 2026 aparecen
+[civ6-mcp](https://github.com/lmwilki/civ6-mcp) (MIT, ★267, `Copyright (c) 2026`) y
+arneses de sesión persistente como
+[minecraft-agent-harness](https://github.com/yc-software/minecraft-agent-harness)
+(MIT, ★251): **un servidor MCP por juego convierte cualquier LLM de suscripción en
+el ejecutor.** Y [mc_aiplayer](https://github.com/zoyluoblue/mc_aiplayer) (MIT, ★143)
+corre **como mod de SERVIDOR**, no como cliente. 🔑 **Un anti-trampa que inspecciona
+el proceso del cliente es ciego a los tres por construcción.** ⇒ **La detección se
+muda a la sesión y al grafo de relación.** 🔵 Coincide con lo desplegado en
+producción según la literatura: un marco **sólo-CPU** de minería de bots
+«colectivamente comportados» **lleva operando en un publisher desde finales de
+2024** ⇒ **el coste de inferencia no es la barrera.**
+
+### 63. 🥇🥇 **DOS regiones nombran «alquiler o venta de cuenta» y NINGUNA alcanza al adulto que se la presta a un agente — y es el patrón, no el descuido**
+
+| Región | Instrumento | A QUIÉN apunta | Qué deja fuera |
+| --- | --- | --- | --- |
+| **APAC — Corea** | **Art. 32(1)7, Game Industry Promotion Act** | **AL NEGOCIO** que intermedia o recompra ítems/moneda por dinero real | 🔴 **El trato privado entre usuarios queda, en general, al margen** — y el regulador (GRAC/FSC) respondió que el comercio de *Limiteds* de Roblox **no parecería violar** el artículo |
+| **APAC — China** | **Reglamento de Protección de Menores en Línea** + aviso NPPA 2021 | **A LA EDAD DEL COMPRADOR**: prohíbe *dar a menores* acceso a servicios de alquiler/venta de cuenta; identidad real por el sistema estatal de verificación | 🔴 **Nada dice del adulto**: un mayor de edad puede ceder su cuenta sin tocar la norma |
+| **EMEA** | AI Act art. 50 (transparencia) · sin instrumento del plano | — | 🔴 **Hueco declarado** |
+| **NA** | Sin norma: materia **contractual** (ToS) | — | 🔴 **Hueco declarado** |
+| **LATAM** | **Decreto 13.138/2026** (reglamenta Lei 14.852/2024) | Marco de la industria: clasificación, fomento, e-sports | 🔴 **No menciona cuentas ni transferencia de ítems** |
+
+🔑 **La ley del pase: Corea regula al INTERMEDIARIO, China regula la EDAD, y el
+caso agéntico —un adulto que entrega credenciales válidas a un ejecutor
+automático— no es intermediación NI es minoría de edad.** ⇒ **Cae en el hueco de
+las dos.** 📌 **Consecuencia comercial directa: en este plano el deber NO viene de
+la norma, viene del CONTRATO (ToS) y del daño económico al propio operador. Eso
+cambia quién firma el proyecto: no es *compliance*, es protección de ingresos.**
+**Es la segunda vez que esta KB encuentra un objeto nombrado por la norma cuya
+definición excluye justo la variante automática** (la primera, el cycle 59 con el
+deber de *onset* de EMEA).
+
+### 64. 🥇 **La ofensa de este plano está empaquetada y la defensa no — y por eso es negocio de servicio, no de producto**
+
+`"gold farming"` devuelve **48** repos y **los cinco primeros son bots de farmeo**;
+`player behavior anomaly detection` devuelve **9**, todos **★0**. Mientras tanto la
+capacidad genérica **sí existe y es madura**: `fraud detection graph in:name` da
+**520**, con `safe-graph/graph-fraud-detection-papers` en **★1.916** y
+`awslabs/sagemaker-graph-fraud-detection` **Apache-2.0**. ⇒ **No hay producto
+abierto que comprar; hay un sistema que componer con piezas de OTRA industria.**
+📌 **Y la pieza que sí nombra el objeto la escribió la comunidad CTF**
+([ctfd-warden](https://github.com/0xZyyz/ctfd-warden), Apache-2.0, push de ayer):
+**cookie de dispositivo que una VPN no oculta, censo de agentes autoidentificados,
+y señuelos de texto oculto que SÓLO UN LECTOR AUTOMÁTICO recoge.** 🥇 **`60-L1`:
+cuando una capacidad no aparece en su industria, se busca por el OBJETO en las
+industrias vecinas — en código acierta el objeto; en norma, acierta el sujeto al
+revés.**
+
+### 65. 🔴 **Corrección: el sector dice «gaming» y el buscador entiende «apuestas». Las CUATRO consultas regionales del encargo colapsaron en *gambling*.**
+
+Las cuatro consultas `AI gaming {región} 2026 adoption regulation players`
+devolvieron **mayoritariamente iGaming/casino**, no videojuego: KPMG/UNLV *State of
+AI in Gaming 2026*, `europeangaming.eu`, `sigma.world`, `igamingbusiness.com`,
+`asgam.com`, `sbcnews.co.uk`. 📌 **No es ruido del buscador: es que en inglés
+regulatorio «gaming» ES el juego de azar, y el videojuego se dice «video games».**
+⇒ **`60-L5`: toda consulta regional de esta KB que use «gaming» a secas está
+midiendo, en parte, otra industria. Hay que duplicarla con «video games» y
+comparar.** ⚠️ **Y afecta hacia atrás: conviene releer con esta duda los datos
+regionales de cycles anteriores que vinieran de consultas así redactadas.**
+🔵 **El dato de KPMG/UNLV que SÍ es aprovechable, y es del plano vecino:**
+gobernanza de IA puntuada **30 sobre 100**, **más del 80 % usa IA generativa** pero
+**la IA agéntica queda rezagada por preocupaciones de cumplimiento y seguridad del
+jugador**, y **sólo 1 de cada 5 declara retorno significativo**. ⚠️ Informe no
+abierto en primario (`2060-G2`).
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 59 (2026-12-22): **el plano de EL NPC QUE HABLA DE MÁS — el primero en que dos regiones comparten mecanismo y se reparten la población, y el primero que REFUTA una ley de método que la flota acababa de sellar**
 

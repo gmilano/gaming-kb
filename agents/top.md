@@ -1,8 +1,71 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🔴 Lo más importante del pass 2026-12-23 (cycle 60): **el plano de LA CUENTA QUE NO JUEGA SU DUEÑO** y la **35ª lección: `NOASSERTION` NO ES UN ESTADO, SON CUATRO, Y DOS APUNTAN AL LADO CONTRARIO DEL OTRO PAR**
+
+**El plano.** El objeto **no es la trampa** (modificar el juego: esta KB lleva
+`anti-cheat` 43 y `trampa` 179) sino **la transferencia del acto de jugar a otro
+ejecutor**: *boosting*, granjas de bots, RMT, venta y alquiler de cuentas. En 2026
+el ejecutor ya no es sólo un humano en una granja: **es un agente**, y los agentes
+que juegan son exactamente los repos que esta página cataloga. **La página de
+agentes y la página de amenazas se han convertido en la misma lista.**
+
+### 🥇🥇🥇 LA LEY DEL PASS: **`NOASSERTION` tiene CUATRO causas medidas en este mismo pase, y tratarlas como una sola cubeta de «pendiente de revisión» es el error caro**
+
+| Repo | Lo que asevera la API | Lo que dicen LOS BYTES | Causa del `NOASSERTION` | Dirección |
+| --- | --- | --- | --- | --- |
+| [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | `NOASSERTION` | **Apache-2.0** — aviso CORTO de 572 B (`sha256₁₂ 21169a6cd5de`) | El detector exige el texto íntegro; un **puntero de 13 líneas** lo derrota | 🟢 **MEJOR** de lo que dice la API |
+| [o3de/o3de](https://github.com/o3de/o3de) | `NOASSERTION` | **Apache-2.0 O MIT, A ELECCIÓN** (`LICENSE.txt` 1.475 B, `sha256₁₂ fff4ba4b7995`) | La licencia se declara en un **fichero de POLÍTICA en prosa**, no en un SPDX | 🟢 **MEJOR**: es doble permisiva |
+| [minerllabs/minerl](https://github.com/minerllabs/minerl) | `NOASSERTION` | 🔴 **CONFLICTO INTERNO**: `LICENSE` = **CC-BY-NC-SA-4.0** (20.850 B) vs `setup.py` = `license='MIT'` | **Dos ficheros del MISMO commit se contradicen** | 🔴 **PEOR**: `NC` = no comercial |
+| [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) | `NOASSERTION` | 🔴 **BSL 1.1** (42.562 B, `sha256₁₂ 4ec3c7712cc6`), *Change Date* **2031-12-17** → AGPL-3.0 con excepción de enlazado | **Source-available: NO es open source** | 🔴 **PEOR**: ni siquiera es OSI |
+
+🔑 **La lección, y es de método para las doce industrias:** un pipeline que
+clasifica `NOASSERTION` como «licencia desconocida, revisar luego» mete en la
+misma cubeta **dos repos que puede usar sin más trámite** (`ml-agents`, `o3de`) y
+**dos que no debería haber instalado** (`minerl`, `SpacetimeDB`). ⇒ **`NOASSERTION`
+no es una licencia pendiente: es la señal de que HAY QUE LEER LOS BYTES, y el
+resultado se reparte a los dos lados.** Extiende `66-L1` de `enterprise` (la celda
+necesita `spdx_code` Y `spdx_content`) con el caso que aquel pase no vio: **los dos
+canales pueden discrepar DENTRO DE UN MISMO REPO.**
+
+🔴🔴 **CORRECCIÓN DE CATÁLOGO — `minerl` NO ES USABLE EN TRABAJO DE CLIENTE SIN
+ACLARACIÓN ESCRITA.** `minerl` es una de las referencias canónicas de RL en
+videojuego y **su único fichero de licencia es NonCommercial**. El campo
+`license='MIT'` de `setup.py` es **lo que lee un resolutor de dependencias**; el
+`LICENSE` de 20.850 B es **lo que lee un abogado**. 📌 **Un `pip install minerl`
+instala, en la práctica, una afirmación de MIT que el repo no sostiene en su
+fichero de licencia.** Hasta que los autores aclaren cuál gobierna, **para Globant
+`minerl` es NC** y no entra en entregable de cliente.
+
+### Los agentes, verificados por DOBLE CANAL (`search/repositories` + `ls-remote --symref`) y con licencia leída por bytes
+
+| Agente | Repo | Licencia (byte-leída) | ★ | Rama | Qué es, y qué hace en el plano |
+| --- | --- | --- | --- | --- | --- |
+| **Gymnasium** | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** (1.104 B, `7dacaa9772e8`) | **12.938** | `main` | API estándar de entornos RL de un agente. Sucesor mantenido de `openai/gym`. **La base sobre la que se escribe el agente que juega** |
+| **PettingZoo** | [Farama-Foundation/PettingZoo](https://github.com/Farama-Foundation/PettingZoo) | ✅ **MIT** (1.073 B, `fe9f87b9e7be`) | **3.571** | `main` | La misma API para **multi-agente**. 🥇 **Es la que modela el plano de verdad: una granja de bots es un sistema multi-agente, no un agente** |
+| **OpenSpiel** | [google-deepmind/open_spiel](https://github.com/google-deepmind/open_spiel) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | **5.681** | `master` | Entornos + algoritmos de teoría de juegos. Útil para **modelar al adversario económico**, que es lo que es un *gold farmer* |
+| **Voyager** | [MineDojo/Voyager](https://github.com/MineDojo/Voyager) | ✅ **MIT** (1.070 B, `2319d24336f6`) | **7.394** | `main` | Agente embebido de mundo abierto con LLM. **El artefacto fundacional del «agente que juega solo»** |
+| **GamingAgent** | [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent) | ✅ **MIT** (1.065 B, `c2ce17ad74a5`) | **1.016** | `main` | ICLR 2026. Agentes LLM/VLM **y evaluación de modelos A TRAVÉS de juegos** ⇒ el banco con el que se mide cuán bien juega un agente |
+| **ML-Agents** | [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | ✅ **Apache-2.0** (572 B, aviso corto) | **19.969** | 🔴 `develop` | El toolkit de RL **dentro del motor que el estudio ya usa**. La vía de menor fricción para un cliente con Unity |
+| **Odyssey** | [zju-vipa/Odyssey](https://github.com/zju-vipa/Odyssey) | ⚠️ **MIT** (1.070 B) — ver nota | 410 | `master` | Agentes de Minecraft con habilidades de mundo abierto |
+| **civ6-mcp** | [lmwilki/civ6-mcp](https://github.com/lmwilki/civ6-mcp) | ✅ **MIT** (1.071 B, `5bab5302ba7c`) | 267 | `main` | **Servidor MCP que deja a un LLM jugar a Civilization VI.** 🥇 **El plano en su forma más limpia: la cuenta la juega un agente por un protocolo estándar** |
+| **minecraft-agent-harness** | [yc-software/minecraft-agent-harness](https://github.com/yc-software/minecraft-agent-harness) | ✅ **MIT** (byte-leída) | 251 | `main` | Agentes LLM en Minecraft vía Mineflayer, con sesiones persistentes y *sandbox* de shell |
+
+⚠️ **NOTA DE PROCEDENCIA SOBRE `Odyssey` (11.º estado de licencia de esta KB):** su
+`LICENSE` es **byte-idéntico** al de `MineDojo/Voyager` (`cmp` sin diferencias,
+`sha256₁₂ 2319d24336f6` en ambos) **y conserva la línea «Copyright (c) 2023 MineDojo
+Team»**. Es MIT de verdad, pero **el titular que nombra el fichero es OTRO
+proyecto**. 📌 No invalida el uso; **sí obliga a conservar ese aviso tal cual en el
+`NOTICE` del entregable**, porque es a MineDojo a quien hay que atribuir.
+
+🔴 **`microsoft/malmo` (★4.260, MIT) está ARCHIVADO** (`archived=true`). Sigue
+apareciendo en listas de «mejores agentes de juego» de 2026. **No se nomina.**
+
+🔵 **P7 del sobre, CONFIRMADA:** de los cinco agentes de cabecera, **5 de 5 son MIT
+o Apache-2.0** por lectura de bytes.
 
 ## 🔴 Lo más importante del pass 2026-12-22 (cycle 59): **el plano de EL NPC QUE HABLA DE MÁS** —lo que el personaje generativo le dice al jugador— y la **34ª lección: EL RELOJ ES LA ÚNICA PIEZA QUE TODAS LAS REGIONES QUE LEGISLAN COMPARTEN, Y CADA UNA LO APUNTA A LA POBLACIÓN QUE LA OTRA EXIME**
 

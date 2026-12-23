@@ -1,8 +1,52 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🏆 Pass 2026-12-23 (cycle 60) — el tier de **plataforma donde VIVE la cuenta**: cinco zonas de aterrizaje alojables, y **la corrección de una que esta KB clasificó mal durante un cycle**
+
+**Novena vez que esta página mira «plataforma que se aloja y se personaliza».** El
+criterio de este pase es distinto: no «¿dónde corre el juego?» sino **«¿dónde está
+la identidad del jugador, que es lo que el plano pone en duda?»**. Una plataforma
+sin modelo de cuenta no sirve aquí por muy buena que sea.
+
+| Plataforma | Alojable | Licencia (byte-leída) | ★ | Veredicto de integración |
+| --- | --- | --- | --- | --- |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | **13.931** | 🥇🥇🥇 **La zona de aterrizaje del plano.** Cuentas, sesiones, dispositivos, amistades, *leaderboards* y **lógica de servidor en Lua/Go/TS** ⇒ el detector se escribe **dentro** de la plataforma, no al lado. **Vendorizable** |
+| [googleforgames/open-match](https://github.com/googleforgames/open-match) | ✅ | ✅ **Apache-2.0** | **3.428** | 🥇 **Donde se nota el daño**: el *boosting* existe para mover el MMR, y el MMR se calcula aquí. Extensible por diseño (*Match Functions*) |
+| [googleforgames/agones](https://github.com/googleforgames/agones) | ✅ | Apache-2.0 *(declarada)* | — | ✅ Servidores dedicados sobre Kubernetes. ⚠️ **Existencia verificada por `ls-remote` (3.718 refs, rama `main`); la API de búsqueda devolvió `422`** |
+| [colyseus/colyseus](https://github.com/colyseus/colyseus) | ✅ | ✅ **MIT** | **7.704** | ✅ Framework de sala/estado en Node.js. Más ligero que Nakama; **trae menos modelo de identidad**, que es justo lo que aquí hace falta |
+| [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden) + **CTFd** | ✅ | ✅ **Apache-2.0** (11.343 B) | 32 | 🥇 **La plataforma vecina que YA resolvió el problema.** No es un juego, pero su modelo —jugadores, equipos, retos, envíos— **es isomorfo al de un torneo**, y es donde copiar las primitivas |
+| [o3de/o3de](https://github.com/o3de/o3de) | ✅ | ✅ **Apache-2.0 O MIT** (1.475 B) | **10.032** | ✅ Motor completo bajo Linux Foundation. **Doble permisiva a elección** ⚠️ con Qt LGPLv3 en el árbol |
+
+🔴🔴 **CORRECCIÓN DE CATÁLOGO — `SpacetimeDB` sale del tier permisivo, y esta KB lo
+clasificó mal en el cycle 59 (hace UN pase).** La `Receta 216` publicada ayer dice
+textualmente que es **«AGPL-3.0 (42.561 B) y contamina el servicio»**. Medido hoy:
+[clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB)
+(★**25.622**, rama `master`) sirve un `LICENSE.txt` de **42.562 B**
+(`sha256₁₂ 4ec3c7712cc6`) que es **BUSINESS SOURCE LICENSE 1.1**:
+
+- **Licensor:** Clockwork Laboratories, Inc. — **Licensed Work:** SpacetimeDB **2.19.1**
+- **Additional Use Grant:** uso permitido **con NO MÁS DE UNA instancia en
+  producción**, y **prohibido** ofrecerlo como *Database Service* (que terceros
+  creen tablas con esquema propio)
+- **Change Date: 2031-12-17** → **Change License: AGPL-3.0 con excepción de enlazado**
+
+📌 **Las dos consecuencias, y ninguna es la que publicamos:** (1) **hoy NO es open
+source**, es *source-available*, así que no entra en un tier «permisivo» ni con
+matices; (2) **el riesgo real no es el contagio copyleft sino un TECHO DE ESCALA
+de una instancia** — un estudio puede prototipar y **no puede desplegar por
+*shards*** sin licencia comercial. ⚠️ **Y el AGPL que anunciamos llega en 2031, no
+ahora.** 🔑 **`60-L4`: el cycle 59 leyó el fichero correcto (42.561 vs 42.562 B,
+un byte de diferencia) y le puso el nombre de la licencia equivocada. Acertar el
+TAMAÑO no es acertar la LICENCIA: el byte-count demuestra que se abrió el fichero,
+no que se leyera la primera línea.**
+
+🔵 **Nota de alcance, honesta: ninguna de estas plataformas trae detección de
+cuenta compartida de fábrica.** Lo que traen es **el lugar donde esa detección
+tiene sentido** (la sesión y el dispositivo). La detección se compone —ver
+`compose/patterns.md`, Recetas 220-222.
 
 ## 🏆 Pass 2026-12-22 (cycle 59) — el tier de **plataforma que decide qué puede decir un personaje**: cinco zonas de aterrizaje alojables, **y por primera vez la permisiva la liberó un operador de plataforma grande**
 

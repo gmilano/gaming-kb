@@ -1,8 +1,57 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🆕 2026-12-23 — pass cycle 60: **el plano de la cuenta que no juega su dueño** — ★★★ **LOS AGENTES QUE JUEGAN SE EMPAQUETARON COMO SERVIDORES MCP ESTE AÑO, Y ESO CAMBIA EL PLANO: EL *BOOSTING* YA NO NECESITA UN BOT A MEDIDA, NECESITA UN PROTOCOLO ESTÁNDAR Y UNA SUSCRIPCIÓN**
+
+### 🥇🥇 Lo nuevo de esta semana, verificado con fecha de último push
+
+| Repo | Licencia (byte-leída) | ★ | Último push | Por qué es tendencia |
+| --- | --- | --- | --- | --- |
+| [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden) | ✅ **Apache-2.0** (11.343 B) | **32** | **2026-12-22** | 🥇🥇🥇 **La defensa del plano, y es de ayer.** Creado 2026-10-29, de Securinets CTF Quals 2026. Detecta **cuentas compartidas** y **agentes de IA** |
+| [lmwilki/civ6-mcp](https://github.com/lmwilki/civ6-mcp) | ✅ **MIT** (1.071 B, `5bab5302ba7c`) | **267** | **2026-12-05** | 🥇🥇 **Servidor MCP que deja a un LLM jugar a Civilization VI.** `Copyright (c) 2026` — **nacido este año** |
+| [AreWeAntiCheatYet/AreWeAntiCheatYet](https://github.com/AreWeAntiCheatYet/AreWeAntiCheatYet) | ✅ **MIT** | **520** | **2026-12-18** | Censo colaborativo de qué anti-trampa usa cada juego y su compatibilidad. **El único inventario abierto del lado defensivo** |
+| [yc-software/minecraft-agent-harness](https://github.com/yc-software/minecraft-agent-harness) | ✅ **MIT** | **251** | 2026-10-29 | Agentes LLM en Minecraft con **sesiones persistentes**. La persistencia es justo lo que convierte un demo en una granja |
+| [zoyluoblue/mc_aiplayer](https://github.com/zoyluoblue/mc_aiplayer) | ✅ **MIT** | **143** | 2026-09-02 | **Mod Fabric de SERVIDOR (MC 1.21.3)**: el agente juega *dentro* del servidor, no por el cliente ⇒ **invisible al anti-trampa de cliente** |
+| [AlSch092/UltimateAntiCheat](https://github.com/AlSch092/UltimateAntiCheat) | 🔴 **AGPL-3.0** | **665** | 2026-06-23 | Anti-trampa de *usermode* abierto. 🔴 **AGPL: inviable para un estudio que no publica fuente** |
+| [infinitesm/AimAware](https://github.com/infinitesm/AimAware) | ✅ **MIT** (1.074 B, `4169d750968a`) | 15 | 2025-09-11 | Pipeline ML de detección de *aim bot* en tiempo real. **Pequeño, pero es el único detector MIT del censo** |
+
+### 🔑 La lectura: **el eje del plano se desplazó de «bot a medida» a «agente genérico por protocolo»**
+
+`civ6-mcp` y `minecraft-agent-harness` no son herramientas de trampa: son
+herramientas de investigación, MIT, bien hechas. **Pero describen la misma
+capacidad que vende un servicio de *boosting*:** un agente que sostiene una sesión
+autenticada y juega por su dueño. 📌 **Lo que cambia en 2026 no es que el agente
+juegue mejor, es que juega por una INTERFAZ ESTÁNDAR (MCP).** Antes, cada juego
+exigía un bot a medida; ahora, un servidor MCP por juego convierte cualquier LLM
+de suscripción en el ejecutor. ⇒ **El coste marginal del *boosting* cae al precio
+de una suscripción, y la superficie de detección deja de ser «el binario del bot»
+para ser «el patrón de la sesión».**
+
+🔴 **Y hay una pieza que lo agrava, medida:** [zoyluoblue/mc_aiplayer](https://github.com/zoyluoblue/mc_aiplayer)
+corre **como mod de servidor**, no como cliente automatizado. **Todo anti-trampa
+que inspecciona el proceso del cliente es ciego a eso por construcción.** ⇒ **La
+detección tiene que vivir en el backend de sesión y en el grafo de relación
+(`nakama` + GNN), no en el cliente.** Es exactamente la conclusión a la que llega
+la literatura de 2025-2026 (ver `intel/trends.md`, tendencia 62).
+
+### 📚 Lo que dice la investigación revisada este pase (fuente: extractos de buscador, **PDF no abierto**)
+
+- **Human-AI Collaborative Bot Detection in MMORPGs** (NCSOFT, arXiv 2508.20578):
+  sostiene que **la supervisión humana sigue siendo necesaria** en la regulación de
+  bots **por falsos positivos y riesgo legal**, y propone verificación asistida por
+  LLM. 🥇 **Es el argumento de producto para la cola de revisión humana**, no una
+  opinión nuestra.
+- **Unveiling Shadow Markets** (ACM, `10.1145/3744736.3749355`): marco de detección
+  de anomalías para **gold farming y RMT en mercados dirigidos por jugadores**;
+  señala **volumen de comercio sospechoso en horas de baja moderación**.
+- **A CPU-Only Framework for Mining Collectively-Behaving Bots in MMORPGs**
+  (arXiv 2611.30502): **desplegado en operación real de un publisher desde finales
+  de 2024**, y **sólo CPU** ⇒ 📌 **el coste de inferencia NO es la barrera de
+  entrada que el estudio supone.**
+- ⚠️ **Los cuatro son extractos servidos por el buscador.** `2060-G1`.
 
 ## 🆕 2026-12-22 — pass cycle 59: **el plano del NPC que habla de más** — ★★★ **LOS CUATRO TÉRMINOS QUE ACUÑÓ LA NORMA FALLAN Y LOS DOS DE INGENIERÍA ATERRIZAN. TRES DE LOS CUATRO FALLAN PORQUE OTRO DOMINIO YA OCUPABA LA PALABRA: `age assurance` ES «AGENT ASSURANCE», `break reminder` ES UNA APP DE DESCANSO VISUAL, Y EL ÚNICO ACIERTO REAL DE `age assurance` ES UNA HERRAMIENTA PARA DESACTIVARLA**
 

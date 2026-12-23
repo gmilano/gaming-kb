@@ -1,8 +1,59 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## 🔴 Lo que cambió — pass cycle 60 (2026-12-23): **el plano de LA CUENTA QUE NO JUEGA SU DUEÑO es el primero de esta KB en que dos regiones NOMBRAN el objeto y ninguna de las dos alcanza el caso agéntico, y el primero en que el deber no lo pone la norma sino el CONTRATO**
+
+Los 59 cycles anteriores midieron seis formas de plano: **deber con numeral y tier
+abierto vacío** (c26-c54), **pieza madura sin deber alguno** (c55), **objeto que
+ninguna región nombra** (c56), **deber que llega por el nombre que nadie buscaría**
+(c57), **objeto que tres regiones alcanzan para EXCEPTUARLO** (c58) y **objeto que
+dos regiones alcanzan con el MISMO instrumento repartiéndose la población** (c59).
+**Éste es el séptimo tipo: un objeto que dos regiones NOMBRAN EXPRESAMENTE y cuyas
+definiciones, por construcción, dejan fuera la variante automática.**
+
+### 📋 El mapa, por región — quién nombra el objeto y a quién apunta
+
+| Región | Instrumento | ¿Nombra «alquiler/venta de cuenta»? | Sujeto obligado | Lo que deja fuera |
+| --- | --- | --- | --- | --- |
+| **APAC — Corea** | **Art. 32(1)7, Game Industry Promotion Act** | ✅ **SÍ** | **El NEGOCIO** que intermedia/recompra ítems o moneda por dinero real | 🔴 El trato privado entre usuarios, en general |
+| **APAC — China** | **Reglamento de Protección de Menores en Línea** + aviso **NPPA 2021** | ✅ **SÍ** | **El proveedor**, respecto del **MENOR** | 🔴 El adulto que cede su cuenta |
+| **NA** | — (materia de **ToS**) | 🔴 **NO** | — | Todo el objeto |
+| **EMEA** | — (AI Act art. 50 es de transparencia, otro plano) | 🔴 **NO** | — | Todo el objeto |
+| **LATAM** | **Decreto 13.138/2026** (reglamenta Lei 14.852/2024) | 🔴 **NO** | — | Cuentas y transferencia de ítems |
+
+🔑 **La ley del pase:** Corea imputa por **intermediar**, China por **la edad del
+destinatario**. Un adulto que entrega credenciales válidas a un agente MCP **no
+intermedia nada y no es menor** ⇒ **cae en el hueco de las dos normas que más cerca
+están del objeto.** 📌 **Y eso reasigna el proyecto dentro del cliente: no es un
+encargo de *compliance* —no hay norma que cumplir en tres de cinco regiones— es un
+encargo de PROTECCIÓN DE INGRESOS, y lo firma operaciones o producto, no legal.**
+
+### 🔵 El dato de adopción que atraviesa las cinco regiones (KPMG/UNLV, *State of AI in Gaming 2026*)
+
+- **Más del 80 %** de las compañías usa **IA generativa**, sobre todo para contenido
+  e *insights*.
+- 🔴 **La IA agéntica va MUY por detrás**, y la causa declarada es **cumplimiento y
+  seguridad del jugador** — no capacidad técnica.
+- **Gobernanza: 30 sobre 100.** La mayoría **no tiene supervisión de IA dedicada**.
+- **Sólo 1 de cada 5** declara **retorno significativo**; la reducción de coste
+  sigue siendo el motor principal de adopción.
+- **58,1 % de los reguladores encuestados discrepa** de que la industria pueda
+  gestionar su uso de IA de forma responsable.
+- **Actividad regulatoria concentrada en Norteamérica y Europa Occidental**; **poca
+  o ninguna** en Europa Central y del Este, Oriente Medio y África.
+
+⚠️ **TRES CAUTELAS SOBRE ESTE BLOQUE, y la primera es grave:**
+1. 🔴 **El informe es de «gaming» en el sentido de APUESTAS**, no de videojuego. Las
+   cuatro consultas regionales del encargo **colapsaron en iGaming** (ver
+   `intel/trends.md`, tendencia 65). **Estas cifras describen al operador de casino
+   tanto como al estudio de videojuego, y no se debe presentarlas a un cliente de
+   videojuego sin decirlo.**
+2. El informe es **global**, no regional: **no se puede desagregar por región** y no
+   se ha hecho.
+3. ⚠️ **PDF no abierto**: todo son extractos de buscador (`2060-G2`).
 
 ## 🔴 Lo que cambió — pass cycle 59 (2026-12-22): **el plano de EL NPC QUE HABLA DE MÁS es el primero de esta KB en que DOS regiones eligen el MISMO mecanismo (un reloj) y lo apuntan a poblaciones COMPLEMENTARIAS, y el primero en que la región más legisladora del mundo no tiene el mecanismo en absoluto**
 
@@ -1322,6 +1373,36 @@ construirla son permisivas.
 
 ### North America
 
+#### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la región con más actividad regulatoria del mundo no tiene NADA sobre este objeto, y el deber lo escribe el propio estudio**
+
+**Lo que distingue a NA:** es, según KPMG/UNLV, una de las **dos regiones donde se
+concentra la actividad regulatoria de IA en el sector** — y sobre **este** objeto
+**no hay instrumento alguno**. La cesión de cuenta, el *boosting* y el RMT son
+**materia contractual (ToS)** y, cuando hay acceso no autorizado, materia de
+delito informático genérico. 📌 **No hay numeral que citar.**
+
+**La consecuencia operativa, y es la oportunidad:** si la base del baneo es el
+contrato, **la calidad del contrato y del expediente ES el producto**. Un estudio
+norteamericano que confisca ítems comprados a una cuenta señalada por un modelo se
+expone a **una reclamación de consumo**, no a una sanción regulatoria. ⇒ **El
+entregable que se vende aquí es la Receta 222 (expediente defendible), no un
+detector a secas.**
+
+**Presión indirecta medida, no del plano pero vecina:** la **FTC** mantiene desde
+**2025-09-11** la investigación **6(b)** a siete operadores de chatbots de compañía
+(registrada por esta KB en el cycle 59). ⚠️ **Un 6(b) recaba información y no
+declara responsabilidad**, y sigue sin constar informe. **No se ha encontrado nada
+equivalente sobre cesión de cuenta.**
+
+🔴 **HUECOS DECLARADOS DE NA EN ESTE PASE:**
+- **`2060-G4`: Canadá sigue AUSENTE de toda consulta de North America — octavo pase
+  consecutivo.** Es un hueco de método, no del mercado.
+- **`2060-G5`: no se ha medido si algún ToS de los grandes publishers de NA ya
+  describe la conducta en términos de «procesos automatizados»** en vez de «bots».
+  Es **la medición más barata y más accionable que deja este pase**, y no se hizo.
+- Nada encontrado sobre tratamiento del *boosting* en derecho de consumo de EE. UU.
+  o de Canadá.
+
 #### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **la única región con DOS instrumentos vivos sobre el mismo objeto, y los dos convergen en 3 h sin copiarse**
 
 **Lo que distingue a NA:** es la única región con **dos jurisdicciones
@@ -2372,6 +2453,38 @@ política, y una definición se enmienda en una sesión legislativa.**
 (`ilga.gov` quedó fuera de los dominios permitidos de esta sesión, `ENOTFOUND`).
 Cita de fuente secundaria especializada, no lectura. **Hueco `2058g-G1`.**
 ### EMEA
+
+#### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la región que más legisla la IA no toca este objeto, y su único movimiento de 2026 fue APLAZAR parte del AI Act**
+
+**Lo que distingue a EMEA:** tiene el cuerpo de derecho de IA más denso del mundo y
+**ninguna pieza de él alcanza la cesión de cuenta.** El **art. 50 del AI Act**
+obliga a decir que se habla con una IA —deber de **transparencia**, medido por esta
+KB en el cycle 59— y **no dice nada sobre quién opera una cuenta**.
+
+**El movimiento de 2026, y va en dirección contraria a más deber:** según DLA Piper,
+un **Digital Omnibus publicado el 2026-07-24** reconfiguró el AI Act, con **parte de
+su aplicación desplazada a 2027** y otra parte aterrizando el **2026-08-02**.
+⚠️ **Extracto de buscador; texto del Omnibus NO abierto** (`2060-G6`). ⇒ **Para este
+plano EMEA es hueco, y además un hueco que a corto plazo se ensancha.**
+
+**Lo que sí se mueve, y es señal de mercado para Globant:** la patronal europea
+**EGDF** declara como prioridades 2026 **«IA liderada por humanos», mercados justos
+y soberanía europea**; **Bird & Bird** espera **más regulación y más aplicación** en
+juegos durante 2026, señaladamente en IA. 📌 **«Human-led AI» es exactamente el
+lenguaje de la cola de revisión humana de la Receta 220: en EMEA la supervisión
+humana se vende como alineamiento con la prioridad declarada del sector, no como
+coste.**
+
+🔴 **HUECOS DECLARADOS DE EMEA EN ESTE PASE:**
+- **`2060-G6`: Digital Omnibus no leído en primario** — y es la pieza que mueve
+  fechas, así que el riesgo de citar mal es alto.
+- **Reino Unido, Oriente Medio y África: CERO fuentes** sobre este objeto. KPMG/UNLV
+  además sitúa **poca o ninguna actividad regulatoria** en Europa Central y del Este,
+  Oriente Medio y África ⇒ **el hueco africano está CONFIRMADO por una fuente, no
+  sólo por ausencia de resultados.** Es la mejor forma que tiene un hueco de estar.
+- No se ha medido si el derecho de consumo de la UE (prácticas desleales) alcanza la
+  confiscación de ítems comprados tras un baneo. **Es la pregunta abierta más
+  valiosa de la región.**
 
 #### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **la región con más derecho de IA del mundo es la ÚNICA que no pone reloj, y su único plazo del plano vence en DIEZ DÍAS**
 
@@ -3612,6 +3725,54 @@ residual.** Aquí las tres están medidas.
 caso**: lo anterior es el marco de la Unión, **no el veredicto de ningún Estado
 miembro**. Hueco declarado, no rellenado.
 ### APAC
+
+#### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la ÚNICA región que nombra el objeto, y lo nombra DOS VECES con dos sujetos distintos — y aun así el caso agéntico se le escapa a las dos**
+
+**Lo que distingue a APAC:** es la única región del mundo con derecho positivo que
+**dice «alquiler o venta de cuenta de juego»**, y lo tiene **por duplicado y con
+lógicas incompatibles**:
+
+- **Corea — Art. 32(1)7 de la Game Industry Promotion Act.** Prohíbe a **los
+  negocios** facilitar el cambio de moneda/ítems del juego por dinero real, así como
+  **intermediar o recomprar**. 🔴 **Y su propio regulador lo leyó en negativo:** ante
+  la restricción que Roblox aplicó a los ítems *Limited* en Corea (**octubre de
+  2025**), respuestas atribuidas a **GRAC** y a la **FSC** indicaron que ese comercio
+  **no parecería violar** el Art. 32(1)7, y que **el trato privado entre usuarios
+  queda en general al margen**. ⚠️ **Fuente: foro de desarrolladores de Roblox, NO
+  publicación oficial** (`2060-G7`) — pero **la restricción de Roblox sigue vigente a
+  finales de 2026**, que es un hecho de mercado comprobable.
+- **China — Reglamento de Protección de Menores en Línea** (+ aviso **NPPA 2021**).
+  Prohíbe a los proveedores **dar a MENORES acceso a servicios de alquiler o venta de
+  cuentas**, con verificación de identidad real contra el **sistema estatal unificado
+  de verificación de identidad electrónica para juegos**.
+
+🔑 **La paradoja, y es la ley del pase:** **Corea imputa por INTERMEDIAR y China por
+la EDAD del destinatario.** El caso agéntico —un adulto que entrega credenciales
+válidas a un agente— **no es intermediación y no es minoría de edad.** ⇒ **Las dos
+normas que más cerca están del objeto lo dejan fuera por el lado opuesto.**
+
+**El dato más accionable de la región, y viene del operador, no del regulador:**
+**Tencent** anunció el **2026-07-03** una campaña de protección de menores con un
+modelo de **«doble motor anti-adicción» con IA** que marca perfiles de **«menor
+sospechoso»** y **«mercado negro de alquiler de cuentas»**. ⚠️ **Fuente: Baidu Baike,
+wiki editable por usuarios** (`2060-G8`). 📌 **Si es cierto, un operador grande ya
+tiene en producción el detector que el open source no tiene — y eso fija el listón
+competitivo de cualquier propuesta en APAC.**
+
+**Y el contexto que explica por qué el mercado negro existe:** un estudio citado
+sostiene que **más del 77 % de los menores encuestados eludió la verificación de
+identidad real** registrándose con datos de familiares o amigos mayores; se reporta
+además que **cerca de 3.000 menores fueron estafados** por más de **86.000 yuanes**
+intentando saltarse las restricciones, y comentario de **mayo de 2026** describe a
+menores **fotografiando a adultos** para engañar el reconocimiento facial. ⇒ **La
+cesión de cuenta en China no es un fraude económico, es el MECANISMO DE EVASIÓN del
+régimen de menores** — objeto distinto del de Corea, misma palabra.
+
+🔴 **HUECOS DECLARADOS DE APAC:** `2060-G7` (respuestas GRAC/FSC sólo por foro);
+`2060-G8` (Tencent sólo por wiki editable); **ninguna fuente en lengua original
+(coreano/chino), séptimo pase consecutivo**; **no se ha encontrado NINGUNA sanción
+ni procedimiento de 2026** por alquiler de cuentas en ninguna de las dos
+jurisdicciones; **Japón e India sin cobertura en este plano.**
 
 #### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **la única región que PROHÍBE en vez de divulgar, y por eso su reloj apunta a los adultos; y plataformas grandes ya retiraron producto**
 
@@ -4903,6 +5064,54 @@ es **de cumplimiento voluntario**. China: uso en I+D de videojuego al
 **enero de 2026**, el más estricto de los tres sobre el papel, y su cuota global
 de facturación cayó al **7,2 %**, mínimo desde 2020.
 ### LATAM
+
+#### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **Brasil estrenó marco de industria hace diez semanas y NO menciona el objeto — hueco informado, con el instrumento fechado**
+
+**Lo que distingue a LATAM:** es la única región que en este pase **estrenó un marco
+normativo entero para la industria del videojuego** y, aun así, **no toca este
+objeto**. El hallazgo no es «no hay nada»: es **«hay un marco nuevo, y mide otra
+cosa»**, que es un hueco mucho mejor informado.
+
+**El instrumento, fechado:** **Decreto nº 13.138/2026**, publicado el **2026-10-14**
+en edición extra del DOU, **reglamenta la Lei nº 14.852/2024** (Marco Legal da
+Indústria de Jogos Eletrônicos). Lo que establece, y es relevante para firmar
+proyecto aunque no para el plano:
+
+- **No se requiere autorización pública** para desarrollar o explotar videojuegos.
+- **Alcance:** PC, consola, móvil y plataformas en línea, **incluidas RV y RA**.
+  🔴 **Excluye** apuestas, juegos de azar y modalidades con premio en dinero, y
+  **excluye expresamente** las que implican **recompensas en activos reales o
+  virtuales** y resultados aleatorios. 📌 **Esa exclusión roza el objeto —ítems y
+  activos virtuales— pero lo hace para SACARLO del alcance de la ley, no para
+  regularlo.**
+- **Protección de menores:** se mantiene la **classificação indicativa**, que debe
+  **considerar los riesgos de las compras dentro del juego**, y remite al **ECA
+  Digital** (**Lei 15.211/2025**, reglamentada por **Decreto 12.880/2026**).
+- **Fomento:** acceso a los incentivos de la Lei do Audiovisual y al **FSA**; los
+  **e-sports** quedan reconocidos como manifestación deportiva competitiva.
+- 🔴 **Pendiente:** el **registro** sigue sin reglamentar; el **INPI** desarrolla el
+  Análisis de Impacto Regulatorio.
+
+🔑 **La lectura comercial, y es favorable:** **el reconocimiento de los e-sports como
+deporte competitivo + el FSA** crean el primer marco de la región donde **la
+integridad competitiva tiene interlocutor institucional**. ⇒ **El *boosting* deja de
+ser sólo un problema de ingresos del operador y empieza a ser un problema de
+integridad deportiva** — y eso cambia quién paga por resolverlo.
+
+**Mercado, para dimensionar:** **Newzoo** proyecta **9.300 M USD** de ingresos de
+videojuego en la región para **2026**, **+7,9 % interanual**. Un estudio **PGB Latam
+2026** presentado en **gamescom latam** concluye que los jugadores **están abiertos
+al uso de IA**, con reservas sobre despidos y pérdida de creatividad. En iGaming
+—industria distinta, ver tendencia 65— se describe a LATAM como **líder global en
+adopción de IA para seguridad del jugador**, con **Brasil como mercado plenamente
+supervisado** al entrar 2026.
+
+🔴 **HUECOS DECLARADOS DE LATAM:** **`2060-G3`: el texto del Decreto 13.138/2026 NO
+se abrió en primario** (sólo extractos y notas de despachos) — y es el instrumento
+más citado de este bloque. **Hispanoamérica ausente:** **México, Argentina, Chile y
+Colombia no devolvieron NADA** sobre videojuego en este plano; todo lo hispano que
+apareció era iGaming. **El ECA Digital no se ha leído**, y es la pieza que de verdad
+podría alcanzar la cesión de cuenta por la vía del menor, como en China.
 
 #### 🆕 Plano del NPC QUE HABLA DE MÁS — pass cycle 59 (2026-12-22): **CERO instrumentos vinculantes sobre el NPC de compañía — y el control positivo obligatorio del sobre SÍ devuelve derecho aplicable**
 
@@ -6291,6 +6500,48 @@ fecha de publicación (14 vs 15 de octubre)**. **Hueco `2058g-G3`.**
 detrás** en adopción de IA, y proyecta **+5,4 % de PIB regional para 2030** frente
 a **14,5 %** en Norteamérica.
 ### Global
+
+#### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la oportunidad transversal — el ataque se instala y la defensa se escribe, así que esto es negocio de servicio en las cinco regiones**
+
+**Lo que es cierto en todas las regiones a la vez**, y por eso vive aquí y no en una
+de las cuatro:
+
+1. **No existe producto abierto que comprar.** `"gold farming"` → **48** repos, **los
+   cinco primeros son bots de farmeo**. `player behavior anomaly detection` → **9**
+   repos, **todos ★0**. ⇒ **La ofensa está empaquetada y la defensa no.**
+2. **La capacidad genérica SÍ existe, es madura y es permisiva**, sólo que vive en
+   otra industria: `fraud detection graph in:name` → **520** repos, con
+   [safe-graph/graph-fraud-detection-papers](https://github.com/safe-graph/graph-fraud-detection-papers)
+   en **★1.916** y
+   [awslabs/sagemaker-graph-fraud-detection](https://github.com/awslabs/sagemaker-graph-fraud-detection)
+   en **Apache-2.0**. **El trabajo es de composición, no de investigación.**
+3. **La única pieza abierta que NOMBRA el objeto la escribió la comunidad CTF**:
+   [0xZyyz/ctfd-warden](https://github.com/0xZyyz/ctfd-warden), **Apache-2.0**, push
+   de **2026-12-22**. Aporta tres primitivas portables: **ID de dispositivo que una
+   VPN no oculta**, **censo de agentes autoidentificados** y **señuelos de texto
+   oculto que sólo un lector automático recoge**.
+4. **El vector se abarató este año en las cinco regiones por igual:** los agentes que
+   juegan se empaquetaron como **servidores MCP** ([civ6-mcp](https://github.com/lmwilki/civ6-mcp),
+   MIT, ★267, `Copyright (c) 2026`) y como **mods de servidor**
+   ([mc_aiplayer](https://github.com/zoyluoblue/mc_aiplayer), MIT, ★143). ⇒ **El
+   anti-trampa de cliente es ciego por construcción, en cualquier jurisdicción.**
+5. **La supervisión humana no es opcional**, y el argumento es de la literatura
+   (NCSOFT): **falsos positivos y riesgo legal**. Vale igual en los cinco mercados.
+
+### 🎯 Posicionamiento Globant que se deriva de lo anterior
+
+**El encargo NO se vende como *compliance*.** En **tres de cinco** regiones no hay
+norma que citar, y en las dos que la hay (Corea, China) **la definición excluye el
+caso agéntico**. ⇒ **Se vende como protección de ingresos e integridad competitiva**,
+y el comprador es **producto u operaciones**, no legal. **LATAM añade un segundo
+comprador** desde octubre de 2026: con los e-sports reconocidos como deporte
+competitivo en Brasil, **la integridad tiene interlocutor institucional.**
+
+🔵 **Y una cautela de honestidad sobre todo este bloque:** las cinco regiones se
+midieron con consultas que dicen **«gaming»**, término que en inglés regulatorio
+significa **apuestas**. Parte del material regional recuperado **describe iGaming, no
+videojuego** (tendencia 65). **Lo que está sostenido por repos verificados —los
+puntos 1 a 4— no depende de esa ambigüedad; lo que viene de informes de mercado, sí.**
 
 - **El reparto por función** (ejecutar permisivo / distribuir copyleft) **no tiene excepción regional**: se midió sobre 28 direcciones de NA, EMEA y APAC y se sostiene en las tres.
 - **El dictamen falta en las cuatro regiones.** No hay un agente de revisión de mods en ningún idioma, a ningún número de estrellas, de ningún publisher — incluido el publisher del agente que escribe los mods.
