@@ -5,6 +5,15 @@ G=0; R=0
 ok(){ echo "  VERDE  $1"; G=$((G+1)); }
 no(){ echo "  ROJO   $1"; R=$((R+1)); }
 F8="agents/top.md agents/trending.md repos/foundations.md repos/trending.md verticals/solutions.md intel/market.md intel/trends.md compose/patterns.md"
+# 60-L8: una puerta basada en diff DEBE nombrar su linea base. Si depende del arbol de
+# trabajo, pasa en verde antes de commitear y da rojo despues sobre el MISMO contenido,
+# y el rojo no distingue "no hay defecto" de "no he medido nada". BASE es parametrizable.
+BASE="${1:-}"
+if [ -z "$BASE" ]; then
+  if [ -n "$(git diff --name-only -- $F8)" ]; then BASE=""; else BASE="HEAD~1"; fi
+fi
+DIFF(){ if [ -n "$BASE" ]; then git diff -U0 "$BASE"..HEAD -- $F8; else git diff -U0 -- $F8; fi; }
+echo "LINEA BASE: ${BASE:-<arbol de trabajo>}"
 
 echo "== C1: frontmatter updated == 2026-12-23 en los OCHO =="
 n=$(grep -l '^updated: 2026-12-23$' $F8 | wc -l)
@@ -39,7 +48,7 @@ rm -f /tmp/c60ctl.md
 echo "== C4: toda fila NUEVA con URL de github declara licencia (aserción de tamaño) =="
 # 60-L7: un compilador lee FILAS, no lineas. Contar toda linea con una URL mete en la
 # muestra los enlaces EN PROSA, que no declaran licencia porque no les toca.
-git diff -U0 -- $F8 | grep '^+' | sed 's/^+//' | awk -F'|' '/^\|/ && NF>=4' > /tmp/c60rows.txt
+DIFF | grep '^+' | sed 's/^+//' | awk -F'|' '/^\|/ && NF>=4' > /tmp/c60rows.txt
 rows=$(grep -c 'github.com/' /tmp/c60rows.txt)
 nolic=$(grep 'github.com/' /tmp/c60rows.txt | grep -viE 'MIT|Apache|AGPL|GPL|BSD|BSL|CC-BY|NOASSERTION|NonCommercial|declarada|licencia|license|Mozilla' | wc -l)
 echo "   filas nuevas con URL github: $rows (aserción: 20<=n<=200)"
@@ -61,7 +70,7 @@ aft=$(awk -v a="$arch" 'NR>a && /pass cycle 60/{c++} END{print c+0}' intel/marke
 
 echo "== C6: los dos trending son APPEND-ONLY (historia conservada) =="
 for f in agents/trending.md repos/trending.md; do
-  del=$(git diff -U0 -- $f | grep -c '^-[^-]')
+  if [ -n "$BASE" ]; then del=$(git diff -U0 "$BASE"..HEAD -- $f | grep -c '^-[^-]'); else del=$(git diff -U0 -- $f | grep -c '^-[^-]'); fi
   [ "$del" -le 1 ] && ok "$f: $del líneas suprimidas (<=1, la de updated)" || no "$f: $del supresiones -> reescribió historia"
 done
 
