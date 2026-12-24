@@ -4,6 +4,43 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🏆 Pass 2026-12-24 (cycle 63) — el tier de **plataforma que puede DECLARAR que una entrada es asistiva**: seis zonas de aterrizaje alojables, **y ninguna de las seis tiene el estado**
+
+| Plataforma | Licencia (crudo → `rstrip`) | ★ | ¿Tiene estado de entrada asistiva? | Zona de aterrizaje |
+| --- | --- | --- | --- | --- |
+| [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | ✅ **Zlib** (884 B `1c040b8271b3` → 882) | **17.281** | 🔴 **NO** — pero **sí las primitivas**: enumeración HID y `SDL_GameController` con VID/PID | **Sustrato de entrada. AQUÍ SE CONSTRUYE** — es el único punto por el que pasa todo mando |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B `cfc7749b96f6` → 11.357) | 38.597 | 🔴 **NO** | Identidad de empresa. **Aquí se firma la atestación del perfil** |
+| [googleforgames/open-match](https://github.com/googleforgames/open-match) | ✅ **Apache-2.0** (11.345 B `ae990e18adda`) | 3.428 | 🔴 **NO** | Emparejamiento. **Aquí importa: separar cola asistida de competitiva** |
+| [OpenStickCommunity/GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE) | ✅ **MIT** (1.142 B `c88392477680` → 1.141) | 2.642 | 🔴 **NO** | Firmware de mando. **Aquí nace la firma del dispositivo** |
+| [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | 1.844 | 🔴 **NO** (`"accessibility"`, `"assistive technology"`, `"adaptive controller"` = **0**, controles verdes) | Anti-trampa. **Se lee como especificación, NO se enlaza** |
+| [AreWeAntiCheatYet/AreWeAntiCheatYet](https://github.com/AreWeAntiCheatYet/AreWeAntiCheatYet) | ✅ **MIT** (1.069 B `35bff7fe0777`, **Δ0**) | 520 | 🔴 No aplica — **es un registro, no un motor** | 🥇 **La única pieza abierta que ya clasifica anti-trampas por compatibilidad.** Modelo de datos reutilizable para un registro de **firmas de TA** |
+
+### 🔴 Y el lado propietario, que aquí es TODO el lado que decide
+
+**RICOCHET** (Activision), **AnyBrain** (ARC Raiders), **Denuvo Anti-Cheat**
+(Irdeto), **BattlEye**, **Easy Anti-Cheat** y **Vanguard** (Riot) son **todos
+cerrados**, y son **los que emiten el veredicto** sobre una pulsación. Del lado
+del dispositivo, **QuadStick**, el **Xbox Adaptive Controller** y el **Access
+Controller** de PS5 son **hardware propietario** (aunque el XAC tiene interfaz
+abierta y MIT: `gdsports/xac_joystick_pipico`).
+
+📌 **La frontera comercial de este plano NO coincide con la del `cycle 62`, y la
+diferencia es el hallazgo:** allí los propietarios ocupaban la estructura y el
+pago. **Aquí los propietarios ocupan EL JUICIO.** El tier abierto produce la
+entrada (15 repos) y castiga la entrada (9 repos), pero **quien decide si una
+pulsación es trampa es, en los seis casos comerciales medidos, software cerrado
+que no publica sus umbrales.** ⇒ **No se puede auditar la decisión que daña; sólo
+se puede documentar la entrada antes de que la decisión ocurra** (Receta 229).
+
+### ⚠️ Advertencia de suplantación, nueva en este tier
+
+🔴 **`RiotVanguard/Vanguard` (607 ★) NO es de Riot.** Se describe como *«Official
+Vanguard Anti-Cheat source code»* y sirve **GPL-2.0** (18.092 B `8177f9751321`),
+mientras el Vanguard real es propietario de modo núcleo. La cuenta es de tipo
+**User** (la de Riot es la organización `RiotGames`) y fue **creada el 1 de abril
+de 2021**. **Ninguna solución de este tier debe citarlo como producto de Riot.**
+
+
 ## 🏆 Pass 2026-12-24 (cycle 62) — el tier de **plataforma que puede DECLARAR que una máquina conduce la cuenta con permiso del titular**: seis zonas de aterrizaje alojables, **y ninguna de las seis tiene el estado**
 
 | Plataforma | Licencia (bytes) | ★ | ¿Tiene estado de delegación autorizada? | Zona de aterrizaje |

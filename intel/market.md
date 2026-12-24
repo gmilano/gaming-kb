@@ -4,6 +4,61 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🔴 Lo que cambió — pass cycle 63 (2026-12-24): **el plano de LA ENTRADA QUE NADIE SABE CLASIFICAR es el primero de esta KB con DAÑO CONSUMADO, FECHADO Y CON NOMBRE y SIN DEBER en ninguna región — y el primero en que el texto primario de EMEA se lee de verdad, por un ESPEJO EN REPOSITORIO**
+
+### 📋 El mapa, por región — quién define el objeto, quién nombra el juego y quién pone el deber
+
+| Región | Gancho | ¿Define «tecnología asistiva»? | ¿Nombra el videojuego? | ¿Deber de DISTINGUIR? | Estado |
+| --- | --- | --- | --- | --- | --- |
+| 🇺🇸 **North America** | **CVAA** (47 U.S.C.), ámbito *Advanced Communications Services* | ❌ No en el gancho de juego | ✅ **Sí** (la FCC regula el chat del juego) | ❌ **No.** El ámbito es el CHAT, no la jugabilidad ni la entrada | ✅ **EN VIGOR** desde 2019-01-01 |
+| 🇪🇺 **EMEA** | **EAA**, Directiva **(UE) 2019/882** + **EN 301 549 V4.1.1** | 🥇 **SÍ — art. 3 (37), leído en primario** | ❌ **No. Cero menciones** en 4 de 4 ficheros medidos | ❌ No lo asigna; los requisitos viven en el **Anexo I** | ✅ **APLICABLE** desde 2025-06-28 |
+| 🌏 **APAC** | **Corea: Ley de Inclusión Digital** (certificación de calidad de accesibilidad + preferencia en compra pública) | 🟡 Por certificación, no por definición de juego | ❌ **No es específica de videojuego** | ❌ No | ✅ Vigente 2026 |
+| 🌎 **LATAM** | **Brasil: Decreto nº 13.138, de 14-oct-2026** (reglamenta la Lei 14.852/2024) + **LBI, Lei 13.146/2015** | ✅ Sí (*tecnologia assistiva*, LBI) | 🥇 **SÍ, Y ES LA ÚNICA QUE LLEGA A LOS «RECURSOS DE INTERAÇÃO»** | 🟡 **Deber PROGRAMÁTICO, sin reloj ni sanción** | ✅ Publicado **2026-10-14** |
+
+### 🥇🥇🥇 El hallazgo que ordena el pase: **el daño está fechado y el deber no existe**
+
+Esta KB ha medido muchas veces un deber sin producto, y varias un producto sin
+deber. **Es la primera vez que mide un DAÑO CONSUMADO sin deber**: tres
+incidentes de 2026, con juego, anti-trampa y fecha —**Call of Duty/RICOCHET**
+(may-2026, QuadStick, revertido en un día), **ARC Raiders/AnyBrain** (mar-2026,
+apelaciones sin responder), **Apex Legends** (adaptadores clasificados como
+dispositivos de trampa)— y **ninguna de las cuatro regiones obliga a nadie a
+saber distinguir**.
+
+### 🥇🥇🥇 Y el único texto que nombra el mecanismo es PRIVADO, como en el cycle 62 — pero esta vez **también receta el arreglo**
+
+La **documentación de desarrollador de Xbox** sobre accesibilidad de la IA de
+juego dice que un anti-trampa que marca patrones de entrada «inusuales» puede
+**confundir tecnología asistiva** —*macro pads*, mandos co-pilotados, entrada por
+conmutador **más rápida que un humano**— con trampa, y recomienda **entrenar con
+datos que incluyan jugadores con TA o mantener listas de permitidos de firmas de
+TA conocidas**. La **XAG 107 (Input)** exige además remapeo **de todos los
+controles dentro del propio juego**, independientemente de lo que soporte la
+plataforma.
+
+🔑 **Tercera vez consecutiva que el deber operativo de un plano lo escribe la
+ordenación privada (cycles 61, 62, 63) — y la primera en que el documento privado
+es MÁS ESPECÍFICO que cualquier norma pública del mundo sobre el mismo hecho.**
+
+### 🔵 Nota de método, dicha por delante y con sus límites
+
+- 🥇 **PRIMERA LECTURA REAL DE TEXTO PRIMARIO DE EMEA EN 36 PASES.** `eur-lex.europa.eu`
+  volvió a ser inalcanzable (**36.º pase**, `connect_rejected` 403 del proxy),
+  **pero el espejo `lexifina/european-union-law` SÍ trae la Directiva 2019/882**
+  (`directive/2019/882/art-001.md` → HTTP 200). **Ejecuta la nominación nº 4 del
+  cycle 62, que llevaba un pase sin estrenar.**
+- ⚠️ **Y el límite del espejo, medido y dicho entero: trae los ARTÍCULOS y NO trae
+  los ANEXOS.** El art. 4 remite **todos** los requisitos de accesibilidad al
+  **Anexo I** (`annex` aparece **11 veces** en el articulado), y
+  **`compatibility` aparece CERO veces en los artículos**. ⇒ **La pregunta de si
+  el Anexo I obliga a ser compatible con tecnología asistiva NO SE PUEDE
+  RESPONDER por este canal, y no se finge que sí.**
+- ⚠️ **North America, LATAM y APAC se informan por fuente SECUNDARIA**: `docs.fcc.gov`,
+  `www.fcc.gov`, `planalto.gov.br`, `legis.senado.leg.br` y `www.itu.int` dan
+  todos **`connect_rejected` 403 en el proxy**. Lo que esta KB no pudo leer en
+  primario **se marca como hueco**, no como cobertura.
+
+
 ## 🔴 Lo que cambió — pass cycle 62 (2026-12-24): **el plano de EL AGENTE QUE JUEGA POR TI CON TU PERMISO es el PRIMERO de esta KB en que North America y EMEA CONVERGEN, y convergen en NO ESCRIBIR el deber donde el plano ocurre**
 
 ### 📋 El mapa, por región — dónde para el deber de accesibilidad y quién castiga la automatización
@@ -1482,6 +1537,33 @@ construirla son permisivas.
 
 ### North America
 
+#### 🆕 Plano de LA ENTRADA QUE NADIE SABE CLASIFICAR — pass cycle 63 (2026-12-24): **la región donde OCURRIÓ el daño, y la única cuyo deber de accesibilidad deja constancia expresa de que NO llega aquí**
+
+**Lo que distingue a NA:** es donde están los tres incidentes de 2026 **y** donde
+el deber existe, es exigible, y **se detiene antes del plano por escrito**.
+
+- **CVAA**: obligatorio desde **2019-01-01** (la FCC dejó vencer la exención del
+  software de videojuego el **2018-12-31**). Ámbito = **Advanced Communications
+  Services**: chat de texto y voz y los menús para llegar a ellos. 🔴 **No alcanza
+  la jugabilidad, y por tanto no alcanza la ENTRADA.**
+- **Certificación anual de registros** ante la FCC cada **1 de abril** para quien
+  ofrece ACS.
+- ⚠️ **Movimiento 2026 NO VERIFICADO EN PRIMARIO** (`2063-G1`): consta por fuente
+  secundaria un **NPRM adoptado el 2026-10-29** para modernizar las reglas de
+  accesibilidad «tecnológicamente neutras», y el **Informe Bienal CVAA** con
+  vencimiento **2026-10-08** (comentarios hasta el **2026-08-10**). **`docs.fcc.gov`
+  y `www.fcc.gov` dan `connect_rejected` 403: no se pudo leer el texto.** 🔑 **Si
+  ese NPRM alcanzara la entrada, ESTA FILA CAMBIA DE SIGNO** — es la deuda más
+  consecuente que deja el pase.
+- **Quien castiga la automatización sigue siendo el EULA**, con la jurisprudencia
+  de bots (*MDY v. Blizzard*) detrás.
+
+**La oportunidad, en una frase:** es el mercado donde **el riesgo ya se
+materializó en reputación** (un baneo a un jugador tetrapléjico, revertido en 24 h
+tras presión pública) **sin que haya multa posible** ⇒ **el entregable se vende
+como gestión de riesgo reputacional y de apelación, no como cumplimiento.**
+
+
 #### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la región con el deber EN VIGOR desde hace siete años, y el deber se detiene justo antes del plano**
 
 **Lo que distingue a NA:** es la única región con una obligación de accesibilidad
@@ -2634,6 +2716,43 @@ política, y una definición se enmienda en una sesión legislativa.**
 (`ilga.gov` quedó fuera de los dominios permitidos de esta sesión, `ENOTFOUND`).
 Cita de fuente secundaria especializada, no lectura. **Hueco `2058g-G1`.**
 ### EMEA
+
+#### 🆕 Plano de LA ENTRADA QUE NADIE SABE CLASIFICAR — pass cycle 63 (2026-12-24): **la ÚNICA región del mundo que DEFINE el objeto en texto legal operativo — leído por fin en PRIMARIO, y por un espejo en repositorio**
+
+**Lo que distingue a EMEA, y esta vez está leído en el texto, no en un comentario:**
+
+- 🥇 **Art. 3 (37) de la Directiva (UE) 2019/882** — *«'assistive technology'
+  means any item, piece of equipment, service or product system including
+  software that is used to increase, maintain, substitute or improve functional
+  capabilities of persons with disabilities…»*. **Un QuadStick, un mando adaptado
+  y un remapeador caen dentro sin discusión.** (`art-003.md`, **10.813 B**,
+  `sha256₁₂ 9ba3aa950c28`.)
+- **Art. 3 (38) y (39)**: define **sistema operativo** y **hardware informático de
+  uso general** (incluidos PC, portátiles, smartphones y tabletas). ⇒ **La
+  PLATAFORMA y el SO están en ámbito**, lo que confirma y refuerza el hallazgo del
+  `cycle 62`: EMEA es la única región donde la pregunta del deber **tiene
+  destinatario**.
+- **Art. 3 (40)**: *«interactive computing capability»* — funcionalidad que
+  soporta la **interacción humano-dispositivo**.
+- 🔴 **Y la Directiva NO NOMBRA EL VIDEOJUEGO: 0 ocurrencias en 4 de 4 ficheros
+  medidos** (README, art-001, art-002, art-003), **con control positivo verde**
+  (`accessib` = 1 y 2 en los mismos ficheros).
+- ⚠️ **Dónde para la lectura, dicho entero:** el **art. 4** remite **todos** los
+  requisitos al **Anexo I** (apdos. 1-3), prevé **exención de microempresas** de
+  servicios (apdo. 5) y faculta a la Comisión a **completar el Anexo I** con actos
+  delegados *«such as requirements related to interoperability»* (apdo. 9). **El
+  espejo no trae anexos** ⇒ **si el Anexo I obliga a compatibilidad con TA, este
+  pase no lo puede afirmar.** (`2063-G2`.)
+- **EN 301 549 V4.1.1 publicada el 2026-09-02** (ETSI/CEN/CENELEC), primera
+  versión con marco de conformidad pensado para la EAA; mueve la referencia a
+  **WCAG 2.2**. 🔑 **Cierra la deuda `2062-G5` del cycle 62.**
+
+**La oportunidad, en una frase:** es la única región donde se puede escribir una
+propuesta **citando una definición legal del objeto**, y donde el obligado puede
+ser la **plataforma o el SO** y no sólo el estudio ⇒ **el entregable es un
+dictamen de ámbito (¿es el juego un «servicio de comercio electrónico» o queda
+fuera?) más el adaptador de TA, vendido al fabricante del dispositivo.**
+
 
 #### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la única región donde la PLATAFORMA entra en ámbito — y la única cuyo texto primario sigue sin poder leerse (35.º pase)**
 
@@ -3991,6 +4110,34 @@ residual.** Aquí las tres están medidas.
 caso**: lo anterior es el marco de la Unión, **no el veredicto de ningún Estado
 miembro**. Hueco declarado, no rellenado.
 ### APAC
+
+#### 🆕 Plano de LA ENTRADA QUE NADIE SABE CLASIFICAR — pass cycle 63 (2026-12-24): **la región que CERTIFICA en vez de obligar — y la única que compra con la certificación en la mano**
+
+**Lo que distingue a APAC:** no pone un deber sobre el juego; **monta un sello y
+lo mete en la compra pública.**
+
+- **Corea del Sur — Ley de Inclusión Digital (2026)**: crea un sistema de
+  **certificación de calidad de accesibilidad** y da **preferencia a los productos
+  certificados en la contratación pública**. 🔴 **No es específica de videojuego.**
+- **Corea** mantiene además el movimiento de 2026 sobre **etiquetado de contenido
+  generado por IA en juegos** (marzo de 2026), que es del plano del `cycle 59`, no
+  de éste.
+- **Japón — la respuesta es de INDUSTRIA, no de Estado**: por primera vez el
+  **Tokyo Game Show** montó un **área de accesibilidad**, con mandos operables con
+  el pie o el codo y un mando **Technotools** para Nintendo Switch; Sony vende el
+  **Access Controller** para PS5. **Ninguna norma japonesa lo exige.**
+- 🔴 **China: NADA ENCONTRADO** sobre accesibilidad o entrada asistiva en
+  videojuego. **Se declara como hueco, no como cobertura** (`2063-G3`, y la deuda
+  china de esta KB va por su **9.º pase**).
+- ⚠️ **`www.itu.int` da `connect_rejected` 403**: la Ley de Inclusión Digital
+  coreana consta **por fuente secundaria**, sin numeral ni fecha de entrada en
+  vigor verificados (`2063-G4`).
+
+**La oportunidad, en una frase:** es la única región donde la accesibilidad
+**compra contratos en vez de evitar multas** ⇒ **el entregable es el expediente de
+certificación**, y el comprador natural no es el estudio sino **el fabricante del
+periférico que quiere entrar en compra pública coreana.**
+
 
 #### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la única región del mundo con LEY PENAL sobre que otro juegue tu cuenta — y castiga el MERCADO, nunca el acto**
 
@@ -5413,6 +5560,38 @@ es **de cumplimiento voluntario**. China: uso en I+D de videojuego al
 **enero de 2026**, el más estricto de los tres sobre el papel, y su cuota global
 de facturación cayó al **7,2 %**, mínimo desde 2020.
 ### LATAM
+
+#### 🆕 Plano de LA ENTRADA QUE NADIE SABE CLASIFICAR — pass cycle 63 (2026-12-24): **la región «delgada» es la ÚNICA DEL MUNDO cuyo texto llega a los «RECURSOS DE INTERAÇÃO» de un videojuego — y lo hace sin reloj y sin sanción**
+
+🥇 **El hallazgo regional del pase, y refuta la predicción `P9` del sobre.** El
+sobre dio por hecho que LATAM tendría la mejor definición y **ningún** gancho al
+videojuego. Lo segundo es falso:
+
+- **Brasil — Decreto nº 13.138, de 14 de octubre de 2026**, que **reglamenta la
+  Lei nº 14.852/2024 (Marco Legal de la Industria de Juegos Electrónicos)**, fija
+  entre sus objetivos *«a promoção da acessibilidade nos jogos eletrônicos,
+  inclusive em suas **interfaces, funcionalidades e recursos de interação**»*.
+  🔑 **«Recursos de interação» es lo más cerca que llega NINGÚN texto del mundo de
+  la ENTRADA FÍSICA en un videojuego** — ni el CVAA (que se queda en el chat) ni
+  la EAA (que define la TA pero no nombra el juego).
+- **LBI — Lei nº 13.146/2015** aporta la definición amplia de *tecnologia
+  assistiva* del ordenamiento brasileño.
+- 🔴 **Y el límite, que es el de siempre en esta región: es un deber
+  PROGRAMÁTICO.** El decreto reparte atribuciones entre órganos federales
+  (financiación, innovación, accesibilidad, protección de usuarios); **no fija
+  plazo, no fija sanción y no nombra al anti-trampa.** Define **a quién le toca
+  promover**, no **quién responde si un baneo excluye a un jugador**.
+- 🔑 **Cierra la deuda `2062-G4`** del cycle 62 (el decreto brasileño, que quedó
+  pendiente de aparecer en el DOU): **existe, está fechado y es del 14-oct-2026.**
+- ⚠️ **`planalto.gov.br` y `legis.senado.leg.br` dan `connect_rejected` 403**: el
+  decreto consta por **fuente secundaria oficial** (gov.br/MDH y prensa sectorial),
+  **no por lectura del texto** (`2063-G5`).
+
+**La oportunidad, en una frase:** es la única región donde una propuesta puede
+citar **un texto que nombra el juego Y la interacción** ⇒ **el entregable se vende
+como adelanto a la reglamentación** (llegar antes de que el deber programático
+tenga reloj), y el interlocutor es público-privado, no un regulador sancionador.
+
 
 #### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la región que esta KB llamó «delgada» es la ÚNICA cuyo texto pide accesibilidad en los MECANISMOS DE PROTECCIÓN, que es lo más cerca que llega nadie del anti-trampa**
 
@@ -6932,6 +7111,35 @@ fecha de publicación (14 vs 15 de octubre)**. **Hueco `2058g-G3`.**
 detrás** en adopción de IA, y proyecta **+5,4 % de PIB regional para 2030** frente
 a **14,5 %** en Norteamérica.
 ### Global
+
+#### 🆕 Plano de LA ENTRADA QUE NADIE SABE CLASIFICAR — pass cycle 63 (2026-12-24): **el tier abierto PRODUCE la entrada y CASTIGA la entrada, y no tiene una sola pieza que la CLASIFIQUE**
+
+- 🔴 **`anticheat accessibility` = 0 repositorios** (censo `#485`). **Las dos
+  orillas no se tocan en un solo repo del mundo.**
+- **Orilla A (producir la entrada): 15 repos legibles**, y **lo permisivo está en
+  el SUSTRATO** — SDL (Zlib, 17.281 ★), xdotool (BSD-3), GP2040-CE, evremap, map2,
+  XAC/Pi Pico (MIT) — mientras **lo copyleft está en la herramienta de escritorio**
+  (AutoHotkey GPL-2.0 13.693 ★, input-remapper y antimicrox GPL-3.0, ydotool
+  AGPL-3.0). **43 % copyleft.**
+- **Orilla B (castigar la entrada): 9 repos legibles, 67 % copyleft** (GPL-3 ×3,
+  AGPL-3 ×2, MPL-2) y **las tres MIT son protección de proceso, no clasificación
+  de entrada**.
+- ⇒ 🥇 **El estudio puede EMBARCAR la mitad que produce y no puede embarcar
+  ninguna de las que castigan. Distinguir sólo se puede construir del lado del
+  sustrato — el único lado donde ninguna norma pone deber.**
+- 🔴 **Y el agente no existe:** el único detector abierto de trampa por aprendizaje
+  automático con licencia legible es **`lichess-org/kaladin`** (68 ★, AGPL-3.0)
+  **y es de ajedrez**. Las revisiones sistemáticas de 2025-2026 describen el campo
+  como fragmentado y **dominado por prototipos únicos o sistemas comerciales
+  cerrados** (Denuvo/Irdeto, AnyBrain).
+- 📌 **La asimetría de este plano, en una cifra:** el dispositivo que fue baneado
+  (**QuadStick**) tiene **8 ★** y un fichero de licencia que **declara no ser la
+  licencia**; el anti-trampa que lo baneó es **propietario y cerrado**.
+
+**La oportunidad, en una frase:** **no hay producto que comprar y sí hay sistema
+que construir** — y las piezas para construirlo del lado correcto (sustrato) son
+**permisivas, grandes y vivas**. Es servicio, no reventa de licencia.
+
 
 #### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **el tier abierto JUEGA pero NO DECLARA: tiene agentes que juegan en cantidad y CERO estado de cuenta para la delegación autorizada**
 

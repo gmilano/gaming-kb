@@ -4,6 +4,83 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 2026-12-24 — pass cycle 63: **el plano de LA ENTRADA QUE NADIE SABE CLASIFICAR** — ★★★ **POR CUARTO PASE CONSECUTIVO LA DEFENSA DEL PLANO NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO — Y ESTA VEZ LA ESCRIBIÓ LA PLATAFORMA, EN UN MANUAL QUE NO OBLIGA A NADIE**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **duodécima vez consecutiva**
+
+Sobre `compose/predictions_cycle63.md`, **8.074 B, `sha256₁₂ 4722f2713dc7`**,
+commit `f7a90fb`, **sellado antes de la primera búsqueda** y comparado por `cmp`
+contra la copia guardada fuera del repo al cierre: **idéntico**. **15 filas
+falsables, cuatro de ellas de REPRODUCCIÓN** (`P1`-`P4`), y una de ellas
+(`P4`) es un **CONTROL DE CONVENCIÓN** declarado por delante. **El puntero de
+rotación se empujó ANTES de investigar (30.ª vez consecutiva)**, commit
+`ac8685d`, a `main` y a `claude/ecstatic-mccarthy-8772iv`.
+
+### 🥇🥇🥇 Lo que este pase añade al tier de agentes, y es una ausencia medida
+
+**`P14` predijo que no habría cinco agentes y acertó.** El tier de *clasificar una
+pulsación* **no existe en abierto**: la única pieza con licencia legible que
+detecta trampa por aprendizaje automático es `lichess-org/kaladin` (**68 ★**,
+AGPL-3.0) **y clasifica partidas de ajedrez, no entradas**. Lo que sí existe —y se
+publica con cinco filas reales en `agents/top.md`— es el tier que **produce** la
+entrada: `input-remapper` (6.105 ★), `evremap` (647 ★), `map2` (131 ★),
+`xac_joystick_pipico` (16 ★). **Tres de esos cuatro son MIT y embarcables.**
+
+🔑 **La asimetría de este plano, en dos cifras:** del lado de **producir** la
+entrada asistiva hay **6.899 ★ permisivas** y embarcables; del lado de
+**clasificarla**, **68 ★ y en AGPL**. **Asimetría de 101 a 1**, y es el hueco de
+producto más concreto del pase.
+
+### 🔴 Y la corrección de MI PROPIO instrumento, antes de cualquier hallazgo
+
+Al ver `repos/{owner}/{repo}` devolver **403** para todo repo no adjunto a esta
+sesión, **di por hecho que el `search/code` con `repo:` estaría igual de ciego y
+que los ceros publicados por el `cycle 62` eran artefactos de alcance.** Iba a
+escribirlo así.
+
+🔴 **Era falso, y lo detuvo el control positivo del propio cycle 62:**
+`password repo:keycloak/keycloak` = **2.184** y `account repo:heroiclabs/nakama`
+= **66**, **exactos a lo publicado hace un pase**. El `403` está confinado a **un
+endpoint**; `search/repositories` sirve ★, licencia SPDX, rama por defecto,
+`pushed_at` y `archived` **para cualquier repo**, y `raw.githubusercontent.com`
+sirve los bytes. 📌 **El metadato no se perdió: cambió de endpoint. Un 403 en un
+endpoint no es una capacidad perdida hasta haber probado el otro** (`63-L1`).
+
+### 🧪 El control positivo RESCATÓ una fila — primera vez en cuatro pases
+
+`Updated-NoCheatPlus/NoCheatPlus` daba **0** en los siete términos de
+accesibilidad… **y también en `check`, `player` y `violation`.** Controles en
+**rojo** ⇒ **el cero era del slug.** El vivo es `NoCheatPlus/NoCheatPlus`
+(**402 ★**, GPL-3.0, muerto desde **2021-06-04**), y con él los controles salen
+**392 / 283 / 103** y los ceros de accesibilidad se sostienen de verdad.
+📌 **Los cycles 60, 61 y 62 cerraron diciendo que el control positivo cuesta y no
+rinde (12 controles, 0 rescates). Hoy rinde. Se dice, y se le devuelve la
+prioridad: reproducción y control positivo cazan cosas DISTINTAS.**
+
+### 🔴 Tres slugs que no son lo que parecen, en un solo pase
+
+1. **`Ryochan7/DS4Windows` → `422 Validation Failed`: el repo NO EXISTE.** Es el
+   slug que toda fuente secundaria sigue citando. **Un `422` no es «sin
+   licencia», es «sin repositorio»**, y los herederos vivos difieren **en licencia
+   y en rama**: `hbashton` (GPL-3.0, `main`), `CircumSpector` (MIT, `devel`),
+   `ds4windowsapp` (GPL-3.0, `main`).
+2. **`Jays2Kings/DS4Windows` (3.039 ★, rama `jay`) está ARCHIVADO y sin fichero de
+   licencia**: el DS4Windows más estrellado del mundo **no es adoptable**.
+3. **`RiotVanguard/Vanguard` (607 ★) SUPLANTA a Riot**: se describe *«Official
+   Vanguard Anti-Cheat source code»*, sirve GPL-2.0, es cuenta de tipo **User** y
+   se creó **el 1 de abril de 2021**. **El Vanguard real es propietario de modo
+   núcleo.**
+
+### 📐 Serie de ruido y rama por defecto
+
+- **Censos `#481`-`#488`** (detalle en `repos/trending.md`). **Serie de `gaming`
+  corregida de 158 → 488**; se publicó desde `max(457, 480)+1 = 481`.
+- **`P12`, 10.º pase consecutivo: 8 ramas por defecto distintas y la mayoría NO es
+  `main`** — `master` (×8), `main`, `alpha` (AutoHotkey), `devel` (CircumSpector),
+  `jay` (Jays2Kings), `general-devel` (TShock), `2.0` (Grim), `develop`
+  (TeclaAccess). 📌 **Pedir la rama sigue evitando un 404 por pase.**
+
+
 ## 🆕 2026-12-24 — pass cycle 62: **el plano de EL AGENTE QUE JUEGA POR TI CON TU PERMISO** — ★★★ **POR TERCER PASE CONSECUTIVO LA DEFENSA DEL PLANO NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO — PERO ESTA VEZ NO LA ESCRIBIÓ NADIE, Y ESO ES UN RESULTADO DISTINTO**
 
 ### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **undécima vez consecutiva**

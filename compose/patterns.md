@@ -4,6 +4,119 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 Receta 229: **El `assist_profile` que ningún anti-trampa tiene** (Global) — declarar la tecnología asistiva ANTES de que el detector la vea
+
+**Medido antes de recetar.** Los dos anti-trampas abiertos más usados **no nombran
+el concepto humano ni una vez**, con **control positivo VERDE** en los mismos
+ficheros:
+
+| Token (frase exacta) | `GrimAnticheat/Grim` | `NoCheatPlus/NoCheatPlus` |
+| --- | --- | --- |
+| `"accessibility"` | **0** | **0** |
+| `"assistive technology"` | **0** | **0** |
+| `"disabled player"` | **0** | **0** |
+| `"adaptive controller"` | **0** | **0** |
+| `"switch access"` | **0** | **0** |
+| **CONTROL `check`** | ✅ **433** | ✅ **392** |
+| **CONTROL `player`** | ✅ **627** | ✅ **283** |
+| **CONTROL `violation`** | ✅ **151** | ✅ **103** |
+
+🔴 **Y el cohorte se LEYÓ, no se contó** (regla `68-L2` de `enterprise`): los
+conteos crudos **no eran cero** —`accessib` daba 23 y 11, `disab` 116 y 43— y
+**todos son homógrafos**: `accesswidener` de Fabric, `setAccessible` de la
+reflexión de Java, y `disable`/`disabled` de configuración. **Contar habría dicho
+«sí lo nombra»; leer dice que no.**
+
+**La receta.** No se parchea el anti-trampa (es GPL-3.0: se lee, no se enlaza). Se
+mete un **estado declarado aguas arriba**, del lado permisivo:
+
+1. **Sustrato** — `libsdl-org/SDL` (**Zlib**, 884 B `1c040b8271b3`): es el único
+   punto por el que pasan mando, teclado y HID, y es **embarcable**.
+2. **Firma del dispositivo** — enumerar VID/PID por `SDL_GameController`; para el
+   Xbox Adaptive Controller, la forma canónica abierta es
+   `gdsports/xac_joystick_pipico` (**MIT**, 1.078 B `caa08fe9deb3`).
+3. **Estado** — `assist_profile { device_signature, declared_at, attested_by,
+   expires_at }`, firmado por la plataforma de identidad del estudio
+   (`keycloak/keycloak`, **Apache-2.0**, 11.358 B `cfc7749b96f6` — reproducido
+   este pase).
+4. **Cola** — separar **cola asistida** de **cola competitiva** (es la decisión de
+   producto, no de cumplimiento) con `googleforgames/open-match` (**Apache-2.0**).
+5. **Y el paso que hace la diferencia jurídica:** el `assist_profile` se adjunta al
+   **expediente de apelación**, no al motor de detección. El anti-trampa sigue
+   marcando; lo que cambia es que **la apelación se resuelve con un dato previo al
+   baneo y no con la palabra del jugador** — que es exactamente lo que faltó en
+   los tres incidentes de 2026.
+
+⚠️ **Lo que esta receta NO resuelve, dicho por delante:** no impide el baneo. Los
+tres casos medidos (CoD, ARC Raiders, Apex) se resolvieron —cuando se
+resolvieron— **por presión pública**. Sin deber regional, el `assist_profile` es
+**prueba**, no **derecho**.
+
+---
+
+## 🆕 Receta 230: **El dictamen de ámbito de la EAA en cuatro preguntas** (EMEA) — el entregable no es software, es saber si el cliente está dentro
+
+**Medido en texto PRIMARIO** (espejo `lexifina/european-union-law`, primera lectura
+de EMEA en 36 pases; `eur-lex` sigue en `connect_rejected` 403):
+
+1. **¿Es tecnología asistiva?** → **art. 3 (37)**, `art-003.md` (**10.813 B**,
+   `9ba3aa950c28`). La definición cubre *«any item, piece of equipment, service or
+   product system including software»* que mantenga o mejore capacidades
+   funcionales. **Un QuadStick y un remapeador entran.**
+2. **¿Es el cliente un sujeto en ámbito?** → **art. 3 (38)** (sistema operativo) y
+   **(39)** (hardware informático de uso general: PC, portátil, smartphone,
+   tableta). 🔑 **La plataforma y el SO SÍ; el juego NO está nombrado — 0 de 4
+   ficheros, control positivo verde.**
+3. **¿Qué requisito exactamente?** → **art. 4 (1)-(3)**: **todos** remiten al
+   **Anexo I**. ⚠️ **El espejo no trae anexos: esta pregunta NO se puede cerrar por
+   este canal, y la propuesta debe decirlo en vez de fingir.**
+4. **¿Hay salida?** → **art. 4 (5)**: **microempresas de servicios exentas**; y
+   **art. 4 (9)**: la Comisión puede completar el Anexo I con actos delegados
+   *«such as requirements related to interoperability»* ⇒ **la propia Directiva
+   admite que el requisito de interoperabilidad puede no ser autoejecutable.**
+
+**Entregable:** un árbol de decisión de cuatro nodos + la cita del artículo en
+cada uno + **la declaración expresa del nodo 3 como no verificado**. Es vendible
+tal cual, y es honesto tal cual.
+
+---
+
+## 🆕 Receta 231: **La escalera v2.1 y el verificador de doble corte** (Global) — cómo auditar licencias sin que el instrumento propio invente datos
+
+**Por qué existe:** la **v2** se nominó para re-auditar **las doce industrias** y
+falló **cuatro veces** en este pase, **tres de ellas a favor del badge de GitHub**
+(`AutoHotkey` GPL-2.0 publicado como GPL-3.0; `SDL` Zlib como INDETERMINADO;
+`xdotool` BSD-3 como INDETERMINADO).
+
+**Las piezas, con test y sin red:**
+
+- `escalera_anclada_v2_1.py` — lee la **versión** de la GNU en la **ventana de
+  título** (título + 2 líneas), añade peldaños **Zlib** y **BSD-2/3 por cláusula**,
+  y devuelve **`"DESCONOCIDO"`** en vez de `None` para que nadie lo imprima como
+  «no». **11 tests, incluidos 3 de no-regresión de la v2.**
+- `doble_corte.py` — publica **toda** cifra de bytes en sus dos convenciones
+  (`crudo` / `rstrip`) y **marca la fila de control**: si `delta == 0`, el fichero
+  **no distingue** las convenciones y **no puede validar ninguna**.
+- `censo_orillas.py` — metadatos por **`search/repositories`** (no por
+  `repos/{owner}/{repo}`, que da **403** fuera de los repos adjuntos) + bytes por
+  `raw.githubusercontent.com`; distingue **`422` (el slug NO EXISTE)** de
+  **`ENUM=0` (no hay fichero)**, que son dos hechos distintos.
+
+**Cómo se usa en una auditoría de cliente, en orden:**
+
+```
+python3 -I escalera_anclada_v2_1.py          # 11 tests en verde, sin red
+python3 -I censo_orillas.py owner/repo ...   # censo con licencia por BYTES
+python3 -I doble_corte.py <url> ...          # reproducir un valor publicado
+```
+
+🔑 **Y la regla que esta receta impone a todas las demás recetas de licencia de
+esta KB:** una cifra de bytes **sin su corte** no es reproducible, y una fila que
+reproduce **no valida la convención** salvo que haya **al menos un fichero sin
+salto final** en el lote. Este pase tiene tres: `NoCheatPlus` (35.819 B),
+`Pryaxis/TShock` (35.146 B) y `AreWeAntiCheatYet` (1.069 B), todos **delta 0**.
+
+
 ## 🆕 Receta 226: **El `delegation_state` que Nakama no tiene** (Global) — un estado, un reloj y una atestación sobre primitivas que ya existen
 
 **Medido antes de recetar:** `heroiclabs/nakama` → `server/core_account.go`

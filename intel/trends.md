@@ -4,6 +4,122 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 63 (2026-12-24): **el plano de la entrada que nadie sabe clasificar — el primero con DAÑO FECHADO y SIN DEBER, y el primero en que el instrumento PROPIO miente y el badge de GitHub acierta**
+
+### 79. 🥇🥇🥇 **El deber de distinguir existe como DOCUMENTACIÓN DE INGENIERÍA y no existe como OBLIGACIÓN — tendencia jurídica estructural**
+
+Doce cycles midiendo **quién legisla**. Éste mide **quién NOMBRA**, y el reparto
+es nuevo: el actor que describe el fallo con precisión técnica y **receta la
+solución** es la **plataforma**, en documentación de desarrollador; el que
+**define el objeto** en derecho es **EMEA**; y **nadie obliga**. La
+documentación de Xbox sobre accesibilidad de la IA de juego nombra los tres
+vectores —*macro pads*, mandos co-pilotados y **entrada por conmutador más rápida
+que un humano**— y propone **listas de permitidos de firmas de TA conocidas**.
+📌 **Es más específico que cualquier norma pública del mundo sobre el mismo
+hecho**, y no obliga a nadie.
+
+### 80. 🥇🥇🥇 **Primer plano de esta KB con DAÑO CONSUMADO y CERO deber — y el orden de los hechos es la tendencia**
+
+Tres incidentes fechados en 2026 (**Call of Duty/RICOCHET** con un QuadStick,
+**ARC Raiders/AnyBrain** con apelaciones sin responder, **Apex Legends**
+clasificando adaptadores como dispositivos de trampa) contra **cero** instrumentos
+regionales que obliguen a distinguir. Esta KB había catalogado *deber sin
+producto* (cycles 55, 57) y *producto sin deber* (49, 56); **«daño sin deber» es
+una tercera forma y es la más vendible: el riesgo ya es reputacional y presente.**
+
+### 81. 🥇🥇🥇 **El instrumento PROPIO mintió y el badge de GitHub acertó — inversión de 27 cycles de esta KB, y pilla una re-auditoría de 12 industrias a tiempo**
+
+La **escalera anclada al título v2** (cycle 62) se nominó para re-auditar **las
+doce industrias de la flota**. Corrida contra este plano, falló **cuatro veces**:
+
+| Defecto | Testigo | API decía | v2 decía | Verdad |
+| --- | --- | --- | --- | --- |
+| **No lee la VERSIÓN de la GNU** | `AutoHotkey/AutoHotkey` (13.693 ★) | `GPL-2.0` ✅ | 🔴 `GPL-3.0` | **GPL-2.0** (el título dice *Version 2, June 1991* en la **línea 2**) |
+| **No tiene peldaño Zlib** | `libsdl-org/SDL` (17.281 ★) | `Zlib` ✅ | 🔴 `INDETERMINADO` | **Zlib** (884 B, sin título) |
+| **No tiene peldaño BSD por cláusula** | `jordansissel/xdotool` (3.901 ★) | `BSD-3-Clause` ✅ | 🔴 `INDETERMINADO` | **BSD-3-Clause** |
+| **`es_texto_completo` devuelve `None`** | cualquiera | — | 🔴 se imprime como «no» | **«DESCONOCIDO» ≠ «no»** |
+
+🔑 **La v2 habría publicado `GPL-3.0` sobre TODO repo GPL-2.0 del catálogo de las
+doce industrias.** 📌 **Y la lección de método es la que le duele a esta KB: lleva
+27 cycles cazando badges que mienten, y este pase el badge acertó las tres veces y
+el instrumento propio falló las tres.** Corregido en **v2.1**, con test de
+no-regresión, en `compose/code/c63-la-entrada-que-nadie-sabe-clasificar/`.
+
+### 82. 🥇🥇 **MISMOS BYTES, DISTINTO HASH: el cuarto modo de varianza, y el primero que un detector por tamaño NO VE**
+
+`ReimuNotMoe/ydotool` y `asterics/Asterics-AAC` sirven los dos un AGPL-3.0 de
+**exactamente 34.523 B** con hashes **distintos** (`0d96a4ff68ad` vs
+`8486a10c4393`). La diferencia entera es **la palabra «by» cruzando un salto de
+línea** en el apéndice *«How to Apply These Terms»*: `…as published by` / `the
+Free Software Foundation` contra `…as published` / `by the Free Software
+Foundation`. **Normalizados, son byte-idénticos: 33.690 B, `2cd0fb7883a3` los
+dos.** Los tres modos anteriores (el `\n` que come `$(curl …)`, el ancho de
+plegado de BSL-1.0, el error de tipeo de `compressonator`) **movían el tamaño**;
+**éste no mueve el tamaño y sí mueve el hash.** ⇒ **Un desacuerdo de hash NO es
+prueba de licencia distinta, y una coincidencia de bytes NO es prueba del mismo
+fichero. Lo único que decide es el texto NORMALIZADO.**
+
+### 83. 🥇🥇 **La ley de UN byte es en realidad una ley de N bytes: medidos 0, 1, 2 y 3 en un solo pase**
+
+`enterprise` 68 estableció que `$(curl …)` come **el** salto final. Este pase mide
+que come **todos**: delta **1** (la mayoría), delta **2** (`libsdl-org/SDL` 884→882;
+`CircumSpector/DS4Windows` 1.146→1.144), delta **3** (`QuadStick/Hardware`
+14.855→14.852) y delta **0** (tres ficheros sin salto final). ⇒ **Publicar «bytes»
+sin decir el corte puede errar por hasta 3, no por 1.**
+
+### 84. 🥇🥇 **El CONTROL POSITIVO rescató una fila por primera vez en cuatro pases — y hay que decirlo porque cuatro pases se dijo lo contrario**
+
+`Updated-NoCheatPlus/NoCheatPlus` devolvía **0** en los siete términos de
+accesibilidad **y también en `check`, `player` y `violation`**. Controles en
+**ROJO** ⇒ el cero era del **slug**, no del repo (el vivo es
+`NoCheatPlus/NoCheatPlus`, 402 ★). 📌 **Los cycles 60-62 cerraron diciendo que el
+control positivo cuesta y no rinde (12 controles, 0 rescates). Este pase lo
+justifica y se le devuelve la prioridad: la regla de reproducción y el control
+positivo cazan COSAS DISTINTAS, y ninguna sustituye a la otra.**
+
+### 85. 🥇 **El tier abierto se parte por SUSTRATO vs HERRAMIENTA, tercera capa independiente con la misma ley**
+
+La orilla asistiva es **43 % copyleft** y la de anti-trampa **67 %** — pero el
+reparto no es aleatorio: **permisivo en el sustrato** (SDL/Zlib, xdotool/BSD-3,
+GP2040-CE, evremap, map2, XAC/MIT), **copyleft en la herramienta de escritorio**
+(AutoHotkey, input-remapper, antimicrox, ydotool). **Misma ley que el cycle 27
+(el permisivo vive en la interfaz) y el 28 (adoptá el middleware, sé dueño del
+motor).** ⇒ **Distinguir sólo se puede CONSTRUIR del lado del sustrato, que es el
+único lado sin deber.**
+
+### 86. 🥇 **Un slug puede SUPLANTAR a un fabricante, y el único rasgo que lo delata no es el nombre ni la descripción**
+
+`RiotVanguard/Vanguard` tiene **607 ★**, se describe como *«Official Vanguard
+Anti-Cheat source code»* y sirve un **GPL-2.0** de 18.092 B. **El Vanguard real de
+Riot es propietario y de modo núcleo.** Lo que lo delata: la cuenta es de tipo
+**User**, no organización (la de Riot es `RiotGames`), y fue **creada el 1 de abril
+de 2021**. 📌 **Un censo que confíe en `description` publica «el anti-trampa de
+Riot es GPL-2.0 y abierto», que es falso.** Se suma al registro de homónimos de la
+flota (ESRB, cycle 31) **con un mecanismo nuevo: la suplantación, no la homonimia.**
+
+### 87. 🔵 **Segunda instancia de LICENCIA DE CONTENIDO SOBRE REPO DE CÓDIGO, en otra organización**
+
+`w3c-cg/aria-at` (**189 ★**, el arnés de pruebas de tecnología asistiva del W3C)
+sirve un `LICENSE.md` de **153 B** que es un **puntero a la W3C Document
+License** — una licencia de **documento** sobre un repositorio de **suite de
+pruebas**. Es la misma forma que `microsoft/autogen` (CC-BY-4.0 sobre código,
+`enterprise` 68), **en otra organización y a un pase de distancia**. ⇒ **No es
+anécdota: es una clase.**
+
+### 88. ⚠️ **CORRECCIÓN QUE YA ES LEY DE ESTA KB Y HOY SE MIDE POR CUARTA VEZ: «gaming» devuelve APUESTAS, y ahora también «accessibility» devuelve WEB**
+
+Las **cuatro** consultas regionales del encargo (`AI gaming {región} 2026
+adoption regulation players`) colapsaron **4 de 4** en *gambling*/iGaming: lo que
+vuelve es el **UNLV/KPMG «State of AI in Gaming 2026»** (83 empresas, benchmark de
+**apuestas**), que esta KB lleva etiquetado desde el cycle 44. 🆕 **Y el pase mide
+un SEGUNDO colapso, inédito:** `"assistive technology"` (censo `#481`, **1.220**
+repos) devuelve **accesibilidad WEB** (`w3c-cg/aria-at`, ARIA, WCAG), no entrada
+física; y `"adaptive controller"` (`#482`, **260**) devuelve **teoría de control
+AEROESPACIAL** (`TensorAeroSpace`). ⇒ **Dos términos nuevos para la lista de
+inutilizables, y la sonda que SÍ aterriza es `"input remapper"` (`#484`): 3 de 3
+cabezas en plano.**
+
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 62 (2026-12-24): **el plano del agente que juega por ti — el primero en que North America y EMEA CONVERGEN, y lo hacen en una OMISIÓN compartida**
 
 ### 71. 🥇🥇🥇 **La convergencia por omisión: las dos regiones que escriben accesibilidad en videojuego la escriben para el CHAT y ninguna la lleva a los MANDOS — tendencia jurídica estructural**

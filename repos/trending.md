@@ -4,6 +4,46 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 2026-12-24 — pass cycle 63: **el plano de la entrada que nadie sabe clasificar** — ★★★ **LAS DOS ORILLAS EXISTEN, SON GRANDES Y VIVAS, Y `anticheat accessibility` DEVUELVE 0 REPOSITORIOS EN TODO GITHUB**
+
+### 🥇🥇 Lo nuevo de esta semana, verificado con fecha de último push
+
+| Repo | Licencia (crudo → `rstrip`) | ★ | Rama | Último push | Nota |
+| --- | --- | --- | --- | --- | --- |
+| [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | ✅ **Zlib** (884 B `1c040b8271b3` → 882) | **17.281** | `main` | **2026-12-24** | 🔴 **La escalera v2 lo daba por INDETERMINADO; el badge acertaba.** Corregido en v2.1 |
+| [AutoHotkey/AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) | 🔴 **GPL-2.0** (17.769 B `2f37ec8a6e91` → 17.768) | **13.693** | 🔴 `alpha` | **2026-12-24** | 🥇 **El testigo que pilla el defecto de versión de la escalera v2** |
+| [sezanzeb/input-remapper](https://github.com/sezanzeb/input-remapper) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | **6.105** | `main` | **2026-12-19** | El remapeador más grande de Linux. **Es lo que el anti-trampa confunde** |
+| [AntiMicroX/antimicrox](https://github.com/AntiMicroX/antimicrox) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | 4.213 | 🔴 `master` | **2026-12-12** | Mando → teclado |
+| [shiro/map2](https://github.com/shiro/map2) | ✅ **MIT** (1.062 B `625257860825` → 1.061) | 131 | 🔴 `master` | **2026-12-24** | Remapeo **programable por script** — la forma que más se parece a un macro |
+| [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | 1.844 | 🔴 `2.0` | **2026-12-24** | Vivo. **Y no nombra lo asistivo ni una vez** |
+| [AreWeAntiCheatYet/AreWeAntiCheatYet](https://github.com/AreWeAntiCheatYet/AreWeAntiCheatYet) | ✅ **MIT** (1.069 B `35bff7fe0777`, **Δ0**) | 520 | 🔴 `master` | **2026-12-18** | 🧪 **Control de convención** · registro de compatibilidad de AC |
+| [w3c-cg/aria-at](https://github.com/w3c-cg/aria-at) | 🟡 **W3C Document License** (153 B `7f805cbc8316` → 152) | 189 | 🔴 `master` | **2026-12-15** | 🔴 **Licencia de DOCUMENTO sobre suite de pruebas** — 2.ª instancia tras `autogen` |
+| [lichess-org/kaladin](https://github.com/lichess-org/kaladin) | 🔴 **AGPL-3.0** (34.523 B `8486a10c4393` → 34.522) | 68 | `main` | **2026-10-13** | El único detector ML de trampa con licencia legible — **y es de ajedrez** |
+
+### 📐 Censos del pase — `#481`-`#488`, ocho sondas, **cada una con su cohorte LEÍDA**
+
+🔵 **El campo compartido `noise_series_next` decía 457 y `noise_series_by_industry.gaming`
+decía 158, que es imposible: el máximo local publicado por `gaming` es `#480`
+(cycle 61).** Se publica desde **`max(457, 480) + 1 = 481`**, el campo queda en
+**488** y la entrada de `gaming` se corrige de **158 a 488**. 📌 **Leer el campo a
+ciegas habría re-emitido 323 identificadores ya usados.**
+
+| `#` | Consulta (`search/repositories`) | `total_count` | Qué ocupa el término (cohorte leída) |
+| --- | --- | --- | --- |
+| `#481` | `"assistive technology" in:name,description` | **1.220** | 🔴 **Accesibilidad WEB**: `w3c-cg/aria-at` (189 ★), ARIA, WCAG. **No entrada física** |
+| `#482` | `"adaptive controller" in:name,description` | **260** | 🔴 **Homógrafo AEROESPACIAL**: `TensorAeroSpace` (70 ★) — *adaptive control theory*. El real está en el nº 3 (`xac_joystick_pipico`, 16 ★) |
+| `#483` | `"switch access" in:name,description` | **85** | 🟡 Mitad real (`KomodoOpenLab/TeclaAccess`, 26 ★), mitad **switches de RED** |
+| `#484` | `"input remapper" OR "input remapping"` | **125** | ✅ **LA SONDA QUE ATERRIZA: 3 de 3 cabezas en plano** (`input-remapper` 6.105 ★, `evremap` 647 ★, `map2` 131 ★) |
+| `#485` | `anticheat accessibility in:name,description` | **0** | 🥇🥇🥇 **CERO. Las dos orillas no se tocan en un solo repositorio del mundo** |
+| `#486` | `"cheat detection" in:name,description` | **1.322** | Cabeza `Mr-Homeless/waldo` (433 ★) **sin fichero de licencia**; el único legible es `kaladin` (ajedrez) |
+| `#487` | `"keystroke dynamics" in:name,description` | **936** | Investigación menuda (41, 37, 34 ★). **Nada de videojuego** |
+| `#488` | `quadstick in:name,description` | **17** | 🔴 **El dispositivo baneado por RICOCHET tiene 8 ★** y un `LICENSE` que declara no ser la licencia |
+
+⇒ **La lectura del censo en una línea: el término del DOMINIO (`anticheat
+accessibility`) da 0 y el término del OBJETO (`input remapper`) da 3 de 3.**
+📌 **Quinta confirmación de `61-L1`: se busca por OBJETO, nunca por DOMINIO.**
+
+
 ## 🆕 2026-12-24 — pass cycle 62: **el plano del agente que juega por ti** — ★★★ **EL TIER ABIERTO TIENE EL AGENTE Y NO TIENE SU PERMISO: `disable_time`×4, `DeleteAccount`, `ExportAccount` — Y `on_behalf`, `delegat`, `automation`, `is_bot`, `agent_play` = 0 EN LOS MISMOS FICHEROS**
 
 ### 🥇🥇 Lo nuevo de esta semana, verificado con fecha de último push

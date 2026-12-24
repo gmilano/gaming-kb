@@ -4,6 +4,100 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🔴 Lo más importante del pass 2026-12-24 (cycle 63): **el plano de LA ENTRADA QUE NADIE SABE CLASIFICAR** y la **38ª lección: EL DEBER DE DISTINGUIR EXISTE COMO DOCUMENTACIÓN DE INGENIERÍA Y NO EXISTE COMO OBLIGACIÓN EN NINGUNA REGIÓN**
+
+**El plano.** El `cycle 62` cerró con una pregunta sin destinatario: si el
+anti-trampa **no puede** saber si una pulsación la produjo una mano, una silla
+adaptada o un script, **¿de quién es el deber de averiguarlo**? Este pase la
+convierte en objeto medible. Estrena la **nominación nº 5 del cycle 62** y cierra
+la deuda `2062-G6` (el tier abierto de entrada asistiva, nunca medido).
+
+### 🥇🥇🥇 LA LEY DEL PASS: **el único que NOMBRA el fallo y RECETA el arreglo es la PLATAFORMA, y lo hace en documentación que no obliga a nadie**
+
+Esta KB lleva 12 cycles midiendo quién legisla. Este plano invierte la pregunta y
+el resultado es el más nítido hasta ahora:
+
+- **Quien nombra el mecanismo exacto** —anti-trampa que marca como trampa un
+  *macro pad*, un mando co-pilotado o una entrada por conmutador **más rápida que
+  un humano**— es la **documentación de desarrollador de Xbox**, y además
+  **receta la solución**: entrenar el anti-trampa con datos que incluyan jugadores
+  con tecnología asistiva, **o mantener listas de permitidos de firmas de TA
+  conocidas**.
+- **Quien DEFINE el objeto en texto legal operativo** es **EMEA**: el art. 3 (37)
+  de la **Directiva (UE) 2019/882** define *assistive technology* con una
+  amplitud que cubre sin discusión un QuadStick o un mando adaptado.
+- **Y nadie junta las dos cosas.** La región que define no nombra el videojuego
+  (**0 de 4 ficheros**, con control positivo verde); la plataforma que nombra no
+  obliga. ⇒ **El deber de distinguir es una recomendación de ingeniería escrita
+  por el actor mejor situado para cumplirla, dirigida a otro.**
+
+### 🥇🥇🥇 Y el daño ya está en el expediente ANTES que el deber, con nombre y fecha
+
+| Caso | Fecha | Anti-trampa | Qué pasó |
+| --- | --- | --- | --- |
+| **Call of Duty** — streamer tetrapléjico (*WheeledGamer*), mando bucal **QuadStick** | **may-2026** | **RICOCHET** | Baneado; **revertido al día siguiente**. El equipo pidió saber **qué parte del dispositivo** disparó la detección |
+| **ARC Raiders** — varios usuarios de mandos de accesibilidad | **mar-2026** | **AnyBrain** (compara plantillas de entrada) | Baneados; el caso de un jugador tetrapléjico con **apelaciones sin responder** |
+| **Apex Legends** — adaptadores XIM / Strikepack | **2026** | Respawn | Clasificados **como dispositivos de trampa** por política |
+
+📌 **El orden de los hechos es la noticia: el daño es de 2026, medible y con
+nombre; el deber no existe en ninguna región.** Esta KB ha medido muchas veces un
+deber sin producto; **ésta es la primera vez que mide un DAÑO CONSUMADO sin deber.**
+
+### 🔴 El tier de AGENTES de este plano: **no hay cinco, y se dice cuántos hay**
+
+`P14` del sobre predijo que **el censo real no daría cinco filas**. No las da. Lo
+que existe del lado de clasificar la entrada es **herramienta, no agente**, y la
+literatura del sector lo dice igual: las revisiones sistemáticas de 2025-2026
+describen el campo como *fragmentado y dominado por prototipos únicos o sistemas
+comerciales cerrados*. **Se publican las filas que existen.**
+
+| # | Agente / pieza | Repo | Licencia (bytes, **corte declarado**) | ★ | Rama | Qué hace y qué NO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Kaladin** | [lichess-org/kaladin](https://github.com/lichess-org/kaladin) | 🔴 **AGPL-3.0** (34.523 B crudo, `8486a10c4393`; `rstrip` 34.522) | 68 | `main` | 🥇 **El ÚNICO detector de trampa por aprendizaje automático con licencia legible del censo.** 🔴 **Y es de AJEDREZ, no de entrada física**: clasifica partidas, no pulsaciones |
+| 2 | **input-remapper** | [sezanzeb/input-remapper](https://github.com/sezanzeb/input-remapper) | 🔴 **GPL-3.0** (35.149 B crudo, `3972dc9744f6`; `rstrip` 35.148) | **6.105** | `main` | El remapeador de entrada más grande de Linux. **Es la pieza que el anti-trampa confunde**, no la que distingue |
+| 3 | **evremap** | [wez/evremap](https://github.com/wez/evremap) | ✅ **MIT** (1.068 B crudo, `43c331652dc6`; `rstrip` 1.067) | 647 | 🔴 `master` | Remapeo a nivel `evdev`. **Permisivo y embarcable** |
+| 4 | **map2** | [shiro/map2](https://github.com/shiro/map2) | ✅ **MIT** (1.062 B crudo, `625257860825`; `rstrip` 1.061) | 131 | 🔴 `master` | Remapeo programable (scripts). **Empujado el 2026-12-24.** 🔴 Es exactamente la forma que un anti-trampa lee como macro |
+| 5 | **XAC joystick (Pi Pico)** | [gdsports/xac_joystick_pipico](https://github.com/gdsports/xac_joystick_pipico) | ✅ **MIT** (1.078 B crudo, `caa08fe9deb3`; `rstrip` 1.077) | 16 | `main` | 🥇 **La forma canónica de hablarle al Xbox Adaptive Controller, y es MIT.** Último empuje **2021-02-17** |
+
+⇒ **Cinco filas reales, y la honestidad del tier está en la cuarta columna: las
+tres permisivas y embarcables (3, 4, 5) son las que PRODUCEN la entrada; la única
+que CLASIFICA es AGPL y es de otro juego.** 🔴 **Ningún agente abierto del mundo
+clasifica una pulsación de videojuego como asistiva o como trampa.**
+
+### 🔴 Y la pieza emblemática del plano trae una clase de grant INÉDITA en 56 cycles
+
+[QuadStick/Hardware](https://github.com/QuadStick/Hardware) — el dispositivo que
+**RICOCHET baneó en mayo de 2026** — tiene **8 ★** y un `LICENSE` de **14.855 B
+crudo** (`48c62344d882`) cuya **primera línea dice literalmente**:
+
+> *«This is a human-readable summary of (and not a substitute for) the license.»*
+
+🥇 **El fichero de licencia DECLARA NO SER LA LICENCIA, en su línea 1.** Las 25
+particiones de grant que esta KB tiene catalogadas eran espaciales, de versión,
+nominales, por bandera de compilación o por rango de fechas; **había punteros a
+otro fichero (Unity, 491 B) y punteros a otro nombre (`ggrs`, 216 B), pero nunca
+un fichero que sea el RESUMEN DIVULGATIVO de un texto que no se incluye.** El
+*deed* de Creative Commons permite uso comercial y obra derivada; **el código
+legal que los condiciona no está en el repositorio.** ⇒ **No se puede dictaminar
+la licencia del dispositivo central de este plano leyendo su repositorio.**
+
+### 🔵 Nota de método, por delante y en los dos sentidos
+
+- **El control positivo RESCATÓ UNA FILA, por primera vez en cuatro pases.**
+  `Updated-NoCheatPlus/NoCheatPlus` devolvía **0** en los siete términos de
+  accesibilidad — y también **0** en `check`, `player` y `violation`. **Controles
+  en ROJO ⇒ el cero era del SLUG, no del repo.** El slug vivo es
+  `NoCheatPlus/NoCheatPlus` (**402 ★**, GPL-3.0, último empuje **2021-06-04**).
+  📌 **Van cuatro pases diciendo que el control positivo cuesta y no rinde; este
+  pase es el que lo justifica. Se dice entero y se le devuelve la prioridad.**
+- **Y la corrección de MI PROPIA hipótesis, declarada:** al ver `repos/{owner}/{repo}`
+  devolver **403** di por hecho que el `search/code` con `repo:` estaría ciego y
+  que los ceros del `cycle 62` eran artefactos. **Falso.** Los controles del
+  propio `cycle 62` **reproducen exactos** (`password repo:keycloak/keycloak` =
+  **2.184**, `account repo:heroiclabs/nakama` = **66**). 🔴 **Estuve a punto de
+  publicar que un pase anterior tenía los números mal; el control lo impidió.**
+
+
 ## 🔴 Lo más importante del pass 2026-12-24 (cycle 62): **el plano de EL AGENTE QUE JUEGA POR TI CON TU PERMISO** y la **37ª lección: LAS DOS REGIONES QUE ESCRIBEN EL DEBER DE ACCESIBILIDAD LO ESCRIBEN PARA EL CHAT Y NINGUNA LO ESCRIBE PARA LOS MANDOS**
 
 **El plano.** Tercer pase consecutivo sobre el mismo objeto —la cuenta— y el

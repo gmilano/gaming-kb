@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🏆 Pass 2026-12-24 (cycle 63) — fundaciones del **plano de la entrada que nadie sabe clasificar**: las DOS ORILLAS que se disputan la misma pulsación
+
+### 🧱 Las fundaciones — **licencia leída POR BYTES con la escalera v2.1**, 24 repos, **todo byte con SU CORTE declarado**
+
+> 🔑 **Regla nueva de este pase (nominación nº 2 del cycle 62, ejecutada):** toda
+> cifra de bytes se publica **en sus dos convenciones** — `crudo` (el fichero
+> entero) y `rstrip` (sin su(s) salto(s) final(es), que es lo que deja
+> `$(curl …)`). **Una cifra sin su corte no es reproducible.**
+
+#### 🅰️ ORILLA A — la entrada asistiva y el remapeo (**la pieza que el anti-trampa confunde**)
+
+| # | Eslabón | Repo | Licencia (crudo → `rstrip`) | ★ | Rama | Vía del peldaño |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Sustrato de entrada** | [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | ✅ **Zlib** (884 B `1c040b8271b3` → 882, **Δ2**) | **17.281** | `main` | 🔴 **cláusula** — sin título |
+| 2 | **Automatización de escritorio** | [AutoHotkey/AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) | 🔴 **GPL-2.0** (17.769 B `2f37ec8a6e91` → 17.768) | **13.693** | 🔴 `alpha` | título **+ versión** |
+| 3 | **Remapeo (Linux, GUI)** | [sezanzeb/input-remapper](https://github.com/sezanzeb/input-remapper) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | **6.105** | `main` | título + versión |
+| 4 | **Mando → teclado** | [AntiMicroX/antimicrox](https://github.com/AntiMicroX/antimicrox) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | 4.213 | 🔴 `master` | título + versión |
+| 5 | **Entrada sintética (X11)** | [jordansissel/xdotool](https://github.com/jordansissel/xdotool) | ✅ **BSD-3-Clause** (1.484 B `129d156c35b1` → 1.483) | 3.901 | `main` | 🔴 **cláusula** — y el grant vive en **`COPYRIGHT`** |
+| 6 | **Entrada sintética (Wayland)** | [ReimuNotMoe/ydotool](https://github.com/ReimuNotMoe/ydotool) | 🔴 **AGPL-3.0** (34.523 B `0d96a4ff68ad` → 34.522) | 2.417 | 🔴 `master` | título + versión |
+| 7 | **Firmware de mando** | [OpenStickCommunity/GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE) | ✅ **MIT** (1.142 B `c88392477680` → 1.141) | 2.642 | `main` | título |
+| 8 | **Giroscopio / mando** | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | ✅ **MIT** (2.631 B `5d2fa94b63c1` → 2.630) | 880 | 🔴 `master` | título · 🔴 **API dice `NOASSERTION`** |
+| 9 | **Remapeo (`evdev`)** | [wez/evremap](https://github.com/wez/evremap) | ✅ **MIT** (1.068 B `43c331652dc6` → 1.067) | 647 | 🔴 `master` | título |
+| 10 | **Mando DS4** | [CircumSpector/DS4Windows](https://github.com/CircumSpector/DS4Windows) | ✅ **MIT** (1.146 B `ff8bff6803d9` → 1.144, **Δ2**) | 502 | 🔴 `devel` | título |
+| 11 | **Mando DS4 (vivo)** | [hbashton/DS4Windows](https://github.com/hbashton/DS4Windows) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | 442 | `main` | título + versión |
+| 12 | **Remapeo programable** | [shiro/map2](https://github.com/shiro/map2) | ✅ **MIT** (1.062 B `625257860825` → 1.061) | 131 | 🔴 `master` | cláusula |
+| 13 | **CAA / comunicación aumentativa** | [asterics/Asterics-AAC](https://github.com/asterics/Asterics-AAC) | 🔴 **AGPL-3.0** (34.523 B `8486a10c4393` → 34.522) | 129 | 🔴 `master` | título + versión |
+| 14 | **Mando adaptado (XAC)** | [gdsports/xac_joystick_pipico](https://github.com/gdsports/xac_joystick_pipico) | ✅ **MIT** (1.078 B `caa08fe9deb3` → 1.077) | 16 | `main` | título |
+| 15 | **Dispositivo bucal** | [QuadStick/Hardware](https://github.com/QuadStick/Hardware) | 🔴 **INDETERMINADO** (14.855 B `48c62344d882` → 14.852, **Δ3**) | 8 | 🔴 `master` | 🔴 **el fichero DECLARA NO SER LA LICENCIA** |
+
+**Dos muertos que no se cuentan como oferta:**
+`Jays2Kings/DS4Windows` (**3.039 ★**, rama 🔴 `jay`) está **ARCHIVADO** y
+**ENUM=0 — sin fichero de licencia**: es el DS4Windows más estrellado del mundo y
+**no es adoptable**. `asterics/AsTeRICS` (70 ★) también da **ENUM=0**.
+🔴 **Y `Ryochan7/DS4Windows`, el slug histórico que toda fuente secundaria sigue
+citando, devuelve `422 Validation Failed`: el repo NO EXISTE.** Un `422` no es
+«sin licencia», es **sin repositorio**, y una sonda que no distinga los dos
+publica un hueco donde hay una mudanza.
+
+#### 🅱️ ORILLA B — el anti-trampa (**el que castiga, y el que no sabe distinguir**)
+
+| # | Eslabón | Repo | Licencia (crudo → `rstrip`) | ★ | Rama | Nota |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Servidor con anti-trampa** | [Pryaxis/TShock](https://github.com/Pryaxis/TShock) | 🔴 **GPL-3.0** (35.146 B `c53a65c2fd56` → 35.146, **Δ0**) | 2.931 | 🔴 `general-devel` | 🧪 **CONTROL DE CONVENCIÓN** |
+| 2 | **Anti-trampa de referencia** | [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 **GPL-3.0** (35.149 B `3972dc9744f6` → 35.148) | 1.844 | 🔴 `2.0` | **Se lee como especificación, NO se enlaza** |
+| 3 | **Anti-trampa (kernel)** | [AlSch092/UltimateAntiCheat](https://github.com/AlSch092/UltimateAntiCheat) | 🔴 **AGPL-3.0** (34.523 B `8486a10c4393` → 34.522) | 665 | `main` | |
+| 4 | **Anti-trampa (kernel)** | [donnaskiez/ac](https://github.com/donnaskiez/ac) | 🔴 **AGPL-3.0** (34.523 B `8486a10c4393` → 34.522) | 693 | 🔴 `master` | |
+| 5 | **Anti-trampa** | [NoMercy-ac/NoMercy](https://github.com/NoMercy-ac/NoMercy) | ✅ **MIT** (1.083 B `3eba02d80105` → 1.082) | 641 | 🔴 `master` | |
+| 6 | **Detección óptica por IA** | [waldo-vision/optical.flow.demo](https://github.com/waldo-vision/optical.flow.demo) | 🟡 **MPL-2.0** (16.725 B `1f256ecad192` → 16.724) | 526 | `main` | 🔴 **ARCHIVADO** (2021) |
+| 7 | **Compatibilidad de anti-trampa** | [AreWeAntiCheatYet/AreWeAntiCheatYet](https://github.com/AreWeAntiCheatYet/AreWeAntiCheatYet) | ✅ **MIT** (1.069 B `35bff7fe0777` → 1.069, **Δ0**) | 520 | 🔴 `master` | 🧪 **CONTROL** · rastrea qué AC funciona en Linux |
+| 8 | **Protección de proceso** | [chztbby/RebirthGuard](https://github.com/chztbby/RebirthGuard) | ✅ **MIT** (1.084 B `94d1f9d33356` → 1.083) | 509 | 🔴 `master` | |
+| 9 | **Anti-trampa (histórico)** | [NoCheatPlus/NoCheatPlus](https://github.com/NoCheatPlus/NoCheatPlus) | 🔴 **GPL-3.0** (35.819 B `b3d1eae7f524` → 35.819, **Δ0**) | 402 | 🔴 `master` | 🧪 **CONTROL** · muerto desde **2021-06-04** |
+
+### 🥇🥇 EL RESULTADO QUE ORDENA EL PASE, y **refuta media predicción del sobre**
+
+`P5` predijo **≥ 60 % copyleft en LAS DOS orillas**. Medido, con el denominador
+declarado **antes** de contar (las filas con licencia legible):
+
+| Orilla | Copyleft | Permisivo | % copyleft | Veredicto |
+| --- | --- | --- | --- | --- |
+| **B — anti-trampa** | 6 (GPL-3 ×3, AGPL-3 ×2, MPL-2) | 3 (MIT ×3) | **67 %** | ✅ **confirmada** |
+| **A — entrada asistiva** | 6 (GPL-3 ×3, GPL-2, AGPL-3 ×2) | 8 (MIT ×6, Zlib, BSD-3) | **43 %** | 🔴 **REFUTADA** |
+
+🥇 **Y la refutación vale más que el acierto, porque reproduce una ley que esta KB
+ya tenía medida en otras dos capas:** lo permisivo de la orilla A **no está
+repartido al azar, está EN EL SUSTRATO** —SDL (Zlib), xdotool (BSD-3), GP2040-CE
+(firmware, MIT), evremap, map2, XAC/Pi Pico (MIT)— y **lo copyleft está en la
+HERRAMIENTA DE ESCRITORIO** —AutoHotkey, input-remapper, antimicrox, ydotool—.
+📌 **Es exactamente el reparto del `cycle 27` (el permisivo vive en la interfaz) y
+del `cycle 28` (adoptá el middleware y sé dueño del espacializador). Tercera capa
+independiente, misma ley.**
+
+⇒ **CONSECUENCIA DIRECTA PARA EL PLANO, y es la frase que un estudio necesita:**
+**el estudio PUEDE embarcar la mitad que PRODUCE la entrada y NO PUEDE embarcar
+ninguna de las que la CASTIGAN** (6 de 9 anti-trampas son GPL/AGPL/MPL, y las tres
+MIT son protección de proceso, no clasificación de entrada). **Distinguir sólo se
+puede construir del lado del sustrato — que es precisamente el lado donde ninguna
+norma pone deber.**
+
+
 ## 🏆 Pass 2026-12-24 (cycle 62) — fundaciones del **plano del agente que juega por ti**: motor → backend de cuenta → identidad → entorno de agente → emparejamiento → detector
 
 ### 🧱 Las fundaciones — **licencia leída POR BYTES con la escalera v2**, 10 repos, canal doble (`ls-remote --symref` + `raw.githubusercontent`)
