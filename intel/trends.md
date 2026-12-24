@@ -1,8 +1,105 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🆕 Tendencias nuevas y correcciones — pass cycle 61 (2026-12-24): **el plano de la cuenta que sobrevive a su dueño — el primero de esta KB en que las dos regiones que legislan ponen cosas OPUESTAS en la cima de la jerarquía, y el primero en que DOS regiones delegan su gancho primario en un instrumento que nunca se dictó**
+
+### 66. 🥇🥇🥇 **La prelación invertida: en NA la interfaz del producto gana al testamento; en EMEA ni el propio causante gana a la herencia — tendencia jurídica estructural**
+
+Las dos regiones escriben la jerarquía y la escriben al revés.
+
+- **NA — `GS 36F-4` (RUFADAA de Carolina del Norte), leído en formalización Lean:**
+  *«direction using online tool **overrides contrary direction in will or record**»*,
+  y la disposición testamentaria sólo opera si **«no online tool used or provided»**.
+  ⇒ **La herramienta de la plataforma está en la CIMA.**
+- **EMEA — LOPDGDD art. 96.1.a, leído íntegro:** el causante puede prohibir el acceso,
+  pero *«Dicha prohibición **no afectará al derecho de los herederos** a acceder a los
+  contenidos que pudiesen formar parte del **caudal relicto**»*. ⇒ **La herencia
+  patrimonial está en la CIMA y tiene SUELO: ni la voluntad del muerto la desplaza.**
+
+🔑 **Para un estudio global esto no es un matiz de cumplimiento, es un cambio de
+cliente del flujo:** en NA el flujo se diseña **para el jugador vivo** (es él quien
+designa y quien puede revocar); en EMEA se diseña **para el heredero** (que llega
+después y con un título que la plataforma no puede desconocer). **Un solo flujo no
+sirve para las dos.**
+
+### 67. 🥇🥇🥇 **La condición de producto escondida en la norma: la herramienta sólo gana al testamento si SIGUE SIENDO BORRABLE — y ninguna fuente secundaria la cita**
+
+La regla de `GS 36F-4` viaja con condición pegada: la designación por *online tool*
+prevalece **`["modifiable or deletable at all times"]`**; y para imponerse a los
+términos de servicio exige **`["affirmative and distinct user assent"]`**.
+
+**Las cinco fuentes secundarias leídas este pase describen la prelación y NINGUNA
+menciona las dos condiciones.** ⇒ 🥇 **Tendencia de método, y es la misma que el
+titular 1 de `enterprise` pase 67: el comentario secundario conserva la REGLA y pierde
+la CONDICIÓN, que es justamente la parte que se convierte en requisito de software.**
+📌 Consecuencia dura: **una pantalla de «legado» no revocable, o aceptada dentro del
+clickwrap, NO desplaza al testamento.** El estudio creería tener designación válida.
+
+### 68. 🥇🥇 **Dos regiones cuyo gancho primario DELEGA en un instrumento inexistente — una forma nueva para la flota**
+
+- **EMEA, art. 96.3 LOPDGDD:** *«Mediante real decreto se establecerán los requisitos
+  y condiciones para acreditar la validez y vigencia de los mandatos e instrucciones
+  y, en su caso, el registro de los mismos»*. **El derecho existe; el procedimiento
+  para acreditarlo se remite a un reglamento.**
+- **APAC, art. 127 del Código Civil chino:** *«Where the law provides for the protection
+  of data and virtual property on the Internet, it shall do so in accordance with its
+  provisions»*. **Es un REENVÍO**, no una regla de protección: manda a «la ley» que
+  regule el objeto. La doctrina leída lo llama *«only a guiding provision»*.
+
+🔑 **No es un hueco de cobertura ni una laguna: es una norma que se declara a sí misma
+incompleta.** Esta KB ya tenía «la región que no nombra el objeto» y «la que lo nombra
+y no lo alcanza». **Esta es una tercera: la que lo nombra, lo alcanza y se remite.**
+📌 Para el estudio es la mejor noticia posible: **donde el procedimiento no está
+dictado, el procedimiento lo escribe el contrato y el producto.**
+
+### 69. 🥇🥇 **El reloj, otra vez, y por primera vez lo pone el USUARIO — confirmación extendida de la ley del cycle 59**
+
+El `cycle 59` midió que *toda región que regula converge en un reloj*. Aquí el reloj
+aparece **en el producto y no en la norma**: `ente` ofrece **7 / 14 / 30 días**
+(defecto **30**) de espera antes de que un contacto de confianza recupere la cuenta,
+con **notificación y veto** del titular durante el plazo.
+
+⇒ **Tercera aparición consecutiva del reloj como pieza universal, y la primera en que
+su valor es PARÁMETRO DEL TITULAR.** 🥇 **Y resuelve, de paso, el problema que el
+software no puede resolver: `ente` no verifica la muerte — hace que la muerte se
+manifieste como SILENCIO durante un plazo.** Esa es la primitiva adoptable.
+
+### 70. 🔴 **Corrección de MI PROPIO encuadre: el colapso `gaming`→`gambling` se reprodujo, pero esta KB YA TENÍA LA REGLA PARA EVITARLO desde el cycle 44 — y aplicarla funcionó**
+
+**Primero lo medido.** Las cuatro consultas mandatadas
+`AI gaming {región} 2026 adoption regulation players` volvieron a colapsar en iGaming
+en las cuatro regiones (KPMG/UNLV, SBC, SiGMA, Yogonet, igamingbusiness): cuarta
+reproducción consecutiva del defecto que el `cycle 60` registró como corrección nº 65.
+Datos útiles pero de otro sector: gobernanza **30/100**, **58,1 %** de reguladores que
+no cree que la industria pueda autorregularse, **>80 %** con IA generativa, **1 de
+cada 5** con retorno.
+
+🔴 **Y ahora la parte que corrige a este mismo pase.** `intel/market.md` ya contiene,
+desde el cycle 44, la **«Regla nº 17: en esta industria, el instrumento regional debe
+decir *video game*»**, con la constatación de que el cambio *«cambió el conjunto de
+resultados por completo»*. **El cycle 60 informó el colapso sin aplicar la regla, y
+este pase estuvo a punto de repetirlo.** Aplicada —`AI video game {región} 2026 …`—
+devolvió, en efecto, material de videojuego que la consulta del encargo nunca trae:
+
+| Dato (de la consulta corregida) | Valor | Fuente |
+| --- | --- | --- |
+| Desarrolladores que dicen que la IA generativa **perjudica** al sector | **52 %** | GDC *State of the Game Industry 2026* |
+| Desarrolladores que **la usan** en su trabajo | **> 36 %** | GDC, mismo informe |
+| Lanzamientos en Steam con **etiqueta de declaración de IA** (a 2026-04-08) | **≈ 30,8 %** | KOCCA, *Global Game Industry Trends*, coreano |
+| Postura del **ESA** (patronal NA) | Las herramientas de seguridad y diseño con IA son *«low-risk applications»* | theesa.com/issues/ai |
+| Adopción de IA en América Latina y el Caribe | **Rezagada** | PNUD |
+
+📌 **La lección de método, y es sobre el proceso de esta KB, no sobre el buscador:
+el defecto no era desconocido, era SABIDO Y NO APLICADO. Un hallazgo que se guarda
+como «corrección» y no se convierte en cambio de instrumento se vuelve a pagar cada
+pase. `61-L2`: una regla de instrumento que no se ejecuta no es una regla, es una
+nota.** 🔵 **Lo que sí se extrae de LATAM y es de videojuego:** Newzoo proyecta
+**9.300 M USD** de ingresos en la región para 2026 (**+7,9 % interanual**) y el estudio
+PGB Latam de gamescom latam reporta jugadores abiertos a la IA con reservas por
+despidos y pérdida de creatividad. **Ambos secundarios.**
 
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 60 (2026-12-23): **el plano de la cuenta que no juega su dueño — el primero de esta KB en que DOS regiones nombran el objeto y NINGUNA de las dos alcanza el caso agéntico, y el primero que corrige una licencia que la propia KB publicó mal hace un pase**
 

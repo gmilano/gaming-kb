@@ -1,8 +1,103 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🔴 Lo más importante del pass 2026-12-24 (cycle 61): **el plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO** y la **36ª lección: UN NOMBRE DE REPO OBSOLETO VERIFICA EN DOS CANALES Y FALLA EN EL TERCERO**
+
+**El plano.** El objeto es el mismo que el del `cycle 60` —la cuenta— y el dueño
+sigue sin jugarla. La diferencia es que **ahora no puede volver**: qué pasa con la
+cuenta, el saldo y la biblioteca **cuando el jugador muere**. Es el plano hermano
+exacto, y por eso esta KB puede comparar las dos mitades con el mismo instrumento.
+
+### 🥇🥇🥇 LA LEY DEL PASS: **las dos regiones que más legislan ponen cosas OPUESTAS en la CIMA de la jerarquía, y las dos lo hacen por escrito**
+
+| | Quién manda en lo alto | Texto leído | Consecuencia de producto |
+| --- | --- | --- | --- |
+| 🇺🇸 **NA** (RUFADAA, `GS 36F-4` de NC) | **LA HERRAMIENTA DE LA PLATAFORMA** | *«direction using online tool **overrides contrary direction in will or record**»* | La UI del estudio **gana al testamento** |
+| 🇪🇸 **EMEA** (LOPDGDD art. 96) | **EL CAUDAL RELICTO** | *«Dicha prohibición **no afectará al derecho de los herederos** a acceder a los contenidos que pudiesen formar parte del caudal relicto»* | Ni el propio fallecido puede cerrarle la puerta a la herencia patrimonial |
+
+🔑 **En NA la interfaz del producto está en la cima y el testamento debajo. En EMEA
+la herencia está en la cima y ni la prohibición expresa del causante la desplaza.**
+Mismo objeto, ápice invertido. No es un matiz: decide **quién es el cliente del
+flujo** que hay que construir —el usuario vivo en NA, el heredero en EMEA.
+
+### 🥇🥇🥇 Y LA CONDICIÓN QUE LAS FUENTES SECUNDARIAS SE DEJAN: **la herramienta sólo gana al testamento SI SIGUE SIENDO BORRABLE**
+
+La formalización de `GS 36F-4` leída por bytes trae la condición pegada a la regla:
+
+```
+⟨x12, "a"⟩  .permission  user → "direct disclosure or nondisclosure via online tool"
+⟨x12, "b"⟩  .permission  user → "direct fiduciary disclosure in will or record"
+                               condición: ["no online tool used or provided"]
+⟨x12, "c"⟩  .effect      "user direction under (a) or (b)"
+                         → "overrides contrary terms-of-service provision"
+                               condición: ["affirmative and distinct user assent"]
+            .effect      "direction using online tool"
+                         → "overrides contrary direction in will or record"
+                               condición: ["modifiable or deletable at all times"]
+```
+
+🥇 **`modifiable or deletable at all times` es un REQUISITO DE PRODUCTO escrito en
+la ley, y ninguna de las fuentes secundarias leídas este pase lo menciona.** Una
+herramienta de legado que el jugador no pueda cambiar o borrar en cualquier momento
+**no desplaza al testamento**: el estudio creería tener una designación válida y
+tendría una papeleta. Y `affirmative and distinct user assent` prohíbe que la
+designación viaje escondida en los términos de servicio.
+
+### 🏆 La tabla — 8 agentes/piezas, **licencia leída POR BYTES**, canal doble (`search/repositories` + `ls-remote --symref`)
+
+| Agente | Repo | Licencia (bytes) | ★ | Rama | Para qué sirve en este plano |
+| --- | --- | --- | --- | --- | --- |
+| **GamingAgent** | [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent) | ✅ **MIT** (1.065 B, `c2ce17ad74a5`) | — | `main` | Agentes LLM/VLM y evaluación **a través de** juegos. 🔁 **Licencia REPRODUCE el valor del cycle 60** |
+| **civ6-mcp** | [lmwilki/civ6-mcp](https://github.com/lmwilki/civ6-mcp) | ✅ **MIT** (1.071 B, `5bab5302ba7c`) | 267 | `main` | Servidor MCP que deja a un LLM jugar a Civilization VI. 🔁 **REPRODUCE cycle 60** |
+| **ai-game-devtools** | [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) | ✅ **MIT** (1.065 B, `9afe03d19622`) | **1.455** | `main` | Catálogo vivo de herramientas de IA para desarrollo de juego. Empujado **2026-12-22** |
+| **AI-All-Round-Bench** | [Wendystar0628/AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench) | ✅ **MIT** (1.066 B, `27efc63b7be9`) | 632 | `main` | Banco de evaluación generalista. Empujado **2026-12-24, el mismo día de esta medición** |
+| **Gymnasium** | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** (1.104 B, `7dacaa9772e8`) | — | `main` | API estándar de entornos RL. 🔁 **REPRODUCE cycle 60 EXACTO** |
+| **PettingZoo** | [Farama-Foundation/PettingZoo](https://github.com/Farama-Foundation/PettingZoo) | ✅ **MIT** (1.073 B, `fe9f87b9e7be`) | — | 🔴 `master` | La misma API para **multi-agente**. 🔁 **REPRODUCE cycle 60 EXACTO** |
+| **lean-us-law** | [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) | ✅ **CC0-1.0** (7.048 B, `a2010f343487`) | 417 | `main` | 🥇 **El código de 50 estados FORMALIZADO en Lean.** Es de donde salió `GS 36F-4` de este pase. **No es un agente: es el corpus que un agente jurídico puede consultar sin inventar** |
+| **ai-act-advisor** | [AS-prog/ai-act-advisor](https://github.com/AS-prog/ai-act-advisor) | ✅ **MIT** (1.074 B, `389cc8da7644`) | ⚠️ **0** | `main` | Base de notas normativas; de aquí salió el art. 96 íntegro. ⚠️ **CERO ESTRELLAS: es una transcripción de un tercero, no el BOE — y ella misma se declara `oficial: false`** |
+
+### 🔴 La pieza que NO entra en la tabla, y por qué se dice en vez de callarse
+
+[AIGeeksGroup/Code2Games](https://github.com/AIGeeksGroup/Code2Games) (92★) aparece
+en listas de «agentes de juego 2026». **Medido: la API devuelve `NONE` y NO HAY
+FICHERO DE LICENCIA EN LA RAÍZ.** Los dos canales coinciden ⇒ no hay discrepancia,
+hay **ausencia**. Sin licencia no hay derecho de uso: **no es adoptable por un
+estudio**, por mucho que una lista lo llame MIT. Igual
+[git-disl/awesome-LLM-game-agent-papers](https://github.com/git-disl/awesome-LLM-game-agent-papers)
+(987★): **sin fichero de licencia en la raíz**.
+
+### 📐 La 36ª lección, y arrastra a las doce industrias: **`61-L3` — EL NOMBRE OBSOLETO QUE PASA DOS CONTROLES**
+
+`ente-io/ente` **responde** por `ls-remote` y por `raw.githubusercontent.com` —mismo
+`HEAD 5d7fff2384`, mismo `LICENSE` de **34.523 B / `0d96a4ff68ad`**— y
+`search/repositories` lo **RECHAZA**: *«the listed users and repositories cannot be
+searched either because the resources do not exist or you do not have permission»*.
+El nombre canónico es **`ente/ente`** (31.302★, AGPL-3.0, empujado 2026-12-24).
+
+🔑 **Un nombre de propietario obsoleto verifica en DOS canales —git y raw siguen la
+redirección en silencio— y falla en el TERCERO.** Una KB que verifique «por doble
+canal» con esos dos canales publica el nombre muerto y lo da por bueno. 📌 **Regla:
+el nombre canónico se toma del canal que NO sigue redirecciones.**
+
+✅ **Y esta vez la lección NO queda declarada, queda EJECUTADA.** La sonda
+`compose/code/c61-la-cuenta-que-sobrevive-a-su-dueno/sonda_nombre_canonico.py`
+se corrió con sus **dos ramas**: `ente-io/ente` → **DESACUERDO** (`git` OK, `raw` OK,
+`search` RECHAZADO, *exit 1*) y el control positivo `ente/ente` → **ACUERDO** en los
+tres canales (*exit 0*). **El mismo `HEAD 5d7fff2384` en ambos nombres prueba que es
+el mismo repositorio.** 🥇 **Es la primera lección de esta KB verificada por código
+propio ejecutado con control positivo; sigue en pie que NO se ejecuta código de
+terceros (29.º pase).**
+
+### 📌 Nota de canal de este pase, medida y no explicada
+
+`gh api repos/{owner}/{repo}` está **cerrado entero** para repos no adjuntos a esta
+sesión (HTTP 403 con mensaje de alcance), mientras `search/repositories`,
+`search/code`, `ls-remote` y `raw` responden. ⇒ **El «canal doble» del cycle 60
+(`search/repositories` + `ls-remote`) sigue siendo el utilizable; el canal de metadatos
+directo NO. Causa declarada: política de alcance de la sesión, no fallo de GitHub.**
 
 ## 🔴 Lo más importante del pass 2026-12-23 (cycle 60): **el plano de LA CUENTA QUE NO JUEGA SU DUEÑO** y la **35ª lección: `NOASSERTION` NO ES UN ESTADO, SON CUATRO, Y DOS APUNTAN AL LADO CONTRARIO DEL OTRO PAR**
 

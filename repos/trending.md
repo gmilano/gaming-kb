@@ -1,8 +1,57 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🆕 2026-12-24 — pass cycle 61: **el plano de la cuenta que sobrevive a su dueño** — ★★★ **EL TIER ABIERTO DE JUEGO TIENE TODAS LAS PRIMITIVAS Y NO TIENE EL ESTADO: `disable_time` ×4, `DeleteAccount`, `ExportAccount` — Y `deceased` = 0, `memorial` = 0, `recover` = 0 EN EL MISMO FICHERO**
+
+### 🥇🥇 Lo nuevo de esta semana, verificado con fecha de último push
+
+| Repo | Licencia (bytes) | ★ | Rama | Último push | Nota |
+| --- | --- | --- | --- | --- | --- |
+| [Wendystar0628/AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench) | ✅ **MIT** (1.066 B, `27efc63b7be9`) | 632 | `main` | **2026-12-24** | Empujado el mismo día de esta medición |
+| [ente/ente](https://github.com/ente/ente) | 🔴 **AGPL-3.0** (34.523 B, `0d96a4ff68ad`) | **31.302** | `main` | **2026-12-24** | 🥇 **El único artefacto medido con el mecanismo de legado COMPLETO** |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 38.576 | `main` | 2026-12-23 | Sin estado de fallecimiento (`#468` = 0) |
+| [zitadel/zitadel](https://github.com/zitadel/zitadel) | 🔴 **AGPL-3.0** (34.522 B, `4df3c306ddda`) | 15.905 | `main` | 2026-12-23 | Sin estado de fallecimiento (`#470` = 0) |
+| [supabase/auth](https://github.com/supabase/auth) | ✅ **MIT** (1.093 B, `68c80ef00664`) | 2.626 | 🔴 `master` | 2026-12-23 | — |
+| [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** (1.149 B, `b0435e3b3e4e`) | **122.652** | 🔴 `master` | 2026-12-22 | El motor; sin opinión sobre cuentas |
+| [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) | ✅ **MIT** (1.065 B, `9afe03d19622`) | 1.455 | `main` | 2026-12-22 | Catálogo de herramientas |
+| [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) | ✅ **CC0-1.0** (7.048 B, `a2010f343487`) | 417 | `main` | 2026-12-19 | 🥇 **50 códigos estatales formalizados en Lean** |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 13.934 | 🔴 `master` | 2026-12-19 | El backend del plano |
+| [ory/kratos](https://github.com/ory/kratos) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | 14.061 | 🔴 `master` | 2026-07-29 | ⚠️ **Un byte menos que el texto canónico** |
+
+### 🔑 La medición que define el plano: **las primitivas están, el estado no**
+
+`heroiclabs/nakama` → `server/core_account.go`, leído íntegro: **32.916 B,
+`sha256₁₂ faec09932f8c`**.
+
+```
+disable_time  : 4      deceased : 0
+Disable       : 5      memorial : 0
+DeleteAccount : sí     recover  : 0
+ExportAccount : sí
+```
+
+🥇 **No falta una biblioteca: falta un ESTADO y un RELOJ sobre primitivas que YA
+EXISTEN.** `disable_time` es el campo donde vive la suspensión; `ExportAccount` es
+la entrega del catálogo que RUFADAA llama *catalogue*; `DeleteAccount` es lo que el
+art. 96.2 español obliga a hacer **«sin dilación»**. 📌 **Las tres piezas que la
+norma pide están implementadas y ninguna está CABLEADA a un hecho —la muerte— ni a
+un plazo.** Por eso este plano es trabajo de composición, no de I+D: es la
+`Receta 223`.
+
+### ⚠️ El byte que sobra, y lo que enseña
+
+`ory/kratos` declara Apache-2.0 por API y su `LICENSE` mide **11.357 B** frente a los
+**11.358 B** canónicos (`cfc7749b96f6`, reproducido este pase por `nakama`,
+`keycloak` y `open_spiel`). **Un byte de diferencia, hash distinto
+(`c71d239df917`).** No cambia el veredicto —es Apache-2.0— pero **desmonta la idea de
+que el hash del fichero sirva como identificador de licencia**: tres repos dan el
+mismo hash y un cuarto, con la misma licencia, da otro. 📌 **El hash identifica el
+FICHERO; la licencia se identifica por el TÍTULO EN LA PRIMERA LÍNEA** —que es,
+textualmente, la lección anclada de `enterprise` pase 67 (`67-L1`), **confirmada aquí
+en una industria distinta y en el sentido permisivo**.
 
 ## 🆕 2026-12-23 — pass cycle 60: **el plano de la cuenta que no juega su dueño** — ★★★ **LOS AGENTES QUE JUEGAN SE EMPAQUETARON COMO SERVIDORES MCP ESTE AÑO, Y ESO CAMBIA EL PLANO: EL *BOOSTING* YA NO NECESITA UN BOT A MEDIDA, NECESITA UN PROTOCOLO ESTÁNDAR Y UNA SUSCRIPCIÓN**
 

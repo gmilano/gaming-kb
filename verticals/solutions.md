@@ -1,8 +1,44 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🏆 Pass 2026-12-24 (cycle 61) — el tier de **plataforma que decide qué pasa con la cuenta cuando el titular muere**: cinco zonas de aterrizaje alojables, **y la única que resuelve el problema no es de videojuego**
+
+| Plataforma | Licencia (bytes) | ★ | ¿Tiene estado de fallecimiento? | Zona de aterrizaje |
+| --- | --- | --- | --- | --- |
+| [ente/ente](https://github.com/ente/ente) | 🔴 **AGPL-3.0** (34.523 B, `0d96a4ff68ad`) | **31.302** | 🥇 **SÍ, COMPLETO**: contacto de confianza + reloj 7/14/30 d + veto + umbral 2-de-3 + sesión acotada | Almacenamiento cifrado. **Se lee como especificación, no se enlaza** |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 13.934 | 🔴 **NO** (`deceased` = 0), pero **sí las primitivas**: `disable_time`, `ExportAccount`, `DeleteAccount` | Backend de juego. **Aquí se construye** |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 38.576 | 🔴 **NO** (`deceased` = 0, `memorialized` = 0) | Identidad de empresa |
+| [zitadel/zitadel](https://github.com/zitadel/zitadel) | 🔴 **AGPL-3.0** (34.522 B, `4df3c306ddda`) | 15.905 | 🔴 **NO** (`deceased` = 0) | Identidad todo-en-uno |
+| [ory/kratos](https://github.com/ory/kratos) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | 14.061 | 🔴 **NO** (`deceased` = 0) | Identidad API-first |
+
+### 🔴 Lo que NINGUNA plataforma del tier cubre, y es la mitad facturable
+
+Ninguna de las cinco —ni siquiera `ente`— trae:
+
+1. **El hecho desencadenante verificado.** Nadie valida un certificado de defunción.
+   `ente` lo resuelve **esquivándolo**: su reloj no arranca con la muerte, arranca
+   con una **solicitud** que el titular puede bloquear. 🔑 **Es la decisión de diseño
+   más inteligente del tier: evita verificar un hecho que el software no puede
+   verificar.** Un estudio puede copiarla tal cual.
+2. **La prelación por jurisdicción.** Ninguna sabe que en NA su propia herramienta
+   **gana al testamento** y en EMEA **pierde ante el caudal relicto**. Esa tabla hay
+   que escribirla, y es el entregable.
+3. **La cola de revisión humana.** Ninguna tiene expediente ni trazabilidad de quién
+   aprobó una entrega *mortis causa*.
+4. **El borrado «sin dilación»** que el art. 96.2 español obliga al responsable del
+   servicio cuando se le pide eliminar el perfil.
+
+### 🟡 La corrección de instrumento que este pase arrastra sobre ESTE fichero
+
+La línea 25 de este mismo fichero cita textualmente que `SpacetimeDB` es
+**«AGPL-3.0 (42.561 B) y contamina el servicio»**. **Medido hoy por bytes: 42.562 B,
+`sha256₁₂ 4ec3c7712cc6`, y es BSL 1.1 con *Change Date* 2031-12-17 — ni siquiera es
+open source.** El cycle 60 ya lo corrigió; el dato viejo seguía aquí. **Queda dicho
+en la cabecera del fichero, no borrado del histórico**, porque el histórico de esta
+KB es *prepend-only* y reescribirlo destruiría la traza del error.
 
 ## 🏆 Pass 2026-12-23 (cycle 60) — el tier de **plataforma donde VIVE la cuenta**: cinco zonas de aterrizaje alojables, y **la corrección de una que esta KB clasificó mal durante un cycle**
 

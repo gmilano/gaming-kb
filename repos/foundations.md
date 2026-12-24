@@ -1,8 +1,62 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🏆 Pass 2026-12-24 (cycle 61) — fundaciones del **plano de la cuenta que sobrevive a su dueño**: motor → backend de sesión → identidad → designación revocable → entrega acotada → cola de revisión humana
+
+### 🧱 Las fundaciones — **licencia leída POR BYTES**, 10 repos, canal doble (`search/repositories` + `ls-remote --symref`)
+
+| # | Eslabón | Repo | Licencia (bytes) | ★ | Rama |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Motor** | [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** (1.149 B, `b0435e3b3e4e`) | **122.652** | 🔴 `master` |
+| 2 | **Backend de sesión y cuenta** | [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 13.934 | 🔴 `master` |
+| 3 | **Identidad (empresa)** | [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 38.576 | `main` |
+| 4 | **Identidad (API-first)** | [ory/kratos](https://github.com/ory/kratos) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | 14.061 | 🔴 `master` |
+| 5 | **Identidad (todo-en-uno)** | [zitadel/zitadel](https://github.com/zitadel/zitadel) | 🔴 **AGPL-3.0** (34.522 B, `4df3c306ddda`) | 15.905 | `main` |
+| 6 | **Identidad (ligera)** | [supabase/auth](https://github.com/supabase/auth) | ✅ **MIT** (1.093 B, `68c80ef00664`) | 2.626 | 🔴 `master` |
+| 7 | **🥇 Designación revocable + reloj + umbral** | [ente/ente](https://github.com/ente/ente) | 🔴 **AGPL-3.0** (34.523 B, `0d96a4ff68ad`) | **31.302** | `main` |
+| 8 | **Corpus normativo NA** | [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) | ✅ **CC0-1.0** (7.048 B, `a2010f343487`) | 417 | `main` |
+| 9 | **Corpus normativo EMEA** | [AS-prog/ai-act-advisor](https://github.com/AS-prog/ai-act-advisor) | ✅ **MIT** (1.074 B, `389cc8da7644`) | ⚠️ **0** | `main` |
+| 10 | **Entornos de agente** | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** (1.104 B, `7dacaa9772e8`) | — | `main` |
+
+### 🔴 El reparto de licencias del plano, contado y dicho sin adorno
+
+**7 de 10 son adoptables sin fricción** (MIT, Apache-2.0, CC0-1.0). **Las dos piezas
+AGPL-3.0 son `zitadel` y `ente`** —y `ente` es, precisamente, **la única que trae el
+mecanismo que el plano necesita**. 🔑 **La asimetría del pase: lo permisivo está en
+la infraestructura y lo copyleft en la FUNCIÓN.** Para un estudio eso significa que
+`ente` se **lee como especificación** (su documentación es el diseño) y **no se
+enlaza**: el `AGPL-3.0` contamina el servicio entero, que es justo lo que un backend
+de juego expone por red.
+
+📌 **Y la salida es barata, porque el eslabón 2 ya tiene las primitivas:** el estado
+de fallecimiento se construye sobre `disable_time` + `ExportAccount` de Nakama
+(Apache-2.0) **con el diseño de `ente` como referencia leída, no como dependencia**.
+
+### 🧪 La medición de reproducción, estrenada este pase — **6 de 6 EXACTAS**
+
+La nominación nº 1 de `enterprise` pase 67 pedía filas que **re-midan valores que un
+pase anterior PUBLICÓ**. Resultado, por bytes y hash:
+
+| Valor publicado por el cycle 60 | Re-medido hoy | ¿Reproduce? |
+| --- | --- | --- |
+| `ml-agents` **572 B**, `21169a6cd5de` | **572 B**, `21169a6cd5de` | ✅ |
+| `SpacetimeDB` **42.562 B**, `4ec3c7712cc6` | **42.562 B**, `4ec3c7712cc6` | ✅ |
+| `Gymnasium` **1.104 B**, `7dacaa9772e8` | **1.104 B**, `7dacaa9772e8` | ✅ |
+| `open_spiel` **11.358 B**, `cfc7749b96f6` | **11.358 B**, `cfc7749b96f6` | ✅ |
+| `PettingZoo` **1.073 B**, `fe9f87b9e7be` | **1.073 B**, `fe9f87b9e7be` | ✅ |
+| `GamingAgent` **1.065 B**, `c2ce17ad74a5` | **1.065 B**, `c2ce17ad74a5` | ✅ |
+
+🔴 **Y lo que la regla SÍ encontró, dicho con precisión porque es menos de lo que
+promete:** no corrigió ninguna medición nueva. Lo que localizó es que **el par
+`42.561 B` + `AGPL-3.0` de `SpacetimeDB` sigue vivo como dato en TRES ficheros de
+esta KB** —`repos/foundations.md:104`, `verticals/solutions.md:25`,
+`compose/patterns.md:128`— aunque el cycle 60 ya lo corrigió a **42.562 B + BSL 1.1**.
+📌 **Su rendimiento real en el estreno no fue cazar un error nuevo, sino destapar
+dato OBSOLETO QUE LA PROPIA KB SIGUE PUBLICANDO. Eso es valioso y no es lo que la
+nominación prometía: hay que decirlo así.**
 
 ## 🏆 Pass 2026-12-23 (cycle 60) — fundaciones del **plano de la cuenta que no juega su dueño**: motor → backend de sesión → telemetría de identidad → grafo de relación → cola de revisión humana
 

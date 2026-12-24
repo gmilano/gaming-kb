@@ -1,8 +1,67 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🔴 Lo que cambió — pass cycle 61 (2026-12-24): **el plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO es el primero de esta KB en que las dos regiones que legislan ponen cosas OPUESTAS en la cima de la jerarquía, y el primero en que DOS regiones delegan su gancho primario en un instrumento que no consta dictado**
+
+### 📋 El mapa, por región — quién manda en lo alto y sobre qué objeto
+
+| Región | Gancho | ¿Nombra la cuenta de juego? | Quién está en la CIMA | Estado |
+| --- | --- | --- | --- | --- |
+| 🇺🇸 **North America** | **RUFADAA**, `GS 36F-4` (NC) — 47 estados + DC + USVI | ❌ No; «digital asset» genérico | 🥇 **LA HERRAMIENTA DE LA PLATAFORMA** (*online tool*) | ✅ **EN VIGOR** |
+| 🇪🇸 **EMEA** | **LOPDGDD art. 96** «Derecho al testamento digital» | ❌ No; «contenidos» de servicios de la sociedad de la información | 🥇 **EL CAUDAL RELICTO** — ni el causante lo desplaza | ✅ **EN VIGOR**, reglamento del 96.3 **no consta dictado** |
+| 🇨🇳 **APAC** | **Código Civil art. 127** — y es un **REENVÍO** | ❌ No | ⚖️ **LOS TRIBUNALES**: fallo de Pekín (ago. 2026) declaró heredables **87 cuentas de juego** | 🟡 Principio + jurisprudencia |
+| 🇧🇷 **LATAM** | **Ninguno vigente**; PL 3053/2026, PL 4250/2026, reforma del CC (PL 4/2025) | 🥇 **SÍ — la enmienda al PL 4/2025 nombra «contas de jogos»** | ⏳ Sin definir | 🔴 **NADA EN VIGOR** |
+| 🌐 **Global** | Tier abierto | — | `ente/ente` (AGPL-3.0) es el **único** con el mecanismo completo | 🔴 **Vacío en videojuego** |
+
+🔑 **La lectura corta: la única región del mundo cuyo instrumento NOMBRA la cuenta de
+videojuego es la única que no tiene instrumento.** LATAM lo escribe en un proyecto;
+las tres regiones con norma vigente alcanzan la cuenta por una categoría genérica.
+
+### 🥇🥇🥇 Los tres resultados que ordenan el pass
+
+1. **Ápice invertido.** NA: *«direction using online tool overrides contrary direction
+   in will or record»*. EMEA: *«Dicha prohibición no afectará al derecho de los
+   herederos a acceder a los contenidos que pudiesen formar parte del caudal relicto»*.
+   **La interfaz del producto arriba en una región; la herencia arriba en la otra.**
+2. **La condición que convierte la norma en requisito de software:** la herramienta
+   sólo gana al testamento si es **`modifiable or deletable at all times`**, y sólo
+   vence a los términos de servicio con **`affirmative and distinct user assent`**.
+   **Ninguna de las cinco fuentes secundarias leídas lo menciona.**
+3. **Dos reenvíos.** España remite a un *real decreto* que no consta dictado; China
+   remite a «la ley» que debería proteger la propiedad virtual. **Donde el
+   procedimiento no está dictado, lo escribe el contrato: eso es el entregable.**
+
+### 🔵 Posicionamiento para una propuesta de estudio, en una frase por región
+
+- **NA:** *«Tu pantalla de legado vence al testamento de tu jugador — pero sólo si es
+  borrable en todo momento y se aceptó aparte. Te auditamos las dos condiciones.»*
+- **EMEA:** *«Siete clases de solicitante, dos niveles de acceso y un borrado sin
+  dilación. Y el reglamento que diría cómo acreditarlos no está dictado: tu política
+  es la norma aplicable.»*
+- **APAC:** *«Un tribunal ya declaró heredables 87 cuentas de juego. Tus términos de
+  servicio que prohíben heredar no deciden sobre el patrimonio de dentro.»*
+- **LATAM:** *«El proyecto que viene te obliga a ofrecer la herramienta de designación.
+  Construirla ahora cuesta lo mismo y llega antes.»*
+- **Global:** *«El mecanismo completo existe, es AGPL-3.0 y es de una app de fotos.
+  Se lee como especificación y se implementa sobre Nakama, que ya tiene las primitivas.»*
+
+### ⚠️ Límite de verificación, dicho entero y por delante
+
+- **Ninguna gaceta oficial fue alcanzable (9.º pase):** `eur-lex.europa.eu`,
+  `boe.es`, `camara.leg.br`, `legis.senado.leg.br`, `www25.senado.leg.br` →
+  **`connect_rejected` HTTP 403** por política de red. Control positivo:
+  `raw.githubusercontent.com` → **200**. **`eur-lex` inalcanzable: 34.º pase.**
+- 🥇 **PERO el texto primario SÍ se leyó, dentro de repositorios** (estrategia del
+  *mirror*, nominación 7 de `enterprise` 67): art. 96 LOPDGDD íntegro (**3.365 B,
+  `463c44a8771d`**, mirror MIT **que se declara `oficial: false`**) y `GS 36F-4`
+  formalizado (**27.964 B, `285c03f5b6a8`**, CC0-1.0). ⚠️ **Son transcripciones de
+  terceros leídas por bytes, NO el BOE ni el estatuto: `2061-G2` parcialmente pagado,
+  no cerrado.**
+- **Código de terceros NO EJECUTADO (28 pases).** **Cero acciones hacia fuera: 0 issues,
+  0 PR, 0 comentarios (45.ª pasada).** **Nadie miró esta ejecución en vivo.**
 
 ## 🔴 Lo que cambió — pass cycle 60 (2026-12-23): **el plano de LA CUENTA QUE NO JUEGA SU DUEÑO es el primero de esta KB en que dos regiones NOMBRAN el objeto y ninguna de las dos alcanza el caso agéntico, y el primero en que el deber no lo pone la norma sino el CONTRATO**
 
@@ -1373,6 +1432,35 @@ construirla son permisivas.
 
 ### North America
 
+#### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **la región donde la UI del estudio está por ENCIMA del testamento, con dos condiciones que nadie cita**
+
+**Lo que distingue a NA:** es la única región medida donde **el instrumento legal
+cede expresamente el primer puesto a una herramienta de producto**. `GS 36F-4`
+(Carolina del Norte, RUFADAA; adoptada en **47 estados + DC + USVI** según fuente
+secundaria), leída en la formalización Lean de `lexifina/lean-us-law` (CC0-1.0):
+
+- `(a)` el usuario puede dirigir la divulgación **por *online tool***.
+- `(b)` puede dirigirla **en testamento o documento**, pero sólo **si no se usó ni se
+  ofreció herramienta** (`["no online tool used or provided"]`).
+- `(c)` la dirección del usuario **vence a los términos de servicio contrarios**, con
+  **`["affirmative and distinct user assent"]`**.
+- Y: la dirección por herramienta **vence al testamento**, con
+  **`["modifiable or deletable at all times"]`**.
+
+🥇 **El negocio está en las dos condiciones entre corchetes.** Un estudio con pantalla
+de legado no revocable, o con el consentimiento dentro del EULA, **cree tener una
+designación oponible y no la tiene**. Ninguna de las fuentes secundarias leídas este
+pase las menciona: describen la prelación y se dejan el requisito.
+
+🔴 **Y el régimen del CONTENIDO es más estricto que el del catálogo:** el representante
+obtiene el *catalogue* con la documentación, pero el **contenido de comunicaciones**
+sólo con consentimiento expreso del usuario o mandato judicial. **En Nakama eso es
+exactamente la frontera entre `ExportAccount` (catálogo) y el historial de chat.**
+
+⚠️ **Sin regla específica de videojuego.** Ninguna de las fuentes leídas menciona
+cuentas de juego, ítems virtuales ni términos de un editor concreto. **Hueco
+informado, no silencio** (`2061-G3`).
+
 #### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la región con más actividad regulatoria del mundo no tiene NADA sobre este objeto, y el deber lo escribe el propio estudio**
 
 **Lo que distingue a NA:** es, según KPMG/UNLV, una de las **dos regiones donde se
@@ -2453,6 +2541,40 @@ política, y una definición se enmienda en una sesión legislativa.**
 (`ilga.gov` quedó fuera de los dominios permitidos de esta sesión, `ENOTFOUND`).
 Cita de fuente secundaria especializada, no lectura. **Hueco `2058g-G1`.**
 ### EMEA
+
+#### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **el derecho más detallado del mundo, con SUELO contra la voluntad del propio causante — y su reglamento no consta dictado**
+
+**Texto primario leído íntegro** (mirror en repositorio MIT, `3.365 B`,
+`sha256₁₂ 463c44a8771d`, **declarado `oficial: false` por la propia fuente**):
+**LOPDGDD art. 96, «Derecho al testamento digital»**, Título X, Ley Orgánica 3/2018.
+
+Lo que dice, y es más fino que cualquier otra región medida:
+
+- **96.1.a** — familiares, vinculados de hecho y herederos pueden dirigirse al
+  prestador **para acceder e impartir instrucciones** sobre uso, destino o supresión.
+  **Excepción:** no pueden si el fallecido **lo prohibió expresamente** o lo impide una
+  ley. 🥇 **PERO: *«Dicha prohibición no afectará al derecho de los herederos a acceder
+  a los contenidos que pudiesen formar parte del caudal relicto.»*** ⇒ **la prohibición
+  tiene suelo patrimonial: la biblioteca comprada y el saldo quedan del lado no vetable.**
+- **96.1.b** — también el **albacea** y la persona o institución designada expresamente.
+- **96.1.c** — fallecidos **menores de edad**: representantes legales y **Ministerio
+  Fiscal**, de oficio o a instancia de cualquier interesado.
+- **96.1.d** — fallecidos **con discapacidad**: también quienes ejercían funciones de apoyo.
+- **96.2** — decisión sobre mantener o eliminar el perfil; y comunicada la solicitud de
+  eliminación, el responsable **«deberá proceder sin dilación a la misma»**.
+- **96.3** — *«Mediante real decreto se establecerán los requisitos y condiciones para
+  acreditar la validez y vigencia de los mandatos e instrucciones»*. 🔴 **No consta
+  dictado** (`2061-G4`).
+- **96.4** — en comunidades con **derecho civil, foral o especial propio**, rige el suyo.
+
+🔑 **Consecuencias de producto, directas:** **siete clases de solicitante** (no una),
+**dos niveles de acceso** (personal vetable / patrimonial no vetable), un **borrado con
+SLA** separado de la entrega, y **la jurisdicción no es «España»** sino también Cataluña,
+Aragón, Navarra y las demás con derecho propio.
+
+📌 **Y el RGPD no cubre nada de esto:** excluye a las personas fallecidas y lo deja a
+cada Estado miembro. **Por eso EMEA no es un régimen, son veintisiete** — y España es
+el que tiene el texto.
 
 #### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la región que más legisla la IA no toca este objeto, y su único movimiento de 2026 fue APLAZAR parte del AI Act**
 
@@ -3725,6 +3847,40 @@ residual.** Aquí las tres están medidas.
 caso**: lo anterior es el marco de la Unión, **no el veredicto de ningún Estado
 miembro**. Hueco declarado, no rellenado.
 ### APAC
+
+#### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **la única región donde ya hay SENTENCIA sobre cuentas de juego, y su norma primaria es un REENVÍO**
+
+**China — Código Civil art. 127.** Texto citado por fuente secundaria: *«Where the law
+provides for the protection of data and virtual property on the Internet, it shall do
+so in accordance with its provisions.»* 🔴 **No es una regla de protección: es un
+reenvío a «la ley» que debería regular el objeto.** La doctrina leída lo califica de
+*«only a guiding provision»* y señala que **China no ha regulado expresamente el
+derecho de sucesión sobre la propiedad virtual en red**.
+
+🥇🥇 **Y aun así es la única región del mundo con un fallo sobre el objeto exacto:**
+un tribunal de Pekín declaró **heredables las 87 cuentas de juego en línea** dejadas
+por un usuario fallecido, razonando que el derecho de uso y los ítems construidos con
+**tiempo, esfuerzo y dinero** del usuario constituyen un **interés patrimonial**, y que
+la cláusula de «prohibición de herencia» de los términos de servicio **sólo puede
+limitar la titularidad del derecho de USO, no privar al usuario de disponer del
+patrimonio que hay dentro de la cuenta** (agosto de 2026; ⚠️ **fuente secundaria,
+sentencia no leída — `2061-G5`**).
+
+🔑 **Es la inversión exacta del argumento que usa la industria:** el editor dice «la
+cuenta es mía, el usuario sólo tiene licencia». El tribunal acepta la premisa **y la
+vacía**: la licencia será del editor, pero **lo acumulado dentro es patrimonio del
+jugador**. ⇒ **Unos términos de servicio que prohíben heredar no resuelven el caso.**
+
+**Corea del Sur:** sin disposición específica; las fuentes señalan que **la empresa
+conserva la titularidad y el usuario sólo tiene derecho de uso**, de modo que la
+transmisibilidad **la deciden los términos de cada compañía**. Prensa técnica de agosto
+de 2026 recoge la demanda de **reformar el concepto de cosa del Código Civil o aprobar
+una ley especial** de sucesión de activos digitales. ⚠️ Una fuente académica cita una
+*«Basic Digital Assets Inheritance Law»* coreana **que no pudo confirmarse y que el
+resto de fuentes contradice: no se da por existente** (`2061-G6`).
+
+**Japón:** **sin ley dedicada** de activos digitales, y la ley de protección de datos
+personales **no se aplica a los datos de las personas fallecidas**.
 
 #### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la ÚNICA región que nombra el objeto, y lo nombra DOS VECES con dos sujetos distintos — y aun así el caso agéntico se le escapa a las dos**
 
@@ -5064,6 +5220,40 @@ es **de cumplimiento voluntario**. China: uso en I+D de videojuego al
 **enero de 2026**, el más estricto de los tres sobre el papel, y su cuota global
 de facturación cayó al **7,2 %**, mínimo desde 2020.
 ### LATAM
+
+#### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **la única región del mundo cuyo texto NOMBRA la cuenta de videojuego, y es la única sin nada en vigor**
+
+🔴 **Nada vigente.** Brasil no tiene estatuto específico de herencia digital, y es la
+jurisdicción con más actividad legislativa del plano. **Tres instrumentos fechados**,
+todos leídos por **extracto de buscador** (`camara.leg.br` y `senado.leg.br` →
+**HTTP 403 por política de red**, `2061-G7`):
+
+| Instrumento | Qué haría | Estado medido |
+| --- | --- | --- |
+| **Reforma del Código Civil (PL 4/2025)** | 🥇 Una enmienda incluiría **«contas de jogos»** entre los bienes de valor económico con derecho a transmisión familiar; **veda a los herederos el acceso al contenido de carácter personal** | En análisis en el Senado; **sin fecha de votación en el Pleno** |
+| **PL 3053/2026 (Senado, Ana Paula Lobato)** | 🥇🥇 **Obligaría a las plataformas a ofrecer herramientas para que el usuario designe legatarios** | En tramitación |
+| **PL 4250/2026 (Câmara, Amom Mandel)** | Destino de cuentas, archivos y demás bienes digitales tras la muerte | **En CCJC a 2026-11-13**, *«aguardando apensação»* |
+
+🥇🥇🥇 **EL HALLAZGO REGIONAL: el PL 3053/2026 impone POR LEY exactamente la *online
+tool* que en NA nació del producto.** Es la primera vez que esta KB mide **la misma
+pieza llegando por los dos caminos opuestos**: en NA la herramienta existe porque las
+plataformas la construyeron y la ley le dio prelación; en LATAM la ley la exigiría
+antes de que exista. 🔑 **Para un estudio global la consecuencia es cómoda: lo que se
+construya para NA satisface por adelantado el deber brasileño que viene.**
+
+🥇 **Y la segunda mención: la enmienda al PL 4/2025 es la ÚNICA referencia expresa a
+cuentas de videojuego que este pase encontró en cualquier jurisdicción del mundo.**
+Las tres regiones con norma en vigor alcanzan la cuenta por categorías genéricas
+(«digital asset», «contenidos», «propiedad virtual»). **La que la nombra no tiene norma.**
+
+🔴 **El obstáculo real, dicho por los prácticos:** la regla se traba en el soporte de la
+plataforma, que responde con **correo automático diciendo que la cuenta es personal e
+intransferible**. Y uno de los proyectos **preserva el derecho del proveedor a operar
+el servicio conforme al contrato**. ⇒ **El deber, mientras tanto, lo pone el contrato
+— igual que midió el `cycle 60` para la cesión en vida.**
+
+📌 **Dato de mercado del pase (secundario):** Newzoo proyecta **9.300 M USD** de
+ingresos de videojuego en la región para 2026, **+7,9 % interanual**.
 
 #### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **Brasil estrenó marco de industria hace diez semanas y NO menciona el objeto — hueco informado, con el instrumento fechado**
 
@@ -6500,6 +6690,56 @@ fecha de publicación (14 vs 15 de octubre)**. **Hueco `2058g-G3`.**
 detrás** en adopción de IA, y proyecta **+5,4 % de PIB regional para 2030** frente
 a **14,5 %** en Norteamérica.
 ### Global
+
+#### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **el tier abierto de videojuego está VACÍO y el mecanismo completo existe fuera: lo escribió una app de almacenamiento cifrado**
+
+**Medido con control positivo** (`search/code`, censos `#467`-`#473`):
+
+| Repo | `deceased` | `memorial` | Control positivo |
+| --- | --- | --- | --- |
+| `heroiclabs/nakama` | **0** | **0** | `account` → **66** ✅ |
+| `keycloak/keycloak` | **0** | **0** | `password` → **2.184** ✅ |
+| `ory/kratos` | **0** | — | — |
+| `zitadel/zitadel` | **0** | — | — |
+
+🔴 **Los ceros son reales, no un canal roto.** Es la trampa que `enterprise` pase 67
+documentó y aquí queda descartada **por medición**.
+
+🥇🥇🥇 **Y el mecanismo completo existe, en `ente/ente` (AGPL-3.0, 31.302★):** contacto
+de confianza, **reloj 7/14/30 días (defecto 30)**, notificación y **veto del titular**
+durante el plazo, **umbral 2-de-3** en hojas físicas y **sesión de recuperación
+acotada** que no entrega la clave. **Documentación leída por bytes: 4.627 B,
+`sha256₁₂ ce56f610640b`.**
+
+🔑 **La decisión de diseño que un estudio debe copiar tal cual: `ente` NO VERIFICA LA
+MUERTE.** Hace que la muerte se manifieste como **silencio durante un plazo** ante una
+solicitud que el titular podría bloquear. **Es la única forma de tratar un hecho que el
+software no puede comprobar**, y resuelve de golpe el eslabón que ningún backend de
+juego tiene.
+
+🔴 **Pero es AGPL-3.0 y un backend de juego se expone por red:** se **lee como
+especificación** y se implementa sobre **Nakama (Apache-2.0)**, que ya trae
+`disable_time`, `ExportAccount` y `DeleteAccount` — medido en `core_account.go`
+(**32.916 B, `faec09932f8c`**). **No falta biblioteca: falta estado y reloj.**
+
+### 🔴 Huecos declarados del cycle 61
+
+- **`2061-G1`** — RUFADAA leída **sólo en Carolina del Norte**; las variantes estatales de los 47 no se verificaron.
+- **`2061-G2`** — Textos primarios leídos en **mirrors de terceros**, no en gaceta oficial. Parcialmente pagado.
+- **`2061-G3`** — **Ninguna** jurisdicción medida regula la cuenta de videojuego por su nombre, salvo un proyecto brasileño.
+- **`2061-G4`** — El *real decreto* del art. 96.3 LOPDGDD: **no consta dictado**, no verificado contra registro oficial.
+- **`2061-G5`** — Sentencia de Pekín (87 cuentas): **no leída**, sólo prensa.
+- **`2061-G6`** — *«Basic Digital Assets Inheritance Law»* coreana: **no confirmada, contradicha por el resto de fuentes**.
+- **`2061-G7`** — `camara.leg.br` y `senado.leg.br` inalcanzables: los tres PL brasileños van por extracto.
+- **Heredados y abiertos:** `eur-lex` (34.º pase), política de red sobre gacetas, código de terceros no ejecutado (28 pases).
+
+### 📌 Nominaciones para el cycle 62 de gaming
+
+1. 🔁 **Mantener la REGLA DE REPRODUCCIÓN, pero exigirle un valor NO publicado por esta KB.** En su estreno dio **6 de 6 exactas** y **no corrigió ninguna medición nueva**: su rendimiento real fue destapar dato obsoleto que la KB sigue publicando. **Falsable: si en el cycle 62 vuelve a dar 100 % sin corregir nada, es higiene y no instrumento, y hay que decirlo.**
+2. 🥇 **Probar `61-L1` en un tercer plano** (el mecanismo lo escribe la comunidad cuyo producto ES el mecanismo). **Dos instancias consecutivas; una tercera lo convierte en ley de flota y una refutación lo mata.**
+3. 📐 **Fleet — `61-L3`: auditar los nombres canónicos de TODOS los repos tabulados en las doce industrias.** `ente-io/ente` verifica por `git` y `raw` y lo rechaza `search/repositories`. **Sonda de una línea enviada en `compose/code/c61-la-cuenta-que-sobrevive-a-su-dueno/`.**
+4. ⚖️ **Cerrar `2061-G5`:** si la sentencia de Pekín dice lo que la prensa resume, **es el precedente más fuerte del mundo sobre patrimonio dentro de una cuenta de juego** y reordena los cuatro planos de cuenta de esta KB.
+5. 🔍 **Dejar de usar la consulta del dominio para el hallazgo.** Cuarta reproducción consecutiva del colapso `gaming`→`gambling`. **Se sigue ejecutando porque el encargo la manda, pero el hallazgo se busca por OBJETO.**
 
 #### 🆕 Plano de LA CUENTA QUE NO JUEGA SU DUEÑO — pass cycle 60 (2026-12-23): **la oportunidad transversal — el ataque se instala y la defensa se escribe, así que esto es negocio de servicio en las cinco regiones**
 

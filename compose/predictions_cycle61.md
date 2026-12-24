@@ -45,3 +45,59 @@ Si al cierre la reproducción no corrige nada y sí lo corrige un control positi
   Si el hallazgo cae ahí, es hallazgo no previsto y se marcará como tal.
 - No pregunta por la **estructura** de `NOASSERTION` — `cycle 60` ya midió sus
   cuatro causas. Repetirlo sería barato.
+
+## 🎯 MARCADOR AL CIERRE — **10 ACERTADAS · 2 REFUTADAS · 1 REFINADA**
+
+Sobre sellado **4.577 B, `sha256₁₂ 421d1f7782c7`**, commit `6525b0f`, verificado por
+`cmp` contra la copia guardada fuera del repo: **idéntico al cierre**.
+
+| # | Veredicto | Evidencia |
+| --- | --- | --- |
+| **P1** | ✅ **ACERTADA** | `ml-agents` → **572 B**, `21169a6cd5de`. Exacto |
+| **P2** | ✅ **ACERTADA, y en la forma predicha** | **42.562 B** reproduce, **42.561 B NO**; hash `4ec3c7712cc6` intacto. **Exactamente uno de los dos, como decía la fila** |
+| **P3** | ✅ **ACERTADA** | `Gymnasium` **1.104 B**/`7dacaa9772e8`; `open_spiel` **11.358 B**/`cfc7749b96f6`. Exactos |
+| **P4** | ✅ **ACERTADA** | `deceased` = **0** en nakama, keycloak, kratos y zitadel. **Controles positivos VERDES: 2.184 y 66** |
+| **P5** | ✅ **ACERTADA, y se quedó CORTA** | `GS 36F-4`: *«direction using online tool overrides contrary direction in will or record»*. 🥇 **El sobre no previó la CONDICIÓN `modifiable or deletable at all times`, que es el hallazgo** |
+| **P6** | 🟡 **REFINADA** | `raw` → **200** ✅. Pero `github.com` **no da un solo código**: la **raíz** devuelve **400** (HEAD y GET) y la **ruta de repo** devuelve **403**. El cycle 60 publicó «403» sin decir sobre qué ruta. 📌 **Una sonda contra el host pelado informa mal el canal** |
+| **P7** | ✅ **ACERTADA (las dos mitades)** | `eur-lex` inalcanzable **34.º pase** —y con él `boe.es`, `camara.leg.br`, `senado.leg.br`—; **y el texto primario SÍ se leyó en mirror**: art. 96 (3.365 B, `463c44a8771d`) y `GS 36F-4` (27.964 B, `285c03f5b6a8`) |
+| **P8** | 🔴 **REFUTADA — benignamente** | 7 de 8 entradas son **MIT**; la octava, `lexifina/lean-us-law`, es **CC0-1.0**. **No es «MIT o Apache-2.0», es MÁS permisiva que las dos.** La fila estaba mal escrita, no el tier |
+| **P9** | 🔴 **REFUTADA** | **CERO discrepancias API↔bytes** en 12 ficheros de licencia leídos. 🥇 **Y la refutación enseña algo: el cycle 60 halló 4 porque SELECCIONÓ repos con `NOASSERTION`. La tasa de discrepancia no es propiedad del ecosistema, es propiedad del MUESTREO** |
+| **P10** | ✅ **ACERTADA** | LATAM sin estatuto vigente; hueco informado con **tres instrumentos fechados** (PL 3053/2026, PL 4250/2026 en CCJC a 2026-11-13, PL 4/2025) |
+| **P11** | ✅ **ACERTADA** | `"digital inheritance"` → cabeza **`ente/ente`** (almacenamiento cifrado); `"deceased account" language:go` → cabeza **`loan_tracker`**. **Nada de videojuego en ninguna cabeza** |
+| **P12** | ✅ **ACERTADA en el gancho, CORTA en la forma** | El art. 127 es el único gancho primario de APAC y llegó por fuente secundaria. **Pero es un REENVÍO, no una regla** — y el sobre no previó **la sentencia de Pekín sobre 87 cuentas de juego**, que es más fuerte que el artículo |
+| **P13** | ✅ **ACERTADA (×4)** | **4 de 10** no usan `main`: `nakama`, `ory/kratos`, `godot`, `supabase/auth` → `master` |
+
+### 🔑 Lo que el sobre NO previó y resultó ser el titular
+
+**Ninguna casilla preguntaba por la PRELACIÓN.** El sobre preguntó *si* la herramienta
+gana al testamento (`P5`) y acertó. **Lo que no preguntó es qué pone la OTRA región en
+la cima** — y ahí estaba el hallazgo: EMEA pone el **caudal relicto** por encima incluso
+de la prohibición expresa del causante. 📌 **Predecir «quién gana» en una región es
+barato; lo que informa es que las dos regiones ordenan la jerarquía al REVÉS, porque
+eso cambia quién es el cliente del flujo.**
+
+### 🥇 Veredicto sobre la REGLA DE REPRODUCCIÓN en su estreno, dicho sin inflarlo
+
+**6 de 6 exactas** (`P1`,`P2`,`P3` + `PettingZoo` y `GamingAgent` de propina).
+🔴 **Y no corrigió NINGUNA medición nueva.** Lo que hizo fue destapar que el par
+`42.561 B` + `AGPL-3.0` **sigue vivo como dato en tres ficheros de esta KB** pese a que
+el cycle 60 lo corrigió. ⇒ **En su estreno la regla funcionó como DETECTOR DE DATO
+OBSOLETO PROPIO, no como detector de error nuevo.** Útil, barato y **no es lo que la
+nominación de `enterprise` 67 prometía**. 📌 **Contraste honesto con el control
+positivo: este pase los controles positivos SÍ mordieron —`#472`/`#473` son lo único
+que permite afirmar que los ceros de `P4` son reales y no un canal roto.** **La
+nominación que decía «sustituir el control positivo por la reproducción» queda
+MATIZADA: hacen cosas distintas y las dos hicieron falta.**
+
+### ⚠️ Lo que este pase NO hizo, y conviene no olvidar
+
+- **Ninguna gaceta oficial alcanzable (9.º pase).** Los dos textos primarios se leyeron
+  en **mirrors de terceros**, uno de ellos **autodeclarado `oficial: false`** y el otro
+  una **formalización en Lean**, no prosa estatutaria. **No es el BOE ni el estatuto.**
+- **Código de TERCEROS no ejecutado (29.º pase).** `ente/ente` se leyó como
+  documentación; no se instaló ni se enlazó (es AGPL-3.0).
+- ✅ **Pero sí se ejecutó CÓDIGO PROPIO con control positivo**, por primera vez en esta
+  KB: la sonda `61-L3`, dos ramas, *exit 1* y *exit 0*.
+- **Cero acciones hacia fuera: 0 issues, 0 PR, 0 comentarios (45.ª pasada).**
+- **Nadie miró esta ejecución en vivo** ⇒ lo declarado aquí es declarado, no aprobado
+  por un humano.

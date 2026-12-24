@@ -1,8 +1,72 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🆕 2026-12-24 — pass cycle 61: **el plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO** — ★★★ **POR SEGUNDO PASE CONSECUTIVO, LA DEFENSA DEL PLANO EXISTE EN OPEN SOURCE Y NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO. EL CYCLE 60 LA ENCONTRÓ EN LA COMUNIDAD CTF; ESTE PASE, EN LA DEL ALMACENAMIENTO CIFRADO. DOS INSTANCIAS YA NO SON ANÉCDOTA: SON UNA LEY DE BÚSQUEDA**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **décima vez consecutiva**
+
+Sobre `compose/predictions_cycle61.md`, **4.577 B, `sha256₁₂ 421d1f7782c7`**, commit
+`6525b0f`, sellado **antes de la primera búsqueda** y comparado por `cmp` contra la
+copia guardada fuera del repo al cierre. 13 filas falsables, **tres de ellas filas de
+REPRODUCCIÓN** (la nominación nº 1 de `enterprise` pase 67, estrenada aquí).
+
+### 🥇🥇🥇 El artefacto del pase: **`ente/ente` implementa ENTERO el mecanismo que el plano necesita, y es una app de almacenamiento cifrado**
+
+[ente/ente](https://github.com/ente/ente) — **AGPL-3.0** (34.523 B, `sha256₁₂ 0d96a4ff68ad`),
+**31.302★**, `main`, empujado **2026-12-24**. Documento leído por bytes:
+`docs/docs/locker/features/legacy/index.md`, **4.627 B, `sha256₁₂ ce56f610640b`**.
+
+Lo que trae, y es exactamente la lista que a un backend de juego le falta:
+
+| Pieza | Lo que dice el texto leído | Por qué importa en videojuego |
+| --- | --- | --- |
+| **Contacto de confianza** | *«Choose another Ente user who can recover your account after a waiting period»* | Es la *online tool* que `GS 36F-4` pone **por encima del testamento** |
+| **Reloj** | **7 / 14 / 30 días**, por defecto **30** | 🥇 **El reloj vuelve a ser la pieza universal** (ley del `cycle 59`), y aquí es **parámetro del usuario**, no de la norma |
+| **Veto del titular** | *«Ente notifies you during the waiting period … you can block the attempt»* | El vivo conserva el control: es lo que hace la designación **revocable** |
+| **Revocabilidad permanente** | Se puede quitar un contacto en cualquier momento | 🔑 **Satisface literalmente `modifiable or deletable at all times`**, la condición que RUFADAA exige para ganar al testamento |
+| **Umbral 2-de-3** | *«Each kit creates 3 recovery sheets, and any 2 sheets can start recovery. One sheet alone is not enough»* | Reparto de secreto sin custodio único |
+| **Sesión acotada** | *«They reconstruct a separate kit secret that opens a scoped recovery session»* | El heredero **no recibe la clave**: recibe un ámbito |
+
+🥇🥇🥇 **La coincidencia que ordena el pase: una app de fotos cifradas cumple la
+condición legal de RUFADAA (`modifiable or deletable at all times`) y ningún backend
+de juego abierto tiene siquiera el estado.** No porque el videojuego sea descuidado:
+porque para `ente` el legado ES el producto, y para Nakama es una casilla.
+
+### 🥇🥇 La ley de búsqueda, ahora con DOS instancias y por tanto enunciable
+
+- `cycle 60`: la detección de «cuenta compartida + agente de IA» la escribió **la comunidad CTF** (`ctfd-warden`, Apache-2.0). La consulta que la encontró fue la **del objeto** (`"account sharing"`), no la del dominio (`game`).
+- `cycle 61`: el legado de cuenta lo escribió **la comunidad de almacenamiento cifrado** (`ente/ente`, AGPL-3.0). La consulta que lo encontró fue **`"digital inheritance"`** —el objeto— con cabeza de censo `ente/ente`. La consulta del dominio habría devuelto cero.
+
+📌 **`61-L1` (ley de flota, 2 de 2): el mecanismo de un plano lo escribe la comunidad
+cuyo PRODUCTO CENTRAL es ese mecanismo, no la vertical que lo necesita. Se busca por
+OBJETO; buscar por DOMINIO es lo que produce el «no existe» falso.**
+
+### 📐 Censos del pase — `#467`-`#480`, catorce, **dos de ellos control positivo**
+
+| # | Consulta (`search/code` salvo nota) | Total | Lectura |
+| --- | --- | --- | --- |
+| `#467` | `deceased repo:heroiclabs/nakama` | **0** | — |
+| `#468` | `deceased repo:keycloak/keycloak` | **0** | — |
+| `#469` | `deceased repo:ory/kratos` | **0** | — |
+| `#470` | `deceased repo:zitadel/zitadel` | **0** | — |
+| `#471` | `memorialized repo:keycloak/keycloak` | **0** | — |
+| `#472` | `password repo:keycloak/keycloak` | **2.184** | ✅ **CONTROL POSITIVO VERDE** |
+| `#473` | `account repo:heroiclabs/nakama` | **66** | ✅ **CONTROL POSITIVO VERDE** |
+| `#474` | `"deceased account" language:go` | 5 | Cabeza: `loan_tracker`. **Nada de juego** |
+| `#475` | `"legacy contact"` | 14.016 | Cabeza: wiki de indieweb y un CVE. **Ruido** |
+| `#476` | `"digital inheritance"` | 1.584 | 🥇 **Cabeza: `ente/ente`** — el hallazgo del pase |
+| `#477` | `"testamento digital" LOPDGDD` | 57 | 🥇 **Cabeza: el art. 96 íntegro** |
+| `#478` | `"Fiduciary Access to Digital Assets"` | 587 | 🥇 **Cabeza: `lexifina/lean-us-law`**, 50 estados en Lean |
+| `#479` | `"网络虚拟产品" OR "virtual property" civil code` | **0** | El art. 127 chino **no está en el corpus de código** |
+| `#480` | `game agent LLM stars:>100 pushed:>2026-11-01` (`search/repositories`) | 9 | De ahí salen las entradas nuevas de la tabla |
+
+🔴 **Los cinco ceros de `#467`-`#471` son REALES, no un canal roto:** los controles
+`#472`/`#473` responden 2.184 y 66 en los mismos repos y por el mismo canal. Es
+exactamente la trampa que `enterprise` pase 67 documentó (0 donde horas antes hubo
+1.837) y aquí queda descartada **por medición, no por confianza**.
 
 ## 🆕 2026-12-23 — pass cycle 60: **el plano de LA CUENTA QUE NO JUEGA SU DUEÑO** — ★★★ **LA DEFENSA DE ESTE PLANO EXISTE EN OPEN SOURCE Y NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO: LA ESCRIBIÓ LA COMUNIDAD CTF. Y LA CONSULTA QUE LA ENCONTRÓ FUE LA DEL OBJETO (`"account sharing"`), NO LA DEL DOMINIO (`game`)**
 

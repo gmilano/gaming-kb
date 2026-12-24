@@ -1,8 +1,106 @@
 ---
 industry: gaming
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## 🆕 Receta 223: **El estado de cuenta fallecida que Nakama no tiene** (Global) — un estado y un reloj sobre primitivas que ya existen
+
+**Medido antes de recetar:** `heroiclabs/nakama` → `server/core_account.go` (**32.916 B,
+`sha256₁₂ faec09932f8c`**) contiene `disable_time` ×4, `DeleteAccount`, `ExportAccount`
+— y **`deceased` = 0, `memorial` = 0, `recover` = 0**. No falta biblioteca: falta estado.
+
+**Piezas, todas verificadas por bytes este pase:**
+
+| Rol | Pieza | Licencia | Por qué esta |
+| --- | --- | --- | --- |
+| Backend de cuenta | [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | Apache-2.0 (11.358 B) | Trae `disable_time` + `ExportAccount` |
+| Identidad | [ory/kratos](https://github.com/ory/kratos) o [keycloak/keycloak](https://github.com/keycloak/keycloak) | Apache-2.0 | Permisivas; `zitadel` es AGPL |
+| **Especificación del mecanismo** | [ente/ente](https://github.com/ente/ente) `docs/docs/locker/features/legacy/index.md` (4.627 B, `ce56f610640b`) | 🔴 **AGPL-3.0 — SE LEE, NO SE ENLAZA** | Es el único diseño completo medido |
+| Corpus normativo NA | [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) | CC0-1.0 | `GS 36F-4` formalizado |
+
+**El cableado, en seis pasos:**
+
+1. **No intentes verificar la muerte.** Copia la decisión de `ente`: el disparador no
+   es un certificado, es **una SOLICITUD de un contacto designado** más **silencio del
+   titular durante un plazo**.
+2. **Añade un campo `legacy_contact_id` y un `legacy_wait_days`** al perfil de Nakama
+   (storage de cuenta), con valores **7 / 14 / 30** y **defecto 30**.
+3. **Haz la designación revocable EN TODO MOMENTO y regístralo.** No es higiene: es
+   la condición literal `modifiable or deletable at all times` sin la cual, en NA, la
+   designación **no desplaza al testamento**.
+4. **Pide asentimiento separado**, fuera del clickwrap (`affirmative and distinct user
+   assent`), o la designación **no se impone a tus propios términos de servicio**.
+5. **Al vencer el plazo sin veto:** `disable_time` sobre la cuenta + `ExportAccount`
+   para entregar **el catálogo**, no las credenciales. Sesión acotada, como el
+   *scoped recovery session* de `ente`.
+6. **Umbral 2-de-3** para el caso sin contacto vivo: tres hojas, dos bastan (patrón
+   `Legacy Kit`). Evita el custodio único.
+
+🔴 **Lo que esta receta NO hace:** no decide quién hereda. Decide **quién puede pedir
+qué y cuándo**. La titularidad la fija el art. 96 en EMEA y el testamento/`online tool`
+en NA, y eso es la `Receta 224`.
+
+## 🆕 Receta 224: **La herramienta en línea que gana al testamento — y que la ley obliga a dejar borrable** (North America)
+
+**El texto, leído en `lexifina/lean-us-law` (CC0-1.0), `States/NC/Rules/Code/T36F/N0.lean`,
+27.964 B, `sha256₁₂ 285c03f5b6a8`:**
+
+```
+(a) user → direct disclosure or nondisclosure via online tool
+(b) user → direct fiduciary disclosure in will or record   [no online tool used or provided]
+(c) direction under (a)/(b) overrides contrary terms-of-service  [affirmative and distinct user assent]
+    direction using online tool overrides contrary direction in will or record
+                                                   [modifiable or deletable at all times]
+```
+
+**Checklist de producto que se deriva, literal:**
+
+- [ ] ¿La pantalla de legado es **modificable y borrable en cualquier momento**?
+      *Si no: la designación no vence al testamento y el estudio entregará a quien no debe.*
+- [ ] ¿El consentimiento es **afirmativo y distinto**, no una casilla del EULA?
+      *Si no: no se impone a los términos de servicio.*
+- [ ] ¿Entregas **catálogo** por defecto y **contenido** sólo con consentimiento
+      expreso o mandato judicial? *RUFADAA separa las dos cosas y el contenido de
+      comunicaciones es el régimen estricto.*
+- [ ] ¿Registras **qué versión** de la designación estaba vigente al fallecer?
+      *Una designación de hace años sigue mandando: es el riesgo de «beneficiario
+      obsoleto» que las fuentes comparan con un plan de pensiones.*
+
+⚠️ **Alcance declarado:** RUFADAA está adoptada en **47 estados + DC + Islas Vírgenes**
+(fuente secundaria). El texto leído es **Carolina del Norte**; la ley uniforme se adopta
+con variantes y **no se ha verificado estado por estado en este pase** (`2061-G1`).
+
+## 🆕 Receta 225: **El expediente mortis causa para EMEA y LATAM** (España primero, Brasil cuando se apruebe)
+
+**EMEA — lo que el art. 96 LOPDGDD obliga, leído íntegro (3.365 B, `463c44a8771d`,
+mirror MIT que se declara `oficial: false`):**
+
+| Obligación | Qué construir |
+| --- | --- |
+| Legitimados: familiares, de hecho, herederos, albacea, designado, Ministerio Fiscal (menores), figuras de apoyo (discapacidad) | **Siete perfiles de solicitante**, no uno. El flujo de NA tiene un solo rol; este tiene siete |
+| La prohibición del causante **no alcanza al caudal relicto** | Dos niveles de acceso: **contenido personal** (vetable) y **patrimonio** (no vetable). **La biblioteca comprada y el saldo caen del lado NO vetable** |
+| Art. 96.2: eliminación del perfil **«sin dilación»** | Un camino de borrado con **SLA**, separado del de entrega |
+| Art. 96.3: el *real decreto* de acreditación **no consta dictado** | **El procedimiento de acreditación lo escribe tu contrato.** Documéntalo como política y será lo único que haya |
+| Art. 96.4: comunidades con derecho foral propio | **La jurisdicción no es «España»**: Cataluña, Aragón, Navarra, etc. pueden tener regla propia |
+
+**LATAM — no hay estatuto; hay proyectos fechados, y uno pide exactamente la
+herramienta de NA:**
+
+- **PL 3053/2026 (Senado):** obligaría a **las plataformas a ofrecer una herramienta
+  para que el usuario designe legatarios**. 🥇 **Es la *online tool* de RUFADAA, pero
+  impuesta por ley en vez de nacida del producto.**
+- **PL 4250/2026 (Câmara):** destino de cuentas y archivos; en **CCJC a 2026-11-13**,
+  *«aguardando apensação»*.
+- **Reforma del Código Civil (PL 4/2025):** una enmienda incluiría **las cuentas de
+  juego** entre los bienes de valor económico transmisibles. **Es la única mención
+  expresa a cuentas de videojuego que este pase encontró en el mundo** (secundaria).
+
+📌 **Recomendación de secuencia para un estudio global:** construye el flujo **EMEA**
+(siete legitimados, dos niveles, SLA de borrado) porque **es el superconjunto**; NA se
+obtiene restringiendo a un rol y añadiendo las dos condiciones de la `Receta 224`;
+LATAM queda cubierto de antemano si el PL 3053 se aprueba, porque pide la pieza que ya
+tendrías.
 
 ## 🆕 Receta 220: **El detector de «esta cuenta no la juega su dueño»** (Global) — tres señales que una VPN no oculta, compuestas sobre Nakama
 
