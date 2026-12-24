@@ -4,6 +4,139 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 Receta 226: **El `delegation_state` que Nakama no tiene** (Global) — un estado, un reloj y una atestación sobre primitivas que ya existen
+
+**Medido antes de recetar:** `heroiclabs/nakama` → `server/core_account.go`
+(**32.916 B, `sha256₁₂ faec09932f8c`** — 🔁 **reproduce exactamente** lo publicado
+por el `cycle 61`) contiene `disable_time` **×4**, `DeleteAccount`, `ExportAccount`
+— y **`on_behalf`, `delegat`, `automation`, `bot_account`, `is_bot`, `agent_play`,
+`assisted`, `macro`, `proxy_play` = 0**. Igual en `server/core_session.go`
+(**3.677 B, `f5bb30b3374b`**) y en `keycloak` →
+`UserRepresentation.java` (**8.286 B, `a6beccbca2d7`**). **No falta biblioteca:
+falta estado.**
+
+**Piezas, todas verificadas por bytes este pase:**
+
+| Capa | Pieza | Licencia (bytes) | Qué aporta |
+| --- | --- | --- | --- |
+| Backend de cuenta | [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ Apache-2.0 (11.358 B, `cfc7749b96f6`) | `disable_time`, `ExportAccount`, `DeleteAccount` como primitivas del estado |
+| Atestación firmada | [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ Apache-2.0 (11.358 B, `cfc7749b96f6`) | Emisión y revocación del permiso, con caducidad |
+| Entrada / remapeo | [godotengine/godot](https://github.com/godotengine/godot) | ✅ MIT (1.149 B, `b0435e3b3e4e`) | Donde el jugador declara el dispositivo |
+| Colas | [googleforgames/open-match](https://github.com/googleforgames/open-match) | ✅ Apache-2.0 (11.345 B, `ae990e18adda`) | Separar asistido de competitivo **sin expulsar** |
+| Especificación del detector | [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 GPL-3.0 (35.149 B, `3972dc9744f6`) | **Se LEE, no se enlaza** |
+
+**Cómo se cablea:**
+
+1. **El titular declara**, en Keycloak, una delegación con cuatro campos que las
+   normas de NA ya exigen para que una designación sea oponible (`cycle 61`,
+   `GS 36F-4`): **alcance**, **caducidad**, **revocable en todo momento** y
+   **consentimiento afirmativo y distinto** — *fuera* del EULA, nunca dentro.
+2. **Nakama guarda el estado** junto a `disable_time`: `delegation_state` con
+   `{titular, agente, alcance, expira_en, revocado_en, motivo}`. Es un campo, no
+   un subsistema: las transiciones ya existen.
+3. **Keycloak emite una atestación firmada** por sesión, y el juego la adjunta al
+   *handshake*. **El anti-trampa recibe un hecho en vez de adivinar.**
+4. **Open Match lee la atestación y encola aparte.** 🥇 **Ésta es la pieza que
+   convierte la receta en producto: la salida de los dos baneos documentados no era
+   «permitir» ni «expulsar», era UNA COLA DISTINTA.**
+5. **Godot expone el perfil de entrada** y marca si sustituye un movimiento físico
+   (hardware asistivo) o si decide por el jugador (automatización) — **la única
+   distinción operativa que existe, y la escribió una guía de juego limpio**.
+6. **Revocación:** `revocado_en` apaga la atestación sin tocar la cuenta. El
+   titular recupera el mando sin pasar por soporte.
+
+🔴 **Lo que esta receta NO resuelve, dicho por delante:** no da **ninguna
+protección jurídica**. En las cuatro regiones la frontera la sigue trazando el
+EULA, y en Corea del Sur el *boosting* **comercial** es delito con independencia de
+lo bien atestado que esté. **Esta receta reduce el falso positivo y la expulsión
+injusta; no legaliza nada.**
+
+---
+
+## 🆕 Receta 227: **La escalera de licencia que no miente sobre godot** (Global) — auditoría de licencia por bytes con la VÍA publicada junto al veredicto
+
+**El problema, medido:** la escalera anclada al título de `enterprise` 67
+(`67-L1`) **falla en 3 de 8 repos reales (37,5 %)** — y falla en
+`godotengine/godot`, **122.656 ★**, el repo más importante de esta KB.
+
+**Las dos causas, con su byte:**
+
+- **La línea 1 puede estar vacía.** Apache-2.0 circula en **tres** formas:
+  **11.345** (`ae990e18adda`), **11.357** (`c71d239df917`) y **11.358**
+  (`cfc7749b96f6`). La diferencia 11.357→11.358 está en el **offset 0** (`cmp`:
+  *differ: char 1, line 1*). En la forma de 11.358 B —**3 de 5 repos Apache
+  medidos**— `lines[0]` es la cadena vacía.
+- **El MIT canónico no tiene título.** `godot` (1.149 B) y `rlcard`
+  (`LICENSE.md`, 1.075 B) **abren con la línea de copyright**. La API declara
+  `MIT`; la v1 devolvía `INDETERMINADO`.
+
+**La pieza:** `compose/code/c62-el-agente-que-juega-por-ti/escalera_anclada_v2.py`
+— **MIT-compatible, sin dependencias, con tests que se corren por defecto**.
+
+**Cómo se usa en una auditoría de estudio:**
+
+```
+printf '%s\n' owner/repo1 owner/repo2 | python3 -I escalera_anclada_v2.py --medir
+```
+
+Devuelve, por repo: **rama real** (`ls-remote --symref`), **fichero**, **bytes**,
+`sha256₁₂`, **peldaño**, **VÍA** (`titulo` / `clausula-de-concesion`),
+**`completo`** y **forma conocida**. Cuatro reglas que la hacen utilizable:
+
+1. **Descarta blancos antes de anclar** (si no, falla la forma Apache más común).
+2. **Cae a la cláusula de concesión** si el ancla es un copyright (MIT canónico).
+3. **`es_texto_completo` viaja al lado del peldaño:** `ml-agents` (572 B,
+   `21169a6cd5de`) devuelve Apache-2.0 **y** `completo=False`, porque es un
+   **AVISO**, no la licencia. **Un peldaño correcto sobre un fichero que no es la
+   licencia sigue siendo una respuesta sobre otra cosa.**
+4. **Compara contra el CONJUNTO de formas**, nunca contra una: una forma inédita
+   se **anota**, no descarta el repo.
+
+🥇 **Cierra la deuda `2067-G2`:** sobre `frappe/erpnext` `license.txt` (título en
+L1, **35.149 B crudo**) la escalera da **GPL-3.0, no AGPL**. **La re-auditoría de
+12 industrias nominada por `energy` puede proceder en ese punto** — pero **con la
+v2**, porque la v1 habría devuelto `INDETERMINADO` en todo MIT canónico y en la
+forma Apache de 11.358 B.
+
+⚠️ **Y la trampa que esta receta obliga a mirar:** `minerllabs/minerl` → API
+`NOASSERTION`, bytes **`Attribution-NonCommercial-ShareAlike 4.0`** (20.850 B,
+`e66c269d4819`). **NO ADOPTABLE.** Quien audite por badge y no por bytes adopta un
+**no comercial** creyendo que no hay licencia declarada.
+
+---
+
+## 🆕 Receta 228: **La cola que no expulsa** (North America · LATAM) — el entregable mínimo que un estudio puede vender hoy en dos regiones con dos argumentos distintos
+
+**Por qué dos regiones y no una:** el trabajo es el mismo y **el argumento de
+venta no**.
+
+- 🇺🇸 **NA:** CVAA deja los mandos **fuera de ámbito**, así que esto **no es
+  cumplimiento**: se vende como **riesgo reputacional ya materializado** —
+  RICOCHET baneando a un jugador del QuadStick (revertido), ARC Raiders baneando
+  de forma permanente a usuarios de mandos de accesibilidad.
+- 🌎 **LATAM:** la reglamentación brasileña del Marco Legal pide accesibilidad en
+  los **mecanismos de protección y seguridad**. 🥇 **Aquí sí se cita la norma** —
+  con su límite dicho: **«sempre que possível»** y sólo para el público
+  **infantojuvenil**.
+
+**Las tres piezas, en orden de coste creciente:**
+
+1. **Ruta de apelación con inversión de la carga** (*días*). Hoy el expulsado
+   demuestra su inocencia. Se invierte: ante un perfil de entrada declarado, el
+   baneo **se suspende, no se aplica**, hasta revisión humana. **Es política, no
+   código, y es lo que habría evitado los dos casos documentados.**
+2. **Perfil de entrada declarado** en Godot (MIT) (*semanas*), distinguiendo
+   **sustituye-un-movimiento** de **decide-por-el-jugador**.
+3. **Cola separada** en Open Match (Apache-2.0) (*un trimestre*), con la
+   atestación de Keycloak. **Ni permitir ni expulsar: emparejar aparte.**
+
+🔴 **Lo que no se promete:** `Grim` (GPL-3.0) **no se puede derivar** para esto sin
+liberar el derivado, y un anti-trampa público es un anti-trampa resuelto para el
+tramposo. **La lógica de detección hay que escribirla; de `Grim` sólo se lee la
+especificación.** 📌 **Por eso el tier comercial de anti-trampa no tiene
+competencia abierta, y por eso esta receta empieza por la política y no por el
+detector.**
+
 ## 🆕 Receta 223: **El estado de cuenta fallecida que Nakama no tiene** (Global) — un estado y un reloj sobre primitivas que ya existen
 
 **Medido antes de recetar:** `heroiclabs/nakama` → `server/core_account.go` (**32.916 B,

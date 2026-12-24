@@ -4,6 +4,124 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 Tendencias nuevas y correcciones — pass cycle 62 (2026-12-24): **el plano del agente que juega por ti — el primero en que North America y EMEA CONVERGEN, y lo hacen en una OMISIÓN compartida**
+
+### 71. 🥇🥇🥇 **La convergencia por omisión: las dos regiones que escriben accesibilidad en videojuego la escriben para el CHAT y ninguna la lleva a los MANDOS — tendencia jurídica estructural**
+
+Doce cycles de medición regional habían dado siempre divergencia; el `cycle 61`
+encontró a NA y EMEA poniendo cosas **inversas** en la cima de la jerarquía
+sucesoria. **Éste es el primer pase en que coinciden, y lo que comparten es dónde
+dejan de escribir.**
+
+- **NA — CVAA.** Exención de clase de la FCC para software de videojuego **vencida
+  el 2018-12-31**, sin más exenciones de clase; obligatorio **desde 2019-01-01**.
+  **Ámbito: *Advanced Communications Services*** — chat de texto y voz y sus menús.
+  **No alcanza la jugabilidad.** La aplica la **FCC**. Una **mejora sustancial**
+  vuelve a disparar el deber; cabe **exención individual** si no es «achievable».
+- **EMEA — EAA.** Directiva **(UE) 2019/882**, aplicable **2025-06-28**, con
+  **EN 301 549** como norma armonizada (**presunción de conformidad**, V4.1.1 hacia
+  2026-09). **La directiva no nombra el videojuego**; la lectura IGDA la acota a
+  **texto en juego y chat de voz/vídeo**.
+
+🔑 **No es un hueco de cobertura: es una CATEGORÍA QUE NO EXISTE.** El agente que
+juega por ti no vive en el chat. **Hacer accesible el chat es obligatorio; hacer
+accesibles los mandos es voluntario — y es en los mandos donde el anti-trampa
+expulsa.**
+
+### 72. 🥇🥇 **La única ley penal del plano está en APAC y castiga el MERCADO, no el acto**
+
+**Corea del Sur** reformó la **Game Industry Promotion Act** para **criminalizar
+los servicios de *boosting***, alcanzando a quien los **opera con ánimo de lucro
+comercial** y **no** al amigo que ayuda. **China** no tiene estatuto específico
+pero **los tribunales han perseguido casos por la vía penal general**.
+
+🥇 **La asimetría: es la única región que escribe el verbo, y lo escribe sobre
+VENDER el servicio, nunca sobre DELEGAR el mando.** Quien paga a un tercero
+contrata un delito; quien usa un agente de software para lo mismo no está en
+ninguna norma. ⚠️ **`2062-G2`: la reforma llega sólo por comentario secundario; no
+se ha localizado el numeral ni la fecha de entrada en vigor.**
+
+### 73. 🥇🥇 **LATAM, la región que esta KB llamó «delgada», tiene la redacción que llega MÁS ADENTRO — y la fuerza que llega menos lejos**
+
+La reglamentación brasileña del **Marco Legal (Lei nº 14.852/2024)**, de **octubre
+de 2026**, pide medidas técnicas para que **servicios, sistemas y comunidades
+oficiales** tengan **diseño universal y accesibilidad**, y añade que **«sempre que
+possível»** la accesibilidad esté también en los **mecanismos de protección y
+seguridad** dirigidos al público infantojuvenil.
+
+🥇 **«Mecanismos de protección y seguridad» es la capa del ANTI-TRAMPA.** NA se
+detuvo en el chat, EMEA no nombró el videojuego: **Brasil es el único cuyo texto
+pide que el mecanismo que PROTEGE sea él mismo accesible** — que es exactamente el
+defecto medido. 🔴 **Y su límite se publica en la misma frase: «sempre que
+possível» es cláusula de esfuerzo, y sólo cubre al público infantojuvenil, no al
+jugador adulto con discapacidad, que es el caso de los dos baneos documentados.**
+⚠️ **`2062-G4`: decreto no confirmado en el Diário Oficial; no se cita articulado.**
+
+### 74. 🥇 **La UE obliga a declarar la IA que te HABLA y no dice nada de la IA que te JUEGA**
+
+Las obligaciones de transparencia del **Reglamento de IA** son **aplicables desde
+el 2026-08-02** y alcanzan a los **NPC**: hay que decirle al jugador **cuándo habla
+con una IA**. 📌 **Puesto junto a la tendencia 71, el contraste es la tendencia: el
+mismo legislador que exige declarar el interlocutor artificial no exige —ni
+permite expresamente— declarar el CONDUCTOR artificial.** Es la asimetría entre la
+IA como personaje y la IA como agente, escrita por la región más reguladora.
+
+### 75. 🔵 **La automatización la castiga el contrato y la competencia desleal, nunca una norma de juego**
+
+- **NA:** el precedente sobre bots es **MDY Industries v. Blizzard** (*Glider*):
+  **incumplimiento de licencia**.
+- **EMEA:** el **BGH alemán** resolvió que **distribuir** *software* de bots
+  (**Honorbuddy**) interfiere en las condiciones equitativas de juego y vulnera la
+  **UWG**. 🥇 **Es la decisión más fuerte del mundo medido y va contra QUIEN
+  DISTRIBUYE.** El jugador con discapacidad que compra una herramienta asistiva
+  comercial queda, por la forma del fallo, **del lado del distribuidor**.
+- **Industria:** los términos son uniformes y explícitos — Riot prohíbe compartir,
+  vender y comprar cuentas y **sanciona desde el 2025-09-09** (3 días / 14 días, al
+  *boosteado* **y** al *booster*); War Thunder añadió prohibición expresa de
+  compartir cuenta (*«cada cuenta es personal del usuario»*) junto a la de
+  entrenamiento de IA; EVE Online trata compartir cuenta como violación del EULA
+  **«siempre bajo tu propio riesgo»**, con política de dos avisos para el *botting*.
+
+🔑 **Las cuatro regiones delegan en el EULA la frontera del plano. Y el EULA la
+traza al revés: prohíbe la automatización sin distinguir quién la necesita.**
+
+### 76. 🔵 **La IA en el videojuego entra por el BACKEND, y el rechazo del jugador es ya un hecho de mercado**
+
+- **Adopción:** Statista sitúa en **40 %** los profesionales que ya usan
+  herramientas de IA; Google Cloud cita cerca del **90 %** de desarrolladores
+  usándola en algún punto del *pipeline*.
+- **Dónde:** KPMG espera que las integraciones más profundas lleguen **por el
+  backend**, no por contenido generativo de cara al jugador.
+- **Rechazo:** **52 %** de los desarrolladores dijo en la encuesta GDC 2026 que la
+  IA generativa tiene **efecto negativo** en la industria, y aun así más de un
+  tercio la usa. Omdia señala el *backlash* como tendencia de 2026, junto al
+  encarecimiento de servidores.
+- **Divulgación:** la proporción de lanzamientos en Steam con declaración de IA
+  pasó de **10,9 % (2024)** a **19,9 % (2025)** y **30,8 % (2026 hasta julio)**.
+- ⚠️ **Reservas:** más de **10.000** despidos globales en el periodo cubierto, y un
+  entrevistado de GamesBeat duda de cuánto está causando realmente la IA
+  («el hombre del saco al que se culpa de otras tendencias»).
+
+### 77. ⚠️ **CORRECCIÓN QUE SE REPITE Y HAY QUE SEGUIR DICIENDO: el «State of AI in Gaming 2026» de KPMG/UNLV es un benchmark de GAMBLING**
+
+83 empresas, y sus cifras —**80 %+** usa IA generativa para contenido e insights,
+**1 de cada 5** obtiene retorno medible, **agentic AI** limitada por *compliance* y
+seguridad del jugador, **58,1 %** de reguladores en desacuerdo con la
+autorregulación— **describen el casino, no el estudio de videojuego**. Esta KB ya
+lo etiquetaba así en el `cycle 61` y **se vuelve a confirmar en el 62**. 📌 **Es la
+segunda vez consecutiva: la fuente es buena y el dominio es otro, y la mitad de
+las búsquedas de «AI gaming» de cualquier región la devuelven como si fuera
+videojuego.** Se cita **sólo** donde el texto lo dice.
+
+### 78. 🔵 **El canal de medición: una forma de bytes inédita se ANOTA, no descarta el repo**
+
+`eur-lex.europa.eu` sigue **inalcanzable por 35.º pase** (`2062-G1`), mientras
+`raw.githubusercontent.com` responde **200** y `github.com` **403** (10.º pase).
+📌 **Y la lección de bytes del pase (`62-L2`): Apache-2.0 circula en TRES formas
+(11.345 · 11.357 · 11.358) que no se reducen unas a otras por el final — difieren
+en el offset 0.** Comparar una licencia por igualdad contra **una sola** forma
+fabrica un falso «licencia distinta» entre repos legítimos.
+
 ## 🆕 Tendencias nuevas y correcciones — pass cycle 61 (2026-12-24): **el plano de la cuenta que sobrevive a su dueño — el primero de esta KB en que las dos regiones que legislan ponen cosas OPUESTAS en la cima de la jerarquía, y el primero en que DOS regiones delegan su gancho primario en un instrumento que nunca se dictó**
 
 ### 66. 🥇🥇🥇 **La prelación invertida: en NA la interfaz del producto gana al testamento; en EMEA ni el propio causante gana a la herencia — tendencia jurídica estructural**

@@ -4,6 +4,58 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 2026-12-24 — pass cycle 62: **el plano de EL AGENTE QUE JUEGA POR TI CON TU PERMISO** — ★★★ **POR TERCER PASE CONSECUTIVO LA DEFENSA DEL PLANO NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO — PERO ESTA VEZ NO LA ESCRIBIÓ NADIE, Y ESO ES UN RESULTADO DISTINTO**
+
+### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **undécima vez consecutiva**
+
+Sobre `compose/predictions_cycle62.md`, **6.898 B, `sha256₁₂ 4d28f08868cf`**,
+commit `093cbb8`, **sellado antes de la primera búsqueda** y comparado por `cmp`
+contra la copia guardada fuera del repo al cierre. **15 filas falsables, tres de
+ellas de REPRODUCCIÓN** (`P1 P2 P3`). **El puntero de rotación se empujó ANTES de
+investigar, 16.ª vez consecutiva.**
+
+### 🥇🥇🥇 Lo nuevo de la semana — **dos altas reales, y se dice que son dos**
+
+| Repo | Licencia (bytes) | ★ | Rama | Último push | Nota |
+| --- | --- | --- | --- | --- | --- |
+| [kwai/DouZero](https://github.com/kwai/DouZero) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | 4.710 | `main` | 2024-06-26 | 🆕 **ALTA.** ICML 2021. El agente que juega, en su forma literal: Dou Dizhu por auto-juego |
+| [datamllab/rlcard](https://github.com/datamllab/rlcard) | ✅ **MIT** (`LICENSE.md`, 1.075 B, `a270d6a262d5`) | 3.599 | 🔴 `master` | 2024-06-26 | 🆕 **ALTA.** Bots para 6 juegos de cartas. 🔴 **Su licencia no tiene línea de título** |
+| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | **6.777** | `main` | **2026-12-23** | 🥇 **+172 % desde el 2026-10-26** (2.486 → 6.777). Los 11.357 B **reproducen** lo publicado entonces |
+
+🔴 **El sobre predijo «5 de 5 altas nuevas serán MIT o Apache-2.0» y sólo había DOS
+agentes que mereciesen fila. Dos de dos son permisivos.** Rellenar a cinco habría
+sido el defecto que esta KB lleva 57 cycles cazando en fuentes ajenas. **`P8`
+cuenta como NO ALCANZADA en su forma, ACERTADA en su fondo, y se dice así.**
+
+### 🥇🥇 Lo que de verdad cambió esta semana no es un repo: es que **el daño del plano tiene nombres propios y fechas**
+
+- **Call of Duty / RICOCHET** baneó a un *streamer* tetrapléjico por un
+  **QuadStick**, tratado como dispositivo de terceros. **Revertido**; Activision
+  dijo que buscaría qué parte del montaje lo disparó.
+- **ARC Raiders** (Embark) baneó a jugadores con mandos de accesibilidad — **al
+  menos uno de forma PERMANENTE**, por «violación del código de conducta».
+- Señalados también: seguimiento ocular, órdenes por voz «parecidas a macros» y
+  remapeadores de entrada. **La carga de la prueba recae en el expulsado.**
+- 📌 **`nProtect GameGuard` ya excluía a jugadores con discapacidad en 2009.**
+  Diecisiete años del mismo fallo.
+
+🥇 **Y la distinción que lo resolvería —*hardware que SUSTITUYE UN MOVIMIENTO
+FÍSICO* frente a *software que DECIDE POR EL JUGADOR*— está escrita en una guía de
+juego limpio y en ninguna norma de ninguna de las cuatro regiones.**
+
+### 🔵 Señal de licencia que un estudio debe leer antes de adoptar
+
+- 🔴 **[minerllabs/minerl](https://github.com/minerllabs/minerl)**: API
+  `NOASSERTION`, **bytes `Attribution-NonCommercial-ShareAlike 4.0`** (20.850 B,
+  `e66c269d4819`). **NO ADOPTABLE.** El badge vacío es la trampa: no dice «libre»,
+  dice «no puedo asegurarlo».
+- ⚠️ **[Farama-Foundation/ViZDoom](https://github.com/Farama-Foundation/ViZDoom)**:
+  API `NOASSERTION` y **ningún fichero de licencia en la raíz** (8 nombres
+  probados), pese a 2.116 ★ y empuje del **2026-12-23**.
+- ⚠️ **`Unity-Technologies/ml-agents`**: API `NOASSERTION`, y los 572 B que sí hay
+  son un **AVISO** («Licensed under the Apache License, Version 2.0»), **no el
+  texto**. **19.971 ★ y el tier dominante de la industria.**
+
 ## 🆕 2026-12-24 — pass cycle 61: **el plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO** — ★★★ **POR SEGUNDO PASE CONSECUTIVO, LA DEFENSA DEL PLANO EXISTE EN OPEN SOURCE Y NO LA ESCRIBIÓ LA INDUSTRIA DEL VIDEOJUEGO. EL CYCLE 60 LA ENCONTRÓ EN LA COMUNIDAD CTF; ESTE PASE, EN LA DEL ALMACENAMIENTO CIFRADO. DOS INSTANCIAS YA NO SON ANÉCDOTA: SON UNA LEY DE BÚSQUEDA**
 
 ### ✅ Nota de protocolo, PRIMERO — sellado antes de medir, **décima vez consecutiva**

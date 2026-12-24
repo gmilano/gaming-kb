@@ -4,6 +4,38 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🆕 2026-12-24 — pass cycle 62: **el plano del agente que juega por ti** — ★★★ **EL TIER ABIERTO TIENE EL AGENTE Y NO TIENE SU PERMISO: `disable_time`×4, `DeleteAccount`, `ExportAccount` — Y `on_behalf`, `delegat`, `automation`, `is_bot`, `agent_play` = 0 EN LOS MISMOS FICHEROS**
+
+### 🥇🥇 Lo nuevo de esta semana, verificado con fecha de último push
+
+| Repo | Licencia (bytes) | ★ | Rama | Último push | Nota |
+| --- | --- | --- | --- | --- | --- |
+| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | **6.777** | `main` | **2026-12-23** | 🥇 **+172 % en 8 semanas** (2.486 → 6.777) |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | **38.597** | `main` | **2026-12-23** | Identidad. 🔴 `delegat`/`on_behalf` = **0** en `UserRepresentation.java` |
+| [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 **GPL-3.0** (35.149 B, `3972dc9744f6`) | 1.844 | 🔴 **`2.0`** | **2026-12-23** | El detector. **Copyleft: no se enlaza, se lee como especificación** |
+| [Farama-Foundation/ViZDoom](https://github.com/Farama-Foundation/ViZDoom) | ⚠️ **sin fichero de licencia en la raíz** | 2.116 | `main` | **2026-12-23** | Empujado hoy-1 y **sigue sin licencia legible** |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** (1.104 B, `7dacaa9772e8`) | 12.940 | `main` | **2026-12-22** | El estándar de entornos |
+| [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** (1.149 B, `b0435e3b3e4e`) | **122.656** | 🔴 `master` | **2026-12-22** | 🔴 **Su licencia no tiene línea de título**: rompía la escalera `67-L1` |
+| [google-deepmind/open_spiel](https://github.com/google-deepmind/open_spiel) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 5.682 | 🔴 `master` | **2026-12-17** | Entornos de teoría de juegos |
+
+### 📐 `P13` ACERTADA por **9.º pase consecutivo**: pedir la rama evita un error
+
+**8 de 15 repos medidos NO usan `main`**: `godot`, `nakama`, `open_spiel`,
+`rlcard` → `master`; `ml-agents`, `erpnext` → `develop`; `minerl` → `dev`;
+🥇 **`GrimAnticheat/Grim` → `2.0`**, que no es ni `main` ni `master` ni `develop`.
+📌 **Leer `/main/` a ciegas habría dado 404 en ocho direcciones vivas.**
+
+### 🔴 El censo del objeto falló por DOMINIO, como estaba predicho (`P11`)
+
+Cuatro consultas de repositorios sobre el objeto del plano
+(`game agent automation play stars:>300`, `accessibility input assistive
+stars:>150`, `input remapping accessibility controller stars:>200`,
+`LLM agent benchmark games stars:>600`) devolvieron **tres vacías y una con un solo
+resultado fuera de dominio** (`jettbrains/-L-`, GPL-3.0, 181 ★, último empuje
+**2021-08-18**). 🥇 **No es que la consulta fuese mala: es que el tier abierto de
+entrada asistiva no es alcanzable por consulta de repositorios.** Gap declarado
+`2062-G6`, no silencio.
+
 ## 🆕 2026-12-24 — pass cycle 61: **el plano de la cuenta que sobrevive a su dueño** — ★★★ **EL TIER ABIERTO DE JUEGO TIENE TODAS LAS PRIMITIVAS Y NO TIENE EL ESTADO: `disable_time` ×4, `DeleteAccount`, `ExportAccount` — Y `deceased` = 0, `memorial` = 0, `recover` = 0 EN EL MISMO FICHERO**
 
 ### 🥇🥇 Lo nuevo de esta semana, verificado con fecha de último push

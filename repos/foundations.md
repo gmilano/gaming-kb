@@ -4,6 +4,73 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🏆 Pass 2026-12-24 (cycle 62) — fundaciones del **plano del agente que juega por ti**: motor → backend de cuenta → identidad → entorno de agente → emparejamiento → detector
+
+### 🧱 Las fundaciones — **licencia leída POR BYTES con la escalera v2**, 10 repos, canal doble (`ls-remote --symref` + `raw.githubusercontent`)
+
+| # | Eslabón | Repo | Licencia (bytes) | ★ | Rama | Vía del peldaño |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Motor** | [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** (1.149 B, `b0435e3b3e4e`) | **122.656** | 🔴 `master` | 🔴 **cláusula** — no tiene título |
+| 2 | **Backend de cuenta y sesión** | [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 13.934 | 🔴 `master` | título |
+| 3 | **Identidad de empresa** | [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | **38.597** | `main` | título |
+| 4 | **Entorno de agente** | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** (1.104 B, `7dacaa9772e8`) | 12.940 | `main` | título |
+| 5 | **Teoría de juegos / RL** | [google-deepmind/open_spiel](https://github.com/google-deepmind/open_spiel) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 5.682 | 🔴 `master` | título |
+| 6 | **Toolkit de IA de juego** | [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | ⚠️ **Apache-2.0 por AVISO** (572 B, `21169a6cd5de`) | **19.971** | 🔴 `develop` | cláusula; **`completo=False`** |
+| 7 | **Emparejamiento** | [googleforgames/open-match](https://github.com/googleforgames/open-match) | ✅ **Apache-2.0** (11.345 B, `ae990e18adda`) | 3.428 | `main` | título |
+| 8 | **Detector (anti-trampa)** | [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 **GPL-3.0** (35.149 B, `3972dc9744f6`) | 1.844 | 🔴 **`2.0`** | título |
+| 9 | **Navegación** | [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | ⚠️ **Zlib por API; ningún fichero en la raíz** | 8.905 | `main` | — |
+| 10 | **Agente que juega** | [kwai/DouZero](https://github.com/kwai/DouZero) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | 4.710 | `main` | título |
+
+**10 filas, 10 repos reales, 10 direcciones verificadas.** `★` y rama por
+`search/repositories`; bytes por `raw`. **Medido 2026-12-24.**
+
+### 🥇🥇🥇 `62-L2` — **LA LEY DE UN BYTE DE ESTA FLOTA TIENE DOS CAUSAS DISTINTAS, Y HASTA HOY SE LAS TRATABA COMO UNA**
+
+Tres licencias de esta KB tienen **dos formas de bytes** que difieren en **uno**.
+Se venía diciendo «es el salto de línea final». **Medido: es verdad en dos de las
+tres, y en la tercera es otra cosa.**
+
+| Licencia | Las dos formas | Dónde está el byte | **CAUSA** |
+| --- | --- | --- | --- |
+| **MIT** (cuerpo recortado) | 1.022 / 1.023 B | salto de línea **FINAL** | 🔧 **INSTRUMENTO**: depende de si el corte hace `rstrip('\n')` |
+| **GPL-3.0** | 35.148 / 35.149 B | salto de línea **FINAL** | 🔧 **INSTRUMENTO**: `$(...)` de shell **se come el `\n` final** |
+| **Apache-2.0** | 11.357 / 11.358 B | 🥇 **offset 0 — salto de línea INICIAL** | 🌍 **DESPLIEGUE**: los ficheros **difieren de verdad** |
+
+- **MIT.** El `cycle 54` publicó **1.022**, el `cycle 55` **1.023**, y el `cycle 61`
+  declaró que el 1.023 lo fabricaba un defecto de la sonda (`The MIT License` sin
+  recortar) y lo «corrigió» a 1.022. 🔁 **Reproducido este pase con el recorte
+  corregido sobre los seis mismos handles: el recorte NO es el discriminante.**
+  Con el recorte corregido, `join+lstrip` da **1.023 B / `f9c4c77baa38`** y
+  `join+lstrip+rstrip('\n')` da **1.022 B / `21a2121221d2`**, los dos **5/6** con
+  el mismo disidente (`teijo/jquery-bracket`). 🥇 **El valor del `cycle 61`
+  REPRODUCE EXACTAMENTE — y su CAUSA era falsa. Número correcto, diagnóstico
+  equivocado.**
+- **GPL-3.0.** `enterprise` 67 publicó **35.148 B / `8b1ba204bb69`** para
+  `frappe/erpnext`. El fichero crudo mide **35.149 B / `3972dc9744f6`** en
+  `develop` **y** en `version-15`, y **`GrimAnticheat/Grim` da el par idéntico**:
+  dos testigos independientes. **35.148/`8b1ba204bb69` es exactamente el fichero
+  SIN su `\n` final** — es decir, el valor de `enterprise` es correcto **sobre otro
+  objeto**: lo que deja una sustitución de comandos del shell.
+- **Apache-2.0.** `11.357` y `11.358` **no se reducen una a otra por el final**:
+  las dos terminan en un solo `\n` y `cmp` las separa en **char 1, line 1**. Son
+  **dos textos desplegados distintos**, y hay **un tercero** (`11.345`, open-match).
+
+🔑 **Consecuencia operativa, y es la que importa: UNA COMPARACIÓN POR IGUALDAD DE
+BYTES NO ES UN TEST DE IDENTIDAD DE LICENCIA.** Hay que comparar contra el
+**CONJUNTO** de formas conocidas y **anotar** la forma inédita en vez de descartar
+el repo. Implementado en `forma_conocida()` de la escalera v2.
+
+### 🔵 `62-L3` — **autocorrección declarada antes de publicar**
+
+La primera verificación de `datamllab/rlcard` dio **404 tres veces seguidas** sobre
+`raw.../master/LICENSE` y estuvo a punto de publicarse como «canal inestable»,
+precedente que esta KB ya tenía del `cycle 61` (`search/code` devolviendo 0 donde
+había devuelto 1.837). 🔴 **Era un error mío, no del canal: el fichero está en
+`LICENSE.md` y la sonda lo había dicho correctamente desde el principio.** Probados
+los **8 nombres candidatos**, sólo `LICENSE.md` responde 200 (1.075 B). 📌 **La
+lección es la del `cycle 61` invertida: antes de culpar al canal, hay que releer lo
+que la propia sonda ya había escrito.**
+
 ## 🏆 Pass 2026-12-24 (cycle 61) — fundaciones del **plano de la cuenta que sobrevive a su dueño**: motor → backend de sesión → identidad → designación revocable → entrega acotada → cola de revisión humana
 
 ### 🧱 Las fundaciones — **licencia leída POR BYTES**, 10 repos, canal doble (`search/repositories` + `ls-remote --symref`)

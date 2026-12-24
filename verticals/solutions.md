@@ -4,6 +4,51 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🏆 Pass 2026-12-24 (cycle 62) — el tier de **plataforma que puede DECLARAR que una máquina conduce la cuenta con permiso del titular**: seis zonas de aterrizaje alojables, **y ninguna de las seis tiene el estado**
+
+| Plataforma | Licencia (bytes) | ★ | ¿Tiene estado de delegación autorizada? | Zona de aterrizaje |
+| --- | --- | --- | --- | --- |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 13.934 | 🔴 **NO** (`on_behalf`, `delegat`, `automation`, `is_bot`, `agent_play` = **0**), pero **sí las primitivas**: `disable_time`×4, `ExportAccount`, `DeleteAccount` | Backend de juego. **Aquí se construye** |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | **38.597** | 🔴 **NO** en `UserRepresentation.java` (8.286 B, `a6beccbca2d7`) | Identidad de empresa. **Aquí se firma la atestación** |
+| [googleforgames/open-match](https://github.com/googleforgames/open-match) | ✅ **Apache-2.0** (11.345 B, `ae990e18adda`) | 3.428 | 🔴 **NO** | Emparejamiento. **Aquí importa: separar colas asistidas de competitivas** |
+| [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | 🔴 **GPL-3.0** (35.149 B, `3972dc9744f6`) | 1.844 | 🔴 **NO** — y es **el que castiga** | Anti-trampa. **Se lee como especificación, NO se enlaza** |
+| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | **6.777** | 🔴 **NO** (no es su problema) | Estudio de un desarrollador con IA. **Aquí se prototipa** |
+| [godotengine/godot](https://github.com/godotengine/godot) | ✅ **MIT** (1.149 B, `b0435e3b3e4e`) | **122.656** | 🔴 **NO** | Motor. **Aquí vive el remapeo de entrada** |
+
+**Seis filas, seis plataformas reales, seis direcciones verificadas el 2026-12-24.**
+
+### 🥇🥇 La frontera de licencia del tier, y cae justo donde duele
+
+**Cinco de las seis son permisivas (MIT/Apache-2.0) y se pueden alojar,
+modificar y cerrar. La sexta —el DETECTOR— es GPL-3.0.**
+
+🔑 **Es el mismo patrón que el `cycle 61` midió en el pago del torneo, con otro
+objeto: lo que el estudio puede ADOPTAR es permisivo, y lo que el estudio
+necesitaría MODIFICAR para resolver el plano es copyleft.** Un anti-trampa que
+reconozca entrada asistiva hay que **construirlo**, no derivarlo de `Grim`: su
+GPL-3.0 obliga a liberar el derivado, y un anti-trampa cuyo código es público es
+un anti-trampa resuelto para el tramposo. 🥇 **Esa contradicción —el detector debe
+ser secreto y el único detector abierto es copyleft— explica por qué el tier
+comercial de anti-trampa no tiene competencia abierta.**
+
+### 🔵 Lo que un estudio puede alojar hoy, por capa
+
+- **Entrada y remapeo** → **Godot** (MIT). La capa donde el jugador declara su
+  dispositivo. **Es también la capa que NINGUNA norma de accesibilidad alcanza.**
+- **Estado de cuenta y sesión** → **Nakama** (Apache-2.0). Donde falta el
+  `delegation_state`; las primitivas ya están.
+- **Atestación firmada** → **Keycloak** (Apache-2.0). Donde se emite *«esta sesión
+  está declarada asistiva por el titular, con alcance y caducidad»*.
+- **Colas** → **Open Match** (Apache-2.0). Donde se separa lo asistido de lo
+  competitivo **sin expulsar a nadie** — que es la salida que los dos baneos
+  documentados no tuvieron.
+- **Detección** → **Grim** (GPL-3.0), **sólo como especificación legible**.
+
+⚠️ **Y lo que NO se puede alojar:** la herramienta más citada del dominio
+(**Cephable**) es **propietaria**. Su afirmación de que habla directamente con el
+juego en vez de emular un mando —y que por eso no cae en la ruta de detección— es
+**afirmación de proveedor, no evidencia independiente**, y se publica como tal.
+
 ## 🏆 Pass 2026-12-24 (cycle 61) — el tier de **plataforma que decide qué pasa con la cuenta cuando el titular muere**: cinco zonas de aterrizaje alojables, **y la única que resuelve el problema no es de videojuego**
 
 | Plataforma | Licencia (bytes) | ★ | ¿Tiene estado de fallecimiento? | Zona de aterrizaje |

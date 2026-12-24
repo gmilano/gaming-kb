@@ -4,6 +4,56 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🔴 Lo que cambió — pass cycle 62 (2026-12-24): **el plano de EL AGENTE QUE JUEGA POR TI CON TU PERMISO es el PRIMERO de esta KB en que North America y EMEA CONVERGEN, y convergen en NO ESCRIBIR el deber donde el plano ocurre**
+
+### 📋 El mapa, por región — dónde para el deber de accesibilidad y quién castiga la automatización
+
+| Región | Gancho | ¿Alcanza los MANDOS? | Quién castiga que una máquina juegue tu cuenta | Estado |
+| --- | --- | --- | --- | --- |
+| 🇺🇸 **North America** | **CVAA** (47 U.S.C.; exención FCC vencida **2018-12-31**) | ❌ **No.** Sólo *Advanced Communications Services*: chat de texto/voz y sus menús | **El EULA**, y la jurisprudencia de bots (*MDY v. Blizzard*) | ✅ **EN VIGOR** desde 2019-01-01 |
+| 🇪🇺 **EMEA** | **EAA**, Directiva **(UE) 2019/882** + **EN 301 549** | ❌ **No.** La directiva **no nombra el videojuego**; la lectura IGDA la acota a texto y chat | **El EULA**, y el **BGH alemán** vía competencia desleal | ✅ **APLICABLE** desde 2025-06-28 |
+| 🌏 **APAC** | **Game Industry Promotion Act** (Corea, reformada) | ❌ No es una norma de accesibilidad | 🥇 **LA ÚNICA LEY PENAL DEL PLANO**: criminaliza el *boosting* **comercial** | ✅ **EN VIGOR** |
+| 🌎 **LATAM** | **Lei 14.852/2024** (Marco Legal), reglamentada **10-2026** | 🥇 **LO MÁS CERCA QUE LLEGA NADIE**: pide accesibilidad también en los **mecanismos de protección y seguridad** | **El EULA**; sin estatuto específico | ✅ **REGLAMENTADA**, con «sempre que possível» |
+| 🌐 **Global** | — | — | El EULA, en las cuatro regiones | — |
+
+### 🥇🥇🥇 El hallazgo que ordena el pase: **el deber se escribió para el CHAT y el plano ocurre en los MANDOS**
+
+Doce cycles midiendo estas cuatro regiones habían dado siempre divergencia. Es el
+**primer pase en que NA y EMEA coinciden**, y coinciden en la frontera: **las dos
+ponen el deber de accesibilidad en la capa de COMUNICACIÓN y ninguna lo lleva a la
+JUGABILIDAD.** El agente que juega por ti no está en el chat.
+
+🔑 **Para una conversación de cliente eso se dice en una frase: hoy, en NA y EMEA,
+hacer accesible el chat es OBLIGATORIO y hacer accesibles los MANDOS es
+VOLUNTARIO — y es en los mandos donde el anti-trampa está expulsando gente.**
+
+### 🔴 Y el daño ya es medible, con nombre y fecha
+
+El anti-trampa expulsa a quien usa la ayuda técnica, y **ningún deber de
+accesibilidad alcanza a impedirlo**: **Call of Duty/RICOCHET** baneó a un
+*streamer* tetrapléjico por un **QuadStick** (revertido después); **ARC Raiders**
+baneó —al menos un caso **permanente**— a jugadores con mandos de accesibilidad.
+También constan señalados seguimiento ocular, órdenes por voz y remapeadores.
+📌 **Y `nProtect GameGuard` ya dejaba fuera a jugadores con discapacidad en 2009:
+el fallo lleva diecisiete años reapareciendo sin que ninguna región lo nombre.**
+
+### 🥇🥇 La categoría que falta, y quién la escribió
+
+La única formulación operativa de la frontera —**hardware que SUSTITUYE UN
+MOVIMIENTO FÍSICO** frente a **software que TOMA LAS DECISIONES POR EL JUGADOR**—
+está en una guía de juego limpio, **no en ninguna norma de ninguna de las cuatro
+regiones.** 🥇 **Es implementable mañana, no la exige nadie, y no la reconoce
+nadie: el estudio que la implemente no obtiene con ella ninguna protección
+jurídica, sólo un producto mejor.** Ésa es la oportunidad y también su límite.
+
+### 🔵 Nota de método, dicha por delante
+
+⚠️ **El informe «State of AI in Gaming 2026» de KPMG/UNLV (83 empresas) es un
+*benchmark* de *gambling*, no de videojuego.** Esta KB ya lo etiquetaba así desde
+el cycle 61 y **se vuelve a confirmar**: sus cifras (80 % usa IA generativa, 1 de
+cada 5 obtiene retorno, agentic AI limitada por *compliance* y seguridad del
+jugador) describen el casino, no el estudio. Se citan **sólo** donde el texto lo dice.
+
 ## 🔴 Lo que cambió — pass cycle 61 (2026-12-24): **el plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO es el primero de esta KB en que las dos regiones que legislan ponen cosas OPUESTAS en la cima de la jerarquía, y el primero en que DOS regiones delegan su gancho primario en un instrumento que no consta dictado**
 
 ### 📋 El mapa, por región — quién manda en lo alto y sobre qué objeto
@@ -1432,6 +1482,49 @@ construirla son permisivas.
 
 ### North America
 
+#### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la región con el deber EN VIGOR desde hace siete años, y el deber se detiene justo antes del plano**
+
+**Lo que distingue a NA:** es la única región con una obligación de accesibilidad
+en videojuego **ya exigible y con agencia federal que la aplica** — y es también
+la que deja **constancia expresa de dónde se detiene**.
+
+- **CVAA.** La FCC dejó **vencer la última exención de clase del software de
+  videojuego el 2018-12-31** y anunció que no concedería más. Los juegos
+  publicados **desde el 2019-01-01** deben cumplir.
+- 🔴 **Ámbito: *Advanced Communications Services*** — el chat de texto y de voz
+  del juego y **los menús para llegar a ellos**. **No alcanza la jugabilidad.**
+- **La aplica la FCC**, no un régimen de discriminación general.
+- Una **mejora sustancial** de un juego existente **vuelve a disparar** la
+  obligación.
+- Si hacer accesibles las funciones de comunicación **no es «achievable»**, la FCC
+  puede conceder **exención individual** por juego.
+
+🥇 **El negocio está en el límite escrito.** Un estudio que cumple CVAA al pie de
+la letra tiene **el chat accesible y los mandos sin tocar** — y es en los mandos
+donde RICOCHET baneó al jugador del QuadStick. **La conformidad está intacta y el
+jugador está fuera. Las dos cosas a la vez, y ninguna fuente secundaria leída este
+pase pone las dos frases juntas.**
+
+🔴 **Y la automatización la castiga el contrato, no la ley:** el precedente
+estadounidense sobre bots de juego es **MDY Industries v. Blizzard** (el bot
+*Glider*), es decir, **incumplimiento de licencia**, no una norma sobre quién
+puede mover tu personaje. Donde el legislador sí ha entrado este año es en la
+publicidad de apuestas: el **GAME Act** (bipartidista) prohibiría dirigir anuncios
+de *gambling* con algoritmos o IA. **Nada de eso toca al agente que juega.**
+
+⚠️ **Clima regulatorio medido:** la mayoría de los reguladores estadounidenses
+encuestados **no cree que la industria pueda autorregular su uso de la IA**
+(58,1 % de los reguladores en desacuerdo con la autogestión responsable, según el
+*benchmark* de **gambling** de KPMG/UNLV — etiquetado como tal).
+
+**🎯 Oportunidad Globant — NA.** La zona de aterrizaje es **el camino declarado de
+automatización asistiva**: hoy no lo exige nadie y tampoco lo prohíbe nadie. Un
+estudio norteamericano puede diferenciarse con una **ruta de entrada asistida
+declarada y auditada** —que el anti-trampa reconozca en vez de castigar— y con la
+**cola de apelación** que hoy recae sobre el jugador expulsado. Se vende como
+reducción de riesgo reputacional, que es el riesgo que esta región ya ha
+materializado dos veces con nombre propio.
+
 #### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **la región donde la UI del estudio está por ENCIMA del testamento, con dos condiciones que nadie cita**
 
 **Lo que distingue a NA:** es la única región medida donde **el instrumento legal
@@ -2541,6 +2634,57 @@ política, y una definición se enmienda en una sesión legislativa.**
 (`ilga.gov` quedó fuera de los dominios permitidos de esta sesión, `ENOTFOUND`).
 Cita de fuente secundaria especializada, no lectura. **Hueco `2058g-G1`.**
 ### EMEA
+
+#### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la única región donde la PLATAFORMA entra en ámbito — y la única cuyo texto primario sigue sin poder leerse (35.º pase)**
+
+**Lo que distingue a EMEA:** el deber no se dirige sólo al juego, sino
+**probablemente a la plataforma que lo ejecuta**.
+
+- **EAA — Directiva (UE) 2019/882**, aplicable desde el **2025-06-28**.
+- **EN 301 549** es la norma armonizada citada en el *Official Journal*: confiere
+  **presunción de conformidad**. Versión **V4.1.1** publicada hacia **2026-09**.
+- 🔴 **La directiva NO nombra el videojuego en ningún sitio**, y tampoco lo exime.
+  La lectura del *Game Accessibility SIG* de la **IGDA** acota las obligaciones
+  **al texto en juego y al chat de voz o vídeo**.
+- 🥇 **Pero el análisis de Player Research sitúa en ámbito a las consolas, los
+  lanzadores de PC y sus sistemas operativos subyacentes.** Ésa es la diferencia
+  con NA: allí el deber recae sobre el servicio de comunicación del juego; aquí
+  **alcanza la capa que posee la entrada del dispositivo**.
+
+🔑 **Y la entrada del dispositivo es exactamente donde vive el plano.** Si la
+consola y el lanzador están en ámbito, **el remapeo de entrada accesible es un
+problema de plataforma, no de juego** — y la plataforma es quien puede
+distinguir hardware asistivo de automatización, porque es quien ve el dispositivo.
+
+**Lo que SÍ llegó este año y sí es exigible:** las obligaciones de transparencia
+del **Reglamento de IA** son **aplicables desde el 2026-08-02** y alcanzan a los
+**NPC**: al jugador hay que decirle **cuándo está hablando con una IA**.
+📌 **Obsérvese la asimetría: la UE obliga a declarar la IA que te HABLA y no dice
+nada de la IA que te JUEGA.**
+
+🔴 **La automatización la castiga la competencia desleal:** el **BGH alemán**
+resolvió que distribuir *software* de bots (**Honorbuddy**) interfiere en las
+condiciones equitativas de juego y es incompatible con las condiciones de Blizzard
+y con la **UWG**. 🥇 **Es la decisión más fuerte del mundo medido contra el bot —
+y va contra QUIEN LO DISTRIBUYE, nunca contra quien lo necesita.** El jugador con
+discapacidad que compra una herramienta asistiva comercial queda, por la forma del
+fallo, **del lado del distribuidor**.
+
+⚠️ **`2062-G1` — `eur-lex.europa.eu` INALCANZABLE por 35.º pase consecutivo**
+(`connect_rejected`, 403 del proxy). **El texto de la EAA y de EN 301 549 no se ha
+leído en primario**: todo lo anterior viene de comentario secundario y de la ficha
+de ETSI. ⚠️ **`2062-G5`: las fuentes discrepan sobre la fecha de V4.1.1** (una dice
+«2026» a secas, otra «principios de septiembre de 2026»); el documento de ETSI
+lleva fecha **2026-09**. **No se cierra ninguna de las dos.**
+
+**🎯 Oportunidad Globant — EMEA.** Es la **única región donde el trabajo se vende a
+la PLATAFORMA**: consola, lanzador y SO. La pieza es un **servicio de perfil de
+entrada accesible a nivel de plataforma**, con atestación firmada que el juego
+pueda consultar — de modo que el anti-trampa reciba *«esta entrada está declarada
+como asistiva por la plataforma»* en vez de deducirlo. 🥇 **Vendido a la
+plataforma, resuelve el problema de todos sus juegos a la vez; vendido al estudio,
+hay que resolverlo juego a juego.** Y la presunción de conformidad de EN 301 549
+da el argumento comercial.
 
 #### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **el derecho más detallado del mundo, con SUELO contra la voluntad del propio causante — y su reglamento no consta dictado**
 
@@ -3847,6 +3991,55 @@ residual.** Aquí las tres están medidas.
 caso**: lo anterior es el marco de la Unión, **no el veredicto de ningún Estado
 miembro**. Hueco declarado, no rellenado.
 ### APAC
+
+#### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la única región del mundo con LEY PENAL sobre que otro juegue tu cuenta — y castiga el MERCADO, nunca el acto**
+
+**Lo que distingue a APAC:** es la única de las cuatro regiones donde que un
+tercero —o una máquina— juegue la cuenta de otro **puede ser delito**.
+
+- 🥇 **Corea del Sur** reformó la **Game Industry Promotion Act** para
+  **criminalizar los servicios de *boosting***. Alcanza a **personas y
+  organizaciones que operan servicios de boosting con ánimo de lucro comercial**,
+  y **no** al amigo que ayuda a un amigo. ⚠️ Se reconoce que **la aplicación sigue
+  siendo difícil**.
+- **China** **no tiene estatuto específico de *boosting***, pero **los tribunales
+  han perseguido casos por la vía penal general**.
+- **China — régimen de menores:** registro con **nombre real** obligatorio y
+  sistema **antiadicción de la NPPA**; las empresas no pueden servir a usuarios no
+  registrados. La versión más estricta medida limita a los menores de 18 a la
+  franja **20:00–21:00 los viernes, sábados, domingos y festivos**. ⚠️ Las fuentes
+  **discrepan** entre esa franja y una prohibición de 22:00 a 08:00: describen
+  **versiones distintas de la norma** y la mayoría son de **2019-2021**.
+
+🔑 **La asimetría que define la región: Corea criminaliza VENDER el servicio y no
+dice nada sobre DELEGAR el mando.** El jugador con discapacidad que paga a un
+tercero para que le suba de nivel **contrata un delito**; el que usa un agente de
+software para lo mismo **no está en ninguna norma**. 🥇 **Es la única región que
+escribe el verbo, y lo escribe sobre el comercio, no sobre el acto.**
+
+🔴 **Y la regulación es aquí el freno declarado de la propia IA:** el análisis
+sectorial señala el **mosaico regulatorio de los grandes mercados APAC**
+—aprobaciones de juego, límites de monetización, reglas de juego juvenil— como
+**el mayor obstáculo estructural**, con la fragmentación de datos y las normas de
+privacidad limitando además la adopción. **La región que más deprisa fabrica IA de
+juego es la que más fricción pone a desplegarla.**
+
+⚠️ **`2062-G2`:** la reforma coreana llega **sólo por comentario secundario**; **no
+se ha localizado el numeral del artículo ni la fecha de entrada en vigor**.
+⚠️ **`2062-G3`:** **el art. 127 del Código Civil chino** (propiedad virtual en red)
+**no se ha confirmado en primario**: las búsquedas devolvieron material de
+2019-2021 y ninguna fuente lo citó. **El sobre predijo que China sería el único
+gancho primario y la predicción se cumple en forma DÉBIL: el gancho existe pero no
+se ha leído.**
+
+**🎯 Oportunidad Globant — APAC.** La pieza vendible es **cumplimiento**: un
+estudio coreano necesita **distinguir boosting comercial de ayuda legítima** porque
+la diferencia es penal, y hoy lo hace con heurísticas de anti-trampa que ya han
+demostrado confundir hardware asistivo con trampa. **Un clasificador de delegación
+con las dos salidas separadas —comercial / asistiva— es, en Corea y sólo en Corea,
+un producto con una ley detrás.** Para China, la zona es el **registro de nombre
+real + antiadicción**, donde la delegación de cuenta choca de frente con la
+verificación de identidad del jugador.
 
 #### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **la única región donde ya hay SENTENCIA sobre cuentas de juego, y su norma primaria es un REENVÍO**
 
@@ -5220,6 +5413,55 @@ es **de cumplimiento voluntario**. China: uso en I+D de videojuego al
 **enero de 2026**, el más estricto de los tres sobre el papel, y su cuota global
 de facturación cayó al **7,2 %**, mínimo desde 2020.
 ### LATAM
+
+#### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **la región que esta KB llamó «delgada» es la ÚNICA cuyo texto pide accesibilidad en los MECANISMOS DE PROTECCIÓN, que es lo más cerca que llega nadie del anti-trampa**
+
+**Lo que distingue a LATAM:** no tiene estatuto específico sobre el agente que
+juega —**ninguna región lo tiene**— pero **su redacción llega más adentro que la
+de NA y la de EMEA**.
+
+- **Brasil — Lei nº 14.852/2024**, el **Marco Legal da Indústria de Jogos
+  Eletrônicos**, **reglamentado en octubre de 2026** por decreto («Desenvolve
+  Gamers Brasil», que además crea la plataforma **Game Brasil**).
+- 🥇 **La reglamentación pide que las empresas adopten medidas técnicas para que
+  los *servicios, sistemas y comunidades oficiales* de los juegos tengan DISEÑO
+  UNIVERSAL y ACCESIBILIDAD** — y añade que, **«sempre que possível», la
+  accesibilidad esté también presente en los MECANISMOS DE PROTECCIÓN Y SEGURIDAD
+  dirigidos al público infantojuvenil.**
+- **ECA Digital — Lei nº 15.211/2025** añade obligaciones para desarrolladores.
+
+🔑 **«Mecanismos de protección y seguridad» es, en el vocabulario de esta KB, la
+capa del ANTI-TRAMPA.** NA se detuvo en el chat; EMEA no nombró el videojuego;
+**Brasil es la única de las cuatro cuyo texto pide que el mecanismo que PROTEGE sea
+él mismo accesible.** 🥇 **Es exactamente el defecto medido: un anti-trampa que
+expulsa al jugador del QuadStick es un mecanismo de protección NO accesible.**
+
+🔴 **Y aquí está su límite, dicho sin adornarlo: «sempre que possível».** Es una
+cláusula de esfuerzo, no un deber exigible, **y sólo para el público
+infantojuvenil** — no para el jugador adulto con discapacidad, que es el caso de
+los dos baneos documentados. **La redacción llega más adentro y la fuerza llega
+menos lejos.** Las dos cosas son verdad y se publican juntas.
+
+⚠️ **`2062-G4`:** **no se ha confirmado el número ni la fecha del decreto en el
+Diário Oficial da União**; las fuentes son prensa y material de `gov.br`, y **no
+dejan claro si la exigencia de accesibilidad está en el decreto o en otro acto**,
+ni cuál es el plazo ni quién fiscaliza. **No se cita el articulado.**
+
+📌 **Contexto de mercado, etiquetado:** el estudio **PGB Latam 2026** presentado en
+*gamescom latam* halló que los jugadores **están abiertos al uso de IA** en
+videojuegos, con reservas sobre despidos y pérdida de creatividad; el informe de
+**Bain 2026** (más de 5.300 jugadores) apunta a adolescentes, compra directa y
+personalización con IA. ⚠️ **El resto del material LATAM devuelto es de *iGaming*,
+no de videojuego** — incluida la afirmación de que LATAM lidera la adopción de IA
+para seguridad del jugador. **No se usa como dato de videojuego.**
+
+**🎯 Oportunidad Globant — LATAM.** Es la región donde **el argumento ya está
+escrito en la norma**: un estudio brasileño que quiera cumplir diseño universal
+«en los mecanismos de protección» necesita precisamente **un anti-trampa que
+reconozca entrada asistiva**. 🥇 **En NA y EMEA esa pieza hay que justificarla como
+riesgo reputacional; en Brasil se justifica citando la reglamentación.** La
+limitación —«sempre que possível», sólo infantojuvenil— es también el argumento
+para hacerlo ahora y barato, antes de que se endurezca.
 
 #### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **la única región del mundo cuyo texto NOMBRA la cuenta de videojuego, y es la única sin nada en vigor**
 
@@ -6690,6 +6932,58 @@ fecha de publicación (14 vs 15 de octubre)**. **Hueco `2058g-G3`.**
 detrás** en adopción de IA, y proyecta **+5,4 % de PIB regional para 2030** frente
 a **14,5 %** en Norteamérica.
 ### Global
+
+#### 🆕 Plano de EL AGENTE QUE JUEGA POR TI — pass cycle 62 (2026-12-24): **el tier abierto JUEGA pero NO DECLARA: tiene agentes que juegan en cantidad y CERO estado de cuenta para la delegación autorizada**
+
+**El hueco, medido con control positivo en el mismo fichero.** Ningún cero se
+publica sobre un fichero ausente ni sin control verde.
+
+| Fichero medido | Bytes, `sha256₁₂` | Control positivo (debe ser > 0) | El OBJETO del plano |
+| --- | --- | --- | --- |
+| `heroiclabs/nakama` → `server/core_account.go` | **32.916 B**, `faec09932f8c` | ✅ `disable_time`=**4** · `DeleteAccount`=1 · `ExportAccount`=1 · `account`=107 | 🔴 **TODO CERO** |
+| `heroiclabs/nakama` → `server/core_session.go` | **3.677 B**, `f5bb30b3374b` | ✅ `session`=25 · `account`=6 | 🔴 **TODO CERO** |
+| `keycloak/keycloak` → `UserRepresentation.java` | **8.286 B**, `a6beccbca2d7` | ✅ `account`=9 | 🔴 **TODO CERO** |
+
+**Tokens del objeto, cero en los tres:** `on_behalf` · `onbehalf` · `delegat` ·
+`automation` · `automated_play` · `bot_account` · `is_bot` · `agent_play` ·
+`assisted` · `macro` · `proxy_play`.
+
+🔁 **REPRODUCCIÓN:** los **32.916 B / `faec09932f8c`** de `core_account.go` y el
+`disable_time` **×4** **reproducen EXACTAMENTE** lo que publicó el `cycle 61`. El
+fichero no ha cambiado y la medición de hace un pase se sostiene.
+
+🔑 **La conclusión es la misma que el cycle 61 encontró para el fallecimiento, y
+por eso ya es una LEY de esta KB y no una anécdota: al backend de juego abierto no
+le falta BIBLIOTECA, le falta ESTADO.** Tiene con qué deshabilitar una cuenta,
+exportarla y borrarla; **no tiene cómo decir «esta sesión la conduce una máquina
+con permiso del titular»**. Y sin ese estado, **el anti-trampa no tiene nada que
+consultar**: por eso adivina, y por eso se equivoca.
+
+🥇 **Y el tier que SÍ existe es el contrario: agentes que juegan, siete filas
+reales** (`agents/top.md`) — `DouZero` juega al Dou Dizhu, `RLCard` a seis juegos
+de cartas, `GamingAgent` evalúa modelos **a través** de juegos. **La industria
+construyó el agente y no construyó su permiso.** Es la cuarta vez en esta KB que
+el mismo patrón aparece con otro objeto.
+
+⚠️ **`2062-G6` — GAP DECLARADO, NO SILENCIO.** Se buscó el tier abierto de
+**entrada asistiva / remapeo accesible** con cuatro consultas
+(`accessibility input assistive stars:>150`, `input remapping accessibility
+controller stars:>200`, y dos más) y **volvió esencialmente vacío**: un único
+resultado, `jettbrains/-L-` (GPL-3.0, 181 ★, **último empuje 2021-08-18**), que no
+es del dominio. 🔴 **No se concluye que no exista: se concluye que no es
+alcanzable por consulta de repositorios, y queda abierto.** La herramienta más
+citada del dominio (**Cephable**) es **propietaria**, y su afirmación de que
+habla directamente con el juego en vez de emular un mando **es una afirmación de
+proveedor, no evidencia independiente**.
+
+**🎯 Oportunidad Globant — Global.** La pieza es **el estado que falta**, y es
+pequeña: un `delegation_state` sobre las primitivas que Nakama ya tiene
+(`disable_time`, `ExportAccount`, `DeleteAccount`), con **titular, alcance,
+caducidad, revocación en todo momento y atestación consultable por el
+anti-trampa**. 🥇 **Quien lo construya una vez lo vende en las cuatro regiones,
+porque ninguna lo exige y las cuatro lo necesitan por motivos distintos:**
+reputación en NA, plataforma en EMEA, penal en Corea, reglamentación en Brasil.
+Receta concreta en `compose/patterns.md` (**Receta 226**).
 
 #### 🆕 Plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO — pass cycle 61 (2026-12-24): **el tier abierto de videojuego está VACÍO y el mecanismo completo existe fuera: lo escribió una app de almacenamiento cifrado**
 

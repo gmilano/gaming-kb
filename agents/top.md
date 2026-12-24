@@ -4,6 +4,122 @@ region: Global
 updated: 2026-12-24
 ---
 
+## 🔴 Lo más importante del pass 2026-12-24 (cycle 62): **el plano de EL AGENTE QUE JUEGA POR TI CON TU PERMISO** y la **37ª lección: LAS DOS REGIONES QUE ESCRIBEN EL DEBER DE ACCESIBILIDAD LO ESCRIBEN PARA EL CHAT Y NINGUNA LO ESCRIBE PARA LOS MANDOS**
+
+**El plano.** Tercer pase consecutivo sobre el mismo objeto —la cuenta— y el
+primero que invierte el eje. El `cycle 60` preguntó qué pasa cuando el dueño **no
+la juega**; el `cycle 61`, qué pasa cuando **no puede volver**; éste pregunta qué
+pasa cuando el dueño **está vivo, presente, y entrega el mando a una máquina**.
+
+### 🥇🥇🥇 LA LEY DEL PASS: **North America y EMEA CONVERGEN por primera vez en esta KB — y convergen en una OMISIÓN**
+
+Doce cycles midiendo regiones habían dado siempre lo mismo: NA y EMEA escriben
+cosas **opuestas** (el `cycle 61` las encontró poniendo cosas inversas en la cima
+de la jerarquía sucesoria). Este pase es **el primero en que coinciden**, y lo que
+comparten es dónde **dejan de escribir**.
+
+- 🇺🇸 **NA — CVAA.** La exención de la FCC para software de videojuego **venció el
+  2018-12-31** y la FCC dijo que no concedería más exenciones de clase: los juegos
+  publicados **desde el 2019-01-01** deben cumplir. 🔴 **Pero su ámbito son los
+  *Advanced Communications Services*: el chat de texto y voz del juego y los menús
+  para llegar a ellos. NO alcanza la JUGABILIDAD.**
+- 🇪🇺 **EMEA — EAA.** La Directiva **(UE) 2019/882** es aplicable desde el
+  **2025-06-28**, con **EN 301 549** como norma armonizada (presunción de
+  conformidad). 🔴 **La directiva no nombra el videojuego en ningún sitio**, y la
+  lectura del *Game Accessibility SIG* de la IGDA acota las obligaciones
+  **al texto en juego y al chat de voz o vídeo**.
+
+🔑 **Las dos regiones que legislan accesibilidad en videojuego ponen el deber en la
+CAPA DE COMUNICACIÓN. El agente que juega por ti no vive en el chat: vive en los
+MANDOS. No es un hueco de cobertura, es una CATEGORÍA QUE NO EXISTE.**
+
+### 🥇🥇🥇 Y el problema **ya está causando daño medible, en la dirección contraria a la que se esperaría**
+
+No es que falte el permiso: es que **el anti-trampa ya está expulsando a quien usa
+la ayuda técnica**, sin que ningún deber de accesibilidad alcance a impedirlo.
+
+- **Call of Duty / RICOCHET** baneó a un *streamer* tetrapléjico por usar un
+  **QuadStick**; el sistema lo trató como dispositivo de terceros. El baneo **se
+  revirtió** y Activision dijo que averiguaría qué parte del montaje lo disparó.
+- **ARC Raiders** (Embark Studios) baneó —en al menos un caso **de forma
+  permanente**, por «violación del código de conducta»— a jugadores con mandos de
+  accesibilidad; la explicación más probable publicada es que el anti-trampa
+  identificó mal un QuadStick.
+- También constan señalados: *software* de seguimiento ocular, herramientas de
+  órdenes por voz parecidas a macros, y remapeadores de entrada. **La carga de
+  probar la inocencia recae en el jugador expulsado.**
+- 📌 **Y no es nuevo:** ya en 2009 se documentó que **nProtect GameGuard** dejaba
+  fuera a jugadores con discapacidad. El fallo lleva **diecisiete años** reapareciendo.
+
+### 🥇🥇 La distinción que resuelve el plano existe — **y la escribió un blog de juego limpio, no un legislador**
+
+La única formulación operativa encontrada separa:
+
+> **el hardware asistivo que SUSTITUYE UN MOVIMIENTO FÍSICO** · de · **el software
+> que TOMA LAS DECISIONES POR EL JUGADOR**
+
+🥇 **Esa es exactamente la frontera del plano, y está escrita en una guía de
+*fair play*, no en una norma.** Es la línea que un estudio puede implementar
+mañana y que ninguna región le exige ni le reconoce. 🔴 **Mientras tanto la
+frontera que SÍ es oponible la traza el EULA, y el EULA la traza al revés: prohíbe
+la automatización sin distinguir quién la necesita.**
+
+### 🏆 El tier del plano — agentes que **JUEGAN**, licencia leída POR BYTES
+
+Canal doble: `git ls-remote --symref` (rama) + `raw.githubusercontent.com` (bytes),
+más `search/repositories` como canal de licencia declarada. **Medido 2026-12-24.**
+
+| # | Agente | Repo | Licencia (bytes) | ★ | Rama | Qué es, medido |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **ohmygame** | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | **6.777** | `main` | «Estudio de un solo desarrollador»: canvas de juego + *bring your own key*. 🥇 **+172 % desde el 2026-10-26** (2.486 → 6.777); empujado **2026-12-23** |
+| 2 | **DouZero** 🆕 | [kwai/DouZero](https://github.com/kwai/DouZero) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`) | 4.710 | `main` | ICML 2021. Agente que **juega al Dou Dizhu** por auto-juego profundo. **El agente que juega, en su forma más literal** |
+| 3 | **RLCard** 🆕 | [datamllab/rlcard](https://github.com/datamllab/rlcard) | ✅ **MIT** (`LICENSE.md`, 1.075 B, `a270d6a262d5`) | 3.599 | 🔴 `master` | Bots de IA para juegos de cartas: Blackjack, Leduc, Texas, Dou Dizhu, Mahjong, UNO. 🔴 **Su licencia NO tiene línea de título** (ver `62-L1`) |
+| 4 | **GamingAgent** | [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent) | ✅ **MIT** (1.065 B, `c2ce17ad74a5`) | 1.016 | `main` | ICLR 2026. Agentes LLM/VLM que juegan y **evaluación de modelos A TRAVÉS de juegos** |
+| 5 | **OpenSpiel** | [google-deepmind/open_spiel](https://github.com/google-deepmind/open_spiel) | ✅ **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 5.682 | 🔴 `master` | Entornos de juego para aprendizaje por refuerzo y teoría de juegos |
+| 6 | **ML-Agents** | [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) | ⚠️ **Apache-2.0 por AVISO** (572 B, `21169a6cd5de`) — **no es el texto** | **19.971** | 🔴 `develop` | El toolkit dominante de IA de juego. 🔴 **La API declara `NOASSERTION`** |
+| 7 | **Gymnasium** | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | ✅ **MIT** (1.104 B, `7dacaa9772e8`) | 12.940 | `main` | El estándar de entornos de agente. Empujado **2026-12-22** |
+
+**Son 7 filas reales y verificadas, de las cuales 2 son ALTAS NUEVAS de esta KB
+(`DouZero`, `RLCard`) y 5 re-medidas.** 📌 **No se rellenó a cinco altas: el sobre
+predijo «5 de 5 altas nuevas permisivas» y sólo había DOS agentes nuevos que
+mereciesen fila. Dos de dos son permisivos. Inventar tres habría sido el defecto
+que esta KB lleva 57 cycles cazando.**
+
+### 🔴 Dos trampas de licencia medidas, y la peligrosa es la del badge VACÍO
+
+| Repo | La API dice | Los BYTES dicen | Consecuencia para Globant |
+| --- | --- | --- | --- |
+| [minerllabs/minerl](https://github.com/minerllabs/minerl) | `NOASSERTION` | 🔴 **`Attribution-NonCommercial-ShareAlike 4.0`** (20.850 B, `e66c269d4819`) | 🔴 **NO ADOPTABLE.** El *benchmark* de agentes de Minecraft es **NO COMERCIAL** |
+| [Farama-Foundation/ViZDoom](https://github.com/Farama-Foundation/ViZDoom) | `NOASSERTION` | **Ningún fichero de licencia en la raíz** (8 nombres probados) | ⚠️ No adoptable sin aclaración, pese a 2.116 ★ y empuje del 2026-12-23 |
+
+🥇 **El badge vacío es el caso que muerde: quien se fía de `NOASSERTION` como «no
+consta licencia» adopta un NO COMERCIAL creyendo que no hay nada declarado.** La
+API no miente —dice que no puede asegurar— pero el que lee de prisa oye «libre».
+
+### 🔵 `62-L1` — **la escalera anclada al título (`67-L1`) estaba ROTA en dos sitios, y ya no lo está**
+
+`enterprise` 67 estableció que el peldaño de licencia sólo vale **anclado a la
+línea de título**, y `energy` nominó una **re-auditoría de 12 industrias** con
+ella. Medida sobre 8 repos reales, la v1 **falló en 3 de 8 (37,5 %)**:
+
+1. 🔴 **La línea 1 puede estar VACÍA.** El texto Apache-2.0 circula en **tres
+   formas de bytes** (11.345 · 11.357 · 11.358) y la diferencia 11.357→11.358 es
+   **un salto de línea en el offset 0** (`cmp`: *differ: char 1, line 1*). En la
+   forma de 11.358 B —**la más extendida, 3 de 5 repos Apache medidos**— `lines[0]`
+   es la cadena vacía.
+2. 🔴 **El MIT canónico NO TIENE TÍTULO.** `godotengine/godot` (1.149 B,
+   `b0435e3b3e4e`, **122.656 ★**) y `datamllab/rlcard` (1.075 B, `a270d6a262d5`)
+   abren con la **línea de copyright**. La API declara `MIT` en los dos; la v1
+   devolvía `INDETERMINADO` en los dos. **La escalera no sabía derivar la licencia
+   que la API declara, y fallaba justo en el repo más importante de esta KB.**
+
+✅ **v2 corregida, con tests, en `compose/code/c62-el-agente-que-juega-por-ti/escalera_anclada_v2.py`:**
+salta blancos antes de anclar, y cae a la **cláusula de concesión** cuando el
+ancla es un copyright. **Resuelve 8 de 8**, y marca `ml-agents` como
+`completo=False` (un aviso de 572 B **no es** el texto de la licencia).
+📌 **Y publica la VÍA junto al veredicto** (`titulo` vs `clausula-de-concesion`):
+un peldaño nunca viaja sin su procedencia.
+
 ## 🔴 Lo más importante del pass 2026-12-24 (cycle 61): **el plano de LA CUENTA QUE SOBREVIVE A SU DUEÑO** y la **36ª lección: UN NOMBRE DE REPO OBSOLETO VERIFICA EN DOS CANALES Y FALLA EN EL TERCERO**
 
 **El plano.** El objeto es el mismo que el del `cycle 60` —la cuenta— y el dueño
